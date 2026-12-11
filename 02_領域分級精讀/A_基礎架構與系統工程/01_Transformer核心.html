@@ -253,6 +253,201 @@ RoPE（Su et al., 2021）對第 <span class="math inline">m</span> 位置的子�
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜A Spatio-Temporal Graph Transformer with Edge Intelligence for Real-Time Traffic Congestion and Anomaly Prediction</strong>，B. Mamatha, M. Usha Rani
+<ul>
+<li>重點：提出結合圖表徵空間相依與 Transformer 時間注意力的 STGT-EI 架構，並透過邊緣端推論聯合執行交通壅塞預測與異常偵測。於實測中取得 MAE 2.54、RMSE 5.31（較 Graph Transformer 基線分別降低 9.61% 與 9.54%）、異常偵測 F1-score 94.1% 及 18.7 ms 推論延遲（減少 47.18%），在 20% 資料缺失下 MAE 為 3.68。</li>
+<li>連結：<a href="zotero://select/library/items/I9EIPXHB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.58346/jowua.2026.i4.200" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Big Data Analytics in Mobile Commerce for Customer Retention and Business Growth</strong>，A. Banu Priya, Muxitdinov Shuhrat Ziyavitdinovich, Namrata Gain, N. Balachandran, K. Arulini, T. Jaison Vimalraj
+<ul>
+<li>重點：建立結合行動遙測 SDK、差分隱私保護 Kafka-Flink 串流層與混合預測引擎（A-TCN 與 RSF）的即時分析架構 UMAE，並依據預期顧客終身價值與激勵成本的 uplift 制定留存策略。在 250 萬使用者與 14.2 億點擊流半合成基準中，30 天流失預測 ROC-AUC 達 0.964（平均延遲 68 ms、單節點吞吐 28,500 events/s），模擬 90 天干預後 30 天續留率達 41.8%、ARPU 提升 18.4% 且 12 個月顧客終身價值增加 123.4%。</li>
+<li>連結：<a href="zotero://select/library/items/W6WMCINT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.58346/jowua.2026.i4.098" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Bidirectional aware vision mamba for lightweight single image super-resolution</strong>，Xin Wu, Junfeng Yang, Dongyang Zhang
+<ul>
+<li>重點：針對單張影像超解析度中 CNN 感受野受限、Transformer 計算複雜度過高與標準 Mamba 單向 2D 掃描語境不足的問題，提出 U 型架構 BAMN，結合雙向掃描 BSMB 與跳躍連接處的全域特徵融合模組 GCFB。在標準基準實驗中以較小模型參數與計算量達成優於既有對照方法的定量與視覺重建表現。</li>
+<li>連結：<a href="zotero://select/library/items/BTBZK9MW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11760-026-05966-3" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Explainable diabetic retinopathy classification using vision foundation models</strong>，Abhishek Verma, Anila Krishna, Abhishek Gajanan Bankar, Juan Miguel Lopez Alcaraz
+<ul>
+<li>重點：評估 DINOv2、CLIP 與 ViT 配合全微調、線性探測與 LoRA 在 ODIR 與 APTOS 的糖尿病視網膜病變分類表現，DINOv2-LoRA 內部 AUROC 達 0.758，DINOv2 與 ViT 全微調外部 AUROC 達 0.920。於 IDRiD 資料集以 Grad-CAM 與 HiResCAM 比對專家病灶遮罩後，發現合併病灶平均 Dice 僅約 0.13，指出高分類效能與病灶空間歸因一致性之間存在落差。</li>
+<li>連結：<a href="zotero://select/library/items/U6WQVSVB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.28207" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2027｜RePatchNet: A Multi-Scale Adaptive Framework for Industrial Anomaly Detection and Localization</strong>，Asadulla Ashurov, Mehdhar S. A. M. Al-Gaashani, Dina S. M. Hassan, Mohammad Bany Baker, Mohammed Muthanna
+<ul>
+<li>重點：針對工業影像異常尺寸、外觀與空間分布變異大且異常訓練樣本稀缺的問題，RePatchNet 整合殘差特徵提取、依局部空間複雜度調整切塊尺度的動態殘差切塊劃分（DRPP）、階層殘差 Transformer（HRT）、殘差圖注意力網路（RGAT）與非局部殘差細化模組。異常分數估計器結合高斯混合模型與核密度估計，並透過強化學習自適應閾值模組動態調整判定門檻，在 MVTec AD 基準測試展現具競爭力的影像級異常偵測與像素級定位表現。</li>
+<li>連結：<a href="zotero://select/library/items/PKX8NTKN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/rimni.2026.085091" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜Physics-Informed and Uncertainty-Aware FT-Transformer for Accurate Electromagnetic Modeling and Prediction of Slotted 2.4 GHz Microstrip Patch Antennas</strong>，Saifur Rahman
+<ul>
+<li>重點：針對 2.4 GHz ISM 頻段開槽微帶貼片天線反射係數 S11 的高度非線性建模需求，PI-UA-FTTransformer 先以電氣貼片尺寸與波長正規化幾何比值等物理描述符進行詞元化與嵌入，再經多頭自注意力、殘差密集層與集成不確定性估計模組輸出預測值與信賴區間。於 55,053 筆 CST 模擬天線樣本資料集對比多款回歸與表格深度學習基線，取得 RMSE 0.4007 dB、MAE 0.1215 dB 與 R2 0.9870，預測區間覆蓋率達 93.75%。</li>
+<li>連結：<a href="zotero://select/library/items/D4USBEP2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/rimni.2026.086876" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2027｜Attention-Enhanced Temporal Convolutional Network for Intelligent Traffic Prediction and Congestion Management in 5G And Beyond Wireless Networks</strong>，Anjali Goswami, Anjali Krushna Kadao
+<ul>
+<li>重點：針對 5G 與超 5G 網路高度非平穩流量造成的壅塞問題，AT-TCN 結合膨脹因果卷積編碼器、多頭時間自注意力與注意力池化進行多基地台多步長負載預測，並將剩餘負載前瞻分流至鄰近小區。在 64 小區 5G 模擬資料集上，一小時內平均取得 MAPE 9.83% 與 R² 0.967，RMSE 較 TCN、Transformer 與 LSTM 分別降低 1.7%、2.4% 與 6.7%。搭配控制器後壅塞率由靜態配置的 9.97% 降至 1.93%，資源利用率由 47.5% 升至 90.6%，推論成本約 0.19 ms。</li>
+<li>連結：<a href="zotero://select/library/items/RNNEJW25" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.58346/jowua.2027.i1.002" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜Adaptive Transformer-Based Channel Estimation and Interference Mitigation for Reliable 6G Massive Mimo Wireless Communication</strong>，Debarghya Biswas, Prerna Dusi
+<ul>
+<li>重點：為解決 6G 大規模 MIMO 通道估計受雜訊、短導頻與時變小區間干擾影響的問題，ATCE 將最小平方估計映射至波束空間域後以卷積詞元化並透過多頭自注意力細化，同時利用導頻正交子空間的雜訊加干擾統計量執行特徵調變與注意力閘控，再建構特徵值截斷協方差結合 IA-MMSE 合併器。於 64 天線 8 使用者模擬（SNR 10 dB、SIR 5 dB）取得 −15.7 dB NMSE，優於 LS 5.2 dB 與殘差卷積估計器 1.7 dB，角度擴展失配 30 度下仍維持 −12.7 dB。聯合接收機於 0 dB SNR 將第 5 百分位 SINR 提高 2.3 dB，於 0 dB SIR 將總頻譜效率從 23.8 升至 28.8 bit/s/Hz，每區塊推論約 1 ms。</li>
+<li>連結：<a href="zotero://select/library/items/BMEF5WAU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.58346/jowua.2027.i1.001" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜A Shared Future-Attention Direction in Key Space for KV Cache Eviction</strong>，Hikaru Shijo, Yutaka Yoshihama
+<ul>
+<li>重點：針對長上下文推論的 KV 快取記憶體與計算開銷，作者發現在修正 RoPE 旋轉後，累積未來注意力可在鍵空間由單一線性方向近似，且此方向在各模型、層與 KV head 內跨輸入共享主導分量。據此提出的 FAS-KV 離線學習共享方向，推論期僅透過單次鍵空間投影為快取 token 評分，無需未來查詢或讀取注意力矩陣並相容於 FlashAttention，於 LongBench、RULER 與 Needle-in-a-Haystack 取得現有驅逐方法中最佳或接近最佳的表現。</li>
+<li>連結：<a href="zotero://select/library/items/U6J755DX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.40486" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding</strong>，Chao Fang, Xiaodong Liu, Robin Geens, Xiaoling Yi, Arne Symons, Yuqi Jiang
+<ul>
+<li>重點：針對邊緣裝置樹狀推測解碼在驗證階段需重載完整前綴 KV 快取的記憶體頻寬瓶頸，Glimpse 以草稿模型注意力分數作為免費的重要性代理，結合兩階段驗證（先以累積草稿分數載入前 K 高分區塊進行有損驗證，再週期性合併已接受鏈與縮減草稿樹做全注意力無損重驗以恢復目標模型貪婪輸出）與 NPU 端額外面積僅 2.7% 的 Importance Selection Unit。於 2K 至 64K 上下文、六款目標 LLM 與三個基準上對比 EAGLE-3，達成 1.33 至 1.74 倍加速與 1.40 至 1.76 倍能源效率。</li>
+<li>連結：<a href="zotero://select/library/items/GIISU2E2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.39994" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Cross-attention Guided CNN-Transformer-GNN Architecture for Multi-class Disaster Image Classification</strong>，Rekha M. Pillai, S. Suprakash
+<ul>
+<li>重點：針對災害影像類內差異大且難以兼顧局部、全域與特徵間關係的問題，本論文提出結合 InceptionV3、Transformer、Lightweight GNN 與 Cross-Attention Gating Block (CAGB) 的混合分類架構。在涵蓋 4 類共 4,428 張影像的災害資料集上，模型取得 96.16% 準確率、96.20% 巨集平均 F1 與 99.71% 微平均 ROC-AUC。</li>
+<li>連結：<a href="zotero://select/library/items/5FM972RX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.22266/ijies2026.1231.40" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A novel high-efficiency isolated AC–AC converter based on a Ćuk topology with reduced components</strong>，Brijesh Puthiya. Veettil, Akash Chaudhary, Prajof Prabhakaran, Dastagiri Reddy Bonthapalle
+<ul>
+<li>重點：為在精簡開關數下實現寬範圍升降壓與電氣隔離，本論文設計基於 Ćuk 拓樸與高頻變壓器的單級 AC-AC 轉換器，僅需 4 顆主動開關與零二極體，並支援雙向功率流與連續電流運作。作者建構動態模型與閉迴路電壓控制器，在 600-W 原型機實測中驗證升降壓穩壓性能並達到 94% 峰值效率。</li>
+<li>連結：<a href="zotero://select/library/items/BCRZAAAI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1515/ijeeps-2026-0337" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2027｜Knowledge Graph Construction from Science Educational Text Passages Using LearnGraph-AI-Based Deep Language Models</strong>，Ayman Ahmad Alghamdi
+<ul>
+<li>重點：針對科學教材自動轉換為教育知識圖譜的實體覆蓋與教學關係建模不足問題，LearnGraph-AI 以單一共享編碼器聯合訓練 BERT-based NER、Transformer-based RE（抽取層級與先備關係）及 GAT-based KGE，並搭配具課程敏感度的事後本體對齊模組。於 SciQ 基準測試中，實體抽取達 94.3% 嚴格精確匹配 F1、關係分類達 91.7% 加權 F1、連結預測 MRR 達 0.418（較 SimKGC 的 0.389 相對提升 7.5%），效能結論限定於 SciQ 基準且跨教材類型泛化尚待驗證。</li>
+<li>連結：<a href="zotero://select/library/items/SEZD9SZH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.085656" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜Research on Multimodal UAV Object Tracking Based on a Dual-Branch Interactive Fusion Encoder</strong>，Weilin Zhou, Hongshan Kong
+<ul>
+<li>重點：針對無人機目標追蹤於夜間、濃霧與遮擋情境漏檢率高及多模態對齊粗糙、模態偏差的問題，本文結合基於 RT-DETR 的雙分支互動式多模態偵測網路（DBIMDet）與 ByteTrack。透過參數解耦 ResNet-18 骨幹、採用極化線性注意力的跨模態互動融合編碼器（CMIFE）、空間增強前饋網路（SEFN）、Mona 適配、DyT 正規化與多模態協作損失（MCLoss），於 DroneVehicle 資料集達 84.33% mAP50 與 60.26% mAP50-95（優於 MM-Det、RSDet、UA-CMDET 與 IVD-NET），並完成實景夜間影片驗證。</li>
+<li>連結：<a href="zotero://select/library/items/FE76ZSMS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.091099" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2027｜Quantum-Enhanced Machine Vision for Board Surface Defect Detection and Production Quality Management</strong>，Zhenshou Yang
+<ul>
+<li>重點：針對木板低對比度表面瑕疵，本文在經典 CNN 與注意力融合頭之間嵌入 8 量子位元角度編碼變分量子層（Hybrid-QCNN），於 MATLAB R2024b 模擬環境的 5,940 張擴增影像上達 98.3% 準確率與 97.9% F1 分數，顯著優於 ResNet-50 與 ViT。搭配假設工廠參數的 Digital Twin 情境分析推估可改善檢測效率，惟仍缺獨立資料集、實體量子硬體與實際產線驗證。</li>
+<li>連結：<a href="zotero://select/library/items/XH48QMAB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32738/jeppm-2026-0197" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜TFDNet: A Transformer-Based Multimodal Framework for Fraud Detection in Multilingual Kazakh-Russian-English SMS and Voice Calls</strong>，Azamat Serek, Aisultan Shoiynbek, Nurshapagat Shapay
+<ul>
+<li>重點：針對哈薩克語、俄語與英語混用的金融簡訊與語音詐騙，TFDNet 透過交叉注意力融合文字與副語言特徵，並以模態閘控處理單模態輸入。由於缺乏預訓練權重而從頭訓練，其在 2,817 筆語音資料達 F1 = 0.974（平均 CPU 延遲 2.85 ms），優於單模態與樸素融合基準；於 4,903 筆簡訊則達 F1 = 0.962，與調優後的 TF-IDF（0.967）在統計上無顯著差異。</li>
+<li>連結：<a href="zotero://select/library/items/GD673UUX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.18576/amis/210101" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2027｜AnoTGOL: A Training-Free Generation and Automatic Annotation Framework for Power Transformer Ground Oil Leakage Images</strong>，Wenqing Zhao, Rongyao Chen
+<ul>
+<li>重點：針對電力變壓器地面漏油樣本稀缺且既有生成模型難以同時兼顧異常真實感與高精度標註的問題，提出免訓練框架 AnoTGOL。在潛空間以多模態協同導引對齊真實漏油紋理特徵與文字詞元語意來驅動擴散模型，利用漏油的類高斯空間擴散先驗導引注意力並結合動態遮罩融合控制位置與背景過渡，最後以交叉注意力圖與像素差異圖提示下游大型分割模型自動產出像素級遮罩，於真實場景提升異常偵測表現。</li>
+<li>連結：<a href="zotero://select/library/items/PMJNDH5J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.089091" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜A Lightweight Transformer-Based Network Intrusion Detection Method with Potential Application to UAV Networks</strong>，Xuan Wu, Peng Wang, Yafei Song, Deyang Tian, Keyang Huang, Xiaodan Wang
+<ul>
+<li>重點：針對無人機網路在開放無線存取、動態連線與裝置資源受限下遭遇的安全威脅，設計結合旋轉位置編碼（RoPE）、局部聚合注意力單元（LAAU）、自注意力與輕量前饋網路（FFN）的輕量入侵偵測架構。模型先以分組線性變換聚合局部流量表徵，再以自注意力建模全域依賴關係並交由輕量 FFN 精煉；於 CICIDS2017 與 UNSW-NB15 上對比 DNN、CNN、LSTM 及 CNN-GRU 基線並完成雜訊韌性與消融實驗，驗證其在測試基準下的效能。</li>
+<li>連結：<a href="zotero://select/library/items/FDNNUP68" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.091625" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2027｜ST-YOLOX-FRUIT-PP: A Transformer-Based One-Stage Detector for Multi-Scale Fruit Disease Detection</strong>，Nguyen Thu Huong, Phạm Đình Phong, Lien Minh Dang, Bui Ngoc Dung
+<ul>
+<li>重點：針對果樹複雜背景中多尺度與小型不規則病斑的偵測困難，提出結合 Swin-Tiny Transformer 骨幹、雙尺度病斑增強模組（DSLEM）、特徵金字塔網路（FPN）、輕量 Cross-Scale Attention、動態病斑圖（DLG）模組、YOLOX 解耦頭與 Soft-NMS 的單階段偵測框架。在 3,881 張蘋果病害影像資料集上，該方法在兩項偵測指標取得 84.07% 與 47.62%（跨閾值至 0.95 區間），表現優於傳統 YOLO 類偵測器。</li>
+<li>連結：<a href="zotero://select/library/items/6HNBVDKN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.087424" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜VTCGN: A Robust and Interpretable Bearing Fault Perception Network for Industrial Agents under Noisy and Variable Working Conditions</strong>，Jieyi Xu, Hua Wang, Wankai Ren, Kun Xu, Hongwang Zhao, Xianbao Zhou
+<ul>
+<li>重點：針對工業代理在變負載、變轉速與強雜訊並存下的軸承故障診斷需求，先以連續小波轉換（CWT）將一維振動片段轉為時頻影像並切分區塊，透過 Vision Transformer 多頭自注意力聚合非相鄰故障響應，再結合動態膠囊路由維持結構一致性與 2D-Grad-CAM 對應理論故障特徵頻率。於 KAIST 與 SDUST 資料集測試中，在 KAIST 0 Nm→2 Nm、SNR = 2 dB 任務的五次獨立運行取得 99.37 ± 0.31% 準確率與 99.35% macro-F1。</li>
+<li>連結：<a href="zotero://select/library/items/FJV769ZM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.089325" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2027｜ST-YOLOX-FRUIT-PP: A Transformer-Based One-Stage Detector for Multi-Scale Fruit Disease Detection</strong>，Nguyen Thu Huong, Phạm Đình Phong, Lien Minh Dang, Bui Ngoc Dung
+<ul>
+<li>重點：針對果園複雜背景中多尺度與小型不規則病斑偵測難題，提出結合 Swin-Tiny Transformer 骨幹、雙尺度病斑增強模組（DSLEM）、特徵金字塔網路（FPN）、輕量跨尺度注意力、動態病斑圖（DLG）模組、YOLOX 解耦頭與 Soft-NMS 的單階段偵測框架。在 3881 張蘋果病害影像資料集上，該模型在兩項偵測指標分別取得 84.07% 與 47.62%（跨閾值至 0.95 區間），表現優於傳統 YOLO 類偵測器。</li>
+<li>連結：<a href="zotero://select/library/items/QVHEA3TP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.087424" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜VTCGN: A Robust and Interpretable Bearing Fault Perception Network for Industrial Agents under Noisy and Variable Working Conditions</strong>，Jieyi Xu, Hua Wang, Wankai Ren, Kun Xu, Hongwang Zhao, Xianbao Zhou
+<ul>
+<li>重點：針對工業代理在變負載、變轉速與強雜訊下的軸承故障診斷，先以連續小波轉換將一維振動訊號轉為時頻影像並切分詞塊，透過 Vision Transformer 多頭自注意力聚合長距離衝擊特徵，再以動態膠囊路由維持結構一致性，並以 2D-Grad-CAM 將支撐區域對應至軸承故障理論特徵頻率。於 KAIST 與 SDUST 資料集測試中，在 KAIST 0 Nm→2 Nm、SNR = 2 dB 任務的五次獨立運行取得 99.37 ± 0.31% 準確率與 99.35% 巨集 F1。</li>
+<li>連結：<a href="zotero://select/library/items/6GJHS43S" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.089325" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2027｜Hardware-Efficient Vision Transformer Inference via Feed-Forward Network Redesign and Normalization</strong>，Hyunkyu Park, Sangbo Park, Hyungwon Kim
+<ul>
+<li>重點：針對 Vision Transformer 在 FPGA 部署時的前饋網路（FFN）計算開銷，在離線依據激活敏感度挑選區塊改為單一縮減投影（每區塊最高減少 87.5% FFN 參數與 MAC），並以靜態遮罩取代動態路由，同時引入推論期可折疊進線性層的 ConsNorm。於 ImageNet1K 上，6-Reduced-FFN 搭配 ConsNorm 相較 LayerNorm 將 Top-1/Top-5 準確率由 66.24%/87.37% 提升至 70.08%/89.83%（總參數降 27.2%、總 MAC 降 24.3%），INT8 下於 ZCU104 FPGA 達 70.32%/89.55% 準確率與 1.42× 同頻率編碼器加速（16.956 ms 降至 11.922 ms，300 MHz 達 185.18 FPS）。</li>
+<li>連結：<a href="zotero://select/library/items/BKHZXUPB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.088556" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜Medical Deepfake Detection with Multiscale Spatial Transformers and Cross-Attention</strong>，Fizza Bukhari, Amna Sarwar, Saira Andleeb Gillani, Asma Sattar, Maryam Bukhari, Hyungjoon Kim
+<ul>
+<li>重點：提出結合卷積與 Transformer 的醫療影像偽造檢測框架 MSTCA，以含 Squeeze-and-Excitation 注意力的 ResNet、VGG16 與類 DenseNet 區塊抽取局部空間特徵，並透過多尺度詞塊嵌入與 Transformer 編碼器捕捉長距離關聯後以交叉注意力融合。在 CT-GAN 二元分類達 98.89% 準確率、CT-GAN 多類別分類達 78.05% 準確率，於 Knee X-ray 資料集達 99.54% 準確率。</li>
+<li>連結：<a href="zotero://select/library/items/UDJM8DEU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.088461" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li><strong>2027｜A Novel Skin Disease Identification Algorithm Based on Attention Mechanism and Transformer Architecture</strong>，Qinlan Wu, Hailin Zou, Xijian Chao
+<ul>
+<li>重點：建構結合卷積局部紋理建模與自注意力全局語意表徵的皮膚疾病辨識 Transformer 框架，改善小樣本與細粒度病灶特徵抽取。在 ISIC 2018 資料集上取得 Macro-F1 0.90 與 Weighted-F1 0.95，優於所比較的各類 Transformer 模型。</li>
+<li>連結：<a href="zotero://select/library/items/GSW86V8C" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32738/jeppm-2026-209" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜AEGIS-Net: An Imbalance-aware CNN–Attention-BiLSTM Framework for Multi-class IoT Intrusion Detection with Cross-dataset Evaluation</strong>，Vinaykumar N Soni, Ashwini Kumar Jha
+<ul>
+<li>重點：提出結合分位數非參數縮放、選擇性 SMOTE 與焦點損失的 CNN-BiLSTM-MHA 物聯網入侵偵測模型 AEGIS-Net，在 34 類 CICIoT2023 上取得 99.08% 準確率與 0.7481 Macro-F1，但同切分下仍略低於隨機森林（0.8207）與 Tab-Transformer（0.7685）。四種歸因方法的前五大特徵重疊僅 1.4 至 2.3 個，且跨至 CICIoMT2024 與 CICIoT-DIAD2024 的零樣本準確率僅 63.84% 與 15.61%，證實遷移失效並非單純源自缺失特徵。</li>
+<li>連結：<a href="zotero://select/library/items/774729WS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.22266/ijies2026.1231.75" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2027｜A Hybrid Deep Learning Framework Based on ResNet and Vision Transformer for Pneumonia Detection from Chest X-ray Images</strong>，Samira Mavaddati
@@ -312,9 +507,9 @@ RoPE（Su et al., 2021）對第 <span class="math inline">m</span> 位置的子�
 </ul>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-e1050175">在地圖上查看</a><div class="rg"><h3>相關<span class="n">26</span></h3><ul><li><a href="02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a><span class="rs">空間維度 d 與矩陣尺寸 N 大到數千乃至數十億時，我們在二、三維世界養成的幾何直覺不再成立，取而代之的是兩種確定性的規律。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01A_%E8%87%AA%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%A9%9F%E5%88%B6%E3%80%81%E9%95%B7%E8%84%88%E7%B5%A1%E5%A4%96%E6%8E%A8%E8%88%87%E4%BD%8D%E7%BD%AE%E5%B9%BE%E4%BD%95.html">自注意力機制、長脈絡外推與位置幾何</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01B_IO%E6%84%9F%E7%9F%A5%E6%A0%B8%E5%BF%83%E3%80%81KV%E5%BF%AB%E5%8F%96%E5%A3%93%E7%B8%AE%E8%88%87%E6%8E%A8%E6%B8%AC%E8%A7%A3%E7%A2%BC.html">IO感知核心、KV快取壓縮與推測解碼</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01C_%E7%A8%80%E7%96%8F%E6%B7%B7%E5%90%88%E5%B0%88%E5%AE%B6%E8%88%87%E6%A2%9D%E4%BB%B6%E8%A8%88%E7%AE%97%E8%B7%AF%E7%94%B1.html">稀疏混合專家與條件計算路由</a></li></ul><p class="more">另有 14 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-e1050175">在地圖上查看</a><div class="rg"><h3>相關<span class="n">27</span></h3><ul><li><a href="02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a><span class="rs">空間維度 d 與矩陣尺寸 N 大到數千乃至數十億時，我們在二、三維世界養成的幾何直覺不再成立，取而代之的是兩種確定性的規律。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01A_%E8%87%AA%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%A9%9F%E5%88%B6%E3%80%81%E9%95%B7%E8%84%88%E7%B5%A1%E5%A4%96%E6%8E%A8%E8%88%87%E4%BD%8D%E7%BD%AE%E5%B9%BE%E4%BD%95.html">自注意力機制、長脈絡外推與位置幾何</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01B_IO%E6%84%9F%E7%9F%A5%E6%A0%B8%E5%BF%83%E3%80%81KV%E5%BF%AB%E5%8F%96%E5%A3%93%E7%B8%AE%E8%88%87%E6%8E%A8%E6%B8%AC%E8%A7%A3%E7%A2%BC.html">IO感知核心、KV快取壓縮與推測解碼</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01C_%E7%A8%80%E7%96%8F%E6%B7%B7%E5%90%88%E5%B0%88%E5%AE%B6%E8%88%87%E6%A2%9D%E4%BB%B6%E8%A8%88%E7%AE%97%E8%B7%AF%E7%94%B1.html">稀疏混合專家與條件計算路由</a></li></ul><p class="more">另有 15 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

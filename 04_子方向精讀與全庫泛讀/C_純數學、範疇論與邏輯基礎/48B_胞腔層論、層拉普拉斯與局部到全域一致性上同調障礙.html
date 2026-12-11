@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>48B｜胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-bde26a6e" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="48b胞腔層論層拉普拉斯與局部到全域一致性上同調障礙">48B｜胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>
+同領域子方向：<a class="wl" href="48A_Gr%C3%B6bner%E5%9F%BA%E5%BA%95%E3%80%81%E6%B6%88%E5%8E%BB%E7%90%86%E8%AB%96%E3%80%81%E8%87%AA%E7%94%B1%E5%88%86%E8%A7%A3%E8%88%87%E8%A8%88%E7%AE%97%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95.html">Gröbner基底、消去理論、自由分解與計算代數幾何</a> · <a class="wl" href="48C_%E4%BB%A3%E6%95%B8%E8%B3%87%E6%96%99%E5%BA%ABC-Sets%E3%80%81%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1Operad%E7%B5%84%E5%90%88%E8%88%87%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E5%AF%A6%E4%BD%9C.html">代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</a>
+跨領域關聯子方向：<a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03A_%E5%B9%BE%E4%BD%95%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E3%80%81%E6%9D%8E%E7%BE%A4%E7%AD%89%E8%AE%8A%E7%B6%B2%E8%B7%AF%E8%88%87%E6%B5%81%E5%BD%A2%E7%A5%9E%E7%B6%93%E6%9E%B6%E6%A7%8B.html">幾何深度學習、李群等變網路與流形神經架構</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03B_%E5%B1%A4%E8%AB%96%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF%E3%80%81%E6%8B%93%E6%92%B2%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E8%88%87%E6%8C%81%E7%BA%8C%E5%90%8C%E8%AA%BF.html">層論神經網路、拓撲深度學習與持續同調</a> · <a class="wl" href="14A_%E8%AD%9C%E5%BA%8F%E5%88%97%E3%80%81Adams%E8%AD%9C%E5%BA%8F%E5%88%97%E8%88%87%E4%B8%8A%E5%90%8C%E8%AA%BF%E9%81%8B%E7%AE%97.html">譜序列、Adams譜序列與上同調運算</a> · <a class="wl" href="38A_Galois%E9%80%A3%E6%8E%A5%E3%80%81%E7%B6%93%E5%85%B8%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90FCA%E8%88%87%E6%A6%82%E5%BF%B5%E6%A0%BC%E6%BC%94%E7%AE%97%E6%B3%95.html">Galois連接、經典形式概念分析FCA與概念格演算法</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09C_%E5%B9%B3%E5%9D%87%E5%A0%B4%E8%B3%BD%E5%B1%80MFG%E3%80%81%E8%A8%88%E7%AE%97%E7%A4%BE%E6%9C%83%E9%81%B8%E6%93%87%E8%88%87%E6%84%8F%E8%A6%8B%E5%8B%95%E5%8A%9B%E5%AD%B8%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86.html">平均場賽局MFG、計算社會選擇與意見動力學統計物理</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a> · <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A508_%E5%B9%BE%E4%BD%95%E6%8B%93%E6%92%B2%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E3%80%81%E8%B7%A8%E7%A9%BA%E9%96%93%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E6%A6%82%E5%BF%B5%E5%A4%9A%E8%83%9E%E5%BD%A2.html">幾何拓撲深度學習、跨空間表示對齊與概念多胞形（層論網路、柏拉圖表示與概念格）</a>
+科學庫與課程章節：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S36_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與開放動力系統</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M56_%E5%B1%A4%E8%88%87%E6%8B%93%E6%92%B2%E6%96%AF.html">層與拓撲斯</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向把代數幾何與拓撲學中的層論（Sheaf Theory）離散化為可在有限圖與胞腔複形上直接做矩陣與譜計算的「胞腔層與餘層（Cellular Sheaves &amp; Cosheaves）」，涵蓋層上同調網路編碼、Hodge 層拉普拉斯譜理論、言論層意見動力學、格值層 Tarski 拉普拉斯、結構靜力學互易圖餘層、層神經網路及其異質／貝氏／聯邦學習變體，以及多尺度持續層拉普拉斯（Persistent Sheaf Laplacians）與軟體生態。</p>
+</aside>
+<ul>
+<li>核心問題：傳統圖論與圖卷積網路只記錄「兩個節點有沒有相連」，預設邊兩端活在同一個特徵空間且相鄰節點數值應該相等（純量常數層）。一旦節點具有不同維度的局部特徵（如無中心聯邦多任務學習與異質圖）、相鄰節點在流形切叢上需要平行移動旋轉、社會行動者的公開發言不等於內心真實立場，或是生物大分子在持續同調中需要同時保留局部幾何與原子物理權重，純量圖拉普拉斯就會遺失關係轉換資訊並引發過度平滑。</li>
+<li>直覺模型：普通圖模型像規定所有鄰國都必須用同一種貨幣一比一結算；胞腔層則允許每個節點保有各自的局部帳本（頂點莖空間 <span class="math inline">\mathcal{F}(v)</span>），並在每條邊設立專屬的海關匯率與投影規則（限制映射 <span class="math inline">\mathcal{F}_{v \trianglelefteq e}: \mathcal{F}(v) \to \mathcal{F}(e)</span>）。如果全網各國帳本經過每道海關換算後全都對得上，這組帳本就構成一個零階全域一致截面（<span class="math inline">H^0</span>）；如果每兩國雙邊對帳看似合理，繞著環路走一圈卻產生套利差額，這筆消不掉的迴圈殘差就是一階層上同調（<span class="math inline">H^1</span>）障礙。</li>
+<li>分階段閱讀路線：第一階段先讀 Ghrist 與 Hiraoka（2011）、Curry（2013）與 Hansen 與 Ghrist（2019），建立胞腔層與餘層定義、長正合序列網路編碼容量界，以及層拉普拉斯算子的 Hodge 分解。第二階段讀 Hansen 與 Gebhart（2020）的層神經網路、Hansen 與 Ghrist（2021）的言論層意見動力學、Ghrist 與 Riess（2022）的格值層 Tarski 拉普拉斯，以及 Cooperband, Ghrist 與 Hansen（2023）的平面與高虧格圖解靜力學餘層。第三階段讀 Wei 與 Wei（2024, 2025）與 <code>PETLS</code>（Jones &amp; Wei, 2025）的持續拓撲／層拉普拉斯及蛋白質與病毒變異分析，並對照 Battiloro 等人（2024）切叢卷積、Nguyen 等人（2024）與 Ben Issaid 等人（2025）聯邦學習、Braithwaite 等人（2024）異質層網路、Gillespie 等人（2024）貝氏層網路與 Maruyama（2025）範疇等變萬有逼近定理。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;組合層論地基：網路編碼上同調 (Ghrist-Hiraoka, 2011) 與胞腔層及餘層對偶 (Curry, 2013)&quot;] --&gt; B[&quot;離散 Hodge 與譜理論：層拉普拉斯算子與調和截面 (Hansen &amp; Ghrist, 2019)&quot;]
+    B --&gt; C[&quot;社會、格論與力學模型：言論層意見動力學 (Hansen &amp; Ghrist, 2021)、格值層 Tarski 拉普拉斯 (Ghrist &amp; Riess, 2022) 與互易桁架餘層 (Cooperband et al., 2023)&quot;]
+    B --&gt; D[&quot;幾何與範疇神經網路：層神經網路 (Hansen &amp; Gebhart, 2020)、切叢卷積離散化 (Battiloro et al., 2024) 與範疇等變網路萬有逼近 (Maruyama, 2025)&quot;]
+    D --&gt; E[&quot;異質、不確定性與分散式學習：貝氏層網路 (Gillespie et al., 2024)、異質圖層網路 (Braithwaite et al., 2024)、層超網路與分散式多任務學習 (Nguyen et al., 2024 / Ben Issaid et al., 2025)&quot;]
+    B --&gt; F[&quot;多尺度持續層譜 TDA：持續層拉普拉斯綜述與 PETLS 軟體 (Wei &amp; Wei, 2024, 2025 / Jones &amp; Wei, 2025) 及 SARS-CoV-2 與蛋白質柔性分析 (2023, 2025)&quot;]
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>胞腔層上邊緣算子、Hodge 層拉普拉斯與非線性／格值推廣（Coboundary, Sheaf Laplacian &amp; Lattice Tarski Laplacian）</strong></p>
+<ul>
+<li>直覺理解：在胞腔複形 <span class="math inline">X</span> 上，胞腔層 <span class="math inline">\mathcal{F}</span> 將每個胞腔 <span class="math inline">\sigma</span> 映至向量空間 <span class="math inline">\mathcal{F}(\sigma)</span>，並對面關係 <span class="math inline">\sigma \trianglelefteq \tau</span> 指定滿足傳遞律 <span class="math inline">\mathcal{F}_{\rho \trianglelefteq \tau} = \mathcal{F}_{\sigma \trianglelefteq \tau} \circ \mathcal{F}_{\rho \trianglelefteq \sigma}</span> 的線性限制映射。當我們在頂點賦予局部向量 <span class="math inline">x \in C^0(X;\mathcal{F})</span> 時，上邊緣算子 <span class="math inline">\delta^0</span> 逐邊檢查兩端點映射至邊莖空間後的差值；對應的熱流方程 <span class="math inline">\dot{x} = -L_{\mathcal{F}} x</span> 則是廣義共識協定，其極限收斂至全域截面子空間 <span class="math inline">\ker L_{\mathcal{F}} = H^0(X;\mathcal{F})</span> 上的正交投影。</li>
+<li>機制或核心表達式：根據 Hansen 與 Ghrist（2019），在具有內積莖空間的胞腔複形上，<span class="math inline">k</span>-階 Hodge 層拉普拉斯算子定義為上下拉普拉斯之和：
+<div class="math inline">\Delta_{\mathcal{F}}^k = (\delta^k)^* \delta^k + \delta^{k-1} (\delta^{k-1})^*, \qquad \ker \Delta_{\mathcal{F}}^k \cong H^k(X; \mathcal{F})</div>
+在意見動力學應用（Hansen &amp; Ghrist, 2021）中，言論層區分個人私下信念空間與公開言論邊空間，允許人們透過選擇性表達矩陣維持私下分歧同時達成表面邊零殘差；當資料取值於偏序完備格而非實向量空間時（如邏輯權限或知識格），Ghrist 與 Riess（2022）以右伴隨與左伴隨 Galois 連接構造單調算子「Tarski 拉普拉斯」，由 Knaster–Tarski 不動點定理保證不動點集刻畫零階格值層上同調。對偶地，Cooperband, Ghrist 與 Hansen（2023）以餘層（cosheaves，箭頭反向的延拓映射）精確編碼平面與高虧格桁架的自平衡軸力、Maxwell 互易圖與三維多面體提升。</li>
+<li>能做到什麼，代價是什麼：用同一套線性與同調代數語言統一網路編碼最大流最小割推廣（Ghrist &amp; Hiraoka, 2011）、感測資料融合（Curry, 2013）、意見極化與結構工程靜力學。代價是一般非對稱或非么正限制映射會改變譜間隙（spectral gap），收斂速率依賴邊限制矩陣的奇異值條件數。</li>
+</ul>
+</li>
+<li>
+<p><strong>層神經網路、分散式異質學習與持續層拉普拉斯（Sheaf Neural Networks, Federated Sheaves &amp; Persistent Sheaf Laplacians）</strong></p>
+<ul>
+<li>直覺理解：標準 GCN 每多疊一層就等於對鄰居特徵做一次低通平均，遇到相鄰節點類別相反（異質性 heterophily）或各客戶端模型參數空間維度不同時便會失靈。層神經網路讓網路從特徵學習每條邊專屬的限制矩陣 <span class="math inline">\mathcal{F}_{v \trianglelefteq e}</span>（可取對角縮放、正交旋轉或一般矩陣），使負相關、方向平行移動（切叢聯絡拉普拉斯）與跨任務投影都能在同一擴散算子中完成。而在點雲拓撲資料分析中，持續層拉普拉斯則把濾過（filtration）與非零特徵值譜結合起來。</li>
+<li>機制或核心表達式：在層神經網路（Hansen &amp; Gebhart, 2020）中，正規化層擴散層更新寫為 <span class="math inline">Y = \sigma\bigl((I - D_{\mathcal{F}}^{-1/2} L_{\mathcal{F}} D_{\mathcal{F}}^{-1/2}) X W\bigr)</span>。Battiloro 等人（2024）證明黎曼流形切叢上的聯絡拉普拉斯指數卷積濾波器在點雲離散化下收斂至正交胞腔層神經網路；Ben Issaid 等人（2025）在無中心聯邦多任務學習中以客戶端局部參數 <span class="math inline">\theta_i \in \mathbb{R}^{d_i}</span> 與邊互動矩陣 <span class="math inline">P_{ij} \in \mathbb{R}^{d_{ij} \times d_i}</span> 最小化 <span class="math inline">\sum_i f_i(\theta_i) + \frac{\lambda}{2}\sum_{(i,j)} \lVert P_{ij}\theta_i - P_{ji}\theta_j \rVert_2^2</span>，天然容許 <span class="math inline">d_i \neq d_j</span> 的特徵異質性。在持續拓撲端，Wei 與 Wei（2024, 2025）對濾過複形對 <span class="math inline">K_t \subseteq K_{t+p}</span> 上的胞腔層構造持續層拉普拉斯算子 <span class="math inline">\Delta_{q}^{t,p}</span>：
+<div class="math inline">\beta_{q}^{t,p} = \dim \ker \Delta_{q}^{t,p}, \qquad \lambda_{\min}^+(\Delta_{q}^{t,p}) &gt; 0</div>
+其零特徵值重數精確給出持續層 Betti 數 <span class="math inline">\beta_q^{t,p}</span>，而非零調和外的正特徵值譜則定量反映在拓撲連通性不變期間分子鍵長與原子屬性（如蛋白質 B-factor，Hayes et al., 2025）的連續幾何變化。</li>
+<li>能做到什麼，代價是什麼：同時解決異質圖表徵（Braithwaite et al., 2024）、聯邦客戶端個人化超網路生成（Nguyen et al., 2024）、層學習不確定性量化（Gillespie et al., 2024）以及生物分子五元環與六元環在普通持續同調下無法區分的定量瓶頸，並在範疇等變神經網路（Maruyama, 2025）下獲得萬有逼近理論支撐。代價是高階複形上持續拉普拉斯舒爾補矩陣隨單純形數量快速增長，需仰賴 <code>PETLS</code>（Jones &amp; Wei, 2025）等專用稀疏 C++ 演算法加速。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>為何普通圖拉普拉斯算子 <span class="math inline">L = D - A</span> 無法讓相鄰異類節點在多層擴散後保持相反符號，而胞腔層拉普拉斯 <span class="math inline">L_{\mathcal{F}}</span> 可以</strong>：請用一維純量莖空間上的帶號限制映射構造一個具體例子說明。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>普通圖拉普拉斯隱含每條邊兩端的限制映射皆為恆等映射 <span class="math inline">+1</span>，因此邊不一致能量為 <span class="math inline">(x_v - x_u)^2</span>，其唯一零能量核空間（連通圖上）是全常數向量 <span class="math inline">x_u = x_v</span>，多步擴散必然把異類節點拉向同一個平均值。若改用一維胞腔層，對連接同類節點的邊設 <span class="math inline">\mathcal{F}_{u \trianglelefteq e} = \mathcal{F}_{v \trianglelefteq e} = 1</span>，對連接異類節點的邊設 <span class="math inline">\mathcal{F}_{u \trianglelefteq e} = 1, \mathcal{F}_{v \trianglelefteq e} = -1</span>，則異類邊上的上邊緣項變為 <span class="math inline">(-x_v - x_u)^2 = (x_u + x_v)^2</span>。只要該雙分異質結構無奇數負環（<span class="math inline">H^0 \neq 0</span>），層拉普拉斯熱擴散就會把相鄰異類節點穩定推向大小相等、正負相反的分離表徵 <span class="math inline">x_v = -x_u</span>，完全避免過度平滑。</p>
+</details>
+<ol start="2">
+<li><strong>持續層拉普拉斯（Persistent Sheaf Laplacian）比傳統持續同調（Persistent Homology）多捕捉了哪兩類關鍵資訊</strong>：請結合 Wei 等人（2023, 2024, 2025）在分子點雲上的問題意識回答。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>傳統持續同調有兩個固有盲點：第一是「對異質非幾何屬性無感」，它只看點雲距離形成的單純複形骨架，無法直接把原子電荷、元素種類或局部柔性編碼進邊界算子；第二是「純定性拓撲計數」，只要沒跨越拓撲生滅半徑，苯環與變形六元環的 <span class="math inline">H_1</span> Betti 數都是 <span class="math inline">1</span>，無法分辨同倫等價下的連續幾何壓縮或拉伸。持續層拉普拉斯一方面透過莖空間與非平凡限制映射嵌入原子物理化學屬性，另一方面除了由核空間維數重現持續 Betti 數外，還可由正特徵值譜（如代數連通度 Fiedler 值 <span class="math inline">\lambda_1^+</span>、跡與譜動差）連續追蹤同倫類內部的幾何剛性變化。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>動態學習胞腔層時的「過度參數化與雜訊脆弱性」對比「幾何剛性約束」</strong>：在異質圖與聯邦學習中，若允許雙層 MLP 自由預測每條邊的任意滿秩限制矩陣，層神經網路很容易把標籤雜訊直接記進邊空間而喪失樣本外穩定性。Gillespie 等人（2024）以變分貝氏後驗對層參數引入機率平滑，Battiloro 等人（2024）則從流形切叢聯絡出發將邊映射限制在正交群 <span class="math inline">O(d)</span> 上；如何在一般非流形圖資料上自動選擇最適結構群（對角群、特殊正交群或低秩投影）仍是理論與實證焦點。</li>
+<li><strong>非阿貝爾與格值層上同調的高階計算可擴展性</strong>：向量空間胞腔層可直接調用稀疏 SVD 與特徵值求解器計算任意階 <span class="math inline">H^k</span> 與拉普拉斯譜；然而當問題涉及離散權限、概念格（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a>）或非單調規則衝突時，必須使用格值層與 Tarski 拉普拉斯（Ghrist &amp; Riess, 2022），其在高階上鏈（<span class="math inline">k \ge 1</span>）上的上同調定義與大規模並行不動點迭代複雜度仍有許多未解結構問題。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>分散式無中心聯邦層正則化 → 隱私保護跨機構醫療與教育模型協同（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a>）</strong>：不同學校或醫院擁有的學生／病患特徵欄位往往不完全重疊（特徵異質性），傳統 FedAvg 要求所有節點模型結構完全一致；借用 Ben Issaid 等人（2025）與 Nguyen 等人（2024）的胞腔層與層超網路架構，各機構可保留專屬輸入維度的局部模型，僅在公共邊比較空間上對齊任務表徵。</li>
+<li><strong>互易圖解靜力學餘層（Graphic Statics Cosheaves）→ 物理約束幾何生成與機械超材料設計（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a>）</strong>：Cooperband, Ghrist 與 Hansen（2023）證明桁架內力平衡條件精確等價於餘層邊界算子的零同調條件，將這套線性與同調約束嵌入生成式三維建築與超材料晶格網路，可在設計空間內硬性保證靜力平衡。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-sheaves-cosheaves-and-applications2013">1. Sheaves, Cosheaves and Applications（2013）</h4>
+<ul>
+<li>作者與出處：Justin Michael Curry · <em>arXiv (University of Pennsylvania Doctoral Monograph)</em></li>
+<li>核心問題：經典代數幾何中的層論建立在開集格與無窮極限上，難以直接在電腦上計算，如何建立一套面向科學與工程資料分析的有限組合層與餘層理論。</li>
+<li>關鍵做法：系統發展胞腔複形上的胞腔層（cellular sheaves）與胞腔餘層（cellular cosheaves），建立兩者的範疇對偶性、可計算上同調與同調演算法，並具體應用於感測器網路標量場重構、網路編碼與多維持續同調纖維化分析。</li>
+<li>跨領域啟發：成為當代應用拓撲學、層神經網路與拓撲訊號處理共同引用的標準基礎文獻。</li>
+<li>連結：<a href="zotero://select/library/items/XZE245GK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1303.3255" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-toward-a-spectral-theory-of-cellular-sheaves2019">2. Toward a spectral theory of cellular sheaves（2019）</h4>
+<ul>
+<li>作者與出處：Jakob Hansen, Robert Ghrist · <em>Journal of Applied and Computational Topology</em></li>
+<li>核心問題：譜圖論能透過圖拉普拉斯特徵值刻畫圖連通性與擴散速率，如何將這套譜方法推廣至帶任意線性關係約束的胞腔層。</li>
+<li>關鍵做法：定義內積胞腔層上的 Hodge 拉普拉斯算子，建立離散 Hodge 定理（調和上鏈同構於層上同調）、Courant–Fischer 變分特徵、譜交錯定理、層有效電阻以及近似全域截面的最優逼近界。</li>
+<li>跨領域啟發：直接催生層神經網路、言論層意見動力學與持續層拉普拉斯三大後續研究分支。</li>
+<li>連結：<a href="zotero://select/library/items/SM28QXWA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1808.01513" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-sheaf-neural-networks2020">3. Sheaf Neural Networks（2020）</h4>
+<ul>
+<li>作者與出處：Jakob Hansen, Thomas Gebhart · <em>arXiv (NeurIPS TDA Workshop)</em></li>
+<li>核心問題：圖卷積神經網路（GCN）底層依賴純量圖拉普拉斯擴散，面對非同質關係圖與複雜邊語意時表現受限且容易過度平滑。</li>
+<li>關鍵做法：將 GCN 的圖拉普拉斯替換為正規化胞腔層拉普拉斯算子，允許每個節點賦予多維向量莖並由邊限制矩陣參數化非對稱或帶號關係擴散，並展示如何從節點特徵端到端學習層結構。</li>
+<li>跨領域啟發：開啟拓撲深度學習（<code>TopoX</code>）中的層神經網路家族，直接連結 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03A_%E5%B9%BE%E4%BD%95%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E3%80%81%E6%9D%8E%E7%BE%A4%E7%AD%89%E8%AE%8A%E7%B6%B2%E8%B7%AF%E8%88%87%E6%B5%81%E5%BD%A2%E7%A5%9E%E7%B6%93%E6%9E%B6%E6%A7%8B.html">幾何深度學習、李群等變網路與流形神經架構</a>。</li>
+<li>連結：<a href="zotero://select/library/items/TB8SVUTC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2012.06333" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-opinion-dynamics-on-discourse-sheaves2021">4. Opinion Dynamics on Discourse Sheaves（2021）</h4>
+<ul>
+<li>作者與出處：Jakob Hansen, Robert Ghrist · <em>SIAM Journal on Applied Mathematics</em></li>
+<li>核心問題：經典圖拉普拉斯共識模型（DeGroot / Taylor 模型）預設個體毫無保留地公開真實觀點且連通網路必然收斂至全員一致，無法解釋現實社會中的長期極化與表裡不一。</li>
+<li>關鍵做法：建構「言論層（discourse sheaves）」，將個人內部多維信念空間經表達線性映射投射至雙邊公共議題空間，推導層熱擴散方程、帶固執錨點的控制流與非線性邊權調變下的漸近行為。</li>
+<li>跨領域啟發：用嚴格的上同調語言區分真共識、表面假共識（真實信念不同但公開投射一致）與不可調和極化，橋接 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46B_%E7%A4%BE%E6%9C%83%E7%B6%B2%E7%B5%A1%E7%B5%90%E6%A7%8B%E6%B4%9E%E3%80%81%E5%90%8C%E8%B3%AA%E6%80%A7%E9%9A%94%E9%9B%A2%E8%88%87%E5%9C%B0%E4%BD%8D%E9%9A%8E%E5%B1%A4%E6%B9%A7%E7%8F%BE%E5%8B%95%E5%8A%9B%E5%AD%B8.html">社會網絡結構洞、同質性隔離與地位階層湧現動力學</a>。</li>
+<li>連結：<a href="zotero://select/library/items/47CVMGG5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2005.04339" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-cellular-sheaves-of-lattices-and-the-tarski-laplacian2022">5. Cellular sheaves of lattices and the Tarski Laplacian（2022）</h4>
+<ul>
+<li>作者與出處：Robert Ghrist, Hans Riess · <em>Homology Homotopy and Applications</em></li>
+<li>核心問題：當網路節點上的局部資料不是實向量而是離散偏序格（如形式概念格、邏輯命題或區間約束）時，缺乏內積與減法要如何定義拉普拉斯擴散與上同調。</li>
+<li>關鍵做法：以完備格與 Galois 連接範疇作為胞腔層取值目標，利用伴隨對組裝保持偏序的「Tarski 拉普拉斯」自同態，證明其不動點集精確恢復零階全域截面並啟動格值離散 Hodge 理論。</li>
+<li>跨領域啟發：將胞腔層論直接接上 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a> 與分散式離散約束滿足問題。</li>
+<li>連結：<a href="zotero://select/library/items/JGDT2DUD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2007.04099" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-persistent-sheaf-laplacians2024">6. Persistent sheaf Laplacians（2024）</h4>
+<ul>
+<li>作者與出處：Xiaoqi Wei, Guo‐Wei Wei · <em>Foundations of Data Science</em></li>
+<li>核心問題：傳統持續同調無法在點雲濾過過程中攜帶非幾何物理屬性，也無法捕捉拓撲不變區間內的連續幾何形變。</li>
+<li>關鍵做法：結合持續拉普拉斯與胞腔層建立持續層拉普拉斯理論，給出點雲上附加物理量時的顯式胞腔層建構規則，證明算子核空間完全重現持續層同調不變量，非零特徵值譜則補充多尺度幾何定量特徵。</li>
+<li>跨領域啟發：廣泛應用於病毒刺突蛋白突變演化與蛋白質 B-factor 柔性預測，並促成開源計算庫 <code>PETLS</code>。</li>
+<li>連結：<a href="zotero://select/library/items/RTBKMQJ9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2112.10906" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-18-篇">G5｜本子方向全量文獻泛讀清單（共 18 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>以下完整列出本子方向收錄的全部 18 篇文獻（含開放存取 PDF 17 篇），每篇均附真實 Zotero 條目直達連結。泛讀時掃描標題後的一句話重點；想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-奠基經典專著與核心演進7-篇">A. 奠基經典、專著與核心演進（7 篇）</h3>
+<ul>
+<li><strong>2013｜Sheaves, Cosheaves and Applications</strong>，Justin Michael Curry（<em>arXiv</em>，285 引）：建立胞腔複形上可計算的胞腔層與胞腔餘層系統理論，闡明兩者的範疇對偶性並應用於拓撲資料分析、網路編碼與感測網路。 <a href="zotero://select/library/items/XZE245GK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1303.3255" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Cellular sheaves of lattices and the Tarski Laplacian</strong>，Robert Ghrist, Hans Riess（<em>Homology Homotopy and Applications</em>，42 引）：針對取值於偏序格與 Galois 連接範疇的胞腔層提出 Tarski 拉普拉斯算子，證明其不動點給出與全域截面一致的零階上同調並應用於網路共識問題。 <a href="zotero://select/library/items/JGDT2DUD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2007.04099" rel="noopener">官方連結</a></li>
+<li><strong>2011｜Applications of Sheaf Cohomology and Exact Sequences to Network Coding (Frontiers in mathematical science through collaborations with other disciplines)</strong>，Robert Ghrist, Yasuaki Hiraoka（<em>数理解析研究所講究録</em>，17 引）：將層上同調與長正合序列引入有向網路線性網路編碼分析，以局部到全域轉移算子刻畫資訊流最大吞吐量與瓶頸障礙。 <a href="zotero://select/library/items/TMCPS8ZJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/171160" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Toward a spectral theory of cellular sheaves</strong>，Jakob Hansen, Robert Ghrist（<em>Journal of Applied and Computational Topology</em>）：發展圖與胞腔複形上胞腔層的 Hodge 拉普拉斯譜理論，連結調和全域截面、<span class="math inline">H^0/H^1</span> 上同調障礙與分散式一致性動力學。 <a href="zotero://select/library/items/SM28QXWA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1808.01513" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Sheaf Neural Networks</strong>，Jakob Hansen, Thomas Gebhart（<em>arXiv</em>）：以胞腔層拉普拉斯算子推廣圖卷積網路的底層擴散運算，使圖神經網路能編碼更豐富的邊線性關係結構並克服同質平滑限制。 <a href="zotero://select/library/items/TB8SVUTC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2012.06333" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Opinion Dynamics on Discourse Sheaves</strong>，Jakob Hansen, Robert Ghrist（<em>SIAM Journal on Applied Mathematics</em>）：透過胞腔言論層與層熱擴散分別建模個人私下信念與公開言論表達，並以層上同調刻畫持續分歧與表面共識結構。 <a href="zotero://select/library/items/47CVMGG5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2005.04339" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Bayesian Sheaf Neural Networks</strong>，Patrick Gillespie, Layal Bou Hamdan et al.（<em>arXiv (Cornell University)</em>）：針對直接從節點特徵確定性學習胞腔層容易對雜訊過度敏感的問題，提出變分貝氏層神經網路以機率分佈推斷潛在層結構並提升異質圖穩健性。 <a href="zotero://select/library/items/P9CP3QFH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2410.09590" rel="noopener">官方連結</a></li>
+</ul>
+<h3 id="b-20232026-近期推進與前沿文獻11-篇">B. 2023–2026 近期推進與前沿文獻（11 篇）</h3>
+<ul>
+<li><strong>2024｜Persistent sheaf Laplacians</strong>，Xiaoqi Wei, Guo‐Wei Wei（<em>Foundations of Data Science</em>，62 引）：發展胞腔層上的持續層拉普拉斯算子理論，給出附帶局部屬性的點雲層構造法，同時提取持續同調拓撲不變量與非調和譜幾何特徵。 <a href="zotero://select/library/items/RTBKMQJ9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2112.10906" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Persistent Topological Laplacians—A Survey</strong>，Xiaoqi Wei, Guo‐Wei Wei（<em>Mathematics</em>，61 引）：全面綜述持續拓撲拉普拉斯算子家族（含持續 Hodge、持續層與持續路徑拉普拉斯）的數學構造、譜性質及其克服傳統持續同調定性限制的多尺度應用。 <a href="zotero://select/library/items/4AQF5A3R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2312.07563" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Tangent Bundle Convolutional Learning: From Manifolds to Cellular Sheaves and Back</strong>，Claudio Battiloro, Zhiyang Wang et al.（<em>IEEE Transactions on Signal Processing</em>，39 引）：基於黎曼流形聯絡拉普拉斯指數算子定義切叢卷積與切叢神經網路以處理流形向量場訊號，並證明其離散化收斂於正交胞腔層卷積網路。 <a href="zotero://select/library/items/V3DU3N8X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2303.11323" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach</strong>，Chaouki Ben Issaid, Praneeth Vepakomma et al.（<em>Transactions on machine learning research</em>，17 引）：以胞腔層限制映射刻畫無中心伺服器聯邦多任務學習中的客戶端任務關係，在不共享原始資料下同時處理跨客戶端特徵維度異質性與樣本偏移。 <a href="zotero://select/library/items/QTRU6ECG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2502.01145" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Categorical Equivariant Deep Learning: Category-Equivariant Neural Networks and Universal Approximation Theorems</strong>，Yoshihiro Maruyama（<em>arXiv</em>，16 引）：以帶 Radon 測度拓撲範疇上的自然性建立範疇等變神經網路（CENNs），統一群／群胚等變、偏序格等變與圖及層神經網路並證明等變萬有逼近定理。 <a href="zotero://select/library/items/GPB6TSR7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2511.18417" rel="noopener">官方連結</a></li>
+<li><strong>2023｜A Cosheaf Theory of Reciprocal Figures: Planar and Higher Genus Graphic Statics</strong>，Zoe Cooperband, Robert Ghrist et al.（<em>arXiv</em>，15 引）：將胞腔層與餘層同調代數引入結構工程圖解靜力學，由餘層線性代數導出桁架靜力平衡、二維互易圖構造與高虧格曲面及三維多面體提升。 <a href="zotero://select/library/items/G49VHB8C" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2311.12946" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Persistent Topological Laplacian Analysis of SARS-CoV-2 Variants</strong>，Xiaoqi Wei, Jiahui Chen et al.（<em>Journal of Computational Biophysics and Chemistry</em>，15 引）：應用持續拓撲拉普拉斯算子的調和與非調和譜定量分析新冠病毒刺突蛋白受體結合域突變造成的幾何構象與傳播力演變。 <a href="zotero://select/library/items/9ZTABCWF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2301.10865" rel="noopener">官方連結</a></li>
+<li><strong>2025｜PETLS: PErsistent Topological Laplacian Software</strong>，Benjamin Jones, Guo-Wei Wei（<em>arXiv</em>，13 引）：發表支援高效計算持續拓撲拉普拉斯矩陣與特徵值譜的開源 C++ 與 Python 軟體庫 <code>PETLS</code>，整合既有與新提出的稀疏持續拉普拉斯演算法。 <a href="zotero://select/library/items/Q3ZFRQTM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2508.11560" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Persistent Sheaf Laplacian Analysis of Protein Flexibility</strong>，Nicole Hayes, Xiaoqi Wei et al.（<em>The Journal of Physical Chemistry B</em>，13 引）：引入持續層拉普拉斯將蛋白質多尺度局部幾何與原子交互資訊編碼為譜特徵，提升蛋白質 Debye–Waller B-factor 結構柔性的預測精度。 <a href="zotero://select/library/items/TUZIVNTU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2502.08772" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Sheaf HyperNetworks for Personalized Federated Learning</strong>，Bao Nguyen, Lorenzo Sani et al.（<em>arXiv</em>，12 引）：結合胞腔層擴散與超網路提出層超網路（Sheaf HyperNetworks），解決傳統圖超網路在異質客戶端關係下的過度平滑問題並支援模型結構異質的個人化聯邦學習。 <a href="zotero://select/library/items/GCKFU46Z" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2405.20882" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Heterogeneous Sheaf Neural Networks</strong>，Luke Braithwaite, Alessio Borgi et al.（<em>arXiv</em>）：針對具多種節點與邊型別及不同特徵空間的異質圖提出異質胞腔層神經網路，無須設計繁複元路徑即可透過型別感知層限制映射統一聚合跨型別資訊。 <a href="zotero://select/library/items/55WWABGR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2409.08036" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-bde26a6e">在地圖上查看</a><div class="rg"><h3>相關<span class="n">6</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a><span class="rs">這個領域將交換代數、層上同調與範疇論轉化為可在電腦上精確執行與組合的代數演算法：以 Gröbner 基底、自由分解與多項式同倫延拓求解非線性代數…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a><span class="rs">形式概念分析（FCA）與格論替人和機器的概念（Concept）給出一個零參數的代數定義。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03A_%E5%B9%BE%E4%BD%95%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E3%80%81%E6%9D%8E%E7%BE%A4%E7%AD%89%E8%AE%8A%E7%B6%B2%E8%B7%AF%E8%88%87%E6%B5%81%E5%BD%A2%E7%A5%9E%E7%B6%93%E6%9E%B6%E6%A7%8B.html">幾何深度學習、李群等變網路與流形神經架構</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46B_%E7%A4%BE%E6%9C%83%E7%B6%B2%E7%B5%A1%E7%B5%90%E6%A7%8B%E6%B4%9E%E3%80%81%E5%90%8C%E8%B3%AA%E6%80%A7%E9%9A%94%E9%9B%A2%E8%88%87%E5%9C%B0%E4%BD%8D%E9%9A%8E%E5%B1%A4%E6%B9%A7%E7%8F%BE%E5%8B%95%E5%8A%9B%E5%AD%B8.html">社會網絡結構洞、同質性隔離與地位階層湧現動力學</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

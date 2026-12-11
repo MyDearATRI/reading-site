@@ -240,6 +240,203 @@
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜Sequential Shared-LoRA Adaptation of BERT Across Heterogeneous Text-Classification Domains: A Continual-Learning Study</strong>，M. Dyva Sugnana Rao, B. Vishnu Vardhan
+<ul>
+<li>重點：針對異質文本分類的參數高效持續微調問題，作者以凍結 BERT 基底結合單一共享 LoRA 配接器與分任務分類頭，在 IMDb、AG News、SMS Spam 與 CLINC150 依序訓練並取得 0.8718、0.8427、0.9368 與 0.6439 的 macro-F1 分數，總後向遷移為 -0.1479。架構僅需 416,414 個可訓練參數並減少 74.9% 檢查點空間，但消融結果顯示共享配接器雖在 SMS Spam 勝過獨立配接器（0.8593 對 0.4641），於 IMDb 與 AG News 仍以獨立配接器較佳。</li>
+<li>連結：<a href="zotero://select/library/items/ZPDH9BVW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.58346/jowua.2026.i4.115" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Continual Learning Framework for Evolving Context Recognition in Pervasive Wearable Computing Systems</strong>，Dipti Nitin Dixit, Budigi Prabhaka, M. Jagadeeswaran, Murigendrayya M Hiremath, Shabanam Bano, Prem Sagar Sharma
+<ul>
+<li>重點：為解決穿戴式感測器在環境與行為變動下的模型退化問題，CL-ECR 框架結合深度學習、增量更新與經驗重放處理動作、生理與環境多模態串流資料。實驗取得 95.8% 情境辨識準確率，高於靜態機器學習（82.4%）、CNN（88.7%）與 LSTM（90.5%），並將遺忘率降至 5.2%、持續學習效率達 93.4%（變異數 ±0.6）。</li>
+<li>連結：<a href="zotero://select/library/items/K4QB9DXH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.58346/jowua.2026.i4.168" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜REM-CL: Riemannian Equilibrium Manifolds for Continual Learning</strong>，T Rajajayaruban
+<ul>
+<li>重點：針對反向傳播的生物合理性與災難性遺忘問題，REM-CL 以 Deep Equilibrium Models 結合 Riemannian Fisher Manifold 預處理與 EWC 進行幾何約束與權重錨定。在 CIFAR-100 五任務序列設定下，該框架使遺忘指標較 AdamW 基線下降逾 57%，並呈現可調校的穩定性與可塑性 Pareto 前緣。</li>
+<li>連結：<a href="zotero://select/library/items/QZFTKXH6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24945688" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A hybrid continual learning framework for malware detection using U-Net feature extraction and generative replay</strong>，Ipshita Roy Chowdhury, Deepayan Bhowmik
+<ul>
+<li>重點：為因應惡意軟體變種引發的模型重訓災難性遺忘，該研究將 GAN 生成重播、U-Net 特徵提取與 ResNet-50 結合 EWC 整合至偵測流程。於 Malimg 與 MaleVis 資料集上，U-Net 持續學習分類器分別取得 99.41% 與 99.30% 的測試準確率。</li>
+<li>連結：<a href="zotero://select/library/items/5ANX3DBU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s44163-026-02175-2" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜Homeostatic Plasticity Neurons for Continual Learning of Dynamic Antibiotic Resistance Patterns</strong>，Olumide Chris Ajogbeje
+<ul>
+<li>重點：針對抗微生物藥物抗藥性（AMR）隨時間漂移導致靜態模型失效，且傳統重放法面臨病患隱私與記憶體限制的問題，本文借鏡內在可塑性與突觸縮放提出 Homeostatic Plasticity Neurons 架構，以局部調控神經元活性與權重範數達成無重放持續學習。於 MIMIC-IV v3.1 微生物學資料集（50 組抗生素面板、1,409,969 筆分離株、四個連續多年期任務）驗證取得平均 Macro AUC 0.844（95% CI: 0.838–0.850）與平均後向遷移（BWT）-0.006，保留 99.3% 神諭靜態模型效能（0.850 AUC），且在 BWT 指標優於傳統微調（-0.112）、EWC（-0.048）與 LwF（-0.035），經 1,000 次拔靴法檢定具顯著穩定性（p &lt; 0.001）。</li>
+<li>連結：<a href="zotero://select/library/items/M4FQ4NQN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24902531" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Do Looped Transformers Forget More? Weight Sharing and Catastrophic Forgetting in Continual Pretraining</strong>，Vincent Larkin
+<ul>
+<li>重點：本文探討迴圈 Transformer（Looped Transformers）的跨深度權重共享在持續預訓練中是否加劇災難性遺忘。以 10 億個 FineWeb-Edu 詞元預訓練 3 層稠密、3 層迴圈 4 次與計算量等價的 12 層稠密 GPT-2 風格模型，再於四個月的維基百科編輯進行持續訓練；結果顯示（三組隨機種子）相同持續學習率下迴圈模型遺忘多於 3 層模型，但在所有學習率下學習幅度最高，僅需三分之一學習率即可取得相當學習量並伴隨較少遺忘；依各自預訓練學習率同比例縮放時兩者遺忘相近但迴圈模型學得更多，且在每批次混入 25% 預訓練資料即可消除所有模型 85% 至 91% 的遺忘。</li>
+<li>連結：<a href="zotero://select/library/items/4PSQW39D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24766446" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Continual rolling bearing fault diagnosis via forgetting-aware adaptive replay and cross-modal fusion</strong>，Xin Li, Xiao‐Yuan Jing, Yan Li, Yujie LiuFu
+<ul>
+<li>重點：既有滾動軸承故障診斷模型多基於靜態假設，在出現新故障類別或工況時易發生災難性遺忘，且單一視角表徵難以刻畫複雜振動特性。本文提出 ARCL-DAF-MBViT 框架，以時間 Transformer 與 MBConv-ViT 雙分支提取原始振動訊號與連續小波轉換（CWT）影像之互補特徵，透過雙向交叉注意力（Bi-CA）進行跨模態融合，並依類別效能退化動態分配重放比例。於 CWRU 與 JNU 軸承資料集的 Class-IL 與 Sample-IL 情境實驗顯示，方法在知識保留與新工況適應間取得平衡。</li>
+<li>連結：<a href="zotero://select/library/items/A6QKXXBI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1088/2631-8695/aecaa2" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Statistical Theory of Multi-Stage Newton Iteration Algorithm for Online Continual Learning</strong>，Xinjia Lu, Chuhan Wang, Qian Zhao, Lixing Zhu, Xuehu Zhu
+<ul>
+<li>重點：針對在線持續學習面對非平穩資料流與受限儲存容量時的災難性遺忘問題，本文從統計角度提出納入全模型參數隨機效應且允許參數維度發散至無窮大的持續學習框架。為有效率地處理串流資料，作者設計 Multi-Stage Newton Iteration 演算法以減輕特定情境下的矩陣求逆負擔，並推導估計量的漸近常態性以支持後續統計推論，最後透過合成資料與兩組真實資料分析驗證方法成效。</li>
+<li>連結：<a href="zotero://select/library/items/VF363FAE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2508.07419" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Generative Curriculum Learning</strong>，Animesh Jha, Karthik Mohan, Haakon Mongstad, Maximilian Böther, Ties Robroek, Ari S. Morcos
+<ul>
+<li>重點：既有課程學習在現成語料上重新排序表現極不穩定（同一方法在一個語料提升 6 個百分點，在另一個卻下降 6 個百分點），僅均勻採樣具備跨語料穩健性。本文提出 Generative Curriculum Learning，改為先規劃階段進程再生成對應的合成資料；以 1 至 7 年級難度改寫數學題並依序訓練後，於 0.6B 與 1.7B 參數規模的 GSM8K 與 MATH-500 pass@8 較均勻採樣高出 3 至 6 個百分點，且效果可延伸至程式設計領域。</li>
+<li>連結：<a href="zotero://select/library/items/RHKJ2G2N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04319" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting</strong>，Lilin Chen, Weiying Chen, Bogen Lin, Hao Xue
+<ul>
+<li>重點：交通動態同時存在非平穩性與全局狀態在長間隔後重現（但局部運作狀態不同）的循環特徵。本文提出 TraffiCL，以共享 Transformer 骨幹搭配階層式域狀態路由區分全局交通機制與局部狀態，並結合容量受限的動態可擴展專家、任務平衡歷史重放與教師引導知識保留。於 8 組異質真實交通資料集（5 組隨機種子 42–46）測試顯示，TraffiCL 較平均正規化 MAE 最強的持續學習基線 InfLoRA 降低約 5.8% 平均正規化 MAE。</li>
+<li>連結：<a href="zotero://select/library/items/VN594C9R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03686" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Textual Scene Mapper: Continual Scene Change Identification Under Image Disposal</strong>，Phalguna Reddy Baddam, Kanji Tanaka
+<ul>
+<li>重點：針對丟棄原始影像後以文字場景記憶追蹤環境變化時出現的定位誤差、詞彙漂移誤報與遮擋引發之遺忘問題，本文以時空 Dec-POMDP 形式化長期記憶維護並提出 Textual Scene Mapper 規格與架構。系統結合定性空間抽象、含靜態地標與遮擋標記的混合文字編碼、貝氏驚奇與遮擋閘控及兩階段離線邊緣策略適應。於 Isaac Sim 5.1.0 的 10 組多視角測試中，召回率自 90% 升至 100%，誤報較自由文字基線減少 72.2%（255 降至 71）。</li>
+<li>連結：<a href="zotero://select/library/items/MNJTP5AF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.39220" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs</strong>，Zhenlin He, Haoming Xu, Mingyue Li, Lei Lei, Yaqing Xu, Jiafeng Xu
+<ul>
+<li>重點：現有持續操作策略以任務或階段為粒度更新，難以利用新舊任務間的動作基元重組結構。SPARE 透過運動學新穎性與誤差競爭進行自監督片段指派與殘差混合專家擴展，並錨定專家特徵與輸出速度以抑制表示漂移。該方法於 RoboCasa 基準領先持續學習與重放基線，於 RoboTwin 2.0 基準將第 2 階段保留率提升 15.4%、零樣本組合提升 6.0%，並於 G2A 雙臂機器人達到 44.8% 整體成功率（較重放加蒸餾高 16.8%）。</li>
+<li>連結：<a href="zotero://select/library/items/83D7DR7W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.39458" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜LiT: Towards Efficient Training for Continual Learning Intelligence</strong>，Jingdi Lei, Di Zhang, Zhanqiu Zhang, Yiwen Guo, Soujanya Poria
+<ul>
+<li>重點：針對共享 LoRA 配接器在持續學習中引發任務干擾與遺忘、而任務專屬配接器又難以整合的問題，提出不施加低秩約束、直接更新模型權重座標均勻隨機子集的方法 LiT。在相同可訓練參數預算下，LiT 於 TRACE 序列學習最高領先 LoRA 達 18.95 分，合併獨立更新時效能衰退最多減少 58.2%，對通用能力與安全對齊的損耗更小，並在全部 6 項強化學習設定中優於 LoRA 與全量微調。</li>
+<li>連結：<a href="zotero://select/library/items/JGU4VGE6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41224" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models</strong>，Martin Schroeder
+<ul>
+<li>重點：建構從可執行環境生成練習題、以執行結果驗證並訓練小型配接器的跨世代持續學習框架，並於管線未讀取的保留測驗檢驗遷移效果。在 Lua 直譯器驗證任務中 4B 模型於 4 代內將測驗準確率由 5.05% 升至 13.24%，在教師出題的 Vim 編輯測驗達 3.50% 嘗試通過率（探索性課程練習由 15% 至 16% 升至 37% 至 41%）；惟後續 4B 與 8B 模型的 3 代迭代在生成題僅高出基線 1.2 至 6.1 個百分點，對應預期測驗增益 0.1 至 1.3 分（低於 100 題測驗的 2.8 分偵測閾值），故尚未確立後續世代的測驗增益。</li>
+<li>連結：<a href="zotero://select/library/items/F487R5HR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.40354" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Neuromantix Cortex: Constant-Memory Continual Learning, Zero-Forgetting Sparse Neurogenesis, and CUDA-Graph Inference on a Single Consumer GPU</strong>，Bart Chmiel
+<ul>
+<li>重點：提出結合 Sliding Window Attention 與 Gated DeltaNet 的常數記憶體混合架構，搭配醒睡對比鞏固與無標籤 2:4 稀疏 MoE 神經發生，在單張 8 GB RTX 5060 上實現低遺忘持續學習與 177.2 tok/s CUDA-Graph 推論。55M 從頭預訓練對照實驗將推論狀態固定在 1.60 MB（對比稠密 KV 的 128.50 MB）並將持續學習遺忘降低 66 倍，不過稠密轉循環架構在多步算術任務上仍低於原模型。</li>
+<li>連結：<a href="zotero://select/library/items/TDBJNCIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24659292" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think</strong>，Nirmit Joshi, Nathan Srebro, Eran Malach
+<ul>
+<li>重點：挑戰「SFT 因屬 off-policy 而必然嚴重遺忘」的觀點，證實只要同時以新任務增益與舊能力保留挑選超參數（如較低學習率與較小 batch size），標準 SFT 即可大幅減少遺忘並與 on-policy 的 SDFT 競爭。研究說明微調階段的遺忘風險高度受到最佳化參數配置支配，兩類方法皆依賴保留感知的評估準則。</li>
+<li>連結：<a href="zotero://select/library/items/4SRANFIU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34579" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜Dual-Pole Neural Hypercycles (U_in ⋈ U_out): Intrinsic Epistemic Calibration and Zero-Replay Continual Self-Healing under the Golden Topological Optimizer</strong>，Vi via láctea
+<ul>
+<li>重點：針對 <span class="math inline">2^n</span> 開放前饋網路因缺乏即時自我觀測介面而同時產生無重播災難性遺忘與分佈外知識缺口幻覺的問題，在 Golden Topological Optimizer（GTO）框架下將 Fibonacci 質數流形（<span class="math inline">d_{\text{model}} = 91 = 13 \times 7</span>，<span class="math inline">n_{\text{heads}} = 13</span>，<span class="math inline">d_{\text{ff}} = 233</span>）摺疊為耦合外部世界極與內部自我觀測極的封閉三元自催化迴圈，並以黃金比例冪次衰減。於含 15% 錯誤事實與缺口探針的三領域持續知識圖譜（SEED = 42）基準上，該架構減少 47.43% 可訓練參數，將 BWT 維持在 -0.74%（對照 Cartesian + EWC 為 -38.24%），缺口幻覺降至 0.00%，認識論一致性分離度 <span class="math inline">\Delta C</span> 達 0.981（為事後注意力分歧稽核的 5.91 倍），且在 Beltrami SVD 55% 結構秩裁切後仍保有 15.69% 事實準確率。</li>
+<li>連結：<a href="zotero://select/library/items/3NTTTUUU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24637707" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Scalable Continual Learning with a Modular Dynamic Architecture and AutoML</strong>，Alhat Pratiksha Santosh and Prof. Divya Ashok Rahane
+<ul>
+<li>重點：為兼顧序列學習的災難性遺忘抑制與記憶體、運算成本控制，提出結合 Mixture of Experts（MoE）機會式模組化動態架構與資源感知 AutoML 的可擴展持續學習框架。系統以 Gaussian Mixture Model（GMM）原型分群相近類別以生成緊湊專家模組，在記憶體上限內依 SVD 權重相似度與範數對齊合併冗餘專家，並以 AutoML 控制器於準確率、保留率與延遲約束下最佳化前處理、路由與超參數；在 CIFAR-100、CUB 與 iNaturalist 分別取得 76.03%、87.53% 與 70.82% 最終平均準確率，每任務訓練時間僅約為現有重播基線的 16%。</li>
+<li>連結：<a href="zotero://select/library/items/AS54SQ65" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.48175/ijarsct-41182" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Topological Operators on Golden Ratio and Fibonacci Grids: Empirical Validation in Magnetohydrodynamics, Hypercyclic Continual Learning, and 3D Biophysical Dynamics</strong>，Vi via láctea</p>
+<ul>
+<li>重點：依據 Golden Topological Optimizer（GTO）與 The Ontology of the Fold，將網路層寬限制為 Fibonacci 數與 Fibonacci 質數、套用黃金比例（<span class="math inline">\phi \approx 1.618034</span>）級聯學習率排程並執行 SVD Beltrami 無力場譜剪枝。在 SEED = 42 基準下，6D 混沌 MHD 發電機減少 46.68% 參數並於 60% 剪枝後延長有效預測時域 4.10 倍（100 步 MSE 降 28.18%），2D/2.5D MHD FFT 紊流減少 72.47% 參數、CPU 訓練加速 2.17 倍且磁向量位能漂移降 89.30%，無重播 Split-CIFAR-10 的 GTO-Hypercycle (v2) 達 68.87% 最終平均準確率（較基線 66.12% 高 2.75 個百分點）並減少 4.94 個百分點平均遺忘。3D 環狀 DNA 超螺旋 60% 剪枝下軌跡 RMSD 降 70.07% 與連繞數漂移降 85.98%，而 3D 多肽折疊 50 步展開則以非局域 6-12 Lennard-Jones 交互作用界定誤差累積邊界。</li>
+<li>連結：<a href="zotero://select/library/items/MBG4HGHV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24468736" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity</strong>，Keuntae Kim, Beomseok Lee, Hyunwoo Kim, Yong Suk Choi</p>
+<ul>
+<li>重點：針對增量學習中單一分類頭或語言模型頭無法區分骨幹表徵退化與讀出頭失配的問題，提出已訓練頭、凍結骨幹新訓探針與無分類器骨幹診斷三種介面，主張將後向與前向遷移視為介面相依量。在編碼器與解碼器語言骨幹實驗中，已訓練頭顯示嚴重遺忘、探針呈現近乎完全可恢復、骨幹診斷則測得中等表徵漂移與穩定的穩定性與可塑性負相關；僅對固定骨幹微調語言模型頭（JLT）可在重播與蒸餾方法上恢復與聯合訓練之間 96%–99% 的差距，在純依序微調上恢復約四分之三。</li>
+<li>連結：<a href="zotero://select/library/items/C2B3EN86" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30151" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2026｜Topological Operators on Golden Ratio and Fibonacci Grids: Empirical Validation in Magnetohydrodynamics, Hypercyclic Continual Learning, and 3D Biophysical Dynamics</strong>，Vi via láctea
+<ul>
+<li>重點：依據 Golden Topological Optimizer (GTO) 與折疊本體論，將神經網路層寬限制為 Fibonacci 數與 Fibonacci 質數、套用黃金比例（<span class="math inline">\phi \approx 1.618034</span>）級聯學習率排程並執行 SVD Beltrami 無力場譜剪枝。在統一隨機種子（SEED = 42）基準測試中，相較 2 的冪次笛卡爾網路，6D 混沌 MHD 發電機減少 46.68% 參數並將 60% 剪枝後有效預測時域延長 4.10 倍（100 步 MSE 降 28.18%）；2D/2.5D MHD FFT 紊流減少 72.47% 參數、CPU 訓練快 2.17 倍且磁向量位能漂移降 89.30%；無重播 Split-CIFAR-10 的 GTO-Hypercycle (v2) 最終平均準確率達 68.87%（較基線 66.12% 高 2.75 個百分點），平均遺忘率減少 4.94 個百分點且參數少 43.87%。在 3D 環狀 DNA 超螺旋 60% 剪枝下將軌跡 RMSD 降 70.07% 與連繞數漂移降 85.98%，同時在 3D 多肽折疊 50 步開放展開中以非局域 6-12 Lennard-Jones 交互作用界定拓撲約束算子的誤差累積邊界。</li>
+<li>連結：<a href="zotero://select/library/items/7VW7FX97" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24468736" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity</strong>，Keuntae Kim, Beomseok Lee, Hyunwoo Kim, Yong Suk Choi
+<ul>
+<li>重點：指出標準增量學習僅依最終分類頭或語言模型頭評估無法區分骨幹表徵退化與讀出頭不匹配，因此提出訓練頭、凍結骨幹新探針與無分類器骨幹診斷三種評估介面。跨編碼器與解碼器語言骨幹的類別增量與任務增量實驗顯示，訓練頭呈現嚴重遺忘，探針呈接近完全可恢復，無分類器骨幹診斷（最近類均值與五種聚類演算法）則呈中等表徵漂移與穩定的穩定性與可塑性負相關。僅調整語言模型頭的 Just LM-Head Tuning (JLT) 在重播與蒸餾方法上可追回與聯合訓練間 96% 至 99% 的落差（序列微調約追回四分之三），顯示許多遺忘現象源自頭與骨幹不匹配及部分表徵漂移。</li>
+<li>連結：<a href="zotero://select/library/items/EE28KZZU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30151" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2026｜Quantifying DNN Knowledge via Knowledge Points for Continual Learning</strong>，Ioanna Valsamara, Vasileios Mygdalis, Ioannis Pitas
+<ul>
+<li>重點：針對正則化持續學習只依梯度敏感度懲罰參數卻忽略模型實際保留知識的問題，提出受人類記憶固化啟發的 QKCL 方法。於各任務訓練後找出資訊能穿越網路層保留下來的輸入知識點，再以梯度分析鎖定並保護維持這些知識點的關鍵參數。在六個標準持續學習基準（三種架構家族）與一個自然災害管理實務基準上，多數設定優於既有正則化方法，且在細粒度任務表現突出。</li>
+<li>連結：<a href="zotero://select/library/items/5V9ST4AW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24501743" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Finite-Kernel Formalization and Deterministic Numerical Auditing of L-EFM Spectral Bounds and Riemann Consequences</strong>，Frank Morales
+<ul>
+<li>重點：區分形式化演繹證明、決定性數值稽核與啟發式持續學習應用，在 Lean 4 (Mathlib) 中針對有限質數核 <span class="math inline">R=\{2,3,5,7,11,13\}</span> 形式化 L-EFM 算子與七項 Riemann 條件定理（零 <code>sorry</code> 且僅依賴標準公理）。同步在 NVIDIA L4 GPU 上以 50 位精度完成七項數值稽核（<span class="math inline">V_{7C}=1</span> 與 SHA-256 驗證），並報告 Muse-Glimmer 30B 多種子實驗中 Canonical Topo-CBP 達到 0.00% 平均遺忘與 94.55% Task A 保留率。</li>
+<li>連結：<a href="zotero://select/library/items/FVDM5MDK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24483911" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li><strong>2026｜GaussLearner: 3D Gaussian Primitives as Self-Regulating Continual Learners</strong>，Gaoxiang Linghu, Haonan Zhou, Xuanhe Liu, Weili Xu, Kaiyue Zhou, Jun Xiao
+<ul>
+<li>重點：把每個 3D 高斯原語視為具備觀測、自我調節與適應閉環的持續學習單元，依像素級誤差歸因與跨狀態可靠度計算學習權重，同步調控參數更新與最佳化器記憶刷新。在 CL-Splats、WAT 與 CL-3D 資料集上，平均 PSNR 較最強基線提升 3.41 dB，並在變動與未變動視角皆取得最高重建品質。</li>
+<li>連結：<a href="zotero://select/library/items/7HWBGZQS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.23736" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Physics-Informed Spatiotemporal Graph Forecasting Framework with Drift-Triggered Continual Learning for NOx Prediction in Municipal Solid Waste Incineration Power Generation</strong>，Yuntao Tang, Tao Yu, Haixu Ding, Guangwei Chen, Junfei Qiao
+<ul>
+<li>重點：結合廠區時空圖網路、可微分物理一致性模組與漂移觸發持續學習機制，解決固體廢棄物焚化發電中進料變動與工況非線性導致的 NOx 預測退化與物理不一致問題，並透過重播與保護策略降低線上適應時的災難性遺忘。</li>
+<li>連結：<a href="zotero://select/library/items/7FT9KR94" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.20944/preprints202611.1681.v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2026｜Comparison of Catastrophic Forgetting Mitigation Strategies in Continual Learning Systems</strong>，V.L. Kiranmai, Krishna Reddy Seelam, Manikandan A.
@@ -295,9 +492,9 @@
 </ol>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-87df9844">在地圖上查看</a><div class="rg"><h3>相關<span class="n">23</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a><span class="rs">從稀疏、含噪的觀測反推無窮維的隱藏物理場，是病態的不適定問題。貝氏逆問題把它改寫成函數空間上對先驗測度的平滑加權更新，測度傳輸則用確定性最優傳輸…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a><span class="rs">情感腦認知（Affective &amp; Cognitive Neuroscience / NeuroAI）研究人類大腦怎麼在樣本極少、風險又高的社交…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="40_%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%94%9F%E7%89%A9%E8%A8%88%E7%AE%97.html">形態發生與多尺度生物計算：生物電認知光錐、自創生、神經元胞自動機與形態計算</a><span class="rs">一般認為只有大腦神經元會思考、DNA 是身體唯一的藍圖，形態發生與多尺度生物計算質疑這兩個看法。</span></li></ul><p class="more">另有 11 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-87df9844">在地圖上查看</a><div class="rg"><h3>相關<span class="n">26</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a><span class="rs">從稀疏、含噪的觀測反推無窮維的隱藏物理場，是病態的不適定問題。貝氏逆問題把它改寫成函數空間上對先驗測度的平滑加權更新，測度傳輸則用確定性最優傳輸…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a><span class="rs">情感腦認知（Affective &amp; Cognitive Neuroscience / NeuroAI）研究人類大腦怎麼在樣本極少、風險又高的社交…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="40_%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%94%9F%E7%89%A9%E8%A8%88%E7%AE%97.html">形態發生與多尺度生物計算：生物電認知光錐、自創生、神經元胞自動機與形態計算</a><span class="rs">一般認為只有大腦神經元會思考、DNA 是身體唯一的藍圖，形態發生與多尺度生物計算質疑這兩個看法。</span></li></ul><p class="more">另有 14 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

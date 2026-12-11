@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>45｜義務邏輯、規範形式化與演算法公平（SDL 與輸入輸出邏輯、Catala 法律編譯、多群體校準與機器倫理） · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-ed5321ef" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="45義務邏輯規範形式化與演算法公平sdl-與輸入輸出邏輯catala-法律編譯多群體校準與機器倫理">45｜義務邏輯、規範形式化與演算法公平（SDL 與輸入輸出邏輯、Catala 法律編譯、多群體校準與機器倫理）</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 C：純數學、範疇論與邏輯基礎</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 科學庫全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a>
+相關領域：<a class="wl" href="31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a> · <a class="wl" href="39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> · <a class="wl" href="15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> · <a class="wl" href="48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> · <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>認識邏輯處理「世界實際是什麼」，義務邏輯與演算法公平則處理「系統應當做什麼、禁止做什麼，以及多條規範或誤差指標在數學上何時彼此衝突」；本領域串聯模態與輸入輸出規範演算、具機械化語意的法律程式語言（<code>Catala</code>）、統計公平不可能定理與多群體校準（Multicalibration / Omnipredictors），以及機器倫理的形式化驗證邊界。</p>
+</aside>
+<ul>
+<li>這個領域要解決的問題：
+當法律條文、醫療指引、信貸評分與教學護欄交由演算法執行時，自然語言規範會立刻撞上三道形式與數學屏障：
+<ol>
+<li><strong>違規後的邏輯崩潰與例外覆寫衝突（Contrary-to-Duty &amp; Statutory Exceptions）</strong>：古典標準義務邏輯（SDL）在面對「不應違約；但若違約則應支付罰金」這類反義務規範（Chisholm 悖論）時，會推出自相矛盾或無關義務；而成文法典往往把一般原則寫在第一章、把五層例外散落在數十頁外，手寫成一般軟體極易漏掉優先序衝突（Merigoux et al., 2021）。</li>
+<li><strong>統計公平判準之間的代數不相容與部署後漂移（Impossibility &amp; Fairness Drift）</strong>：公眾直覺希望風險預測器同時滿足「同分代表同風險（群體內校準）」與「無辜者被誤判高風險的比率跨族群相等（假陽性平衡）」。Kleinberg, Mullainathan 與 Raghavan（2017）證明，只要兩群體真實基礎率不同且預測非零誤差，這三項條件在代數上不可能同時成立；且臨床模型上線後還會隨人口與醫療實務變遷發生公平性漂移（Davis et al., 2025）。</li>
+<li><strong>由下而上語料學習道德與由上而下邏輯驗證的張力（Machine Ethics Grounding）</strong>：直接用眾包語料訓練道德判斷模型（如 <code>Delphi</code>，Jiang et al., 2021）雖具廣泛情境覆蓋，卻容易發生前後不一與偏見複製；而純公理化機器倫理（Bringsjord et al., 2006；Powers, 2006）雖可形式證明合規，卻受限於價值多元、計算複雜度與語意接地限制（Brundage, 2014；van Wynsberghe &amp; Robbins, 2018）。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+可以把這個領域的三條支柱看成現代自動駕駛與公共決策系統的三層煞車與儀表校準：
+<ol>
+<li><strong>輸入輸出邏輯與 <code>Catala</code> 是「不會死機的分層交通法規編譯器」</strong>：日常遵守第一層規則（不可跨越雙黃線）；一旦偵測到前方障礙已被迫壓線，系統不會當機，而是平滑切換到預設優先序更高的補救義務層（減速閃燈並在安全處歸位）。</li>
+<li><strong>多群體校準與萬能預測器（Multicalibration &amp; Omnipredictors）是「對所有交織子群體同時準確的氣象台」</strong>：不強求不同氣候帶的降雨率一樣，但保證凡是演算法能辨識出來的任何交叉子群體（例如「高齡＋慢性病＋特定族裔」），報出 30% 風險時該群體真實發生率確實就是 30%，讓下游不同損失函數的決策者都能直接採用同一套機率做最優決策。</li>
+<li><strong>路徑特定反事實與機器倫理分類是「區分工具護欄與完全道德主體的邊界尺」</strong>：利用潛在結果路徑演算（Malinsky et al., 2019）拆解敏感特徵經由哪條因果路徑影響結果，並依 Moor（2006）層級將工程目標收斂在可驗證的「顯式約束代理」，避免誇稱機器擁有自主道德地位。</li>
+</ol>
+</li>
+<li>與其他領域及科學庫的銜接：
+本領域在邏輯證明論與資源語意端連接 <a class="wl" href="31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a>（認識義務與信念更新）、<a class="wl" href="39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a>（Barker 2010 以線性邏輯資源敏感性解釋自由選擇許可）及 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>（<code>Catala</code> 在 F*/Coq 中的機械化驗證）；在因果路徑識別端連接 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a>；在教學護欄與社會制度治理端連接 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> 與 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a>（詳見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）。核心社群與開源工具包括 <code>Catala</code>、<code>Z3 / cvc5</code>、<code>Fairlearn</code>、<code>AIF360</code>、<code>Folktables</code> 以及 <code>ACM FAccT</code>、<code>AAAI/ACM AIES</code> 與 <code>DEON</code> 會議（見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> 第八節）。</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph DEONTIC[&quot;脈絡一：義務邏輯、反義務修復與法律編譯（45A）&quot;]
+        SDL51[&quot;von Wright (1951) 模態義務邏輯 SDL、Fitch (1963) 價值算子與 Åqvist (1967) 反義務及認識義務難題&quot;] --&gt; IOL00[&quot;Wieringa &amp; Meyer (1994)、Makinson &amp; van der Torre (2000) 輸入輸出邏輯與 Sergot (2001) 規範位置演算&quot;]
+        IOL00 --&gt; CAT22[&quot;Governatori &amp; Milošević (2006) 契約違約、Barker (2010) 線性邏輯許可、Merigoux et al. (2021) Catala 與 Governatori &amp; Rotolo (2022) 違規 Gentzen 演算&quot;]
+    end
+
+    subgraph FAIR[&quot;脈絡二：公平不可能定理、多群體校準與萬能預測（45B）&quot;]
+        IMP17[&quot;Kleinberg et al. (2017) 風險分數公平不可能定理、Hedden (2021) 統計判準分析與 Wachter / Green (2020-2022) 實質法學批判&quot;] --&gt; MC18[&quot;Hébert-Johnson et al. (2018) 多群體校準 Multicalibration 與 Creager et al. (2020) 環境推斷不變學習&quot;]
+        MC18 --&gt; OMNI25[&quot;Gopalan et al. (2021, 2022) 萬能預測器與結果不可區分性、Kim et al. (2022) 普適適應性與 Khor / Davis et al. (2023-2025) 臨床偏誤及公平漂移&quot;]
+    end
+
+    subgraph ETHICS[&quot;脈絡三：機器倫理形式化、路徑因果與可信度評測（45C）&quot;]
+        MOOR06[&quot;Moor (2006) 四級倫理代理、Allen et al. (2006)、Bringsjord (2006) 邏輯主義、Powers (2006) 康德程序與 Anderson (2006) 初見義務學習&quot;] --&gt; CRIT19[&quot;Wallach et al. (2010) LIDA 道德認知、Brundage (2014) 機器倫理極限、van Wynsberghe &amp; Robbins (2018) AMA 批判與 Malinsky et al. (2019) 條件路徑反事實演算&quot;]
+        CRIT19 --&gt; TRUST24[&quot;Tolmeijer et al. (2020) 實作譜系、Jiang et al. (2021) Delphi 實驗與 Huang et al. (2024) TrustLLM 多維可信度基準&quot;]
+    end
+
+    CAT22 --&gt; GOV[&quot;具形式優先序一致性、跨子群體校準保證與反事實可審計性的規範智能系統&quot;]
+    OMNI25 --&gt; GOV
+    TRUST24 --&gt; GOV
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>從標準義務邏輯（SDL）悖論到輸入輸出邏輯與違規證明論（SDL, Input/Output Logic &amp; Logic of Violations）</strong></p>
+<ul>
+<li>直覺理解：von Wright（1951）仿照必然性模態 <span class="math inline">\Box</span> 定義義務算子 <span class="math inline">O p</span>（許可 <span class="math inline">P p \equiv \neg O\neg p</span>）。但規範命題不像事實命題那樣具有真假值（Jørgensen 兩難），且一旦結合古典蘊涵，從「應當寄信 <span class="math inline">O p</span>」會推出「應當寄信或燒掉信 <span class="math inline">O(p \lor q)</span>」（Ross 悖論），遇到違規事實 <span class="math inline">\neg p</span> 與次優補救規範 <span class="math inline">O(q \mid \neg p)</span> 時更會陷入矛盾。輸入輸出邏輯（Makinson &amp; van der Torre, 2000）乾脆放棄給規範賦予真值，把規範集 <span class="math inline">G</span> 當成將「事實輸入集 <span class="math inline">A</span>」轉換為「義務輸出集 <span class="math inline">\mathrm{out}(G, A)</span>」的推理機器；次結構違規邏輯與優先預設邏輯則直接編碼「主要義務被違反後觸發次要補救義務」的有序鏈條。</li>
+<li>機制或核心表達式：標準義務邏輯對應序列化（serial，<span class="math inline">\forall w\exists v R(w,v)</span>）Kripke 框架上的正規模態系統 <span class="math inline">\mathbf{KD}</span>，滿足公理 <span class="math inline">D: O\varphi \to \neg O\neg\varphi</span>。在輸入輸出邏輯中，條件規範集合為有序對 <span class="math inline">G \subseteq \mathcal{L} \times \mathcal{L}</span>；給定事實集 <span class="math inline">A</span>，最基礎的 <code>out1</code>（simple-minded output）定義為：
+<div class="math inline">\mathrm{out}_1(G, A) = \mathrm{Cn}\bigl(G(\mathrm{Cn}(A))\bigr), \qquad G(X) = \{x \mid (a, x) \in G, a \in X\}</div>
+再依是否納入析取情況分析（<code>out2</code> basic）與輸出重用傳遞（<code>out3</code> reusable）形成嚴格階層。在證明論與契約語言側，Governatori 與 Rotolo（2022）引入非古典補救連接詞 <span class="math inline">\otimes</span>（<span class="math inline">A \otimes B</span> 表「應當 <span class="math inline">A</span>；若 <span class="math inline">\neg A</span> 則補救義務為 <span class="math inline">B</span>」）建立無切割 Gentzen 矢列演算；Merigoux et al.（2021）則將法律條文中的一般規則與例外優先序形式化為 <code>Catala</code> 預設演算並於 F*/Coq 完成語意驗證。</li>
+<li>能做到什麼，代價是什麼：清楚隔離事實與規範，在系統發生局部違規或分散式管理策略重疊（Moffett &amp; Sloman, 1994；Sergot, 2001）時不會觸發邏輯爆炸；代價是自動偵測大型法規庫中所有輸入組合下的例外循環與未定義死角，需要依賴符號模型檢查或 SMT 求解器。</li>
+</ul>
+</li>
+<li>
+<p><strong>統計公平不可能定理、多群體校準與萬能預測器（Impossibility Theorem, Multicalibration &amp; Omniprediction）</strong></p>
+<ul>
+<li>直覺理解：當兩個群體 <span class="math inline">g \in \{0,1\}</span> 的真實事件基礎率不同（<span class="math inline">\mu_0 \neq \mu_1</span>），不可能有一套含誤差風險分數同時做到「分數對兩群體都誠實校準」又「兩群體中真實陰性者的平均分數相等、真實陽性者的平均分數也相等」。面對這個代數死結，理論計算機科學轉向強化校準端：要求預測器對複雜度有界的所有交織子群體 <span class="math inline">\mathcal{C}</span> 同時達成多群體校準（Multicalibration），並證明這單一性質足以讓下游任意凸損失決策者免重訓獲得最優決策（Omnipredictors）。</li>
+<li>機制或核心表達式：設二元結果 <span class="math inline">Y \in \{0,1\}</span>、風險分數 <span class="math inline">R \in [0,1]</span>。Kleinberg, Mullainathan 與 Raghavan（2017）證明：若要求群體內校準 <span class="math inline">\mathbb{E}[Y \mid R=r, G=g] = r</span>、正類平衡 <span class="math inline">\mathbb{E}[R \mid Y=1, G=0] = \mathbb{E}[R \mid Y=1, G=1]</span> 與負類平衡 <span class="math inline">\mathbb{E}[R \mid Y=0, G=0] = \mathbb{E}[R \mid Y=0, G=1]</span> 同時成立，則必有 <span class="math inline">\mathbb{E}[Y \mid G=0] = \mathbb{E}[Y \mid G=1]</span>（相等基礎率）或 <span class="math inline">R = Y</span>（零誤差精確預測）。在多群體校準（Hébert-Johnson et al., 2018）中，給定由電路或假設類定義的子群體族 <span class="math inline">\mathcal{C}</span> 與容忍度 <span class="math inline">\alpha &gt; 0</span>，要求對所有 <span class="math inline">S \in \mathcal{C}</span> 及分數區間 <span class="math inline">v</span> 滿足：
+<div class="math inline">\bigl|\mathbb{E}[Y - f(X) \mid X \in S, f(X) \in I_v]\bigr| \le \alpha</div>
+Gopalan et al.（2021, 2022）進一步在「結果不可區分性（Outcome Indistinguishability）」視角下證明：相對於假設類 <span class="math inline">\mathcal{H}</span> 多群體校準的預測器 <span class="math inline">f</span>，對任意凸且 Lipschitz 損失函數 <span class="math inline">\ell \in \mathcal{L}</span>，只需對 <span class="math inline">f(x)</span> 套用確定性後處理函數 <span class="math inline">k_\ell</span>，即可滿足 <span class="math inline">\mathbb{E}[\ell(Y, k_\ell(f(X)))] \le \min_{h \in \mathcal{H}}\mathbb{E}[\ell(Y, h(X))] + \epsilon</span>。</li>
+<li>能做到什麼，代價是什麼：避免為每一種下游成本權衡重訓模型，也能在不預設目標分佈下實現勝過傾向分數加權的跨母體統計推論（Universal Adaptability，Kim et al., 2022）；代價是這套框架仍建立在給定特徵與當前制度產生的標籤 <span class="math inline">Y</span> 上，若標籤本身受歷史執法偏見污染或制度結構不公，單靠校準無法自動達成實質社會正義（Wachter et al., 2020；Hedden, 2021；Green, 2022）。</li>
+</ul>
+</li>
+<li>
+<p><strong>條件路徑特定反事實與機器倫理架構譜系（Path-Specific Counterfactuals &amp; Machine Ethics Taxonomy）</strong></p>
+<ul>
+<li>直覺理解：單純把「種族」欄位從醫療或信貸輸入表中刪掉（fairness through unawareness），不但可能因代理變數殘留偏誤，在臨床上甚至可能害少數族裔患者被低估復發風險而錯失治療（Khor et al., 2023）。要精確區分合理的生物臨床路徑與不合理的歧視路徑，需要能表達嵌套反事實的潛在結果演算；而在自主系統行為約束上，則需依 Moor（2006）與 Tolmeijer et al.（2020）的三維分類挑選匹配的實作架構。</li>
+<li>機制或核心表達式：標準 Pearl <code>do</code> 演算無法直接表達「把直接路徑設為 <span class="math inline">a</span>，同時讓經過中介 <span class="math inline">M</span> 的路徑維持在參考值 <span class="math inline">a'</span> 下自然演化」的嵌套反事實 <span class="math inline">Y(a, M(a'))</span>。Malinsky, Shpitser 與 Richardson（2019）建立潛在結果演算（Potential Outcomes Calculus），推導條件路徑特定效應（conditional path-specific effects）的非參數可識別充要條件。在機器倫理側，Moor（2006）將系統劃分為四級：倫理影響代理、隱式倫理代理（硬體或流程內建安全限制）、顯式倫理代理（能表示義務規則或初見義務權重並推導行動，如 Bringsjord et al., 2006 的高階義務證明與 Anderson et al., 2006 的 Ross 初見義務歸納）與完全倫理代理。</li>
+<li>能做到什麼，代價是什麼：提供演算法公平因果審計的精確識別演算，並釐清工程上應聚焦於可驗證的隱式／顯式約束而非賦予機器擬人道德主體地位（van Wynsberghe &amp; Robbins, 2018）；代價是真實部署環境中的長期模型維護仍面臨跨年度子群體公平性漂移（Davis et al., 2025）與大型語言模型多維安全與倫理價值衝突（Huang et al., 2024 <code>TrustLLM</code>）。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>形式統計公平與歐美非歧視法理及實質正義的落差</strong>：Wachter, Mittelstadt 與 Russell（2020）剖析歐盟非歧視法強調情境化比例原則與歷史背景審查，因此「無法將公平簡化為單一自動化統計門檻」；Green（2022）與 Altman et al.（2018）亦指出，面對不可能定理時不能停留在調整分類器閾值，必須納入干預對不同群體實質福祉的反事實傷害減緩評估，而臨床刪除族裔變項更可能反過來擴大高風險少數群體的治療不足（Khor et al., 2023；Foryciarz et al., 2022）。</li>
+<li><strong>大型語言模型道德學習的一致性脆性與人工道德代理（AMA）定位爭議</strong>：以語料庫訓練常識道德判斷的實驗（如 <code>Delphi</code>，Jiang et al., 2021）與多維可信度基準（<code>TrustLLM</code>，Huang et al., 2024）顯示，純神經模型面對句法改寫或邊界情境時極易出現規範矛盾；同時哲學與工程倫理界（Brundage, 2014；van Wynsberghe &amp; Robbins, 2018；Sullins, 2012）強烈質疑賦予機器獨立道德推理或情感操縱設計的正當性，主張將責任鎖定在人類制度與可驗證硬性規格層。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>線性邏輯資源敏感性與優先預設編譯 → 自主智能體權限與教學護欄控制</strong>：Barker（2010）證明日常語言中的「自由選擇許可（你可以吃蘋果或梨子 <span class="math inline">\Rightarrow</span> 兩者皆個別被許可，但不可同時吃掉兩者）」本質上是 <a class="wl" href="39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a> 的資源消耗推論；配合 <code>Catala</code>（Merigoux et al., 2021）的優先預設邏輯，可直接編譯為 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a> 工具呼叫代理的單次授權票券與 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> 導師的例外升級護欄（見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）。</li>
+<li><strong>結果不可區分性（Outcome Indistinguishability）與環境推斷不變學習 → 跨分佈泛化與科學模擬驗證</strong>：Gopalan et al.（2022）將損失最小化重寫為「預測生成模型在計算有界檢驗者眼中與真實自然不可區分」，而 Creager et al.（2020 <code>EIIL</code>）在無環境標籤下自動推斷最壞分佈切分以學習不變表徵，兩套結構可直接遷移至 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a> 的分佈外泛化與氣候醫療縱貫模型維護。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-46-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 46 篇）</h3>
+<p>本領域全部 46 篇文獻已按問題結構拆分為 3 個可獨立學習的子方向筆記，每篇均含 15 分鐘精讀骨架、自測題與 100% 綁定 Zotero 的全量泛讀清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a></td>
+<td style="text-align:center">13（OA 3）</td>
+<td style="text-align:center">經典 13 / 近期 0</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45B_%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9A%E7%90%86%E3%80%81%E5%A4%9A%E7%BE%A4%E9%AB%94%E6%A0%A1%E6%BA%96Multicalibration%E8%88%87%E5%9B%A0%E6%9E%9C%E5%85%AC%E5%B9%B3.html">演算法公平不可能定理、多群體校準Multicalibration與因果公平</a></td>
+<td style="text-align:center">17（OA 9）</td>
+<td style="text-align:center">經典 13 / 近期 4</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a></td>
+<td style="text-align:center">16（OA 6）</td>
+<td style="text-align:center">經典 14 / 近期 2</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a></li>
+<li>科學庫與資料集全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1951</td>
+<td><strong>Deontic Logic</strong>，Georg Henrik von Wright</td>
+<td>現代模態義務邏輯的起點，建立義務、許可與禁止算子的相互定義與基礎公理系統。</td>
+<td><code>G1/G2 歷史源頭</code></td>
+<td><a href="zotero://select/library/items/BM6TVSDA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/mind/LX.237.1" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2000</td>
+<td><strong>Input/Output Logics</strong>，David Makinson, Leendert van der Torre</td>
+<td>將條件規範重構為無真值的輸入至輸出推理算子，化解 Jørgensen 兩難與標準義務邏輯的反義務崩潰。</td>
+<td><code>G1/G2 規範演算必讀</code></td>
+<td><a href="zotero://select/library/items/Q9MEAFN8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/A:1004748624537" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2006</td>
+<td><strong>The Nature, Importance, and Difficulty of Machine Ethics</strong>，James H. Moor</td>
+<td>提出倫理影響、隱式、顯式與完全倫理代理四級分類，確立機器倫理工程化的概念座標。</td>
+<td><code>G1 機器倫理必讀</code></td>
+<td><a href="zotero://select/library/items/7AT4UJ26" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/mis.2006.80" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2017</td>
+<td><strong>Inherent Trade-Offs in the Fair Determination of Risk Scores</strong>，Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan</td>
+<td>嚴格證明群體內校準與正負類誤差平衡在不同基礎率下代數不相容，奠定演算法公平理論基石。</td>
+<td><code>G1/G2 公平理論必讀</code></td>
+<td><a href="zotero://select/library/items/N9XBB5J2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1609.05807" rel="noopener">原文</a></td>
+</tr>
+<tr>
+<td>2018</td>
+<td><strong>Multicalibration: Calibration for the (Computationally-Identifiable) Masses</strong>，Ursula Hébert-Johnson et al.</td>
+<td>提出多群體校準演算法，保證風險預測在所有計算可識別交織子群體上同時精確校準。</td>
+<td><code>G2 校準演算法必讀</code></td>
+<td><a href="zotero://select/library/items/EZAIVHFU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1711.08513" rel="noopener">原文</a></td>
+</tr>
+<tr>
+<td>2019</td>
+<td><strong>A Potential Outcomes Calculus for Identifying Conditional Path-Specific Effects</strong>，Daniel Malinsky, Ilya Shpitser, Thomas S. Richardson</td>
+<td>突破傳統 <code>do</code> 演算對嵌套反事實的限制，建立條件路徑特定因果效應的完備識別演算。</td>
+<td><code>G2 因果公平必讀</code></td>
+<td><a href="zotero://select/library/items/EG2UW2T6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1903.03662" rel="noopener">原文</a></td>
+</tr>
+<tr>
+<td>2021</td>
+<td><strong>Catala: A Programming Language for the Law</strong>，Denis Merigoux, Nicolas Chataing, Jonathan Protzenko</td>
+<td>以優先預設邏輯與 F*/Coq 機械化語意打造法律領域專用語言，將含例外條文編譯為無歧義可驗證程式。</td>
+<td><code>G2 形式編譯必讀</code></td>
+<td><a href="zotero://select/library/items/GPRWX2NQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2103.03198" rel="noopener">原文</a></td>
+</tr>
+<tr>
+<td>2021</td>
+<td><strong>Omnipredictors</strong>，Parikshit Gopalan et al.</td>
+<td>證明單一多群體校準預測器無需重訓即可同時達成一族凸損失函數相對於假設類的損失最小化。</td>
+<td><code>G2/G3 理論前沿必讀</code></td>
+<td><a href="zotero://select/library/items/FFU3QVXD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2109.05389" rel="noopener">原文</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作（8 篇價值邏輯、自主系統治理、不變表徵學習與大模型可信度代表文獻）</summary>
+<p></p>
+<ul>
+<li><strong>2016｜Autonomous vehicles: challenges, opportunities, and future implications for transportation policies</strong>，Saeed Asadi Bagloee et al.（全面梳理自動駕駛車輛在安全責任、倫理決策困境、低收入與行動不便群體可近用性及交通政策上的衝擊，1089 引）｜<a href="zotero://select/library/items/448WESW2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s40534-016-0117-3" rel="noopener">DOI</a></li>
+<li><strong>2020｜Artificial Intelligence (AI) Ethics</strong>，Keng Leng Siau, Weiyu Wang（系統剖析人工智慧部署中的低可解釋性、資料偏見、隱私安全與社會問責框架，928 引）｜<a href="zotero://select/library/items/QHXM3XK9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4018/jdm.2020040105" rel="noopener">DOI</a></li>
+<li><strong>2024｜TrustLLM: Trustworthiness in Large Language Models</strong>，Yue Huang et al.（建立橫跨真實性、安全性、公平性、穩健性、隱私與機器倫理多維度的大型語言模型可信度原則與大規模基準評測，702 引）｜<a href="zotero://select/library/items/32FBC4XP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2401.05561" rel="noopener">原文</a></li>
+<li><strong>1963｜A logical analysis of some value concepts</strong>，Frederic Brenton Fitch（運用嚴格蘊涵與模態邏輯形式化「追求、行動、相信、知道、能力、義務與價值」等價值概念間的推演關係，並包含著名的可知性悖論結果，549 引）｜<a href="zotero://select/library/items/B35P24VM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2271594" rel="noopener">DOI</a></li>
+<li><strong>2020｜Environment Inference for Invariant Learning</strong>，Elliot Creager, Joern-Henrik Jacobsen, Richard S. Zemel（在缺乏先驗環境分群標籤下自動推斷最壞情況環境劃分以學習跨環境不變特徵，連結分佈外泛化與演算法公平，469 引）｜<a href="zotero://select/library/items/EKAS6GSQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2010.07249" rel="noopener">原文</a></li>
+<li><strong>2021｜Can Machines Learn Morality? The Delphi Experiment</strong>，Liwei Jiang et al.（建構百萬級日常情境道德判斷語料庫訓練神經常識道德模型 <code>Delphi</code>，同時暴露由下而上語料學習在邏輯一致性與偏見上的邊界，416 引）｜<a href="zotero://select/library/items/K2RRBNIM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2110.07574" rel="noopener">原文</a></li>
+<li><strong>2006｜Why Machine Ethics?</strong>，Colin Allen, Wendell Wallach, Iva Smit（區分由上而下原則演繹、由下而上演化學習與混合道德架構三條機器倫理工程路線，317 引）｜<a href="zotero://select/library/items/JX4K4AAQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/mis.2006.83" rel="noopener">DOI</a></li>
+<li><strong>2019｜Machine Ethics: The Design and Governance of Ethical AI and Autonomous Systems [Scanning the Issue]</strong>，Alan F. T. Winfield et al.（整合資通物理自主系統的倫理設計標準、黑盒紀錄器驗證與公共治理架構，283 引）｜<a href="zotero://select/library/items/2JTHF9NI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/jproc.2019.2900622" rel="noopener">DOI</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜The invisible bias of Neuro-AI: toward an equitable neuro-artificial intelligence governance framework</strong>，王广斌, Lijun Qu, Weili Xu, Juan Yu
+<ul>
+<li>重點：本文檢視 Neuro-AI 作為數位健康決定因子（DDoH）在中風分診、阿茲海默症偵測與癲癇管理中的演算法差異，指出偏差來自資料代表性不足、標註不敏感與偏重整體準確率的最佳化目標。作者提出結合前處理因果稽核、強制性後處理公平性壓力測試與人類迴圈監督的全生命週期公平性治理框架，並主張將演算法公平性納入法定臨床要求與醫療過失責任制度。</li>
+<li>連結：<a href="zotero://select/library/items/QDM9UFQU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3389/fneur.2026.1922368" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Toward a Multiversal Ethics</strong>，Alexander V. Markov, Oksana A. Shtayn
+<ul>
+<li>重點：為因應普遍義務論面臨的後設敘事批判與不相容規範衝突，作者引入模態形上學與社會本體論區分「可能義務論」（可能世界中的規範系統）與「多重義務論」（社會場域中並存的競爭性義務體系）。文章綜合義務邏輯、溝通理性與行動建築學，建構「多重宇宙倫理學」以測繪規範多重宇宙、診斷不可通約點並設計跨世界規範導航程序。</li>
+<li>連結：<a href="zotero://select/library/items/VIIZAHE5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.21146/2074-4870-2026-26-2-38-53" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Computable due process: the guarantee of a reasoned decision as a specification of admissible legal reasoning in assisted judicial action</strong>，Roberto Leonardo Cruz-Núñez, Hugo Armando Aguilar Brito, Andherson Jhordan Aguirre-Lanegra, Nuccia Seminario-Hurtado
+<ul>
+<li>重點：本研究以結構化論證與可廢止義務邏輯將憲法「說明理由義務」形式化為「可計算正當程序」五項條件，對應秘魯判例六類論證瑕疵與分級證明門檻，並於既判案例驗證環境證據論證之構造。論文同時指出檢索增強法律語言模型仍有 17% 至 33% 錯誤率且易偏誤於語料頻率，建議由可檢視符號層承擔證明義務。</li>
+<li>連結：<a href="zotero://select/library/items/WSMAIIXJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3389/frai.2026.1957004" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Disentangling fairness, accountability and transparency in AI travel recommendations: the role of algorithm trust across hedonic and utilitarian contexts</strong>，Jung-eun Bae, Jongkuk Shin
+<ul>
+<li>重點：本文以 355 名韓國受試者問卷與 AMOS 多群組結構方程模型拆解 AI 旅遊推薦中公平性、問責性與透明度（FAT）對演算法信任及採納意圖的影響。結果顯示透明度在各情境均具最強正向預測力，問責性僅在實用型情境顯著影響信任，而難以直接感知的公平性則未展現經由信任的顯著間接效應。</li>
+<li>連結：<a href="zotero://select/library/items/UVDA8Q94" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1108/jhtt-04-2026-0462" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜Role of People Analytics in Strategic Human Resource Management: Applications, Benefits, Challenges and Future Perspective</strong>，Shivanshu Mishra
+<ul>
+<li>重點：針對策略性人力資源管理（SHRM）轉向 AI 輔助人力分析所面臨的資料破碎、因果歸因落差與規範合規風險，這篇概念論文綜述十項基礎研究並建立「策略人力分析治理與價值創造框架」（SPAG-VCF）。文章評估人力分析在人力規劃、招募、績效最佳化、留任與接班生命週期的應用，對比短期報告效率與長期競爭優勢，並檢視歐盟 GDPR 下的演算法公平性、員工監控與隱私要求，強調人工參與監督（human-in-the-loop）的必要性並提出研究議程。</li>
+<li>連結：<a href="zotero://select/library/items/MN3GBSQD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.33774/coe-2026-h6x2j" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜how ai going to change the beauty industry in 2027</strong>，Komolafe Philip
+<ul>
+<li>重點：這份結構化案頭綜述（註明不屬系統性綜述、原創調查或同儕審查論文）彙整截至 2026 年 11 月 11 日之公開證據，區分核心美妝市場與 AI 軟體營收並拆解歷史事實與情境推估。報告顯示生成式影像與虛擬試妝雖具商業採用，但仍缺乏對因果銷售影響、消費者福祉與跨膚色模型品質的測量，並檢視化妝品與醫療宣稱界線、臉部影像隱私、廣告透明度及演算法公平，進而提出三種 2027 年定性情境與實務測量框架（附帶第一方工具範例之利益衝突揭露註記）。</li>
+<li>連結：<a href="zotero://select/library/items/A3XMKQFT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24128934" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models</strong>，Yupeng Zhang, Usman Naseem, Jinman Kim
+<ul>
+<li>重點：針對視覺語言模型在青光眼診斷中因視盤大小族群差異引發的「解剖混同」偏差，本文將公平性重構為基於解剖表型的規範建模，提出推論時無需人口標籤、以眼底影像推斷視盤表型並軟門控專屬 LoRA 專家的 Physio-MoE。於 Harvard-FairVLMed 上健康垂直 CDR 隨視盤大小上升（Kendall <span class="math inline">\tau = 0.41</span>），條件常模可消除 94% 偽陽性率差距；跨近 30,000 張影像與三種骨幹的九組配置中 Physio-MoE 同時提升 AUC 與 DPD，並將八個種族 <span class="math inline">\times</span> 性別 <span class="math inline">\times</span> 年齡子群的 TPR 差距從 40.9% 降至 21.0%。</li>
+<li>連結：<a href="zotero://select/library/items/F7M7SDK5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05130" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Ground-Sound Normative Completion: A Model-Parametric Formalism for Normative Closure and Many-Dimensional Sensitivity</strong>，Francesco Perrone
+<ul>
+<li>重點：本文發展結合補全機制、規範詮釋與根據環境的模型參數化形式系統，區分規範完備性、根據健全性、根據封閉性與環境內部根據封閉性並確立其關係。作者以「多維敏感度」刻畫降維表示無法判定根據性的限制（並含受限 Lewis–Stalnaker 選擇詮釋的局部反事實特例），再以有限價值行動模型、綱目演算與資料庫表示說明如何在工具使用語言模型中區分有根據承諾與僅生成續寫。</li>
+<li>連結：<a href="zotero://select/library/items/CAD6SZGC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.00025" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Norms, Values, and other Ethical Constructs: Towards a Unifying Architecture for Technical Governance</strong>，Giovanni Sileno, Tomasz Zurek
+<ul>
+<li>重點：針對當代 AI 對齊與安全工程常脫離規範系統與倫理理論基礎研究的狀況，本文提出一套以互補調節功能為核心的技術治理統一概念架構。作者將規範建模為可滿足性約束（satisfiability constraints）、價值建模為最佳化吸引子（optimization attractors），並從控制系統視角刻畫義務論與結果論構念、從組合視角處理德性倫理，再將此映射延伸至作用於個體與集體能動性關係的後設倫理構念（契約論、商談倫理與關懷倫理），以評估現有技術方案與識別額外調節干預。</li>
+<li>連結：<a href="zotero://select/library/items/C23VCWKW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.39422" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI</strong>，Sahar Ifrah, Adi Eliyahu, Michal Rivlin, Ruth Ben Chaim, Hagar Shmuely, Or Zohar
+<ul>
+<li>重點：本文提出學習分子 MRI 正常分佈（normative distribution）的非監督異常偵測框架，結合前向擴散加噪與飽和轉移激發資訊視覺變換器分析半固態磁化轉移（MT）影像，用於自動化偵測多發性硬化症、巴金森氏症、腦癌、老化效應與阿茲海默症。於小鼠資料集（n=82，22% 測試集）取得 AUROC 0.961（95% CI: 0.87–1.00）與 AUPRC 0.982（95% CI: 0.94–1.00）；於四個臨床中心人類掃描資料（n=36，53% 測試集）對腦癌與阿茲海默症取得 AUROC 0.964（95% CI: 0.86–1.00）與 AUPRC 0.981（95% CI: 0.93–1.00），資料採集低於 43 秒且推論低於 6 秒。</li>
+<li>連結：<a href="zotero://select/library/items/GA46TQAP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.35258" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Normative Learning with Mechanical Conscience against Emergent Risk in Distributed Collaborative Intelligence</strong>，Munkhdegerekh Batzorig, Purevbaatar Ganbold, Kyungbin Park, Pilkong Jeong, Kangbin Yim
+<ul>
+<li>重點：本文將機械良知（MC）擴展至強化學習階段的規範學習，將機械罪疚與任務獎勵分離，並結合觀測結果分類器與涵蓋協助及克制的成對規範。在 Stone Island 多智能體公共資源環境中，無 MC 與靜態規則基準聯合成功率分別僅 1% 與不超過 3%（移除配額後崩潰率最高 95%），而經 MC 訓練的策略在移除 MC 後仍達 81% 成功率與 4% 崩潰率（600 萬步後 84%），且跨 45 個檢查點的單一智能體罪疚與聯合成功率相關達 -0.92。</li>
+<li>連結：<a href="zotero://select/library/items/MFRVFW36" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03487" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The growth and enumeration of triangular norms on finite chains</strong>，Amir Saki, Usef Faghihi
+<ul>
+<li>重點：本文證明 <span class="math inline">n</span> 元有限鏈上三角範數數量滿足 <span class="math inline">\log a_n=\Theta(n^2)</span>，並透過反轉鏈序與有限距離么半群的雙射反駁 Conant 的 <span class="math inline">\operatorname{DM}(m)=O(m^m)</span> 猜想。作者運用對稱平面分割給出單位元以下三元乘積為零之三角範數的精確公式，並設計依擴展資料分組的遞迴完成直接列舉，算得 <span class="math inline">a_{15}=4{,}893{,}978{,}080</span>（含 <span class="math inline">2{,}031{,}721{,}063</span> 個三元乘積為零者）。</li>
+<li>連結：<a href="zotero://select/library/items/V8IT538F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.01228" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models</strong>，Stavros Anangou, Christoph Salge
+<ul>
+<li>重點：作者針對語言模型與多智能體系統提出認知無關的行為規範定義，將社會維持操作化為資訊流、利害關係與影響手段三個可測性質，並結合多重均衡準則導出適用於任意多智能體系統的三項測試。論文將這些測試應用於兩個 LLM 個案研究，並提出先於行為層次偵測規範性規律、再剖析含訓練繼承模擬利害關係在內之機制的兩階段研究方法。</li>
+<li>連結：<a href="zotero://select/library/items/ZEVBZ4BT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41836" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜ACORN: AI CO-Scientist Reporting Norms</strong>，Yara Kyrychenko, Jon Roozenbeek
+<ul>
+<li>重點：針對代理式 AI 改變科學編碼與分析分工的現況，作者提出符合各大科學出版商 AI 使用準則的跨學科報告檢核表 ACORN，記錄所用代理、執行內容、代理與人類決策歸屬及重現方式。該規範由 AI 代理起草並經人類修訂核可，同時以可演進的代理技能（agent skill）形式釋出。</li>
+<li>連結：<a href="zotero://select/library/items/4NWWPT4T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.39484" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜The Goal-Process Semantic Nullification Theory (GPSNT): A General Theory of Goal-Constitutive Process Contradiction and Systemic Consequences</strong>，Shamiul Hoque Shan
+<ul>
+<li>重點：GPSNT 是一份包含 18 個層級與形式變數系統的理論提案，用以區分目標構成性過程矛盾（GPCC）與更強的語意無效化（GPSN），並以執法者禁止手段反轉案例說明規範合規與目標達成之間的結構衝突，目前尚未附帶實證實驗。</li>
+<li>連結：<a href="zotero://select/library/items/93IMCMNJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24350805" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Balance and Fairness Through Multicalibration in Nonlife Insurance Pricing</strong>，Michel Denuit, Marie Michaelides, Julien Trufin
+<ul>
+<li>重點：本文透過條件平均獨立性將精算自校準與群體公平性整合為多重校準（multicalibration）框架，提出結合分組內局部迴歸與信度調整偏差修正的實作方法，並以車險實證資料驗證其在非壽險定價中的可行性。</li>
+<li>連結：<a href="zotero://select/library/items/3R5MIUVR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2603.16317" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜Responsible AI in Recruitment: Balancing Predictive Accuracy, Algorithmic Fairness and Human Oversight in Indian SMEs</strong>，Anamika Khare
+<ul>
+<li>重點：針對資源受限且依賴第三方軟體的印度中小企業招募情境，整合商業分析、社會技術系統與組織正義文獻，檢視歷史與代理偏差風險、SHAP/LIME 解釋工具、人機迴圈監督與供應商盡職調查，並提出包含營運、戰術與策略三層保障機制的治理框架命題（屬概念性研究，不含實證因果驗證）。</li>
+<li>連結：<a href="zotero://select/library/items/HPDPG77S" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.33774/coe-2026-t7p8c" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜(How) can you build ethical safeguards and responsibility into artificial intelligence?</strong>，Kjetil Rommetveit
+<ul>
+<li>重點：從科技與社會研究（STS）視角剖析「設計即倫理與責任（ethical and responsible AI by design）」如何將權利與規範原則從公共審議場域轉譯為工程實踐。作者辨識出機器倫理、AI 轉型、工程師教育與標準化四條重疊表述路線，論證倫理規範在與風險管理、技術標準及市場創新交織的過程中，透過混合正當化將裁量權威由傳統公共機構轉移至技術與企業場域。</li>
+<li>連結：<a href="zotero://select/library/items/JD7CSAVS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/20539517261498679" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs</strong>，Radhika Bhargava, Shinibali Bhattacharyya, George Mihaila, Jay Prajapati, Anwesan Pal, Yue Zhang
+<ul>
+<li>重點：提出規範與描述推理的校準基準 NDCB（6 個領域、697 組配對情境，搭配 NER、NLR 與 NDS 三項指標），測試模型對預測與決策框架的區辨能力；在 6 個 LLM 上 NDS 區分了 15 組配對中的 13 組（Claude Sonnet 4.6 與 Opus 4.6 平均 NDS 為 <span class="math inline">+0.55</span> 與 <span class="math inline">+0.52</span>，GPT-5.5 單選指令下為 <span class="math inline">-0.14</span>），並揭露提示觸發詞偏移（最高 0.46）與選項順序偏差。</li>
+<li>連結：<a href="zotero://select/library/items/77B2NM4R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.26870" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Disambiguating Moral Circuits and Moral Features in Language Models: Moral content, normative judgment or cue words? Evidence from 14 models</strong>，Davide Liga, Liuwen Yu, Matteo Magnini
+<ul>
+<li>重點：以 227 組最小對短語在 14 個開源權重模型（1B–14B）上區分道德內容、一般規範判斷與線索詞「morally」；實驗發現改變道德回答的注意力頭屬於通用規範評估迴路（匯聚效應比含詞 1.00、無詞 0.90，在 400 個 ETHICS 情境中移除會降低 37%–39% 的可接受與不可接受差異），而定位到的 SAE 特徵主要對線索詞反應，隱藏狀態則編碼了規範類別方向。</li>
+<li>連結：<a href="zotero://select/library/items/8DUG8P4Q" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.21705" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-初始入庫代表近作">2026-11-25 初始入庫代表近作</h4>
+<ul>
+<li><strong>2025｜Emerging algorithmic bias: fairness drift as the next dimension of model maintenance and sustainability</strong>，Sharon E. Davis, Chad A. Dorn, Daniel Park et al.
+<ul>
+<li>重點：針對臨床預測模型部署後隨時間發生的子群體表現偏移，在跨越 11 年的全國醫療世代資料上系統刻畫「公平性漂移（fairness drift）」，評估不同模型更新與維護策略對抑制新興演算法偏誤的效果。</li>
+<li>連結：<a href="zotero://select/library/items/GH743ZTT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/jamia/ocaf039" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2024｜TrustLLM: Trustworthiness in Large Language Models</strong>，Yue Huang, Lichao Sun, Haoran Wang et al.
+<ul>
+<li>重點：系統建立大型語言模型可信度研究框架與基準測試 <code>TrustLLM</code>，涵蓋倫理規範遵循、刻板印象與公平性、真實性及越獄安全性等多維度量化評測。</li>
+<li>連結：<a href="zotero://select/library/items/32FBC4XP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2401.05561" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2024｜Algorithmic Fairness in Financial Decision-Making: Detection and Mitigation of Bias in Credit Scoring Applications</strong>，Toan Khang Trinh, Daiyang Zhang
+<ul>
+<li>重點：檢視信用評分機器學習模型如何延續或放大歷史社會偏誤而損害邊緣群體信貸機會，系統評估金融決策場景中的偏誤偵測指標與緩解策略。</li>
+<li>連結：<a href="zotero://select/library/items/SMC29PUN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.69987/jacs.2024.40204" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2023｜Racial and Ethnic Bias in Risk Prediction Models for Colorectal Cancer Recurrence When Race and Ethnicity Are Omitted as Predictors</strong>，Sara Khor, Eric C. Haupt, Erin Elizabeth Hahn et al.
+<ul>
+<li>重點：實證檢驗在大腸直腸癌復發風險預測演算法中直接移除種族與族裔變數對少數族裔臨床決策的影響，揭示機械式省略敏感屬性可能損害少數群體校準與照護配置。</li>
+<li>連結：<a href="zotero://select/library/items/5MEERSRJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1001/jamanetworkopen.2023.18495" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-ed5321ef">在地圖上查看</a><div class="rg"><h3>相關<span class="n">17</span></h3><ul><li><a href="31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a><span class="rs">認識邏輯與信念修正是一套形式微積分，刻畫兩件事：誰知道誰知道什麼（高階心智理論 Theory of Mind），以及新證據和舊世界觀衝突時，理性…</span></li><li><a href="39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a><span class="rs">線性邏輯與博弈語意學把數理邏輯改寫成一套講資源、講互動的理論。Jean-Yves Girard 重新分析古典蘊含 A → B，把假設從可以免費無…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a><span class="rs">這個領域將交換代數、層上同調與範疇論轉化為可在電腦上精確執行與組合的代數演算法：以 Gröbner 基底、自由分解與多項式同倫延拓求解非線性代數…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a><span class="rs">經典 Wasserstein 距離的耦合可以偷看未來，也不管因果箭頭的方向。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a><span class="rs">這個領域研究人類概念重組與技能習得的認知機制，並將其工程化為具備步驟級診斷的智慧教學系統（Intelligent Tutoring System…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a></li></ul><p class="more">另有 5 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

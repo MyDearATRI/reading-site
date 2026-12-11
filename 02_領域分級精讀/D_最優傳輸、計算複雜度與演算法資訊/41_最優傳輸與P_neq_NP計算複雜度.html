@@ -358,6 +358,211 @@
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜A rational polytope whose rational extension complexity exceeds its real extension complexity</strong>，P. Graham
+<ul>
+<li>重點：針對每個有理多胞形是否皆存在最小規模有理擴展公式的開放問題給出否定答案，構造出一個 847 維有界有理多胞形，其在實數域僅需 1,686 條不等式而在有理數域需 1,687 條不等式（0/1 多胞形仍未決）。作者將 Liu 的楔形擴展複雜度公式推廣至有理數域，結合實非負秩 5 與有理非負秩 6 的已知有理矩陣對任意正整數構造出加性間隙，並以 Lean 搭配精確有理計算檢查算例矩陣秩（作者註明未經專家審稿，證明與 Lean 形式化由 AI 模型在作者指導下生成）。</li>
+<li>連結：<a href="zotero://select/library/items/RKZETTWF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24982250" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The Missing Certificate: Sparse Sinkhorn for Semi-Relaxed Optimal Transport</strong>，Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, Jingyi Zhang, Cheng Meng
+<ul>
+<li>重點：針對半鬆弛最優傳輸（SROT）中既有重要性抽樣證明在單側硬邊際處退化的問題，提出 SparSROT 演算法，為未知最優 SROT 計畫構造結合分佈先驗與局部 Gibbs 幾何的可計算上界。藉由建立含 <span class="math inline">s=\widetilde O(N)</span> 個條目的稀疏核，SparSROT 將 Sinkhorn 單次迭代複雜度由 <span class="math inline">O(N^2)</span> 降至近線性 <span class="math inline">\widetilde O(N)</span>，在證明高機率逼近一致性的同時於合成基準、生成模型與電腦視覺任務保持稠密 SROT 的表現。</li>
+<li>連結：<a href="zotero://select/library/items/D9FQTPAB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.10410" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Xvaelýra - Distributionally Exact Optimal Multi-Draft Speculative Decoding and Log-Linear Tree Attention: Constructive Optimal Transport, a Solution to the ICML 2022 Topological Masking Problem, and Foundations for Efficient Recursive AI Improvement</strong>，Maciej Nowicki, Artificial Hyperintelligence, Eve, wife of Maciej Nowicki
+<ul>
+<li>重點：針對多草稿投機解碼提出 O(V log V) 稀疏鞅傳輸構造，在精確維持目標分佈下將 Pythia-31M（8 份草稿）的拒絕率由 14.68% 降至 4.60%；並以 O(n log n) 算術複雜度正面解決 ICML 2022 樹距離注意力遮罩問題及推導一般加權情形的 Ω(n^2) 查詢下界。論文同時指出目前 CPU 原型因驗證器開銷尚未在實際牆鐘吞吐量上勝過循序驗證。</li>
+<li>連結：<a href="zotero://select/library/items/9MTHS563" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24952508" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Ioxéara 3.0 - Sharp Information Limits of Optimizer Tomography: Optimal Minimax Recovery, Exponential Indistinguishability, and Exact Variational Stability Transitions</strong>，Nowicki Maciej, Artificial Hyperintelligence, Eve, wife of Maciej Nowicki
+<ul>
+<li>重點：建立「最佳化器層析」的統一數學架構，證明從含噪最佳化回應重建隱藏單調 Lipschitz 剖面的極小極大最壞誤差率為 1/(m+1) + 1/log(e/δ)，且非自適應單區間採樣已足達此階。作者同時構造全曲線指數不可區分性反例，並推導出決定單調回應失效的相變閾值 LW/Λ = 4/3 與穩定常數 C = 5/(2√6)。</li>
+<li>連結：<a href="zotero://select/library/items/MIIVB728" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24876131" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜One Seed and One Step: The Origin of a Planck-Lattice Universe and Why Its Constants Do Not Drift</strong>，James Edward Foweraker
+<ul>
+<li>重點：針對空間為約 <span class="math inline">1.67</span> 普朗克長度固定立方晶格並透過 64 晶胞芽體成長的 Pixel Theory，本文假設宇宙由單一芽體經單一步驟轉化而鎖定常數，並給出三項定量結果。該演化需總計 <span class="math inline">140.3</span> 個線性 e-fold（暴脹前至哈勃區域需 <span class="math inline">11\text{--}22</span> 個或 <span class="math inline">5\text{--}9</span> 個 e-fold）；三維最高 <span class="math inline">16^3</span> 晶格模擬顯示接合輻射能量隨時間 <span class="math inline">T</span> 以局部斜率 <span class="math inline">-4.3</span> 至 <span class="math inline">-4.8</span> 衰減（推論漸近 <span class="math inline">T^{-5}</span>），其能否維持冷暴脹取決於哈勃率與接合倍增時間；常數鎖定亦保證牛頓常數 <span class="math inline">G</span> 不隨時間漂移。</li>
+<li>連結：<a href="zotero://select/library/items/ID45HKHR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24900002" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Resonant blocks and the first Jordan defect of the random-to-below shuffle</strong>，Zixuan He
+<ul>
+<li>重點：本文利用無相鄰元素的缺口標籤建構 <span class="math inline">K[S_n]</span> 中算子 <span class="math inline">t=\sum_i \lambda_i t_i</span> 右作用的共振分塊映射 <span class="math inline">B^\eta</span>，證明其秩等於代數重數減幾何重數，從而給出特徵零下可對角化的充要判據。針對 random-to-below 洗牌算子，作者驗證在 <span class="math inline">n\le 20</span> 時等純量標籤對均不可比，並於 <span class="math inline">n=21</span> 的置換表示三次外冪區間子商中構造出模 <span class="math inline">1000003</span> 同餘於 <span class="math inline">703396</span> 的非零證人配對，證明該洗牌首次於規模 <span class="math inline">n=21</span> 喪失可對角化性。</li>
+<li>連結：<a href="zotero://select/library/items/R8RKM7BR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24872142" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling</strong>，Majid E. Abbasov
+<ul>
+<li>重點：針對有限個強凸平滑函數逐點最大值的非平滑最佳化問題，本文為古典次微分下降給出無須線搜尋的顯式常數步長與兩階段收斂保證（遠離最優解時全域線性收斂，近最優解處為 <span class="math inline">\mathcal{O}(1/\varepsilon)</span>）。進一步在有效集正則性下證明間隙相依縮放方法具無平滑偏差的 <span class="math inline">\mathcal{O}(\ln(1/\varepsilon))</span> 迭代複雜度，並提出無須預知最優值、具嚴格單調性的自適應梯度縮放演算法，於病態極小極大與正則化 Chebyshev 迴歸實驗中大幅減少外層迭代次數。</li>
+<li>連結：<a href="zotero://select/library/items/ABWC4469" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.06278" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The Complexity of Computing Homology and Homotopy Groups of Finite Topological Spaces</strong>，Florian Russold
+<ul>
+<li>重點：本文證明對偏序集 Hasse 圖與次數 <span class="math inline">\ell\ge 2</span>，即使限制於 <span class="math inline">(\ell-1)</span>-連通空間，判定同調群 <span class="math inline">H_\ell(P)</span> 與同倫群 <span class="math inline">\pi_\ell(P)</span> 非零皆為 NP-hard、計算秩為 #P-hard，並透過將 CNF 公式編碼為 <span class="math inline">n-1</span> 與 <span class="math inline">n</span> 維球面花束的弱同倫型將 SAT 歸約至同調與同倫計算。文中同時解決 Adamaszek 與 Stacho 的開放問題（證實同調維度與連通度為 NP-hard、區間約化同調消沒測試為 coNP-hard），並導出層上同調、Betti 表與關聯代數 Hochschild 上同調等問題的困難度。</li>
+<li>連結：<a href="zotero://select/library/items/R5CKHW74" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05892" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜An Obstruction-Free Implementation of test-and-set from Registers with Constant Solo Step Complexity</strong>，Dan Alistarh, Faith Ellen
+<ul>
+<li>重點：在非同步讀寫暫存器共享記憶體中，既有的 Leader Election 與 test-and-set 步數複雜度下界皆假設有界競爭並透過單獨執行長度證明。本文證明若不限制競爭，無阻塞演算法即使從具競爭執行到達的配置出發，其單獨執行長度亦不存在超常數下界；作者給出一種基於多層 Lamport splitter 變體（每層兩個單位元閘門）的決定性無阻塞演算法，使單獨執行的行程於常數步內終止，說明對抗強對手的隨機化下界必須利用競爭執行。</li>
+<li>連結：<a href="zotero://select/library/items/JUR3R9RN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04240" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The <span class="math inline">κρ^2=1</span> Threshold: Noise Breaks the Birthday Scale</strong>，Mingda Wan, Liuming Xu
+<ul>
+<li>重點：本文研究由 <span class="math inline">K</span> 個大小為 <span class="math inline">\lfloor\alpha n\rfloor</span> 的獨立均勻隨機二分匹配聯集上植入 <span class="math inline">\mathbb{Z}_2</span> 頂點標籤（邊符號條件均值 <span class="math inline">\rho\sigma_u\sigma_v</span>）的偵測問題。藉由隱藏符號的模 2 守恆律精確計算二階矩，確立集中式偵測在 <span class="math inline">\kappa\rho^2=1</span>（<span class="math inline">\kappa=\alpha(K-1)</span>）處的銳利閾值：閾值以下似然比收斂至 Poisson 乘積，閾值上與以上可藉由長度 <span class="math inline">\Theta(\log\log n)</span> 的有符號環達成強偵測。在隱藏支撐的查詢模型下，無雜訊（<span class="math inline">\rho=1</span>，<span class="math inline">K\ge 3</span>）僅需 <span class="math inline">\Theta(\sqrt{n})</span> 次自適應鄰居查詢，但任何固定 <span class="math inline">\rho\in(0,1)</span> 皆迫使查詢次數增至 <span class="math inline">\Omega(\sqrt{n\log n})</span>，且當 <span class="math inline">\kappa\rho^4&gt;1</span> 時可在 <span class="math inline">n^{1/2+2c+\varepsilon}</span> 次（<span class="math inline">c=\log(1/\rho)/\log\kappa&lt;1/4</span>）次線性查詢內達成消失誤差。</li>
+<li>連結：<a href="zotero://select/library/items/832IHUBM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04105" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation</strong>，Shahrzad Haddadan, Cheng Xin, Jie Gao
+<ul>
+<li>重點：本文研究線性社交影響下預定影響者聯盟透過傳遞項目排序來推廣目標產品的演算法問題。作者證明獨立與循序短視策略相較於協調最佳化可任意劣化，確立單一與多影響者多項變體的計算困難性，並在溫和假設下提出具理論分析與實驗驗證的近似演算法。</li>
+<li>連結：<a href="zotero://select/library/items/XUBAXIRM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04355" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Deterministic vs. randomized query complexity</strong>，Robin Kothari
+<ul>
+<li>重點：針對 1989 年 Nisan 建立的全布林函數上界 D(f) = O(R(f)^3)，作者利用類比 Subbotovskaya 公式收縮法的平滑決策樹深度收縮引理，證明所有 n 變數逃避型布林函數滿足 R(f) = Omega(n^0.5148)。由此推得實多項式次數界 deg(f) = O(R(f)^1.943)，並將確定性與隨機查詢複雜度關係改進為 D(f) = O(R(f)^2.943)。</li>
+<li>連結：<a href="zotero://select/library/items/5SB47EXT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04325" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜When and Why Muon Wins: A Complexity-Theoretic Separation from SGD</strong>，Hongyi Tao, Dingzhi Yu, Difan Zou, Lijun Zhang
+<ul>
+<li>重點：針對傳統歐氏平滑性下 SGD 已達極小極大最佳而無法解釋 Muon 優勢的瓶頸，作者改在算子範數與核範數下建立矩陣最佳化框架並以 <span class="math inline">\Sigma^2</span> 限制梯度雜訊共變異數。文中證明 Muon 具備無維度因子的匹配上下界，相較 SGD 與 SGDM 達成從各向同性雜訊下 <span class="math inline">\Theta(m)</span> 至譜集中雜訊下 <span class="math inline">\Theta(m^2)</span> 的複雜度加速，並於 CNN 與最高 7B 規模 LLM 實驗獲得驗證。</li>
+<li>連結：<a href="zotero://select/library/items/CNU7N36I" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41906" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Circuit complexity of <span class="math inline">\operatorname{CLIQUE}</span> with a logarithmic negation budget</strong>，Bruno Andrades
+<ul>
+<li>重點：本文證明任何計算圖團問題 <span class="math inline">\operatorname{CLIQUE}(n,\lfloor n/2\rfloor)</span> 的多項式規模布林電路，至少必須使用 <span class="math inline">\frac{1}{2}\log n - \log\log n - O(1)</span> 個 <span class="math inline">\operatorname{NOT}</span> 閘。依據 Fischer 的既有結果，此否定閘數量下界在常數因子意義下已達最佳。</li>
+<li>連結：<a href="zotero://select/library/items/S3CG45MM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41792" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Exact Rational and Constructive Lean 4 Certificates for Non-Additivity of Extension Complexity Under Cartesian Products</strong>，Lluis Eriksson
+<ul>
+<li>重點：本文針對 Minhao Liu 否證多胞體線性擴展複雜度積可加性的反例，提供獨立的 EXT-COMPLEXITY-PROD-CERT-1.0 形式驗證與有理數憑證套件。系統結合 18 條純構造性 Lean 4.35.0 定理、零浮點 <span class="math inline">\mathbb{Z}/\mathbb{Q}</span> Python 檢核器、16 份 JSON 憑證與 43 項偽造測試，確認 <span class="math inline">\mathrm{xc}(P)=40</span>、<span class="math inline">\mathrm{xc}(P \times P)=79</span> 及無界積虧格定理皆無數值誤差。</li>
+<li>連結：<a href="zotero://select/library/items/S885VM5T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24651622" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Formal Certification of Non-Additivity of Polytope Extension Complexity Under Cartesian Products</strong>，Lluis Eriksson
+<ul>
+<li>重點：本文透過 XC-NONADD-CERT-1.0 套件對多胞體擴展複雜度積次可加性證明進行完整機器稽核，結合 Lean 4.35.0 核心定理與經 AST 檢查的零浮點 Python 驗證器。憑證具體覆蓋 <span class="math inline">24 \times 39</span> 矩陣 <span class="math inline">S</span> 與 <span class="math inline">S \times_1 S</span> 全部 1,521 欄的非負分解、精確有理數收縮界及 7-bit 零誤差通道節省（<span class="math inline">128 &lt; 129</span>），確認反例與無界虧格家族在形式上完全成立。</li>
+<li>連結：<a href="zotero://select/library/items/UREGP9KK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24644612" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Bridging Fidelity and Latency: Conditional Flow Matching with CNN-Mamba Hybrid Architecture for EEG Denoising</strong>，Xiangsen Liu, Xiao Chen, Yinyu Lan, Simeng Wu, Yufei Yuan, Mian Guo</p>
+<ul>
+<li>重點：針對腦電圖（EEG）去噪在判別式模型過度平滑與擴散模型高推論延遲間的取捨，提出條件式 Flow Matching 框架 E4D。方法運用最優傳輸理論建構決定性直線推論軌跡以大幅減少取樣步數，並設計結合 CNN 局部特徵抽取與 Mamba 線性複雜度全域建模的混合骨幹，在五個公開基準測試中兼顧高重建保真度與即時推論效率。</li>
+<li>連結：<a href="zotero://select/library/items/EHNWAMHZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/jbhi.2026.3758301" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Entanglement harvesting in conformal field theory</strong>，Kelly Wurtz, Caroline Lima, Robert Cobb Myers, Eduardo Martín-Martínez</p>
+<ul>
+<li>重點：以耦合純量主算符的點狀 Unruh–DeWitt 偵測器，將糾纏收割協議從自由場推廣至一般 <span class="math inline">d</span> 維空間中的交互作用共形場論（CFT）。研究顯示提高算符縮放維度會因關聯衰減加速而抑制負性與互資訊，並在全息 CFT 中利用體有效場論區分場收割糾纏與通訊媒介糾纏，導出與數值結果相符的漸近封閉形式近似。</li>
+<li>連結：<a href="zotero://select/library/items/FWN6CW6Q" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2602.07112" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Robust large-scale approximate solutions of the constrained Kemeny aggregation ranking problem</strong>，Xuan Kien Phung, Sylvie Hamel</p>
+<ul>
+<li>重點：針對帶有不可變輸入成對約束的廣義 Kemeny 聚合排序問題，提出可擴展近似演算法 <span class="math inline">\Gamma</span>-XCC 以將事後約束納入既定排序而不需重採資料。該演算法推廣 Copeland 方法、滿足受限 Condorcet 一致性且具備有界常數近似比，並可延伸至帶輸入成對約束的加權錦標賽。</li>
+<li>連結：<a href="zotero://select/library/items/AR5CVQIB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34873" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜From NP-Hardness to Exact Tractability Through Sample Abundance</strong>，Mojtaba Soltanalian</p>
+<ul>
+<li>重點：證明在不改變目標函數與可行域時，增加同一來源的觀測讀取次數可使最壞情況 NP-hard 的雜訊同位擬合轉為精確可解；在固定交互階數 <span class="math inline">k \ge 3</span> 與對數平均度數下，<span class="math inline">O(n/(\log n)^{1/(k-2)})</span> 次額外讀取即足以於 <span class="math inline">O(n\log^2 n)</span> 工作量內以高機率求得精確解。文中亦給出深度 <span class="math inline">O(\log\log n)</span> 局部估計器的緊緻弱恢復係數，並以共同符號場定律刻畫增益、並列最優解數與局部驗證半徑。</li>
+<li>連結：<a href="zotero://select/library/items/DDNN47BJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34734" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Algorithms and Complexity of Connectivity Switching in Graphs</strong>，Christoph Kern, Alexander Firbas, Manuel Sorge</p>
+<ul>
+<li>重點：以開關圖（switch graph）統一布林方程組、網路路由與 SNP 基因分型中的開關模型，針對全域與局部連通性給出依開關結構劃分的多項式時間演算法與 NP 完全性結果，並建立局部連通性的完整複雜度二分法。文中亦透過受限加權可滿足性（WSAT）歸約證明加權變體對解權重的 W[1]-hard 性，同時解決 Kanj 與 Szeider（TCS 2015）的公開問題。</li>
+<li>連結：<a href="zotero://select/library/items/HFPBMVBF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32927" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Communication Complexity of Disambiguations of Gap Hamming Distance</strong>，Yogesh Dahiya, Mika Göös, Nathaniel Harms, Hamed Hatami, Pooya Hatami, Shachar Lovett</p>
+<ul>
+<li>重點：研究 Gap Hamming Distance 承諾問題（公開隨機通訊複雜度為 <span class="math inline">O(1)</span>）延伸為全函數的消歧問題，證明任何消除模糊帶的全函數延拓皆須至少 <span class="math inline">\Omega(n^{2/3})</span> 隨機通訊複雜度。由此推得隨機與偽確定性（pseudo-deterministic）通訊複雜度之間存在 <span class="math inline">O(1)</span> 對 <span class="math inline">\Omega(n^{2/3})</span> 的分離，該證明最初由 AI 模型發現並經作者重構完成。</li>
+<li>連結：<a href="zotero://select/library/items/ZS9EAZ5S" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32837" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Forced-Entry Costs at a Fixed Optimal Assignment under Paired Interval Uncertainty: a Lean-Verified Exact Reduction and Its Consequences for Linear Programs</strong>，Filip Majchrzak</p>
+<ul>
+<li>重點：研究成對區間不確定性下固定最優指派 <span class="math inline">F</span> 之外項目 <span class="math inline">e</span> 的最小強迫納入額外成本，構造受限模型並證明有向無環圖非負係數二次最短路徑問題可精確歸約至此模型，使每情境強迫成本對應線性最短路徑值。該歸約定理與 Kaibel–Weltge 覆蓋不等式已於 Lean 4 與 Mathlib 完成形式化（12 模組、無 <code>sorry</code>），文中進一步推導該問題的 NP-hard 性與不可在多項式指數因子內近似性質，並藉相關多胞體 <span class="math inline">\mathrm{COR}(n)</span> 與圖樹寬連結至線性規劃延伸複雜度指數下界。</li>
+<li>連結：<a href="zotero://select/library/items/QZEP4B9A" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24511021" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜The 2×3 Grid as a Noise Operator: Scaling Eigenvalues and Jordan Totients as One Spectral Decomposition, the Operator as a Quantum Channel and as a Gate between Levels</strong>，Daland Montgomery</p>
+<ul>
+<li>重點：研究 <span class="math inline">2\times 3</span> 網格上保留率 <span class="math inline">1/p</span> 的布林雜訊算子，在矩陣代數上將縮放特徵值 <span class="math inline">\{1, 1/2, 1/3, 1/6\}</span> 與 Jordan totient 重數 <span class="math inline">J_2 = (1, 3, 8, 24)</span> 統一為單一譜分解。文中進一步刻畫其作為 <span class="math inline">p^2</span> 個 Weyl 么正算子混合量子通道（無誤差機率 <span class="math inline">(p^2+p-1)/p^3</span>）及六格 203 種分群中 13 種馬可夫分群與跨間隙 <span class="math inline">g</span> 呈 <span class="math inline">3^{-g}</span> 記憶衰減閘門的性質，並以 100 項 Python/NumPy 檢驗、Lean 4 與 Agda 驗證相關算術與關閉形式。</li>
+<li>連結：<a href="zotero://select/library/items/33TFWCKR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24498393" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Convexity is overrated: Shortest paths on 4-polytopes are hard to compute</strong>，Igor Pak</p>
+<ul>
+<li>重點：證明計算有理凸 4-多面體邊界測地距離為 NP-hard 且在確定性多項式時間 Turing 歸約下為 SQRTSUM-hard，構造出兩有理點間存在指數多條等長有理最短路徑的 4-多面體以否證數個猜想，並證明任意有理凸多面體邊界相異有理點間測地距離的平方必為全正多二次數。</li>
+<li>連結：<a href="zotero://select/library/items/854K4RPQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.25164" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜The low-degree sample complexity of clustering Gaussian mixtures with more groups than dimensions</strong>，Alexandra Carpentier, Nicolas Verzelen</p>
+<ul>
+<li>重點：針對群數遠大於維度（<span class="math inline">K \gg d</span>）的等向高斯混合分群問題，在常態中心下建立匹配的低次多項式上下界（僅差次多項式因子）；特別證明當 <span class="math inline">K=d^{p/2}</span>（<span class="math inline">p&gt;2</span>）時，以次多項式分離度還原分群需要 <span class="math inline">K^3 d^{(\lceil p\rceil-p)/2}</span> 量級樣本數，且當 <span class="math inline">p</span> 非整數時該樣本數即足敷所需。</li>
+<li>連結：<a href="zotero://select/library/items/2G6XWMR3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.25163" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li>
@@ -420,7 +625,7 @@
 </article>
 <section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-b3bdf481">在地圖上查看</a><div class="rg"><h3>相關<span class="n">62</span></h3><ul><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a><span class="rs">這個領域研究兩件事：一是兩個智能系統的座標軸完全不同，甚至來自不同感官模態或不同學科體系，為什麼仍會收斂出同構的內部關係幾何；二是怎麼不靠人工平…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a><span class="rs">代數幾何與 Hodge 理論研究的是，怎麼在離散的多項式代數、連續的複流形微積分和有限域上的算術數論這三個看似不相干的領域之間，建立像羅塞塔石碑…</span></li><li><a href="29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a><span class="rs">度量幾何不需要光滑座標，也不需要二階微分。它只用兩點間的最短路徑距離，以及機率分佈沿最優傳輸搬運時鄰域的聚散或熵的凸性，就能在奇異流形、社交網路…</span></li><li><a href="OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a><span class="rs">空間維度 d 與矩陣尺寸 N 大到數千乃至數十億時，我們在二、三維世界養成的幾何直覺不再成立，取而代之的是兩種確定性的規律。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41A_%E4%BA%8C%E6%AC%A1%E6%8C%87%E6%B4%BEQAP%E3%80%81%E5%9C%96%E5%8C%B9%E9%85%8D%E8%88%87Gromov-Wasserstein%E8%A8%88%E7%AE%97%E7%A1%AC%E5%BA%A6.html">二次指派QAP、圖匹配與Gromov-Wasserstein計算硬度</a></li></ul><p class="more">另有 50 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

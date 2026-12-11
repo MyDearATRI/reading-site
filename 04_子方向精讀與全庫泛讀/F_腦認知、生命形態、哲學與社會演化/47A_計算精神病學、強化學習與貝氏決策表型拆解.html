@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>47A｜計算精神病學、強化學習與貝氏決策表型拆解 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-27a0898f" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 腦認知、生命形態、哲學與社會演化</span>
+<article>
+
+<h1 id="47a計算精神病學強化學習與貝氏決策表型拆解">47A｜計算精神病學、強化學習與貝氏決策表型拆解</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>
+同領域子方向：<a class="wl" href="47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a> · <a class="wl" href="47C_%E6%83%85%E7%B7%92%E5%BB%BA%E6%A7%8B%E8%88%87%E8%A9%95%E4%BC%B0%E7%90%86%E8%AB%96%E3%80%81%E7%A9%BF%E6%88%B4%E5%BC%8F%E7%94%9F%E7%90%86%E8%A8%8A%E8%99%9F%E8%88%87%E8%B7%A8%E6%83%85%E5%A2%83%E6%83%85%E6%84%9F%E9%81%8B%E7%AE%97%E6%95%88%E5%BA%A6.html">情緒建構與評估理論、穿戴式生理訊號與跨情境情感運算效度</a>
+跨領域關聯子方向：<a class="wl" href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44A_%E9%A0%85%E7%9B%AE%E5%8F%8D%E6%87%89%E7%90%86%E8%AB%96IRT%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A8%BA%E6%96%B7%E6%A8%A1%E5%9E%8BCDM%E8%88%87%E8%B7%A8%E7%BE%A4%E9%AB%94%E6%B8%AC%E9%87%8F%E7%AD%89%E5%80%BC.html">項目反應理論IRT、認知診斷模型CDM與跨群體測量等值</a> · <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A514_%E6%BD%9B%E5%9C%A8%E7%89%B9%E8%B3%AA%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E8%A9%95%E4%BC%B0.html">潛在特質心理計量、網絡因果外溢、社會分層與主觀福祉評估</a> · <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A511_%E4%BA%92%E8%A3%9C%E8%A8%98%E6%86%B6%E7%B3%BB%E7%B5%B1%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96%E3%80%81%E7%94%9F%E7%89%A9%E9%9B%BB%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E4%BA%BA%E5%B7%A5%E6%84%8F%E8%AD%98%E5%88%A4%E6%BA%96.html">互補記憶系統、主動推論、生物電形態發生與人工意識判準</a>
+科學庫與課程章節：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向聚焦計算精神病學（Computational Psychiatry）的核心方法論：以強化學習、漂移擴散證據累積模型與貝氏主動推論取代純描述性症狀總分，將憂鬱症、物質成癮、創傷後壓力症候群（PTSD）、ADHD、強迫焦慮維度以及自閉至思覺失調光譜拆解為可定量估計的決策與信念更新參數，並延伸至心理治療機制形式化與大型語言模型行為探測。</p>
+</aside>
+<ul>
+<li>核心問題：臨床精神醫學的傳統類別診斷（如 DSM）面臨嚴重的「多因一果」與「一因多果」困境：相同的低落退縮或衝動行為可能源自多巴胺獎賞預測誤差編碼異常、未選替代方案的反事實更新缺損、模糊風險耐受波動，或是後設認知自信評估偏移。若直接對混合群體開立相同藥物或認知行為治療，療效便難以預測；同時，計算模型在短臨床任務上估出的個人參數能否具備足夠的跨時間再測信度，也直接決定這套方法能否真正進入診間。</li>
+<li>直覺模型：把臨床症狀問卷想成「汽車引擎故障燈亮起」，它只告訴醫師車子開不順，卻沒說是供油過濃、點火正時偏移還是含氧感知器失靈。計算表型分析（computational phenotyping）則是把病患請上標準化的互動決策測試台，透過分層貝氏逆推演算法（如 <code>hBayesDM</code>、<code>HSSM</code>、<code>TAPAS</code>）讀取「學習率、風險模糊權重、證據累積速率與先驗精確度」四組內部儀表讀數，找出個別引擎真正的失調環節。</li>
+<li>分階段閱讀路線：第一階段先讀 Wiecki, Poland 與 Frank（2015）、Huys, Maia 與 Frank（2016）與 Schwartenbeck 與 Friston（2016），掌握理論驅動模型與資料驅動分類的互補架構及主動推論計算表型推導步驟。第二階段讀 Ahn 等人（2017）的 <code>hBayesDM</code>、Rutledge 等人（2017）的憂鬱症獎賞預測誤差研究、Rouault 等人（2018）的跨診斷後設認知分離，以及 Reiter 等人（2016）與 Konova 等人（2019）的成癮決策追蹤。第三階段讀 Barrett 等人（2016）、Linson 與 Friston（2019）、Moutoussis 等人（2018），以及 2023 年 Tarasi 等人（自閉至思覺失調預測策略神經指標）、Schaaf 等人（強化學習參數再測信度）與 Coda-Forno 等人（大模型焦慮誘導與探索偏置）。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;學科綱領：理論驅動生成模型 × 資料驅動分群分類 (Wiecki et al., 2015 / Huys et al., 2016)&quot;] --&gt; B[&quot;強化學習與價值決策路徑：hBayesDM 分層貝氏估計 (Ahn et al., 2017)&quot;]
+    A --&gt; C[&quot;主動推論與預測編碼路徑：馬可夫決策表型推斷 (Schwartenbeck &amp; Friston, 2016)&quot;]
+    B --&gt; D[&quot;情緒、成癮與治療機制：憂鬱症 RPE 追蹤 (Rutledge et al., 2017)、成癮反事實與復發窗口 (Reiter et al., 2016 / Konova et al., 2019) 及心理治療推論建模 (Moutoussis et al., 2018)&quot;]
+    C --&gt; E[&quot;內感受、創傷與知覺光譜：憂鬱異態平衡失調 (Barrett et al., 2016)、PTSD 高精確度威脅先驗 (Linson &amp; Friston, 2019) 與自閉至思覺失調光譜 (Tarasi et al., 2023)&quot;]
+    B --&gt; F[&quot;心理計量與跨域擴展：ADHD 擴散模型綜述 (Ging-Jehli et al., 2021)、後設認知分離 (Rouault et al., 2018)、RL 參數再測信度 (Schaaf et al., 2023) 與 LLM 焦慮探針 (Coda-Forno et al., 2023)&quot;]
+    E --&gt; F
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>分層貝氏強化學習、反事實價值更新與瞬時情緒方程（Hierarchical Bayesian RL &amp; Momentary Mood）</strong></p>
+<ul>
+<li>直覺理解：臨床受試者能負荷的實驗試次數很少（通常僅數十至百餘試次），若對每人單獨跑最大概似估計，個別參數會劇烈震盪；分層貝氏建模讓群體超參數提供經驗貝氏收縮（shrinkage），大幅降低極端估計誤差。在此基礎上，不僅可檢查受試者對「實際選到結果」的預測誤差，還可檢查其是否同步更新「沒選到的替代選項價值」（雙重更新），以及獎賞預測誤差如何即時牽動當下心情。</li>
+<li>機制或核心表達式：在 <code>hBayesDM</code>（Ahn et al., 2017）採用的階層架構中，個體參數 <span class="math inline">\theta_i \sim \mathcal{N}(\mu_g, \sigma_g^2)</span> 經無偏變換映射至有界區間（如學習率 <span class="math inline">\alpha_i = \Phi(\theta_i) \in (0,1)</span>）。Rutledge 等人（2017）結合功能性磁振造影與大規模智慧手機實驗，將試次 <span class="math inline">t</span> 的瞬時主觀心情建模為確定報酬、預期價值（Certainty Equivalent / Expected Value）與獎賞預測誤差（RPE = <span class="math inline">R_j - EV_j</span>）的指數衰減累積：
+<div class="math inline">\mathrm{Mood}(t) = w_0 + w_1 \sum_{j=1}^{t} \gamma^{t-j} CR_j + w_2 \sum_{j=1}^{t} \gamma^{t-j} EV_j + w_3 \sum_{j=1}^{t} \gamma^{t-j} RPE_j + \varepsilon_t</div>
+結果證實重度憂鬱症患者在腹側紋狀體與情緒反應上並非完全喪失 RPE 敏感度，而是呈現基線心情偏移與特定情境下的價值整合改變；而在酒精依賴患者中，Reiter 等人（2016）發現患者前額葉對「未選擇替代方案的反事實學習率 <span class="math inline">\alpha_{\mathrm{unchosen}}</span>」顯著受損，導致環境反轉時難以切換行為。</li>
+<li>能做到什麼，代價是什麼：能將模糊的臨床病徵精細拆分為預期報酬、預測誤差權重、模糊風險耐受（Konova et al., 2019 用模糊彩票效用模型提前數週捕捉鴉片成癮復發窗口）與反事實更新率。代價是模型誤設（例如忽略策略切換或遺忘項）會把未建模變異擠入學習率參數，且必須嚴格檢驗跨期再測信度（Schaaf et al., 2023）。</li>
+</ul>
+</li>
+<li>
+<p><strong>主動推論、先驗與感官精確度失衡及跨診斷後設認知分離（Active Inference Precision Balance &amp; Metacognitive Dissociation）</strong></p>
+<ul>
+<li>直覺理解：大腦在充滿雜訊的環境裡做推論時，必須決定「該相信過去的經驗先驗，還是相信眼前的感官訊號與身體內感受」。如果把過去創傷威脅先驗的精確度鎖得太死，即使身處安全環境仍會觸發防衛警報（PTSD）；如果內感受能量預算長期處於慢性預測誤差鎖定狀態，便會表現為憂鬱的疲憊與快感缺失。而在更高一層，即便兩個人的基礎知覺辨別正確率完全拉平，對自己「有沒有答對」的主觀信心校準仍會隨精神症狀維度分道揚鑣。</li>
+<li>機制或核心表達式：在離散狀態主動推論表型分析（Schwartenbeck &amp; Friston, 2016；Linson &amp; Friston, 2019）中，個體選擇行動策略 <span class="math inline">\pi</span> 的機率由預期自由能 <span class="math inline">G(\pi)</span> 與策略精確度（逆溫度）<span class="math inline">\gamma</span> 控制：<span class="math inline">P(\pi) = \sigma(-\gamma G(\pi))</span>，透過變分貝氏反演可從行為序列估出受試者的先驗偏好參數與轉移精確度。Tarasi 等人（2023）在知覺預測實驗中證明，沿自閉症特質（偏重低階感官輸入、精確度比偏大）至思覺失調正性特質（偏重高階先驗主導、由上而下 alpha 振盪連結增強）構成連續預測策略軸。在後設認知端，Rouault 等人（2018）以階梯法將所有受試者的一階知覺正確率固定在相同水準（約 <span class="math inline">71\%</span>），再分離出焦慮憂鬱症狀群伴隨「整體自信基線偏低但後設認知敏感度提升」，而強迫與侵入思維症狀群則伴隨「整體過度自信且後設認知區辨效率下降」。</li>
+<li>能做到什麼，代價是什麼：成功解釋為何傳統只看一階任務總正確率的神經心理測驗常找不到穩定臨床差異（Ging-Jehli et al., 2021 在 50 項 ADHD 研究綜述中亦證明漂移擴散模型才能拆出證據累積效率偏低而非單純衝動搶答）。代價是跨診斷維度因子分析需要數百至上千人的大樣本線上行為隊列，並需控制注意力不集中（careless responding）造成的假性群集。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>為何研究臨床後設認知（自信心校準）時，必須先用適性階梯法把不同受試者的一階任務正確率拉平</strong>：Rouault 等人（2018）為何不讓所有人做完全相同固定難度的知覺題目，再直接比較他們的平均信心分數？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>若題目難度固定，一階知覺敏感度 <span class="math inline">d'</span> 較低的受試者本來就會遇到更多模糊不清的試次，因此其平均信心偏低或信心區辨力較差，可能純粹是一階任務表現低落的正常下游反映，而非後設認知監控系統本身受損。先透過雙下單上（staircase）適性程序動態調整刺激對比度，使每位受試者的一階正確率嚴格維持在同一常數，此時觀測到的信心偏置（confidence bias）與後設認知效率（<span class="math inline">M_{\mathrm{ratio}} = \mathrm{meta}\text{-}d' / d'</span>）變化，才能乾淨歸因於高階自我評估機制的獨立偏移。</p>
+</details>
+<ol start="2">
+<li><strong>為何「組間差異高度顯著」的強化學習任務，拿來做個人計算表型追蹤時卻可能再測信度很差</strong>：請結合 Schaaf 等人（2023）與心理計量原理說明這個現象（reliability paradox），以及分層貝氏聯合建模如何改善它？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>再測信度（如組內相關係數 ICC）等於「真實個體間變異」除以「真實個體間變異＋個體內試次估計誤差變異」。許多經典認知實驗為了獲得穩定的組平均效應，刻意壓低個體間策略差異；加上強化學習中學習率 <span class="math inline">\alpha</span> 與逆溫度 <span class="math inline">\beta</span> 的概似曲面常呈香蕉形負相關脊線，單人最大概似估計在不同天測試時容易沿脊線大幅滑動。改用兩時點聯合分層貝氏模型直接估計潛在參數相關矩陣（避免兩階段點估計把測量誤差算進分母），並增加具高資訊量的試次設計，才能準確評估並提升參數穩定度。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>心理治療改變的究竟是高階顯式信念先驗，還是底層習慣價值參數</strong>：Moutoussis 等人（2018）指出，認知行為治療（CBT）等學習基礎心理治療在臨床上有效，但我們尚未釐清治療對話與暴露練習究竟是直接修改了高階模型基礎（model-based）的因果世界結構與人際推論先驗，還是必須透過重複身體經驗改寫無模型（model-free）防衛價值；若僅改變口頭外顯先驗而底層精確度權重未變，壓力情境下仍易復發。</li>
+<li><strong>把計算精神病學搬到大模型（Machine Psychology / LLM Psychiatry）的類比邊界</strong>：Coda-Forno 等人（2023）證明在提示詞中植入焦慮敘事脈絡，會使 GPT-3.5 在多臂賭博任務中減少定向探索並顯著提高種族與性別偏見輸出。然而大模型並無真實生理代謝與多巴胺神經調質迴路，這種反應究竟反映了預訓練語料中學到的人類角色扮演共現模式，還是自迴歸推論在特定上下文熵分佈下的結構特性，仍待機制層拆解。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>漂移擴散模型（DDM）與 ADHD 證據累積拆解 → 智慧教學系統作答時間與猜題診斷（<a class="wl" href="43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a>）</strong>：Ging-Jehli, Ratcliff 與 Arnold（2021）展示如何用序列抽樣決策模型把反應時間分佈與正確率結合，區分「資訊處理漂移率慢」、「保守謹慎高閾值」與「非決策感運動延遲」；遷移至線上學習評量，即可區分學生的快速亂猜、概念提取緩慢與審題分心。</li>
+<li><strong>內感受異態平衡主動推論 → 具身智能體穩態動機設計（<a class="wl" href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a>）</strong>：Barrett, Quigley 與 Hamilton（2016）將皮質無顆粒邊緣網路視為預測內臟能量收支的生成模型，為自主機器人與長期互動代理提供以「內部資源前瞻預調控（allostasis）」為核心的內在動機結構。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-computational-psychiatry-as-a-bridge-from-neuroscience-to-clinical-applications2016">1. Computational psychiatry as a bridge from neuroscience to clinical applications（2016）</h4>
+<ul>
+<li>作者與出處：Quentin J. M. Huys, Tiago V. Maia, Michael J. Frank · <em>Nature Neuroscience</em></li>
+<li>核心問題：神經科學的突觸迴路發現與臨床精神科的症狀診斷之間存在巨大解釋斷層，單靠大數據黑盒分類或單靠純理論模型都難以單獨實現精準醫療。</li>
+<li>關鍵做法：系統劃分「理論驅動方法」（生物物理網路、強化學習多巴胺模型、貝氏推論）與「資料驅動方法」（監督式療效預測與非監督亞型聚類），提出將生成式任務擬合出的機制參數輸入機器學習分類器的混合臨床轉譯路線。</li>
+<li>跨領域啟發：奠定計算精神病學的學科架構圖，其「先用生成機制模型壓縮高雜訊行為，再做預測分群」的策略廣泛適用於醫療與教育個人化診斷。</li>
+<li>連結：<a href="zotero://select/library/items/G6W5KDFG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/nn.4238" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-computational-phenotyping-in-psychiatry-a-worked-example2016">2. Computational Phenotyping in Psychiatry: A Worked Example（2016）</h4>
+<ul>
+<li>作者與出處：Philipp Schwartenbeck, Karl John Friston · <em>eNeuro</em></li>
+<li>核心問題：初入計算精神病學的研究者需要一套透明、完整且逐步可重現的貝氏主動推論行為建模與組間比較範例。</li>
+<li>關鍵做法：以機率序列選擇任務為教學實例，完整示範如何建立馬可夫決策過程主動推論生成模型、從受試者行為序列變分反演先驗與精確度參數、執行貝氏模型比較，以及連結腦影像血氧訊號。</li>
+<li>跨領域啟發：提供主動推論在經驗行為資料上落地的標準操作藍圖，直接對接 <code>SPM</code> 與 <code>TAPAS</code> 工具箱。</li>
+<li>連結：<a href="zotero://select/library/items/F2EKGBU7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1523/eneuro.0049-16.2016" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-revealing-neurocomputational-mechanisms-of-reinforcement-learning-and-decision-making-with-the-hbayesdm-package2017">3. Revealing Neurocomputational Mechanisms of Reinforcement Learning and Decision-Making With the hBayesDM Package（2017）</h4>
+<ul>
+<li>作者與出處：Woo‐Young Ahn, Nathaniel Haines, Lei Zhang · <em>Computational Psychiatry</em></li>
+<li>核心問題：分層貝氏模型雖能改善小樣本與少試次下的認知參數估計準確度，但自行撰寫 MCMC 機率程式門檻較高，阻礙臨床心理學家採用。</li>
+<li>關鍵做法：開發並公開基於 Stan 哈密頓蒙地卡羅引擎的 R/Python 套件 <code>hBayesDM</code>，內建愛荷華賭博、雙步規劃、機率反轉、風險模糊與延遲折扣等多種標準任務的分層貝氏實作與模型選擇診斷。</li>
+<li>跨領域啟發：大幅降低計算表型分析的實作門檻並統一跨研究參數估計管線，對應 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> 的核心機率工具鏈。</li>
+<li>連結：<a href="zotero://select/library/items/2CCIG9AM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1162/cpsy_a_00002" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-psychiatric-symptom-dimensions-are-associated-with-dissociable-shifts-in-metacognition-but-not-task-performance2018">4. Psychiatric Symptom Dimensions Are Associated With Dissociable Shifts in Metacognition but Not Task Performance（2018）</h4>
+<ul>
+<li>作者與出處：Marion Rouault, Tricia X. F. Seow, Claire M. Gillan, Stephen M. Fleming · <em>Biological Psychiatry</em></li>
+<li>核心問題：自我評估扭曲究竟是基礎決策表現變差的附帶結果，還是特定跨診斷精神症狀維度獨立損害了後設認知監控。</li>
+<li>關鍵做法：在近千名受試者的線上知覺決策實驗中以適性階梯法固定一階正確率，結合跨診斷症狀因子分析，分離出「焦慮憂鬱維度降低整體信心」與「強迫侵入維度推升過度自信並損害後設認知效率」的雙重解離。</li>
+<li>跨領域啟發：為大型語言模型與人類專家協作中的「校準度（calibration）與一階準確率解離」提供嚴格的心理物理學實驗對照。</li>
+<li>連結：<a href="zotero://select/library/items/2A6EAK35" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.biopsych.2017.12.017" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-computational-markers-of-risky-decision-making-for-identification-of-temporal-windows-of-vulnerability-to-opioid-use-in-a-real-world-clinical-setting2019">5. Computational Markers of Risky Decision-making for Identification of Temporal Windows of Vulnerability to Opioid Use in a Real-world Clinical Setting（2019）</h4>
+<ul>
+<li>作者與出處：Anna B. Konova, Silvia López-Guzmán, Adelya A. Urmanche et al. · <em>JAMA Psychiatry</em></li>
+<li>核心問題：鴉片類藥物使用障礙患者在接受門診治療期間極易突發復用，傳統臨床自陳渴求感難以準確預警個人何時進入高復發脆弱窗口。</li>
+<li>關鍵做法：對門診患者進行長達數月的密集縱貫追蹤，反覆施測區分「已知機率風險耐受」與「未知機率模糊耐受（ambiguity tolerance）」的經濟決策任務，證實個人模糊風險耐受度的短期上升能顯著預測隨後數週內的實際鴉片復用事件。</li>
+<li>跨領域啟發：展示計算決策參數從橫斷面群體比較走向「個體內動態預警生物標記」的真實世界臨床價值。</li>
+<li>連結：<a href="zotero://select/library/items/TGEMTBAU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1001/jamapsychiatry.2019.4013" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-testretest-reliability-of-reinforcement-learning-parameters2023">6. Test–retest reliability of reinforcement learning parameters（2023）</h4>
+<ul>
+<li>作者與出處：Jessica Vera Schaaf, Laura Weidinger, Lucas Molleman, Wouter van den Bos · <em>Behavior Research Methods</em></li>
+<li>核心問題：計算表型分析將強化學習參數視為個人穩定認知特質，但這些參數在不同時間點重複施測時是否具備心理計量學要求的穩定度。</li>
+<li>關鍵做法：透過縱貫重複施測實驗與模擬分析，系統比較行為摘要指標、獨立點估計與聯合分層貝氏模型下強化學習學習率與逆溫度參數的再測信度，剖析任務結構與估計方法對信度上限的影響。</li>
+<li>跨領域啟發：連結 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44A_%E9%A0%85%E7%9B%AE%E5%8F%8D%E6%87%89%E7%90%86%E8%AB%96IRT%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A8%BA%E6%96%B7%E6%A8%A1%E5%9E%8BCDM%E8%88%87%E8%B7%A8%E7%BE%A4%E9%AB%94%E6%B8%AC%E9%87%8F%E7%AD%89%E5%80%BC.html">項目反應理論IRT、認知診斷模型CDM與跨群體測量等值</a>，提醒任何將動態模型參數當作個體標籤的研究都必須通過生成恢復（parameter recovery）與再測信度雙重檢驗。</li>
+<li>連結：<a href="zotero://select/library/items/IMZWNRWD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3758/s13428-023-02203-4" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-15-篇">G5｜本子方向全量文獻泛讀清單（共 15 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>以下完整列出本子方向收錄的全部 15 篇文獻（含開放存取 PDF 3 篇），每篇均附真實 Zotero 條目直達連結。泛讀時掃描標題後的一句話重點；想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-奠基經典專著與核心演進12-篇">A. 奠基經典、專著與核心演進（12 篇）</h3>
+<ul>
+<li><strong>2016｜An active inference theory of allostasis and interoception in depression</strong>，Lisa Feldman Barrett, Karen S. Quigley et al.（<em>Philosophical Transactions of the Royal Society B Biological Sciences</em>，626 引）：整合具身預測內感受編碼與建構式情緒理論，將重度憂鬱症詮釋為大腦異態平衡（allostasis）能量代謝預算與內感受預測誤差調節的慢性鎖定失調。 <a href="zotero://select/library/items/B476NGGB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1098/rstb.2016.0011" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Revealing Neurocomputational Mechanisms of Reinforcement Learning and Decision-Making With the hBayesDM Package</strong>，Woo‐Young Ahn, Nathaniel Haines et al.（<em>Computational Psychiatry</em>，432 引）：發表基於 Stan 的開源分層貝氏決策建模套件 <code>hBayesDM</code>，支援多類強化學習與風險決策任務的穩健個體參數估計與模型比較。 <a href="zotero://select/library/items/2CCIG9AM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1162/cpsy_a_00002" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Psychiatric Symptom Dimensions Are Associated With Dissociable Shifts in Metacognition but Not Task Performance</strong>，Marion Rouault, Tricia X. F. Seow et al.（<em>Biological Psychiatry</em>，396 引）：在控制一階知覺決策正確率相等後，證實跨診斷焦慮憂鬱維度與強迫侵入思維維度分別引發低自信與過度自信的雙向後設認知偏移。 <a href="zotero://select/library/items/2A6EAK35" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.biopsych.2017.12.017" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Association of Neural and Emotional Impacts of Reward Prediction Errors With Major Depression</strong>，Robb B. Rutledge, Michael Moutoussis et al.（<em>JAMA Psychiatry</em>，237 引）：結合功能性腦造影、計算模型與大型智慧手機實驗，量化獎賞預測誤差對紋狀體反應及瞬時情緒的動態影響在重度憂鬱症中的表現特徵。 <a href="zotero://select/library/items/VKSBZ9BT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1001/jamapsychiatry.2017.1713" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Model-Based Cognitive Neuroscience Approaches to Computational Psychiatry: Clustering and Classification</strong>，Thomas V. Wiecki, Jeffrey S. Poland et al.（<em>Clinical Psychological Science</em>，229 引）：系統介紹將漂移擴散與基底核強化學習等模型基礎認知神經科學變數結合非監督聚類與監督分類的計算精神病學工具箱。 <a href="zotero://select/library/items/D8HPX6NE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/2167702614565359" rel="noopener">官方連結</a></li>
+<li><strong>2016｜Computational Phenotyping in Psychiatry: A Worked Example</strong>，Philipp Schwartenbeck, Karl John Friston（<em>eNeuro</em>，150 引）：以主動推論馬可夫決策模型提供計算表型分析的完整實作範例，示範如何從行為選擇逆推受試者先驗信念與精確度參數並執行組間檢定。 <a href="zotero://select/library/items/F2EKGBU7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1523/eneuro.0049-16.2016" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Computation in Psychotherapy, or How Computational Psychiatry Can Aid Learning-Based Psychological Therapies</strong>，Michael Moutoussis, Nitzan Shahar et al.（<em>Computational Psychiatry</em>，104 引）：探討如何運用貝氏信念更新、情緒調節與人際推論計算模型形式化認知行為治療等心理療法的學習機制與療效限制。 <a href="zotero://select/library/items/K8XI8RFQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1162/cpsy_a_00014" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Reframing PTSD for computational psychiatry with the active inference framework</strong>，Adam Linson, Karl John Friston（<em>Cognitive Neuropsychiatry</em>，99 引）：在主動推論框架下重構創傷後壓力症候群（PTSD），說明過度賦予高精確度的威脅先驗如何在安全脈絡中持續劫持知覺推論與自主神經警戒。 <a href="zotero://select/library/items/HCQ2VPIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/13546805.2019.1665994" rel="noopener">官方連結</a></li>
+<li><strong>2016｜Behavioral and Neural Signatures of Reduced Updating of Alternative Options in Alcohol-Dependent Patients during Flexible Decision-Making</strong>，Andrea M. F. Reiter, Lorenz Deserno et al.（<em>Journal of Neuroscience</em>，94 引）：結合雙重更新強化學習模型與腦造影，證實酒精依賴患者在動態決策中對未選擇替代選項的反事實價值更新與前額葉表徵顯著減弱。 <a href="zotero://select/library/items/PUEH9AFM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1523/jneurosci.4322-15.2016" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Computational Markers of Risky Decision-making for Identification of Temporal Windows of Vulnerability to Opioid Use in a Real-world Clinical Setting</strong>，Anna B. Konova, Silvia López-Guzmán et al.（<em>JAMA Psychiatry</em>，87 引）：在真實門診縱貫追蹤中以經濟風險與模糊決策模型量化參數波動，證實模糊風險耐受度上升可提前標示鴉片類藥物復用的脆弱時間窗。 <a href="zotero://select/library/items/TGEMTBAU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1001/jamapsychiatry.2019.4013" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Improving neurocognitive testing using computational psychiatry—A systematic review for ADHD.</strong>，Nadja Rita Ging-Jehli, Roger Ratcliff et al.（<em>Psychological Bulletin</em>，49 引）：系統回顧 50 項結合擴散決策與累加器模型的 ADHD 神經認知研究，闡明計算建模如何拆解傳統測驗分數掩蓋的證據累積速率與非決策歷程差異。 <a href="zotero://select/library/items/934P7G6C" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/bul0000319" rel="noopener">官方連結</a></li>
+<li><strong>2016｜Computational psychiatry as a bridge from neuroscience to clinical applications</strong>，Quentin J. M. Huys, Tiago V. Maia et al.（<em>Nature Neuroscience</em>）：界定理論驅動神經計算模型與資料驅動統計預測在解構異質精神醫學症狀、引導精準臨床干預上的橋接架構。 <a href="zotero://select/library/items/G6W5KDFG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/nn.4238" rel="noopener">官方連結</a></li>
+</ul>
+<h3 id="b-20232026-近期推進與前沿文獻3-篇">B. 2023–2026 近期推進與前沿文獻（3 篇）</h3>
+<ul>
+<li><strong>2023｜Inducing anxiety in large language models increases exploration and bias</strong>，Julian Coda-Forno, Kristin Witte et al.（<em>arXiv</em>，131 引）：將計算精神病學的雙臂探索決策任務與焦慮量表應用於大型語言模型，發現在提示脈絡中誘導焦慮狀態會改變探索權衡並顯著放大模型輸出的社會偏見。 <a href="zotero://select/library/items/36DATP75" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2304.11111" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Test–retest reliability of reinforcement learning parameters</strong>，Jessica Vera Schaaf, Laura Weidinger et al.（<em>Behavior Research Methods</em>，59 引）：系統評估強化學習計算表型參數的跨時間再測信度，分析行為指標穩定度、階層貝氏聯合估計與任務設計對個體差異推論可靠性的影響。 <a href="zotero://select/library/items/IMZWNRWD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3758/s13428-023-02203-4" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Neural Signatures of Predictive Strategies Track Individuals Along the Autism-Schizophrenia Continuum</strong>，Luca Tarasi, Maria Eugenia Martelli et al.（<em>Schizophrenia Bulletin</em>，55 引）：以貝氏預測編碼結合腦波功能連結分析，證實個體沿自閉症至思覺失調光譜分佈時在感官輸入與高階先驗權重配置上呈現可分離的神經振盪特徵。 <a href="zotero://select/library/items/JDTI7UVT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/schbul/sbad105" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-27a0898f">在地圖上查看</a><div class="rg"><h3>相關<span class="n">5</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a><span class="rs">這個領域將人類心智的功能運作與失調現象建立為可擬合、可預測的計算模型：從計算精神病學利用強化學習與貝氏主動推論拆解臨床決策異常，到 ACT-R…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44A_%E9%A0%85%E7%9B%AE%E5%8F%8D%E6%87%89%E7%90%86%E8%AB%96IRT%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A8%BA%E6%96%B7%E6%A8%A1%E5%9E%8BCDM%E8%88%87%E8%B7%A8%E7%BE%A4%E9%AB%94%E6%B8%AC%E9%87%8F%E7%AD%89%E5%80%BC.html">項目反應理論IRT、認知診斷模型CDM與跨群體測量等值</a></li><li><a href="43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a></li><li><a href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a></li><li><a href="47C_%E6%83%85%E7%B7%92%E5%BB%BA%E6%A7%8B%E8%88%87%E8%A9%95%E4%BC%B0%E7%90%86%E8%AB%96%E3%80%81%E7%A9%BF%E6%88%B4%E5%BC%8F%E7%94%9F%E7%90%86%E8%A8%8A%E8%99%9F%E8%88%87%E8%B7%A8%E6%83%85%E5%A2%83%E6%83%85%E6%84%9F%E9%81%8B%E7%AE%97%E6%95%88%E5%BA%A6.html">情緒建構與評估理論、穿戴式生理訊號與跨情境情感運算效度</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

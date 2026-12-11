@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充） · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/desk.css">
+<link rel="stylesheet" href="../assets/depth.css">
+</head>
+<body class="doc" data-note="n-4ab3b423" data-root="../">
+<header class="bar"><a class="brand" href="../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../index.html">今天</a><a href="../library.html">書庫</a><a href="../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">跨領域專題橋接與自選深讀庫</span>
+<article>
+
+<h1 id="跨領域科學庫資料集與研究社群全景索引">跨領域科學庫、資料集與研究社群全景索引</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 跨領域橋接總覽：<a class="wl" href="01_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E7%B8%BD%E7%B4%A2%E5%BC%95%E8%88%87%E5%AD%B8%E7%BF%92%E8%B7%AF%E7%B7%9A.html">14 大跨領域專題橋接總索引與分級學習路線</a> ｜ 子方向總索引：<a class="wl" href="../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 學習線與研究主脊：<a class="wl" href="../NOTES/00_NOTES_%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98%E6%98%9F%E5%9C%96.html">NOTES 學習筆記星圖</a></p>
+</details>
+<aside class="callout" data-kind="abstract"><p class="callout-title">這份索引解決什麼問題</p>
+<p>單靠閱讀論文只能看到整理過後的結論，真正檢驗跨領域假說需要可執行的代數與模擬軟體、可重跑的評測框架、具備抽樣權重或干預結構的微觀資料集，以及對應的審稿社群。本索引整合 <code>Research-Map-50x50</code> 的 50 個基準資源（<code>R01</code>–<code>R50</code>），並按研究任務橫向擴充 54 個同類與互補科學庫，逐一對接閱讀庫 49 個領域、五條研究主脊與各條學習線。</p>
+</aside>
+<h2 id="八大工具族與五條研究主脊對照">八大工具族與五條研究主脊對照</h2>
+<pre class="mermaid">flowchart LR
+    T1[&quot;1. 範疇組合、證明助理與計算代數&quot;] --&gt; S2[&quot;主脊 2：組合性與範疇&quot;]
+    T1 --&gt; S1[&quot;主脊 1：計算的極限&quot;]
+    T2[&quot;2. 拓撲資料分析、胞腔層與網路科學&quot;] --&gt; S2
+    T2 --&gt; S3[&quot;主脊 3：複雜系統與網路&quot;]
+    T3[&quot;3. 個體基礎模擬與多代理人賽局&quot;] --&gt; S3
+    T3 --&gt; S1
+    T4[&quot;4. 因果識別、網絡外溢與機率程式設計&quot;] --&gt; S4[&quot;主脊 4：資訊、推斷與因果&quot;]
+    T5[&quot;5. 社會調查、教育評量與福祉微觀資料庫&quot;] --&gt; S4
+    T5 --&gt; S5[&quot;主脊 5：學習科學、規範治理與人類福祉&quot;]
+    T6[&quot;6. 認知架構、行為實驗與神經生理計算&quot;] --&gt; S4
+    T6 --&gt; S5
+    T7[&quot;7. 智慧教學、知識追蹤與大模型評測&quot;] --&gt; S5
+    T8[&quot;8. 規範形式化、演算法公平與開放後設科學&quot;] --&gt; S5
+    T8 --&gt; S2
+</pre>
+<h2 id="一範疇組合系統形式化證明與計算代數庫">一、範疇組合系統、形式化證明與計算代數庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>
+對接學習線與主脊：<a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> · <a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></p>
+<h3 id="1-基準資源r01r13">1. 基準資源（<code>R01</code>–<code>R13</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R01 Catlab.jl</strong></td>
+<td>軟體庫</td>
+<td>在 Julia 中表示對稱么半範疇、布線圖（wiring diagrams）與屬性範疇資料庫 <code>ACSets</code>，先建兩個可串接小模型核對介面不變量</td>
+<td><a href="https://algebraicjulia.github.io/Catlab.jl/latest/" rel="noopener">官方文件</a></td>
+</tr>
+<tr>
+<td><strong>R02 AlgebraicDynamics.jl</strong></td>
+<td>軟體庫</td>
+<td>透過有向與無向 Operad 介面組合連續常微分方程與離散動態系統，檢查子系統連接後的穩定性與守恆律</td>
+<td><a href="https://github.com/AlgebraicJulia/AlgebraicDynamics.jl" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>R03 Topos Institute</strong></td>
+<td>研究機構</td>
+<td>追蹤組合式系統、多項式函子、範疇控制論與集體智慧的技術報告與研討會</td>
+<td><a href="https://topos.institute/work/" rel="noopener">研究入口</a></td>
+</tr>
+<tr>
+<td><strong>R04 Applied Category Theory (ACT)</strong></td>
+<td>會議社群</td>
+<td>查找範疇機率（Markov 範疇）、開放賽局、雙向光學與系統建模的年度論文</td>
+<td><a href="https://www.appliedcategorytheory.org/" rel="noopener">ACT 官網</a></td>
+</tr>
+<tr>
+<td><strong>R05 Lean 4</strong></td>
+<td>證明助理</td>
+<td>將自然語言定義、隱含假設與推導編譯為核心類型檢查器可核驗的項，搭配數學線 <code>M01</code> 起的進度同步練習</td>
+<td><a href="https://lean-lang.org/learn/" rel="noopener">學習入口</a></td>
+</tr>
+<tr>
+<td><strong>R06 mathlib4</strong></td>
+<td>形式化數學庫</td>
+<td>重用 Lean 4 的代數、測度論、拓撲與範疇論 API；動手形式化前先用 <code>loogle</code> 與 <code>moogle</code> 檢索既有引理</td>
+<td><a href="https://mathlib.org/" rel="noopener">mathlib</a></td>
+</tr>
+<tr>
+<td><strong>R07 UniMath</strong></td>
+<td>形式化數學庫</td>
+<td>在 Rocq（原 Coq）中以單價基礎（Univalent Foundations）建構範疇與同倫型別結構</td>
+<td><a href="https://github.com/UniMath/UniMath" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>R08 The Stacks Project</strong></td>
+<td>數學參考庫</td>
+<td>按穩定四碼 Tag 追查交換代數、概形、層上同調與代數疊的完整定義依賴鏈</td>
+<td><a href="https://stacks.math.columbia.edu/" rel="noopener">Stacks</a></td>
+</tr>
+<tr>
+<td><strong>R09 Kerodon</strong></td>
+<td>數學參考庫</td>
+<td>Lurie 建立的線上參考庫，查核單純集合、<span class="math inline">(\infty,1)</span>-範疇與高階同倫相容性條件</td>
+<td><a href="https://kerodon.net/" rel="noopener">Kerodon</a></td>
+</tr>
+<tr>
+<td><strong>R10 The HoTT Book</strong></td>
+<td>開放教材</td>
+<td>從恆等型別、路徑提升與單價公理進入同倫型別論與合成同倫論</td>
+<td><a href="https://homotopytypetheory.org/book/" rel="noopener">書籍入口</a></td>
+</tr>
+<tr>
+<td><strong>R11 nLab</strong></td>
+<td>數學知識庫</td>
+<td>檢索高階範疇、凝聚數學、線性邏輯與數學物理的概念連結，正式引用時須追回條目底部的原始文獻</td>
+<td><a href="https://ncatlab.org/nlab/show/HomePage" rel="noopener">nLab</a></td>
+</tr>
+<tr>
+<td><strong>R12 SageMath</strong></td>
+<td>數學軟體</td>
+<td>快速組裝有限群、圖論、多胞形與環論小例子，用於猜想反例搜索與符號驗算</td>
+<td><a href="https://www.sagemath.org/" rel="noopener">SageMath</a></td>
+</tr>
+<tr>
+<td><strong>R13 Macaulay2</strong></td>
+<td>數學軟體</td>
+<td>計算多項式理想、Gröbner 基底、自由分解（free resolutions）、合衝模（syzygies）與局部上同調</td>
+<td><a href="https://www.macaulay2.com/" rel="noopener">Macaulay2</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>OSCAR（Open Source Computer Algebra Research）</strong>：Julia 世代整合型計算代數系統，底層直接串聯群論 <code>GAP</code>、交換代數與奇異點 <code>Singular</code>、多胞形與熱帶幾何 <code>Polymake</code> 以及代數數論 <code>Antic</code>。需要把代數幾何計算與數值最佳化或 <code>Catlab.jl</code> 放在同一套 Julia 環境時，優先於獨立呼叫 <code>Macaulay2</code>。入口：<a href="https://www.oscar-system.org/" rel="noopener">oscar-system.org</a>。</li>
+<li><strong>Singular 與 CoCoA</strong>：專門處理多項式環、非交換代數、局部環 Gröbner 基底與奇異點不變量的高性能計算引擎，適合檢驗 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> 與幾何複雜度理論的小維度不變量。入口：<a href="https://www.singular.uni-kl.de/" rel="noopener">singular.uni-kl.de</a> · <a href="https://cocoa.dima.unige.it/" rel="noopener">cocoa.dima.unige.it</a>。</li>
+<li><strong>AlgebraicPetri.jl、StockFlow.jl 與 Decapodes.jl</strong>：AlgebraicJulia 生態系的延伸庫，分別把開放 Petri 網反應動力學、系統動力學存量流量圖，以及流形上的離散外微分偏微分方程寫成可黏合的 <code>ACSets</code> 圖示，直接連接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>。入口：<a href="https://github.com/AlgebraicJulia" rel="noopener">github.com/AlgebraicJulia</a>。</li>
+<li><strong>OpenGamesEngine</strong>：Hedges 團隊維護的 Haskell 開放賽局執行引擎，支援順向博弈（play）與逆向效用回傳（coplay）的雙向光學組合與均衡檢查，對應 <code>F24</code> 組合式賽局理論。入口：<a href="https://github.com/juleshedges/open-games-hs" rel="noopener">github.com/juleshedges/open-games-hs</a>。</li>
+<li><strong>Cubical Agda 與 1Lab</strong>：具備計算性單價公理（computational univalence）與高階歸納型別的證明環境及可執行參考庫，與 <code>R07 UniMath</code>、<code>R09 Kerodon</code> 互補。入口：<a href="https://1lab.dev/" rel="noopener">1lab.dev</a>。</li>
+<li><strong>LMFDB（L-functions and Modular Forms Database）與 zbMATH Open</strong>：結構化代數與數論對象資料庫及開放數學文獻檢索庫，用於核對精確例子與定理出處。入口：<a href="https://www.lmfdb.org/" rel="noopener">lmfdb.org</a> · <a href="https://zbmath.org/" rel="noopener">zbmath.org</a>。</li>
+</ul>
+<h2 id="二拓撲資料分析胞腔層與網路結構科學庫">二、拓撲資料分析、胞腔層與網路結構科學庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/26_%E6%A6%82%E5%BF%B5%E7%A9%BA%E9%96%93%E5%B9%BE%E4%BD%95%E8%88%87%E8%AA%8D%E7%9F%A5%E6%8B%93%E6%92%B2.html">概念空間幾何與認知拓撲</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>
+對接學習線與主脊：<a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> · <code>07-sociology.md</code>（社會學暫停線） · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></p>
+<h3 id="1-基準資源r14r15">1. 基準資源（<code>R14</code>–<code>R15</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R14 GUDHI</strong></td>
+<td>軟體庫</td>
+<td>計算單純複形、Alpha 複形與持續同調（persistent homology），產出持續圖與景觀特徵，須對照非拓撲基準模型檢驗邊際資訊量</td>
+<td><a href="https://gudhi.inria.fr/" rel="noopener">GUDHI</a></td>
+</tr>
+<tr>
+<td><strong>R15 NetworkX</strong></td>
+<td>軟體庫</td>
+<td>在 Python 中快速建立、擾動與分析中小規模有向圖、雙分圖與社會網路指標</td>
+<td><a href="https://networkx.org/documentation/stable/" rel="noopener">NetworkX</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-1">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>Ripser.py、giotto-tda 與 Dionysus 2</strong>：計算 Vietoris–Rips 持續同調與上同調的高速C++/Python 工具鏈；其中 <code>Dionysus 2</code> 支援持續上同調代表元與圓值座標提取，<code>giotto-tda</code> 方便接入 <code>scikit-learn</code> 管線。入口：<a href="https://scikit-tda.org/" rel="noopener">scikit-tda.org</a> · <a href="https://mrzv.org/software/dionysus2/" rel="noopener">mrzv.org/software/dionysus2</a>。</li>
+<li><strong>PySheaf 與 TopoX（TopoNetX / TopoModelX）</strong>：<code>PySheaf</code> 用於建構圖與胞腔複形上的胞腔層（cellular sheaves）、計算上邊緣算子與 <span class="math inline">H^0, H^1</span> 一致性障礙；<code>TopoX</code> 提供胞腔網路、超圖與層神經網路的標準 PyTorch 算子，直接支撐 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>。入口：<a href="https://github.com/kb1dds/pysheaf" rel="noopener">github.com/kb1dds/pysheaf</a> · <a href="https://github.com/pyt-team/TopoNetX" rel="noopener">github.com/pyt-team/TopoNetX</a>。</li>
+<li><strong>graph-tool 與 igraph</strong>：當節點規模超過 <span class="math inline">10^5</span> 或需要做貝葉斯隨機區塊模型（Stochastic Block Models, SBM）社群推斷時，<code>NetworkX</code> 純 Python 結構過慢，改用 C++/OpenMP 底層的 <code>graph-tool</code> 或 <code>igraph</code>。入口：<a href="https://graph-tool.skewed.de/" rel="noopener">graph-tool.skewed.de</a> · <a href="https://igraph.org/" rel="noopener">igraph.org</a>。</li>
+<li><strong>statnet（ergm）與 RSiena</strong>：社會網絡統計推斷的標準庫。<code>ergm</code> 擬合指數隨機圖模型以分離同質性（homophily）、互惠性與三角閉包；<code>RSiena</code> 擬合隨機行動者導向模型（SAOM），在縱貫網路資料中拆解「關係選擇（selection）」與「同儕影響（influence）」。入口：<a href="https://statnet.org/" rel="noopener">statnet.org</a> · <a href="https://www.stats.ox.ac.uk/~snijders/siena/" rel="noopener">stats.ox.ac.uk/~snijders/siena</a>。</li>
+</ul>
+<h2 id="三個體基礎模擬複雜系統與多代理人賽局庫">三、個體基礎模擬、複雜系統與多代理人賽局庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a>
+對接學習線與主脊：<a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> · <a class="wl" href="../NOTES/03_%E7%89%A9%E7%90%86/00_%E7%89%A9%E7%90%86_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">物理</a> · <code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></p>
+<h3 id="1-基準資源r16r18r25r27">1. 基準資源（<code>R16</code>–<code>R18</code>、<code>R25</code>–<code>R27</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R16 NetLogo</strong></td>
+<td>模擬平台</td>
+<td>快速建立空間網格與網絡上的互動規則原型，對照 Schelling 隔離、閾值擴散與合作演化的相圖</td>
+<td><a href="https://www.netlogo.org/about/" rel="noopener">NetLogo</a></td>
+</tr>
+<tr>
+<td><strong>R17 Mesa</strong></td>
+<td>軟體庫</td>
+<td>用 Python 建立模組化個體基礎模型（ABM）、執行參數掃描並直接把模擬軌跡送進統計檢定管線</td>
+<td><a href="https://mesa.readthedocs.io/stable/" rel="noopener">Mesa</a></td>
+</tr>
+<tr>
+<td><strong>R18 OpenSpiel</strong></td>
+<td>軟體庫</td>
+<td>DeepMind 維護的擴展式、不完全資訊、一般和與平均場賽局環境庫，內建 CFR、PSRO 與多代理強化學習基準</td>
+<td><a href="https://github.com/google-deepmind/open_spiel" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>R25 IC2S2</strong></td>
+<td>會議社群</td>
+<td>國際計算社會科學年會，追蹤數位足跡、網絡實驗、制度模擬與大模型社會行為驗證</td>
+<td><a href="https://www.ic2s2.org/" rel="noopener">IC2S2</a></td>
+</tr>
+<tr>
+<td><strong>R26 Santa Fe Institute</strong></td>
+<td>研究機構</td>
+<td>追蹤湧現、粗粒化、標度律與制度演化的跨學科工作坊與 Complexity Explorer 教材</td>
+<td><a href="https://santafe.edu/about" rel="noopener">SFI</a></td>
+</tr>
+<tr>
+<td><strong>R27 Journal of Mathematical Sociology</strong></td>
+<td>期刊</td>
+<td>查閱地位結構、社會選擇、投票權力、隔離與信念動力學的公理化與解析模型</td>
+<td><a href="https://www.tandfonline.com/journals/gmas20/about-this-journal" rel="noopener">期刊入口</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-2">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>Agents.jl 與 AgentPy</strong>：<code>Agents.jl</code> 是 Julia 高性能個體模擬框架，在大規模圖空間與連續空間掃描上比 <code>Mesa</code> 快一至兩個數量級，且可與微分方程庫 <code>DifferentialEquations.jl</code> 耦合；<code>AgentPy</code> 則提供輕量互動式實驗與敏感度分析介面。入口：<a href="https://juliadynamics.github.io/Agents.jl/stable/" rel="noopener">juliadynamics.github.io/Agents.jl</a>。</li>
+<li><strong>PettingZoo 與 JaxMARL</strong>：<code>PettingZoo</code> 是多代理強化學習的標準平行與循序回合 API；<code>JaxMARL</code> 在單張 GPU 上以向量化方式加速數千場合作與競爭賽局訓練，與偏重博弈論精確求解的 <code>OpenSpiel</code> 互補。入口：<a href="https://pettingzoo.farama.org/" rel="noopener">pettingzoo.farama.org</a> · <a href="https://github.com/FLAIROx/JaxMARL" rel="noopener">github.com/FLAIROx/JaxMARL</a>。</li>
+<li><strong>PrefLib 與 abcvoting</strong>：計算社會選擇（<code>F18</code>）的真實偏好排序與核准投票資料庫，搭配多贏家比例代表制公理檢驗套件，對接經濟線 <code>E37</code> 與閱讀庫 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>。入口：<a href="https://www.preflib.org/" rel="noopener">preflib.org</a> · <a href="https://abcvoting.readthedocs.io/" rel="noopener">abcvoting.readthedocs.io</a>。</li>
+</ul>
+<h2 id="四因果識別網絡外溢與貝葉斯機率程式設計庫">四、因果識別、網絡外溢與貝葉斯機率程式設計庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a>
+對接學習線與主脊：<a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a>（<code>M37</code>、<code>M38</code>、<code>M62</code>） · <a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a>（<code>E24</code>、<code>E27</code>、<code>E42</code>、<code>E-S3D</code>） · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></p>
+<h3 id="1-基準資源r19r20">1. 基準資源（<code>R19</code>–<code>R20</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R19 DoWhy</strong></td>
+<td>軟體庫</td>
+<td>把結構因果圖宣告、非參數可識別性檢查（do 演算）、估計量擬合與安慰劑／未觀測混淆反駁測試寫進同一條可審計流程</td>
+<td><a href="https://www.pywhy.org/dowhy/main/index.html" rel="noopener">DoWhy</a></td>
+</tr>
+<tr>
+<td><strong>R20 PyMC</strong></td>
+<td>軟體庫</td>
+<td>建立分層貝葉斯模型、潛在特質測量與高斯過程，以 NUTS 抽樣並搭配後驗預測檢查檢驗模型失配</td>
+<td><a href="https://www.pymc.io/projects/docs/en/stable/" rel="noopener">PyMC</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-3">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>EconML、DoubleML 與 CausalML</strong>：<code>DoubleML</code> 實作 Chernozhukov 等人的雙重去偏機器學習（對接數學 <code>M-S34</code> 與經濟 <code>E-S3D</code>）；<code>EconML</code> 專攻工具變數、條件平均處理效果（CATE）與策略樹學習；<code>CausalML</code> 聚焦干預增益（uplift）建模。入口：<a href="https://docs.doubleml.org/" rel="noopener">doubleml.org</a> · <a href="https://econml.azurewebsites.net/" rel="noopener">econml.azurewebsites.net</a>。</li>
+<li><strong>dagitty 與 Ananke</strong>：<code>dagitty</code> 用於互動檢驗大型因果圖的 d 分離、最小調整集與可檢驗條件獨立蘊含；<code>Ananke</code> 處理含未觀測混淆之半馬可夫因果圖（ADMG）的元母數識別與雙重穩健估計。入口：<a href="https://www.dagitty.net/" rel="noopener">dagitty.net</a> · <a href="https://ananke.readthedocs.io/" rel="noopener">ananke.readthedocs.io</a>。</li>
+<li><strong>Stan（CmdStanPy）、NumPyro、BlackJAX 與 ArviZ</strong>：與 <code>PyMC</code> 同級的機率程式設計生態。<code>Stan</code> 在病態曲率階層模型的 HMC 診斷最嚴密；<code>NumPyro</code> 與 <code>BlackJAX</code> 基於 JAX 提供可編譯向量化抽樣；<code>ArviZ</code> 統一計算 <span class="math inline">\hat{R}</span>、有效樣本數與 PSIS-LOO 跨模型比較。入口：<a href="https://mc-stan.org/" rel="noopener">mc-stan.org</a> · <a href="https://num.pyro.ai/" rel="noopener">num.pyro.ai</a> · <a href="https://python.arviz.org/" rel="noopener">python.arviz.org</a>。</li>
+<li><strong>inferference / netlit 與群集干擾估計套件</strong>：專門計算違反 SUTVA 時的直接效果、同儕外溢效果與 Horvitz–Thompson 暴露映射加權估計，對接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a>。</li>
+</ul>
+<h2 id="五心理計量社會分層調查與主觀福祉微觀資料庫">五、心理計量、社會分層調查與主觀福祉微觀資料庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>
+對接學習線與主脊：<a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> · <code>07-sociology.md</code> · <code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></p>
+<h3 id="1-基準資源r21r24r47">1. 基準資源（<code>R21</code>–<code>R24</code>、<code>R47</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R21 World Values Survey (WVS)</strong></td>
+<td>調查資料庫</td>
+<td>跨國多波次追蹤信任、制度態度、價值變遷與生活滿意度；跨文化比較前須先做跨群體測量等值（measurement invariance）檢定</td>
+<td><a href="https://www.worldvaluessurvey.org/WVSContents.jsp?CMSID=DataDissemination" rel="noopener">WVS</a></td>
+</tr>
+<tr>
+<td><strong>R22 European Social Survey (ESS)</strong></td>
+<td>調查資料庫</td>
+<td>高抽樣品質的歐洲跨國社會態度、教育分層、制度信任與福祉調查，分析時須嚴格納入設計權重與母體權重</td>
+<td><a href="https://ess.sikt.no/en/" rel="noopener">ESS</a></td>
+</tr>
+<tr>
+<td><strong>R23 OECD PISA</strong></td>
+<td>教育資料庫</td>
+<td>比較各國 15 歲學生的數學、科學、閱讀素養與家庭社經背景及學校制度；必須按官方技術手冊同時使用 BRR 複製權重與 Plausible Values</td>
+<td><a href="https://www.oecd.org/en/about/programmes/pisa/pisa-data.html" rel="noopener">PISA Data</a></td>
+</tr>
+<tr>
+<td><strong>R24 ICPSR</strong></td>
+<td>社會科學資料庫</td>
+<td>密西根大學主持的社會、教育、制度與縱貫調查檔案總庫，含完整代碼簿與變項檢索</td>
+<td><a href="https://www.icpsr.umich.edu/sites/ICPSR/find-data" rel="noopener">ICPSR</a></td>
+</tr>
+<tr>
+<td><strong>R47 World Happiness Report 資料頁</strong></td>
+<td>福祉資料入口</td>
+<td>取得跨國 Cantril 生活階梯評價、正負向日常情緒與制度解釋變項的彙總與方法說明</td>
+<td><a href="https://www.worldhappiness.report/data-sharing/" rel="noopener">WHR Data</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-4">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>SOEP（德國社經追蹤）、PSID（美國家庭所得動態追蹤）與 Understanding Society（UKHLS）</strong>：橫斷面調查（如 <code>WVS</code>、<code>ESS</code>）無法消除個人固定特質混淆；研究失業、教育轉軌或政策變動對主觀福祉（<code>F07</code>、<code>F32</code>）與代際流動（<code>F33</code>）的因果影響時，必須搭配這三套數十年縱貫家庭追蹤資料。入口：<a href="https://paneldata.org/" rel="noopener">paneldata.org</a> · <a href="https://psidonline.isr.umich.edu/" rel="noopener">psidonline.isr.umich.edu</a> · <a href="https://www.understandingsociety.ac.uk/" rel="noopener">understandingsociety.ac.uk</a>。</li>
+<li><strong>Opportunity Insights Data Library、World Inequality Database（WID.world）與 LIS</strong>：Chetty 團隊公開的美國社區級代際流動與社會資本指標（<code>Opportunity Insights</code>），以及 Piketty、Zucman 等人維護的全球稅務與國民帳不平等序列（<code>WID.world</code>）和盧森堡跨國微觀所得庫（<code>LIS</code>）。入口：<a href="https://opportunityinsights.org/data/" rel="noopener">opportunityinsights.org/data</a> · <a href="https://wid.world/" rel="noopener">wid.world</a> · <a href="https://www.lisdatacenter.org/" rel="noopener">lisdatacenter.org</a>。</li>
+<li><strong>IEA TIMSS 與 PIRLS</strong>：與 <code>OECD PISA</code> 互補的國際數學與科學教育成就趨勢調查，採課綱對齊設計並保留「班級與授課教師」連結結構，比學校抽樣的 PISA 更適合估計教師教學法與班級同儕外溢效果。入口：<a href="https://timssandpirls.bc.edu/" rel="noopener">timssandpirls.bc.edu</a>。</li>
+<li><strong>mirt、GDINA、lavaan 與 py-irt / catsim</strong>：心理計量與教育測量（<code>F27</code>）的核心軟體庫。<code>mirt</code> 估計多維項目反應理論（MIRT）與試題差異功能（DIF）；<code>GDINA</code> 估計 Q 矩陣認知診斷模型；<code>lavaan</code> 檢驗結構方程與跨群體測量不變性；<code>py-irt</code> 與 <code>catsim</code> 在 Python 中串接貝葉斯 IRT 與電腦化適性測驗模擬（可直接用來校準大模型基準題庫難度與鑑別度）。入口：<a href="https://philchalmers.github.io/mirt/" rel="noopener">philchalmers.github.io/mirt</a> · <a href="https://lavaan.ugent.be/" rel="noopener">lavaan.ugent.be</a> · <a href="https://github.com/nd-ball/py-irt" rel="noopener">github.com/nd-ball/py-irt</a>。</li>
+</ul>
+<h2 id="六認知架構行為實驗與神經生理情感計算庫">六、認知架構、行為實驗與神經生理情感計算庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a>
+對接學習線與主脊：<code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/07_%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC/00_%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">遊戲開發</a>（玩家動機與遙測） · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></p>
+<h3 id="1-基準資源r28r34">1. 基準資源（<code>R28</code>–<code>R34</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R28 Cognitive Science Society</strong></td>
+<td>學會</td>
+<td>追蹤推理、概念形成、語言習得與計算認知建模的 CogSci 會議論文集與 <em>Cognitive Science</em> 期刊</td>
+<td><a href="https://cognitivesciencesociety.org/" rel="noopener">CogSci</a></td>
+</tr>
+<tr>
+<td><strong>R29 OpenNeuro</strong></td>
+<td>神經科學資料庫</td>
+<td>依 BIDS 標準公開的 fMRI、MEG、EEG 與 iEEG 任務影像資料集，二次分析前須核對任務事件標記與前處理管線</td>
+<td><a href="https://openneuro.org/" rel="noopener">OpenNeuro</a></td>
+</tr>
+<tr>
+<td><strong>R30 jsPsych</strong></td>
+<td>軟體庫</td>
+<td>在瀏覽器中精確記錄毫秒級反應時間、按鍵軌跡與隨機分派條件，適合測試教學介面、圖示與提示設計</td>
+<td><a href="https://www.jspsych.org/latest/" rel="noopener">jsPsych</a></td>
+</tr>
+<tr>
+<td><strong>R31 ACT-R</strong></td>
+<td>認知建模平台</td>
+<td>以陳述性記憶區塊活化衰減方程與程序性產生式規則建模人類工作記憶瓶頸、技能熟練化與錯誤分布</td>
+<td><a href="https://act-r.psy.cmu.edu/" rel="noopener">ACT-R</a></td>
+</tr>
+<tr>
+<td><strong>R32 WebPPL</strong></td>
+<td>機率程式語言</td>
+<td>在瀏覽器與命令列撰寫小型生成式認知模型、理性言語行為（RSA）與反事實心智推理（<em>ProbMods</em>）</td>
+<td><a href="https://webppl.org/" rel="noopener">WebPPL</a></td>
+</tr>
+<tr>
+<td><strong>R33 WESAD</strong></td>
+<td>情感運算資料集</td>
+<td>受控壓力（TSST）、娛樂與基線狀態下的胸戴與腕戴多模態生理訊號（ECG、EDA、EMG、呼吸、體溫）</td>
+<td><a href="https://archive.ics.uci.edu/dataset/465/wesad" rel="noopener">UCI WESAD</a></td>
+</tr>
+<tr>
+<td><strong>R34 AAAC</strong></td>
+<td>學會</td>
+<td>國際情感運算學會與 ACII 會議入口，查找跨受試者情感辨識、生理評估與互動倫理基準</td>
+<td><a href="https://aaac.world/" rel="noopener">AAAC</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-5">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>PsychoPy、lab.js 與 Empirica</strong>：<code>PsychoPy</code> 是實驗室高幀率視聽覺刺激控制標準；<code>lab.js</code> 提供視覺化瀏覽器實驗建構；<code>Empirica</code>（MIT / Almaatouq 團隊）專門執行多人即時互動、社會學習、公共財賽局與人機協作實驗，補齊 <code>jsPsych</code> 單人實驗的限制。入口：<a href="https://www.psychopy.org/" rel="noopener">psychopy.org</a> · <a href="https://empirica.ly/" rel="noopener">empirica.ly</a>。</li>
+<li><strong>HSSM（HDDM）與 TAPAS</strong>：計算精神病學（<code>F21</code>）的兩套主力工具。<code>HSSM</code>（基於 PyMC / Bambi）擬合分層漂移擴散與序列抽樣決策模型，拆解證據累積速率、決策閾值與非決策時間；<code>TAPAS</code>（Zürich TNU）提供分層高斯濾波器（HGF）與生理反應逆推模型，用於檢驗焦慮、憂鬱與思覺失調的信念更新異常。入口：<a href="https://lnccbrown.github.io/HSSM/" rel="noopener">lnccbrown.github.io/HSSM</a> · <a href="https://www.translationalneuromodeling.org/tapas/" rel="noopener">translationalneuromodeling.org/tapas</a>。</li>
+<li><strong>pyactr 與 Soar</strong>：<code>pyactr</code> 將 <code>ACT-R</code> 搬進 Python 以便與語言學句法剖析及統計擬合串接；<code>Soar</code> 聚焦長期目標分解、區塊化學習（chunking）與語意／情節記憶協同。入口：<a href="https://github.com/jakdot/pyactr" rel="noopener">github.com/jakdot/pyactr</a> · <a href="https://soar.eecs.umich.edu/" rel="noopener">soar.eecs.umich.edu</a>。</li>
+<li><strong>NeuroKit2、MNE-Python 與 Nilearn</strong>：生理與神經訊號分析三件套。<code>NeuroKit2</code> 處理心電 HRV、膚電位相／張力分解與呼吸指標（分析 <code>WESAD</code> 必備）；<code>MNE-Python</code> 處理 EEG/MEG 時頻與源定位；<code>Nilearn</code> 處理 fMRI 表徵相似性分析（RSA）與解碼。入口：<a href="https://neuropsychology.github.io/NeuroKit/" rel="noopener">neuropsychology.github.io/NeuroKit</a> · <a href="https://mne.tools/" rel="noopener">mne.tools</a> · <a href="https://nilearn.github.io/" rel="noopener">nilearn.github.io</a>。</li>
+<li><strong>DEAP、CASE 與 AMIGOS 資料集</strong>：與 <code>WESAD</code> 互補的多模態連續效價／喚醒度（valence–arousal）生理情感資料集，適合測試跨受試者與跨情境泛化失效邊界。</li>
+</ul>
+<h2 id="七智慧教學系統教育資料探勘與大模型評測庫">七、智慧教學系統、教育資料探勘與大模型評測庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a>
+對接學習線與主脊：<code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <code>06-linguistics.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></p>
+<h3 id="1-基準資源r35r42r46r50">1. 基準資源（<code>R35</code>–<code>R42</code>、<code>R46</code>、<code>R50</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R35 International AIED Society</strong></td>
+<td>學會</td>
+<td>追蹤 <em>IJAIED</em> 期刊與 AIED 年會，檢視導師系統在真實課堂與對照實驗中的理解與遷移成效</td>
+<td><a href="https://iaied.org/" rel="noopener">IAIED</a></td>
+</tr>
+<tr>
+<td><strong>R36 IEDMS</strong></td>
+<td>學會</td>
+<td>國際教育資料探勘學會與 <em>JEDM</em> 期刊，聚焦知識追蹤、錯誤診斷、技能圖譜發現與提示策略評估</td>
+<td><a href="https://educationaldatamining.org/about/" rel="noopener">IEDMS</a></td>
+</tr>
+<tr>
+<td><strong>R37 ISLS</strong></td>
+<td>學會</td>
+<td>國際學習科學學會（<em>JLS</em> 與 <em>ijCSCL</em>），涵蓋概念轉變、協作對話、多模態表徵與設計研究法</td>
+<td><a href="https://www.isls.org/" rel="noopener">ISLS</a></td>
+</tr>
+<tr>
+<td><strong>R38 OULAD</strong></td>
+<td>教育資料集</td>
+<td>英國開放大學 32,593 名學生的課程點擊流、作業提交與成績資料，用於預警與學習行為序列建模</td>
+<td><a href="https://doi.org/10.1038/sdata.2017.171" rel="noopener">Scientific Data</a></td>
+</tr>
+<tr>
+<td><strong>R39 ASSISTments / E-TRIALS</strong></td>
+<td>教育資料入口</td>
+<td>真實中學數學練習序列、按需提示（on-demand hints）與隨機對照教學實驗資料入口</td>
+<td><a href="https://www.etrialstestbed.org/data-sets" rel="noopener">E-TRIALS</a></td>
+</tr>
+<tr>
+<td><strong>R40 Hugging Face Hub</strong></td>
+<td>模型與資料平台</td>
+<td>管理開放權重模型、分詞器、資料集卡片與版本雜湊，確保微調與探測實驗可逐版重現</td>
+<td><a href="https://huggingface.co/docs/hub/main/index" rel="noopener">HF Hub</a></td>
+</tr>
+<tr>
+<td><strong>R41 PyTorch</strong></td>
+<td>軟體庫</td>
+<td>自訂序列模型、關係圖網路、知識追蹤架構與強化學習教學策略的底層張量與自動微分框架</td>
+<td><a href="https://pytorch.org/projects/pytorch/" rel="noopener">PyTorch</a></td>
+</tr>
+<tr>
+<td><strong>R42 Inspect AI</strong></td>
+<td>評測框架</td>
+<td>英國 AISI 開源的大模型評測框架，支援多輪工具互動、蘇格拉底教學對話模擬、沙盒執行與跨模型匿名裁判</td>
+<td><a href="https://github.com/UKGovernmentBEIS/inspect_ai" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>R46 ACL Anthology</strong></td>
+<td>文獻庫</td>
+<td>計算語言學、形式語意、多語推理、可讀性控制與教育對話 NLP（BEA Workshop）的全量開放文獻庫</td>
+<td><a href="https://aclanthology.org/" rel="noopener">ACL Anthology</a></td>
+</tr>
+<tr>
+<td><strong>R50 CAST UDL Guidelines</strong></td>
+<td>教育設計指引</td>
+<td>通用學習設計（多元表徵、多元行動表達、多元參與動機）檢核表，用來審計 AI 教學系統的可近用性</td>
+<td><a href="https://udlguidelines.cast.org/" rel="noopener">UDL</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-6">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>CMU DataShop / LearnSphere 與 EdNet</strong>：卡內基美隆大學 PSLC <code>DataShop</code> 是全球最大的細粒度認知導師（Cognitive Tutor）步驟級互動與學習曲線資料庫；<code>EdNet</code> 則包含超過 1.3 億筆階層式答題、選項切換與講解閱讀紀錄，兩者與 <code>OULAD</code>、<code>ASSISTments</code> 構成教育資料探勘四大公開基準。入口：<a href="https://pslcdatashop.web.cmu.edu/" rel="noopener">pslcdatashop.web.cmu.edu</a> · <a href="https://github.com/riiid/ednet" rel="noopener">github.com/riiid/ednet</a>。</li>
+<li><strong>pyBKT 與 pyKT</strong>：<code>pyBKT</code> 高速擬合標準貝葉斯知識追蹤及其遺忘、個別化先驗與技能移轉變體；<code>pyKT</code> 統一重現超過 20 種深度、圖注意力與記憶增強知識追蹤模型並防堵資料洩漏。入口：<a href="https://github.com/CAHLR/pyBKT" rel="noopener">github.com/CAHLR/pyBKT</a> · <a href="https://pykt.org/" rel="noopener">pykt.org</a>。</li>
+<li><strong>OATutor 與 UpGrade</strong>：UC Berkeley 開源的可擴展適性教學與隨機對照實驗平台，題目與分步提示全部採開放格式並內建 BKT 排程，可直接部署真實教學干預實驗。入口：<a href="https://www.oatutor.io/" rel="noopener">oatutor.io</a> · <a href="https://www.upgradeplatform.org/" rel="noopener">upgradeplatform.org</a>。</li>
+<li><strong>SoLAR（Society for Learning Analytics Research / LAK）與 ACM Learning @ Scale（L@S）</strong>：學習分析與大規模線上教育實驗的兩大核心學會社群，與 <code>AIED</code>、<code>IEDMS</code>、<code>ISLS</code> 並列。入口：<a href="https://www.solaresearch.org/" rel="noopener">solaresearch.org</a> · <a href="https://learningatscale.acm.org/" rel="noopener">learningatscale.acm.org</a>。</li>
+<li><strong>lm-evaluation-harness、MathDial 與 BEA Shared Tasks</strong>：<code>lm-evaluation-harness</code>（EleutherAI）負責單輪標準化基準重現，<code>Inspect AI</code> 負責多輪代理與對話評測；<code>MathDial</code> 與 ACL <code>BEA</code>（Building Educational Applications）提供植入學生迷思概念的真實數學教學對話與錯誤修復資料集（直接對應本工作區的 <code>ai-eval</code> 評測流程）。入口：<a href="https://github.com/EleutherAI/lm-evaluation-harness" rel="noopener">github.com/EleutherAI/lm-evaluation-harness</a> · <a href="https://github.com/eth-nlped/mathdial" rel="noopener">github.com/eth-nlped/mathdial</a>。</li>
+</ul>
+<h2 id="八規範形式化演算法公平與開放後設科學庫">八、規範形式化、演算法公平與開放後設科學庫</h2>
+<p>對接領域：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/25_%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%88%87%E7%9F%A5%E8%AD%98%E7%A9%BA%E9%96%93%E6%BC%94%E5%8C%96.html">科學學與知識空間演化：非典型組合、顛覆性指標、認識網路與 AI 科學發現</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a>
+對接學習線與主脊：<code>09-philosophy.md</code> · <a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></p>
+<h3 id="1-基準資源r43r45r48r49">1. 基準資源（<code>R43</code>–<code>R45</code>、<code>R48</code>–<code>R49</code>）</h3>
+<table>
+<thead>
+<tr>
+<th>編號與名稱</th>
+<th>類型</th>
+<th>研究用途與使用邊界</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R43 ACM FAccT</strong></td>
+<td>會議社群</td>
+<td>查找演算法公平不可能定理、群體分層誤差審計、教育與公共資源分配制度脈絡的核心文獻</td>
+<td><a href="https://facctconference.org/" rel="noopener">FAccT</a></td>
+</tr>
+<tr>
+<td><strong>R44 AAAI/ACM AIES</strong></td>
+<td>會議社群</td>
+<td>查找義務邏輯自動化、機器倫理、價值對齊與規範多智能體系統的交叉研究</td>
+<td><a href="https://www.aies-conference.com/" rel="noopener">AIES</a></td>
+</tr>
+<tr>
+<td><strong>R45 Fairlearn</strong></td>
+<td>軟體庫</td>
+<td>計算分群與交織群體（intersectional）誤差拆解，並以指數梯度歸約法求解受公平約束的最佳分類器</td>
+<td><a href="https://fairlearn.org/" rel="noopener">Fairlearn</a></td>
+</tr>
+<tr>
+<td><strong>R48 OpenAlex</strong></td>
+<td>學術索引與 API</td>
+<td>超過 2.5 億篇跨學科文獻、作者、機構與引用圖譜的開放 API（本閱讀庫每日自動抓取引擎即建於其上）</td>
+<td><a href="https://help.openalex.org/quickstart/" rel="noopener">OpenAlex</a></td>
+</tr>
+<tr>
+<td><strong>R49 Open Science Framework (OSF)</strong></td>
+<td>開放研究平台</td>
+<td>註冊研究假設與分析計畫（pre-registration）、封存資料字典與模擬腳本，嚴格分離探索性分析與驗證性檢定</td>
+<td><a href="https://osf.io/" rel="noopener">OSF</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-同類與互補庫擴充加入計劃-7">2. 同類與互補庫（擴充加入計劃）</h3>
+<ul>
+<li><strong>AI Fairness 360（AIF360）、Aequitas 與 Folktables</strong>：<code>AIF360</code> 收錄超過 70 個公平性指標與前後處理演算法；<code>Aequitas</code> 針對公共政策與教育風險預警（高假陽性或高假陰性分配）做偏誤審計；<code>Folktables</code> 由美國人口普查微觀資料建構跨州、跨年度的公平與分佈偏移基準，取代已淘汰的舊 UCI Adult 資料集。入口：<a href="https://aif360.res.ibm.com/" rel="noopener">aif360.res.ibm.com</a> · <a href="https://github.com/dssg/aequitas" rel="noopener">github.com/dssg/aequitas</a> · <a href="https://github.com/socialfoundations/folktables" rel="noopener">github.com/socialfoundations/folktables</a>。</li>
+<li><strong>Catala、Z3 / cvc5 與 DEON 社群</strong>：<code>Catala</code>（Inria）把法律條文與教育補助規則中的「一般原則加例外優先序」編譯為具備形式語意的程式；配合 SMT 求解器 <code>Z3</code> 或 <code>cvc5</code>，可在部署前自動搜尋會讓兩條義務規則同時衝突的邊界個案，對應 <code>F09</code> 義務邏輯與 <code>F49</code> 機器倫理。入口：<a href="https://catala-lang.org/" rel="noopener">catala-lang.org</a> · <a href="https://github.com/Z3Prover/z3" rel="noopener">github.com/Z3Prover/z3</a>。</li>
+<li><strong>Semantic Scholar Academic Graph（S2AG）與 Crossref REST API</strong>：與 <code>OpenAlex</code> 互補的開放引文意圖分類（背景引用、方法借用、結果對比）與出版商標準 DOI 中繼資料源。入口：<a href="https://www.semanticscholar.org/product/api" rel="noopener">semanticscholar.org/product/api</a> · <a href="https://api.crossref.org/" rel="noopener">api.crossref.org</a>。</li>
+<li><strong>AsPredicted、specr / multiverse 與 Institute for Replication（I4R）</strong>：<code>AsPredicted</code> 提供極簡結構化預註冊表單；<code>specr</code> 與 <code>multiverse</code> 自動展開所有合理資料清洗與控制變數組合並繪製規格曲線（對應 <code>F50</code>）；<code>I4R</code> 組織經濟學與政治科學頂刊的大規模重現與穩健性再檢驗。入口：<a href="https://aspredicted.org/" rel="noopener">aspredicted.org</a> · <a href="https://i4replication.org/" rel="noopener">i4replication.org</a>。</li>
+</ul>
+<h2 id="九research-map-50x50-全部-50-個研究領域f01f50落點總表">九、<code>Research-Map-50x50</code> 全部 50 個研究領域（<code>F01</code>–<code>F50</code>）落點總表</h2>
+<table>
+<thead>
+<tr>
+<th>編號</th>
+<th>領域名稱</th>
+<th>閱讀庫對應主領域與子方向</th>
+<th>學習線與研究主脊落點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>F01</strong></td>
+<td>數理社會學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46A</code>、<code>46B</code>）</td>
+<td><code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F02</strong></td>
+<td>AI 教育（AIED）</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43A</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F03</strong></td>
+<td>計算認知科學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a>（<code>08C</code>）</td>
+<td><code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F04</strong></td>
+<td>應用範疇論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a>（<code>15A</code>–<code>15C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48C</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M48</code>/<code>M55</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F05</strong></td>
+<td>情感科學與情緒理論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a>（<code>08B</code>）</td>
+<td><code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F06</strong></td>
+<td>分析社會學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46A</code>）</td>
+<td><code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F07</strong></td>
+<td>主觀福祉研究</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46C</code>）</td>
+<td><a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> <code>E-S3E</code> · <code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F08</strong></td>
+<td>機器學習理論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a>（<code>16A</code>–<code>16C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a></td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M63</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F09</strong></td>
+<td>義務邏輯與道德規範形式化</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45A</code>）</td>
+<td><code>09-philosophy.md</code> · <a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F10</strong></td>
+<td>因果推論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a>（<code>37A</code>、<code>37B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a></td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M38</code>/<code>M62</code> · <a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> <code>E24</code>/<code>E27</code>/<code>E42</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F11</strong></td>
+<td>學習科學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43C</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F12</strong></td>
+<td>計算社會科學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46A</code>、<code>46B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>（<code>09B</code>）</td>
+<td><code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F13</strong></td>
+<td>情感運算</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a>（<code>08B</code>）</td>
+<td><code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F14</strong></td>
+<td>AI 倫理與治理</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a>（<code>24C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45B</code>、<code>45C</code>）</td>
+<td><code>09-philosophy.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F15</strong></td>
+<td>可組合系統理論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a>（<code>15B</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M-S32</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F16</strong></td>
+<td>智慧教學系統（ITS）</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43A</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F17</strong></td>
+<td>形式語意學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a>（<code>21A</code>–<code>21C</code>）</td>
+<td><code>06-linguistics.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F18</strong></td>
+<td>社會選擇理論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>（<code>09C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45B</code>）</td>
+<td><a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> <code>E37</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F19</strong></td>
+<td>層論與層上同調</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a>（<code>03B</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M56</code>/<code>M59</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F20</strong></td>
+<td>教育公平與可近用性</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45B</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F21</strong></td>
+<td>計算精神病學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47A</code>）</td>
+<td><code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F22</strong></td>
+<td>社會網絡分析</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46B</code>）</td>
+<td><code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F23</strong></td>
+<td>個體基礎模型（ABM）</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46A</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>（<code>09B</code>）</td>
+<td><code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F24</strong></td>
+<td>組合式賽局理論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a>（<code>15C</code>）</td>
+<td><a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> · <a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F25</strong></td>
+<td>教育資料探勘（EDM）</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43B</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F26</strong></td>
+<td>學習分析</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43B</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F27</strong></td>
+<td>心理計量與教育測量</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a>（<code>44A</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> · <code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F28</strong></td>
+<td>強化學習與序列決策</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>（<code>18A</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43A</code>）</td>
+<td><a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> <code>E41</code> · <code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F29</strong></td>
+<td>演算法公平與問責</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a>（<code>24B</code>）</td>
+<td><a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F30</strong></td>
+<td>計算語言學與自然語言處理</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a></td>
+<td><code>06-linguistics.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F31</strong></td>
+<td>互動定理證明</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>（<code>05A</code>、<code>05B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a>（<code>12C</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> · <a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> <code>T44</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F32</strong></td>
+<td>福祉經濟學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46C</code>）</td>
+<td><a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> <code>E37</code>/<code>E-S3E</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F33</strong></td>
+<td>社會分層與不平等研究</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>46C</code>）</td>
+<td><code>07-sociology.md</code> · <a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F34</strong></td>
+<td>貝葉斯統計與機率程式設計</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a>（<code>44A</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47B</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M37</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F35</strong></td>
+<td>代數幾何</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48A</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M59</code>/<code>M-S31</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a></td>
+</tr>
+<tr>
+<td><strong>F36</strong></td>
+<td>大型語言模型評測</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a>（<code>17C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43A</code>）</td>
+<td><a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F37</strong></td>
+<td>多代理人學習</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>（<code>09A</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a></td>
+<td><a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F38</strong></td>
+<td>認知架構</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47B</code>）</td>
+<td><code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F39</strong></td>
+<td>計算認知神經科學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a>（<code>08A</code>、<code>08C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>47A</code>）</td>
+<td><code>10-neuroscience.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F40</strong></td>
+<td>形式認識論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a>（<code>31B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45C</code>）</td>
+<td><code>09-philosophy.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F41</strong></td>
+<td>複雜系統科學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a>（<code>22B</code>、<code>22C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a></td>
+<td><a class="wl" href="../NOTES/03_%E7%89%A9%E7%90%86/00_%E7%89%A9%E7%90%86_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">物理</a> <code>P-S3D</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A3_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87%E7%B6%B2%E8%B7%AF.html">主脊3_複雜系統與網路</a></td>
+</tr>
+<tr>
+<td><strong>F42</strong></td>
+<td>人機互動與學習介面</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（<code>43C</code>）</td>
+<td><code>16-learning-sciences.md</code> · <a class="wl" href="../NOTES/07_%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC/00_%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">遊戲開發</a> <code>GD45</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F43</strong></td>
+<td>網絡因果推論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a>（<code>44B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a></td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M-S34</code> · <a class="wl" href="../NOTES/04_%E7%B6%93%E6%BF%9F/00_%E7%B6%93%E6%BF%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">經濟</a> <code>E-S3D</code> · <code>07-sociology.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a></td>
+</tr>
+<tr>
+<td><strong>F44</strong></td>
+<td>幾何深度學習</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a>（<code>03A</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M57</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F45</strong></td>
+<td>高階範疇論</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a>（<code>11A</code>–<code>11C</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M-S32</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F46</strong></td>
+<td>同倫型別論（HoTT）</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a>（<code>12A</code>–<code>12C</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M-S32</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F47</strong></td>
+<td>拓撲資料分析（TDA）</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a>（<code>03B</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/26_%E6%A6%82%E5%BF%B5%E7%A9%BA%E9%96%93%E5%B9%BE%E4%BD%95%E8%88%87%E8%AA%8D%E7%9F%A5%E6%8B%93%E6%92%B2.html">概念空間幾何與認知拓撲</a>（<code>26C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48B</code>）</td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M52</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></td>
+</tr>
+<tr>
+<td><strong>F48</strong></td>
+<td>交換代數與計算代數</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>（<code>48A</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a></td>
+<td><a class="wl" href="../NOTES/01_%E6%95%B8%E5%AD%B8/00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學</a> <code>M54</code>/<code>M54B</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a></td>
+</tr>
+<tr>
+<td><strong>F49</strong></td>
+<td>機器倫理</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>（<code>45C</code>）</td>
+<td><code>09-philosophy.md</code> · <a class="wl" href="../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/00_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">理論計算機</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+<tr>
+<td><strong>F50</strong></td>
+<td>開放科學與後設科學</td>
+<td><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a>（<code>44C</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a>（<code>24A</code>） · <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/25_%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%88%87%E7%9F%A5%E8%AD%98%E7%A9%BA%E9%96%93%E6%BC%94%E5%8C%96.html">科學學與知識空間演化：非典型組合、顛覆性指標、認識網路與 AI 科學發現</a></td>
+<td><code>09-philosophy.md</code> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A4_%E8%B3%87%E8%A8%8A%E6%8E%A8%E6%96%B7%E8%88%87%E5%9B%A0%E6%9E%9C.html">主脊4_資訊推斷與因果</a> · <a class="wl" href="../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></td>
+</tr>
+</tbody>
+</table>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../assets/search.js"></script>
+<script defer src="../assets/depth.js"></script>
+<script defer src="../assets/desk.js"></script>
+<script defer src="../assets/embed.js"></script>
+<script defer src="../assets/rdg-core.js"></script>
+<script defer src="../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

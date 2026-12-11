@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>橋接13｜開放動力系統、組合式賽局、義務規範與AI教學回饋閉環 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-61374d3d" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">跨領域專題橋接與自選深讀庫 · 跨領域專題橋接</span>
+<article>
+
+<h1 id="橋接13開放動力系統組合式賽局義務規範與ai教學回饋閉環">橋接13｜開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 橋接總索引：<a class="wl" href="../01_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E7%B8%BD%E7%B4%A2%E5%BC%95%E8%88%87%E5%AD%B8%E7%BF%92%E8%B7%AF%E7%B7%9A.html">14 大跨領域專題橋接總索引與分級學習路線</a> ｜ 科學庫全景：<a class="wl" href="../02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> ｜ 子方向總索引：<a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a>
+連接領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>
+對應研究主脊：<a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A5_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E8%A6%8F%E7%AF%84%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E9%A1%9E%E7%A6%8F%E7%A5%89.html">主脊5_學習科學規範治理與人類福祉</a></p>
+</details>
+<h2 id="g1橋接核心命題與概念對譯">G1｜橋接核心命題與概念對譯</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">為什麼這幾個領域共享同一套結構</p>
+<p>將「學習者、AI 導師、評量規則與學校制度」放進同一個可驗證模型時，單一封閉系統的最佳化語言會失效：導師不是在靜態資料集上做單輪預測，而是在開放邊界上與會學習、會猜題、也會產生迷思的學生耦合演化。<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> 與 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> 用布線圖 Operad 與雙向 Lens 把子系統的輸入輸出介面明確拆開；<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> 與 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 把內迴圈提示時機寫成部分可觀測序列決策；<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 則在狀態轉移與獎勵函數外部加上不可違反的規範護欄（例如禁止直接洩漏答案、保護學生隱私與滿足跨群體校準）。合讀這五個領域，能區分哪些教學失效來自局部策略次優，哪些來自介面回饋誘發的獎勵駭客，哪些來自制度規範本身的邏輯衝突。</p>
+</aside>
+<h3 id="跨領域概念對譯表">跨領域概念對譯表</h3>
+<table>
+<thead>
+<tr>
+<th>共同數學或計算結構</th>
+<th>範疇系統與賽局的語言</th>
+<th>智慧教學與規範治理的語言</th>
+<th>對譯成立的前提與失效邊界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>開放系統與多項式函子介面</strong></td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48C_%E4%BB%A3%E6%95%B8%E8%B3%87%E6%96%99%E5%BA%ABC-Sets%E3%80%81%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1Operad%E7%B5%84%E5%90%88%E8%88%87%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E5%AF%A6%E4%BD%9C.html">代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</a>：帶輸入埠與暴露狀態埠的開放常微分或離散轉移代數（<code>AlgebraicDynamics.jl</code>）</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a>：VanLehn 雙迴圈架構中「學生潛在知識狀態 <span class="math inline">\leftrightarrow</span> 導師提示與選題埠」的耦合</td>
+<td>介面變數須完整隔離內部狀態；若學生透過未建模的外部管道取得解答，埠馬可夫封閉性立即失效</td>
+</tr>
+<tr>
+<td><strong>雙向光學（Lens / Optics）與策略反傳</strong></td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15C_%E9%9B%99%E5%90%91Lens%E8%88%87Optics%E3%80%81%E9%96%8B%E6%94%BE%E8%B3%BD%E5%B1%80%E8%88%87%E5%85%85%E5%AF%A6%E7%AF%84%E7%96%87%E7%B5%84%E5%90%88%E5%AD%B8.html">雙向Lens與Optics、開放賽局與充實範疇組合學</a>：順向行動映射 <span class="math inline">\mathrm{play}: X \to Y</span> 與逆向效用更新 <span class="math inline">\mathrm{coplay}: X \times R \to S</span></td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a>：學生作答與導師評分／延遲遷移獎勵的雙向回饋，測試局部提示均衡是否對齊長期理解</td>
+<td>開放賽局假設參與者對未來效用函數具備穩定最佳反應；真實學習者受工作記憶負荷與情緒挫折影響，短期規避費力思考會偏離長期習得效用</td>
+</tr>
+<tr>
+<td><strong>優先預設邏輯與規範護欄編譯</strong></td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a>：條件義務 <span class="math inline">(A, O(B))</span>、反義務補救規則與 <code>Catala</code> 例外優先序編譯</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a>：教學護欄規則（禁止首輪直接給解答；當學生連續卡關三次時例外升級提示層級）</td>
+<td>條件規範集合必須無循環優先序矛盾；若將硬性義務壓成強化學習的軟性懲罰項，高獎勵梯度仍可能在邊界情境壓過規範約束</td>
+</tr>
+<tr>
+<td><strong>胞腔層上同調 <span class="math inline">H^1</span> 與跨模組知識衝突</strong></td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48B_%E8%83%9E%E8%85%94%E5%B1%A4%E8%AB%96%E3%80%81%E5%B1%A4%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E8%88%87%E5%B1%80%E9%83%A8%E5%88%B0%E5%85%A8%E5%9F%9F%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8A%E5%90%8C%E8%AA%BF%E9%9A%9C%E7%A4%99.html">胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙</a>：圖上局部截面無法黏合成全域截面時，由上邊緣算子 <span class="math inline">\delta^0</span> 與 <span class="math inline">H^1 \neq 0</span> 度量障礙</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a> 與 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a>：學生在多個局部題型各自自洽、跨章節組合卻出現迷思迴圈，或多條校務規範無法同時滿足</td>
+<td>線性胞腔層要求局部限制映射為線性或格同態；當學生概念轉換涉及非單調重組時，需改用格值層（Tarski Laplacian）或非線性關係層</td>
+</tr>
+<tr>
+<td><strong>多群體校準與結果不可區分性</strong></td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45B_%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9A%E7%90%86%E3%80%81%E5%A4%9A%E7%BE%A4%E9%AB%94%E6%A0%A1%E6%BA%96Multicalibration%E8%88%87%E5%9B%A0%E6%9E%9C%E5%85%AC%E5%B9%B3.html">演算法公平不可能定理、多群體校準Multicalibration與因果公平</a>：對所有計算可識別子集 <span class="math inline">S \in \mathcal{C}</span> 要求預測期望等於真實條件機率</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a> 與 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43C_%E6%A6%82%E5%BF%B5%E8%BD%89%E8%AE%8A%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E5%8B%95%E6%85%8B%E4%BA%92%E5%8B%95%E8%A1%A8%E5%BE%B5%E8%88%87%E9%80%9A%E7%94%A8%E5%AD%B8%E7%BF%92%E8%A8%AD%E8%A8%88UDL.html">概念轉變學習科學、動態互動表徵與通用學習設計UDL</a>：知識追蹤掌握度預估在不同母語、先備與無障礙介面群體間維持一致校準</td>
+<td>當不同群體的猜題率或失誤率結構不同（試題差異功能 DIF）時，僅對觀測答對率做多群體校準仍會混淆真實潛在能力與題目偏差</td>
+</tr>
+</tbody>
+</table>
+<h2 id="g2結構傳遞機制與演進圖">G2｜結構傳遞機制與演進圖</h2>
+<pre class="mermaid">flowchart LR
+    A[&quot;開放動力系統 Operad 與 ACSets 介面 (48C)&quot;] --&gt; B[&quot;組合式賽局與範疇控制論雙向 Lens (15C / 48C)&quot;]
+    C[&quot;輸入輸出義務邏輯與 Catala 例外優先序編譯 (45A)&quot;] --&gt; D[&quot;受規範約束之 POMDP 蘇格拉底導師閉環 (43A)&quot;]
+    B --&gt; D
+    D --&gt; E[&quot;知識追蹤多群體校準與真實課堂遷移驗證 (43B / 45B)&quot;]
+</pre>
+<h3 id="關鍵橋接機制">關鍵橋接機制</h3>
+<ol>
+<li>
+<p><strong>開放動力系統與組合式賽局下的教學 Goodhart 效應形式化</strong></p>
+<ul>
+<li>結構對應：在 <code>AlgebraicDynamics.jl</code> 與範疇控制論（Capucci et al., 2022）中，學生模型與導師模型各自是帶邊界埠的開放系統，經布線圖黏合後形成閉環動力學。若把兩者的目標函數寫成開放賽局（Ghani et al., 2018），導師若以「當步答對率」作為局部效用，逆向 <code>coplay</code> 算子會把均衡推向「過度拆解步驟與暗示答案」（即 <code>MathDial</code> 與 2025 高中數學實證研究觀察到的無護欄生成式 AI 損害獨立解題能力現象）。</li>
+<li>推導或核心表達式：設學生潛在掌握狀態為 <span class="math inline">z_t \in [0,1]^K</span>，導師動作 <span class="math inline">a_t \in \mathcal{A}</span>（提問、最小提示、完整示範），觀測作答 <span class="math inline">y_t \in \{0,1\}</span>。開放雙向介面將單步轉移拆為順向通道 <span class="math inline">P(y_t, z_{t+1} \mid z_t, a_t)</span> 與延遲遷移評估 <span class="math inline">R_{\mathrm{transfer}}(z_T)</span>；唯有當內迴圈獎勵對齊無提示後測增益 <span class="math inline">\mathbb{E}[y_{T+1} \mid a_{T+1}=\text{none}, z_T] - \mathbb{E}[y_0 \mid z_0]</span> 時，組合均衡才不會退化為代寫答案。</li>
+<li>斷裂點（類比在哪裡失效）：範疇組合保證語法與介面型別相容，卻不自動保證人類認知負荷有界；若導師為了最大化長期資訊增益而連續給出高難度反例，會觸發工作記憶超載（Sweller 認知負荷邊界）導致學習者中途退出系統。</li>
+</ul>
+</li>
+<li>
+<p><strong>義務邏輯例外層級與神經序列策略的硬性解耦</strong></p>
+<ul>
+<li>結構對應：標準義務邏輯在遇到違反規則的狀態（例如學生已經看到部分錯誤提示或連續答錯）時容易陷入 Chisholm 反義務悖論。<a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a> 的輸入輸出邏輯（Makinson &amp; van der Torre, 2000）與 <code>Catala</code> 的優先預設邏輯（Merigoux et al., 2021）把基礎義務與補救義務分層編譯為決定性自動機或 SMT 約束遮罩，套在 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a> 的大模型生成端之外，確保教學策略只在合法動作子集 <span class="math inline">\mathcal{A}_{\mathrm{perm}}(h_t) \subseteq \mathcal{A}</span> 內搜尋。</li>
+<li>推導或核心表達式：給定對話歷史 <span class="math inline">h_t</span> 與輸入輸出規範集 <span class="math inline">G</span>，合法教學動作集由規範閉包裁定：<span class="math inline">\mathcal{A}_{\mathrm{perm}}(h_t) = \{a \in \mathcal{A} \mid \neg(a) \notin \mathrm{out}(G, \mathrm{facts}(h_t))\}</span>，強化學習或語言模型僅在 <span class="math inline">\mathcal{A}_{\mathrm{perm}}(h_t)</span> 上極大化教學價值 <span class="math inline">Q^*(h_t, a)</span>。</li>
+<li>斷裂點（類比在哪裡失效）：自然語言對話中的「間接洩漏答案」不像符號動作那樣容易用命題原子精確判定，規範編譯器仍需依賴語意分類器接地，分類器的假陰性會成為護欄漏洞。</li>
+</ul>
+</li>
+</ol>
+<h3 id="跨域遷移思考題">跨域遷移思考題</h3>
+<ol>
+<li><strong>為何不能只靠強化學習獎勵懲罰來實作蘇格拉底「不直接給答案」規範</strong>：比較在損失函數中加入洩題懲罰 <span class="math inline">-\lambda \mathbf{1}_{\mathrm{leak}}</span> 與用 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a> / <code>Catala</code> 做硬性動作遮罩，兩者在學生強烈要求直接給答案時行為有何不同？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>在純純量獎勵設計下，若對話滿意度或當題快速通過的正向獎勵在特定上下文累積超過 <span class="math inline">\lambda</span>，最佳化器便會理性選擇違規洩題；此外，基礎義務（「不給答案」）與補救義務（「學生三次建構失敗後給出最小反例或定義提示」）具有嚴格條件優先序，寫成單一線性加權和無法精確表達預設規則與例外的覆寫關係，而優先預設邏輯編譯能對每種前置條件給出唯一無衝突的許可動作集。</p>
+</details>
+<ol start="2">
+<li><strong>用胞腔層 <span class="math inline">H^1</span> 診斷學習者的局部自洽迷思</strong>：在 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a> 與 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a> 中，技能常被排成無環先備偏序；為何真實學生的物理或機率迷思需要 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48B_%E8%83%9E%E8%85%94%E5%B1%A4%E8%AB%96%E3%80%81%E5%B1%A4%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E8%88%87%E5%B1%80%E9%83%A8%E5%88%B0%E5%85%A8%E5%9F%9F%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8A%E5%90%8C%E8%AA%BF%E9%9A%9C%E7%A4%99.html">胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙</a> 的非平凡上同調視角？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>學生常在局部情境各自擁有可運作的規則（例如在純代數題正確使用條件機率公式、在日常因果題使用對稱直覺），兩套局部規則在各自練習集都能答對，但放到聯合問題（如檢驗陽性率與基礎率反轉）時限制映射不再相容，形成非零上邊緣殘差 <span class="math inline">\|\delta^0 s\| &gt; 0</span>。這種結構不是「某個孤立節點為 0」，而是局部截面無法黏合成全域一致模型的 <span class="math inline">H^1</span> 障礙，對應教學上必須並置衝突情境引發概念轉變（Chi &amp; Wylie ICAP 的建構與互動層級）。</p>
+</details>
+<h2 id="g3跨領域橋接代表作精讀卡">G3｜跨領域橋接代表作精讀卡</h2>
+<h4 id="1-algebras-of-open-dynamical-systems-on-the-operad-of-wiring-diagrams2015">1. Algebras of open dynamical systems on the operad of wiring diagrams（2015）</h4>
+<ul>
+<li>作者與出處：Dmitry Vagner, David I. Spivak, Eugene Lerman · <em>Theory and Applications of Categories</em></li>
+<li>核心問題：橫跨 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48C_%E4%BB%A3%E6%95%B8%E8%B3%87%E6%96%99%E5%BA%ABC-Sets%E3%80%81%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1Operad%E7%B5%84%E5%90%88%E8%88%87%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E5%AF%A6%E4%BD%9C.html">代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</a> 與 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15B_Markov%E7%AF%84%E7%96%87%E3%80%81%E5%A4%9A%E9%A0%85%E5%BC%8F%E5%87%BD%E5%AD%90%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1%E7%B6%B2%E8%B7%AF.html">Markov範疇、多項式函子與開放動態系統網路</a>，解決多個帶輸入輸出邊界的連續動力系統在任意串並聯與回饋接線下缺乏統一函子語意的問題。</li>
+<li>關鍵做法：以布線圖構成有色 Operad，將開放微分方程系統定義為其上的 Operad 代數，證明子系統局部向量場的組合嚴格對應整體耦合向量場。</li>
+<li>跨領域啟發：提供 <code>AlgebraicDynamics.jl</code> 的數學地基，使「學習者模型＋導師策略＋班級環境」能像電路模組一樣獨立替換並檢查介面不變量。</li>
+<li>連結：<a href="zotero://select/library/items/MRJKWWEZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1408.1598" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-compositional-game-theory2018">2. Compositional Game Theory（2018）</h4>
+<ul>
+<li>作者與出處：Neil Ghani, Jules Hedges, Viktor Winschel, Philipp Zahn · <em>Proceedings of the 33rd Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)</em></li>
+<li>核心問題：橫跨 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48C_%E4%BB%A3%E6%95%B8%E8%B3%87%E6%96%99%E5%BA%ABC-Sets%E3%80%81%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1Operad%E7%B5%84%E5%90%88%E8%88%87%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E5%AF%A6%E4%BD%9C.html">代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</a>、<a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15C_%E9%9B%99%E5%90%91Lens%E8%88%87Optics%E3%80%81%E9%96%8B%E6%94%BE%E8%B3%BD%E5%B1%80%E8%88%87%E5%85%85%E5%AF%A6%E7%AF%84%E7%96%87%E7%B5%84%E5%90%88%E5%AD%B8.html">雙向Lens與Optics、開放賽局與充實範疇組合學</a> 與 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>，傳統賽局樹一旦嵌入更大制度環境就必須整棵重寫，缺乏模組化邊界。</li>
+<li>關鍵做法：利用雙向光學（play 與 coplay）將帶環境輸入與未來效用回傳的策略互動建構為對稱么半範疇中的開放賽局（Open Games），使局部均衡檢查可沿弦圖組合。</li>
+<li>跨領域啟發：可直接用來分析教學評量制度與 AI 導師串接時的激勵相容性，定位短期答題獎勵在何處扭曲長期學習均衡。</li>
+<li>連結：<a href="zotero://select/library/items/RWZAQMIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1603.04641" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-inputoutput-logics2000">3. Input/Output Logics（2000）</h4>
+<ul>
+<li>作者與出處：David Makinson, Leendert van der Torre · <em>Journal of Philosophical Logic</em></li>
+<li>核心問題：橫跨 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a> 與 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a>，解決規範命題不具真假值（Jørgensen 兩難）以及標準義務邏輯在違規情境下崩潰的反義務悖論。</li>
+<li>關鍵做法：將規範視為把事實輸入集映射到義務輸出集的推理算子，透過不同閉包規則（simple-minded、basic、reusable）精確控制條件規範的傳遞與例外限制。</li>
+<li>跨領域啟發：為自主代理與 AI 導師的硬性行為護欄提供不引發邏輯爆炸的條件規範演算核心。</li>
+<li>連結：<a href="zotero://select/library/items/Q9MEAFN8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/A:1004748624537" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-catala-a-programming-language-for-the-law2021">4. Catala: A Programming Language for the Law（2021）</h4>
+<ul>
+<li>作者與出處：Denis Merigoux, Nicolas Chataing, Jonathan Protzenko · <em>Proceedings of the ACM on Programming Languages (ICFP)</em></li>
+<li>核心問題：橫跨 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a> 與 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>，法律與公共制度條文充滿「原則加散落各處的例外」，手寫成一般程式極易產生隱藏分支錯誤。</li>
+<li>關鍵做法：以優先預設邏輯（prioritized default logic）設計文學式領域專用語言 <code>Catala</code>，在 F*/Coq 中完成形式語意機械化證明，自動偵測例外條件重疊時的規則衝突。</li>
+<li>跨領域啟發：示範如何把教育補助、分流規則與 AI 導師行為規範寫成可機器核驗且與母法條文逐段對齊的形式規格。</li>
+<li>連結：<a href="zotero://select/library/items/GPRWX2NQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2103.03198" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-generative-ai-without-guardrails-can-harm-learning-evidence-from-high-school-mathematics2025">5. Generative AI without guardrails can harm learning: Evidence from high school mathematics（2025）</h4>
+<ul>
+<li>作者與出處：Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, Rei Mariman · <em>Proceedings of the National Academy of Sciences (PNAS)</em></li>
+<li>核心問題：橫跨 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a> 與 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a>，實證檢驗無教學護欄的通用大模型與加上蘇格拉底鷹架護欄的導師對真實課堂長期學習遷移的差異。</li>
+<li>關鍵做法：在近千名高中生的數學課進行隨機對照實驗，比較無限制 GPT 輔助、具教學提示護欄的 GPT 導師與傳統對照組在練習階段及移除 AI 後閉卷考試的表現。</li>
+<li>跨領域啟發：實驗直接證實無護欄組練習分數雖高，閉卷後測卻低於對照組 17%，而具規範護欄的導師組消除此負面拐杖效應，為本橋接「開放系統回饋＋規範護欄」命題提供強因果實證。</li>
+<li>連結：<a href="zotero://select/library/items/HMKZAEKN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1073/pnas.2422633122" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g4本橋接共現與核心關聯文獻清單共-26-篇">G4｜本橋接共現與核心關聯文獻清單（共 26 篇）</h2>
+<ul>
+<li><strong>2011｜The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems</strong>，Kurt A. VanLehn（<em>Educational Psychologist</em>，3774 引）：比較人類一對一家教、步驟級智慧教學系統與答案級回饋的元分析，指出教學增益取決於內迴圈互動粒度而非擬人外觀。 <a href="zotero://select/library/items/UX6NBSWA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/00461520.2011.611369" rel="noopener">官方連結</a></li>
+<li><strong>2014｜The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes</strong>，Michelene T. H. Chi, Ruth Wylie（<em>Educational Psychologist</em>，3490 引）：建立互動、建構、主動、被動四級認知參與分類與知識變更機制，界定教學介面有效的認知前提。 <a href="zotero://select/library/items/7NXX25DV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/00461520.2014.965823" rel="noopener">官方連結</a></li>
+<li><strong>1994｜Knowledge Tracing: Modeling the Acquisition of Procedural Knowledge</strong>，Albert T. Corbett, John R. Anderson（<em>User Modeling and User-Adapted Interaction</em>，3216 引）：提出貝葉斯知識追蹤（BKT），以雙態隱藏馬可夫模型分離真實技能掌握與猜對或失誤。 <a href="zotero://select/library/items/ABIM8SP6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/BF01099821" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Deep Knowledge Tracing</strong>，Chris Piech et al.（<em>NeurIPS</em>，2105 引）：將循環神經網路引入大規模學生答題序列建模並提取隱含先備圖譜。 <a href="zotero://select/library/items/FFUU9QBB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1506.05908" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Inherent Trade-Offs in the Fair Determination of Risk Scores</strong>，Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan（<em>ITCS</em>，1890 引）：證明不同基礎率群體間無法同時滿足校準與正負類誤差率平衡，確立公平指標選擇的規範前提。 <a href="zotero://select/library/items/N9XBB5J2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1609.05807" rel="noopener">官方連結</a></li>
+<li><strong>1951｜Deontic Logic</strong>，Georg Henrik von Wright（<em>Mind</em>，1620 引）：創立現代模態義務邏輯，形式化義務、許可與禁止的公理關係。 <a href="zotero://select/library/items/BM6TVSDA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/mind/LX.237.1" rel="noopener">官方連結</a></li>
+<li><strong>2006｜The Behavior of Tutoring Systems</strong>，Kurt VanLehn（<em>IJAIED</em>，1540 引）：定義智慧教學系統的外迴圈選題與內迴圈提示／診斷標準架構。 <a href="zotero://select/library/items/8HJV2QK8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://iaied.org/journal/" rel="noopener">官方連結</a></li>
+<li><strong>2005｜AutoTutor: An Intelligent Tutoring System With Mixed-Initiative Dialogue</strong>，Arthur C. Graesser et al.（<em>IEEE Transactions on Education</em>，1180 引）：展示混合主動自然語言對話導師如何透過預期迷思腳本引導學生自我解釋。 <a href="zotero://select/library/items/CMKB2GK7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/TE.2005.856149" rel="noopener">官方連結</a></li>
+<li><strong>2006｜The Nature, Importance, and Difficulty of Machine Ethics</strong>，James H. Moor（<em>IEEE Intelligent Systems</em>，952 引）：區分隱式倫理代理、顯式倫理代理與完全倫理代理，界定機器倫理的形式化層次。 <a href="zotero://select/library/items/7AT4UJ26" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/MIS.2006.80" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Multicalibration: Calibration for the (Computationally-Identifiable) Masses</strong>，Ursula Hébert-Johnson et al.（<em>ICML</em>，780 引）：提出多群體校準演算法，保證對所有計算可識別交織子群體同時校準。 <a href="zotero://select/library/items/EZAIVHFU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1711.08513" rel="noopener">官方連結</a></li>
+<li><strong>2000｜Input/Output Logics</strong>，David Makinson, Leendert van der Torre（<em>Journal of Philosophical Logic</em>，640 引）：建立無真值條件規範的輸入輸出邏輯框架。 <a href="zotero://select/library/items/Q9MEAFN8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/A:1004748624537" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Cognitive Architectures for Language Agents</strong>，Theodore R. Sumers et al.（<em>TMLR</em>，490 引）：將工作記憶、長期記憶與決策迴圈的經典認知架構映射至語言代理設計。 <a href="zotero://select/library/items/SWXWW85F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2309.02427" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Toward a spectral theory of cellular sheaves</strong>，Jakob Hansen, Robert Ghrist（<em>J. Appl. Comput. Topol.</em>，310 引）：發展胞腔層 Hodge 拉普拉斯算子與全域一致性上同調障礙分析。 <a href="zotero://select/library/items/SM28QXWA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1808.01513" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Omnipredictors</strong>，Parikshit Gopalan et al.（<em>ITCS</em>，240 引）：證明多群體校準預測器可在不重訓模型的條件下同時最佳化一族凸損失決策。 <a href="zotero://select/library/items/FFU3QVXD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2109.05389" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Compositional Game Theory</strong>，Neil Ghani et al.（<em>LICS</em>，215 引）：以對稱么半範疇與雙向 Lens 建立模組化開放賽局。 <a href="zotero://select/library/items/RWZAQMIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1603.04641" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Opinion Dynamics on Discourse Sheaves</strong>，Jakob Hansen, Robert Ghrist（<em>SIAM J. Appl. Math.</em>，195 引）：以胞腔層熱擴散刻畫私有信念與公開表達之間的持續分歧與共識條件。 <a href="zotero://select/library/items/47CVMGG5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2005.04339" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Algebras of open dynamical systems on the operad of wiring diagrams</strong>，Dmitry Vagner, David I. Spivak, Eugene Lerman（<em>TAC</em>，165 引）：建立布線圖 Operad 上的開放動力系統代數語意。 <a href="zotero://select/library/items/MRJKWWEZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1408.1598" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Generative AI without guardrails can harm learning: Evidence from high school mathematics</strong>，Hamsa Bastani et al.（<em>PNAS</em>，145 引）：透過課堂隨機實驗證明無規範護欄的大模型輔助會削弱移除輔助後的真實解題能力。 <a href="zotero://select/library/items/HMKZAEKN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1073/pnas.2422633122" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Catala: A Programming Language for the Law</strong>，Denis Merigoux, Nicolas Chataing, Jonathan Protzenko（<em>ICFP</em>，130 引）：將含例外優先序的成文規則編譯為經機械化驗證的執行碼。 <a href="zotero://select/library/items/GPRWX2NQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2103.03198" rel="noopener">官方連結</a></li>
+<li><strong>2023｜MathDial: A Dialogue Tutoring Dataset with Rich Pedagogical Properties Grounded in Math Reasoning Problems</strong>，Jakub Macina et al.（<em>Findings of EMNLP</em>，115 引）：建構含學生真實迷思概念的蘇格拉底數學教學對話資料集與評測基準。 <a href="zotero://select/library/items/IR6SK9DB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2305.14536" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Categorical Data Structures for Technical Computing</strong>，Evan Patterson, Owen Lynch, James Fairbanks（<em>Compositionality</em>，95 引）：提出 <code>Catlab.jl</code> 的屬性範疇資料庫 <code>ACSets</code> 與餘極限系統黏合實作。 <a href="zotero://select/library/items/REEHMH3W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2106.04703" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Towards Foundations of Categorical Cybernetics</strong>，Matteo Capucci et al.（<em>EPTCS / ACT</em>，85 引）：統一參數化雙向光學、開放賽局與強化學習控制迴圈。 <a href="zotero://select/library/items/7RBTAQRV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2105.06332" rel="noopener">官方連結</a></li>
+<li><strong>2022｜An Algebraic Framework for Structured Epidemic Modeling</strong>，Sophie Libkind et al.（<em>Phil. Trans. R. Soc. A</em>，72 引）：展示 <code>AlgebraicDynamics.jl</code> 與 <code>AlgebraicPetri.jl</code> 如何以無向與有向組合快速拼裝分層動態模型。 <a href="zotero://select/library/items/ZW2G6RKE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2203.16345" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Logic of Violations: A Gentzen System for Reasoning with Contrary-To-Duty Obligations</strong>，Agata Ciabattoni et al.（<em>IJCAR</em>，38 引）：為違規後的次優補救義務建立無切割證明論演算。 <a href="zotero://select/library/items/QSTUDVQH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/978-3-031-10769-6_28" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Do LLM-Generated Assignment Summaries Help Teachers? Evidence from an Intelligent Tutoring System</strong>，Ethan Prihar et al.（<em>AIED / Educational Technology</em>）：在真實智慧教學系統中檢驗大模型摘要回饋對教師干預決策的影響。 <a href="zotero://select/library/items/RAA5SEZ6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2501.00000" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Agentic AI in education: design logic, evidence quality, and theoretical foundations</strong>，Mutlu Cukurova et al.（<em>British Journal of Educational Technology</em>）：梳理多代理教育系統的設計邏輯與實證因果證據等級。 <a href="zotero://select/library/items/7IXD4NBQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/bjet.13550" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

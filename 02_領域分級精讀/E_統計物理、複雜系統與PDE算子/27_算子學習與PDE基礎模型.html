@@ -230,6 +230,211 @@ SympNets 則直接構造離散時間流映射 <span class="math inline">\Psi_\th
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜Evolution-level quantum optimal control with physics-informed neural networks</strong>，Yao Du, Jian-Jian Cheng, Lin Zhang, Ming-Liang Hu, Xingang Wang
+<ul>
+<li>重點：以物理資訊神經網路（PINN）在 Bloch 方程約束下同步學習單量子位元控制場、Bloch 態軌跡與總演化時長，將量子閘設計由脈衝振幅優化轉為可微分且可局部診斷的演化過程表徵。該架構在不預設脈衝擬設下恢復旋轉閘的有界控制結構、定位並修復幾何閘的路徑瓶頸，並以雙量子位元 controlled-Z 閘測試延伸性。</li>
+<li>連結：<a href="zotero://select/library/items/XX5NRXG2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.14884" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Small Loss, Large Error: An Exact Low-Loss Solution and Exponential Loss-to-Error Amplification for Physics-Informed Neural Networks on the Allen–Cahn Equation</strong>，A. Ouled Said
+<ul>
+<li>重點：針對具不穩定反應率 <span class="math inline">R</span> 的 Allen–Cahn 方程與初值 <span class="math inline">u_0 = x^2\cos(\pi x)</span>，構造出損失固定約 <span class="math inline">6.42 \times 10^{-4}</span> 卻漏掉中央 0.056 凸起的精確假解 <span class="math inline">\tilde{u}</span>，其在 <span class="math inline">T=1</span> 時距真解至少差 0.51（<span class="math inline">R=4</span>）與 0.58（<span class="math inline">R=5</span>），並證明誤差受 <span class="math inline">e^{RT}</span> 放大因子控制。38 次訓練中有 18 次停在損失約 <span class="math inline">6 \times 10^{-4}</span> 與相對誤差約 0.52，其中 10 個存檔網路距 <span class="math inline">\tilde{u}</span> 相對距離僅 3% 至 10%。</li>
+<li>連結：<a href="zotero://select/library/items/4VFGVTC4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3390/computation14120321" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Residual-balanced transfer learning for natural convection using smart-weight transfer in physics-informed neural networks</strong>，Jiali Zhang, Xiaoyuan He
+<ul>
+<li>重點：提出結合殘差平衡預訓練與部分權重遷移的流函數與渦度 PINN 方法，從 <span class="math inline">Ra = 10^4</span> 遷移至 <span class="math inline">Ra = 10^3</span>、<span class="math inline">10^5</span>、<span class="math inline">10^6</span> 僅需訓練 29.0% 參數（3,403/11,723）。對照 CFD 基準解，壁面平均 Nusselt 數誤差約在 2% 至 3% 之間。</li>
+<li>連結：<a href="zotero://select/library/items/EZXCWN77" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1108/hff-06-2026-0788" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Boundary Enforcement and Training Stability in PhysicsInformed Neural Networks for Time-Dependent Quantum Dynamics: A Superposition State in an Infinite Square Well</strong>，Sola Adenike Olatinwo, Najeem Abiodun Salako
+<ul>
+<li>重點：在五組隨機種子上受控評估一維含時薛丁格方程式 PINN：精確邊界強制與擬牛頓微調將相對誤差幾何平均自 1.08% 降至 0.102%，殘差降低約 26 倍；但在長時程五週期演化下誤差達 79.66% 至 85.45%，且耗時表現仍弱於 Crank–Nicolson 求解器。</li>
+<li>連結：<a href="zotero://select/library/items/5XIUC3MH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.19044/esipreprint.12.2026.p27" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2027｜A Physics-Informed Neural Network Framework for Non-Newtonian Stagnation Point Flow with Cattaneo-Christov Heat Flux Effects</strong>，Mohd Vaseem, Ziya Uddin, Himanshu Upreti
+<ul>
+<li>重點：本文探討等溫線性拉伸平板上的雙曲正切非牛頓流體駐點流與熱傳特性，能量方程納入 Cattaneo-Christov 熱通量時間延遲效應與非均勻熱源匯。作者以相似變換將控制方程轉為常微分方程，並在無標記資料下以 Physics-Informed Neural Network（PINN）將控制方程與邊界條件嵌入複合損失函數求解速度與溫度場，結果與文獻局域 Nusselt 數基準相符。數值結果顯示 Weissenberg 數與材料冪律指數增大會降速升溫，速度比參數提高則增速降溫；隨材料參數增加，表面摩擦係數量值約下降 24.6%，局域 Nusselt 數約下降 5.0%。</li>
+<li>連結：<a href="zotero://select/library/items/XZEX682W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/rimni.2026.081596" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Arabic Hate Speech Detection Using Hybrid Physics-Informed Neural Networks (H-PINNs) on the T-HSAB-A Database</strong>，Karim Dabbabi, Abdelkarim Mars
+<ul>
+<li>重點：針對低資源突尼西亞阿拉伯語仇恨言論偵測（T-HSAB-A 資料集），本文提出具約束意識的混合型物理資訊神經網路（H-PINN），結合多尺度 Fourier 特徵表示、全連接層、顯式約束層與正則化機制，將領域語言學約束寫入學習目標。實驗結果顯示完整 H-PINN 達 90.0% 準確率、0.89 F1 分數與 0.92 AUC，優於對應 PINN 基線的 86.3% 準確率、0.85 F1 與 0.88 AUC；消融實驗中移除約束降至 85.2% 準確率（0.82 F1），僅加入約束層為 88.1%（0.86 F1）。雖然 MARBERT 在實驗中達約 94% 準確率與 F1 分數，本文主旨在驗證顯式領域約束提升神經分類器與嵌入先驗知識的可解釋機制。</li>
+<li>連結：<a href="zotero://select/library/items/3PARAD3V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1520/ssms20250049" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Deterministic Operator Networks: Approximation Rates and Locally Conservative Operator Learning</strong>，Young Ju Lee, Youngkyu Lee
+<ul>
+<li>重點：本文提出確定性算子網路 DetONets，在 DeepONet 架構下使用固定且準均勻分佈的 <span class="math inline">\mathrm{ReLU}^k</span> 特徵與線性最小平方讀出，避開隱藏參數的非凸最佳化訓練。透過正交投影顯式構造，作者推導出主幹與分支神經元數的收斂率（穩定性常數為 1），並把存在不可約下界的輸入編碼誤差與網路逼近誤差明確分離。作者同時設計對每個輸入皆嚴格保證局域守恆的約束層，於給定穩定化假設下證明混合 Dirichlet-Neumann 條件 Darcy 流在固定輔助網格上的神經解析度無關穩定性，該框架亦支援可計算誤差認證與無解資料訓練。</li>
+<li>連結：<a href="zotero://select/library/items/ER9E3V8G" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.37001" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Diagnosing Epistemic Uncertainty in Neural Operators: Effects of Initialization, Discretization, and Function Sampling</strong>，Tian Yu Yen, Yucheng Fu, Pratanu Roy, Guang Lin, Michael Penwarden
+<ul>
+<li>重點：針對神經算子即使在確定性物理問題中仍受函數空間有限取樣、輸出離散化與模型初始化影響而產生預測變異的問題，本文跨多種算子學習架構訓練約 46,000 個模型，對資料集、初始化與離散化建構集成以分析相對 <span class="math inline">L_2</span> 誤差分佈而非單一訓練實例。結果發現認識不確定性具顯著架構相依性，其中模型初始化往往佔相對 <span class="math inline">L_2</span> 誤差變異數的最大比重；當輸出樣本數量與空間分佈改變時，架構效能排序會出現反轉，且能可靠描述整體誤差的集成對個別測試函數的誤差分位數估計仍可能失準。</li>
+<li>連結：<a href="zotero://select/library/items/RK727KT4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31526" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Operator Learning with Spatial-Temporal Disentanglement for Multi-Scale Long-Term Dynamics Prediction</strong>，Chunhe Liu, Yining Qin, Yipeng Huang, Xin Zhang, Zhenzhong Wang, Min Jiang
+<ul>
+<li>重點：現有神經算子常將時間演化物理場的空間與時間資訊壓縮進同一個潛在空間，造成時空特徵糾纏並阻礙多尺度細節與時間動態的顯式建模。本文改為在多尺度上顯式解耦時間與空間分量，先對空間維度套用二維小波分解以擷取全域結構與細粒度空間細節，再沿時間維度套用一維 Haar 小波分解以刻畫時間演化趨勢，並結合 Fourier 分支模組捕捉跨時空的長程相依性。在代表性多物理場基準測試上，此方法在預測精度與穩健性優於現有神經算子，且在有限資料、含噪輸入與超解析度評估條件下仍維持表現。</li>
+<li>連結：<a href="zotero://select/library/items/G8FBID64" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.38404" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Adaptive Operator Learning for Multiphysics PDEs via Shapley-Guided Field Bias Mitigation</strong>，Chunhe Liu, Jihang Wu, Shujia Ding, Fengye Chen, Zhenzhong Wang, Min Jiang
+<ul>
+<li>重點：針對神經算子求解耦合多物理場偏微分方程時易出現的 field dominance bias（高能量場主導最佳化地形，導致低能量場學習不足與預測精度偏低），本文提出 Adaptive Gradient Scaling Neural Operator（AGNO）。該方法解耦各耦合場的反向傳播梯度，並引入 Shapley Value 量化每個場對總損失的貢獻以診斷主導場與學習不足的場，據此對學習不足的場放大梯度、對主導場縮減梯度。實驗結果顯示 AGNO 可緩解場主導偏置，提升整體預測準確度（摘要記為 up 18 improvement），在低資料量與含噪環境中的泛化表現亦優於對比基線。</li>
+<li>連結：<a href="zotero://select/library/items/SVWCAWG9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.38401" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Operator Learning for Data Assimilation and Unique Continuation in PDEs</strong>，Aras Bacho
+<ul>
+<li>重點：本文研究 Poisson、heat、wave、Stokes 與 Helmholtz 五類線性 PDE 的唯一延拓與資料同化算子學習理論，區分圖範數下的有界估計與繼承資料範數下基於條件穩定性的全域 <span class="math inline">H^q(D)</span>（<span class="math inline">0 \leq q &lt; 1</span>）對數估計及內部 <span class="math inline">H^1</span> Hölder 估計。作者為 DeepONet、Fourier 與卷積神經算子、核迴歸及 PCA-Net 推導含有限樣本、殘差求積、最佳化與輸入壓縮項的確定性逼近界與殘差誤差估計，並於不同觀測幾何與雜訊條件下比較 DeepONet 與核算子學習方法。</li>
+<li>連結：<a href="zotero://select/library/items/EFXXH43X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.02102" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games</strong>，Nick-Marios T. Kokolakis, Alan John Varghese, Shanqing Liu, Paris Perdikaris, Jerome Darbon, Rahul Mangharam
+<ul>
+<li>重點：本論文提出物理資訊神經算子 RA-PI-DeepONet，用於求解兩人零和 reach-avoid 微分博弈中的 HJI 變分不等式解算子，處理既有求解器面臨維度災難與約束變動即須重算的限制。作者證明從避障函數至值函數的解算子在上確界範數下具 Lipschitz 連續性並具緊緻集合上的通用逼近性質，透過以 HJI 變分不等式殘差驅動的自監督訓練與內建邊界條件設計，可在不需成對訓練資料下對未見安全約束實現即時值函數逼近。</li>
+<li>連結：<a href="zotero://select/library/items/5M5NIH8R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.38428" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜TEN-NO: Tensor Neural Operator</strong>，Jinchen Wang, Rizheng Huang, Vladimir Kazeev, Yuehaw Khoo, Mathias Oster
+<ul>
+<li>重點：針對高維狀態稠密表示面臨的維度災難，作者提出 Tensor Neural Operator（TEN-NO），將狀態壓縮為低秩 tensor-train（TT）格式並直接於該表示中學習時間演化與參數方程解映射。在稠密張量將達 <span class="math inline">2^{256}</span> 個元素的 Hamilton–Jacobi–Bellman（HJB）方程、Glauber 自旋動力學與橫向場 Ising 模型上，TEN-NO 均取得百分之幾或更低的相對測試誤差。</li>
+<li>連結：<a href="zotero://select/library/items/CG7KWNKQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41738" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Separating Ideal and Dissipative Dynamics in a Neural Operator for Non-Ideal Magnetohydrodynamics</strong>，Dmitry Bylinkin, Xiaowei Jin, Aleksandr Beznosikov, Hui Li
+<ul>
+<li>重點：針對可壓縮等溫磁流體力學中理想傳輸與耗散難以分離的問題，作者提出 Strang Ideal-Dissipative Neural Operator（SIDNO），將由守恆解碼器更新密度、動量與磁通量（維持總質量與離散磁散度）的理想分支置於黏性與磁擴散數值半步之間。在週期域與繞滲透體流動中理想更新幾乎不造成參考自由能損失，且 SIDNO 在貼體網格上的滾動誤差低於對比方法並可泛化至未見幾何、拓撲變化與更高雷諾數，將耗散半步蒸餾為局域可學習更新後亦縮短精細網格推演時間。</li>
+<li>連結：<a href="zotero://select/library/items/2Q99EURZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41690" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Optimization of interfacial bonding of date palm seed reinforced polymer using machine learning and weibull reliability analysis: a review</strong>，Ahlam Ebrahim, Mohammed Y. Abdellah, G. T. Abdel-Jaber, Hanan S. Fahmy
+<ul>
+<li>重點：本綜述探討以機器學習結合 Weibull 可靠度分析來改善椰棗核 (DPS) 增強聚合物複合材料的弱界面結合問題。文章比較了純資料模型在物理一致性與外推能力上的限制，指出 PINNs 透過將物理控制定律納入計算框架，能降低高保真模擬成本並減少製程試錯，最後提出建立標準化 DPS 資料集以支撐穩健建模的需求。</li>
+<li>連結：<a href="zotero://select/library/items/DV984DQQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.21608/svusrc.2026.484911.1331" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Hybrid mathematical-PINN model for tumor-immune interaction with Holling Type-II functional response and optimal control</strong>，Tewele Assefa Welu, Subrata Kumar Sahu, Ataklti Araya Teklehaimanot, Habtu Alemayehu Atsbaha, Yohannes Yirga Kefela, Abadi Abraha Asgedom
+<ul>
+<li>重點：本文將 Holling Type-II 飽和響應與腫瘤免疫抑制項 <span class="math inline">-\mu_d x_1 x_2</span> 引入三維腫瘤免疫 ODE 模型，完成解的正定性與多項式平衡點分岔分析，並以 Pontryagin 最優控制平衡療效與毒性。在與 Runge–Kutta 參考解對比下，所建構的混合 PINN 求解器達到 MSE <span class="math inline">1.08 \times 10^{-4}</span> 與 <span class="math inline">R^2 &gt; 0.99</span>，並定量辨識出穿臨界 (<span class="math inline">w_{21} \approx 0.4375</span>) 與 Hopf (<span class="math inline">w_{22} \approx 0.2568</span>) 分岔閾值及關鍵敏感參數 <span class="math inline">\mu_d</span> 與 <span class="math inline">w_2</span>。</li>
+<li>連結：<a href="zotero://select/library/items/RERGNPQN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/s41598-026-81876-1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜From the discovery of the neutron to Machine Learning: The scientific and technological evolution of nuclear engineering</strong>，Carlos Mario Custodio-Vázquez, Youness El Hamzaoui, Juan Antonio Álvarez-Arellano, Zujey Berenice Cuevas-Carballo</p>
+<ul>
+<li>重點：論文以時間脈絡回顧核工程逾百年的科學發現與計算方法演進，從 X 射線、放射性與反應器物理出發，梳理確定性數值方法與 Monte Carlo 模擬向機器學習、Physics-Informed Neural Networks（PINNs）、Digital Twins 與 Explainable Artificial Intelligence（XAI）的轉變。文獻回顧說明人工智慧與物理資訊建模方法與傳統物理模型呈現互補關係，藉此整合核工程在科學、技術與計算層面的發展歷程。</li>
+<li>連結：<a href="zotero://select/library/items/K8QJ8JZB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.35429/jea.2026.13.34.5.1.25" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Development and Prospects of Critical Flow Venturi Nozzles</strong>，Lei Dong, Jintao Zhao, Yu Yang Keith Hean, Yong Kang, Xuansi Meng</p>
+<ul>
+<li>重點：綜述氣體流量原級標準元件臨界流文氏噴嘴的流出係數理論演進、喉部流動機理（幾何靈敏度、熱邊界層凝結、激波邊界層交互作用與過早解壅塞 PUP）、數值模擬與實驗診斷進展。文中涵蓋穩態 RANS、<span class="math inline">\gamma</span>-<span class="math inline">Re_\theta</span> 轉捩、Euler–Euler 非平衡凝結兩相流、PR-EoS 與 GERG-2008 狀態方程、URANS/LES 及 <span class="math inline">\ge 100</span> kHz 動態壓力與 pVTt 原級驗證，並探討數位孿生虛擬計量與 PINNs 數據物理混合模型在大口徑、高雷諾數與濕空氣條件下的應用前景。</li>
+<li>連結：<a href="zotero://select/library/items/VUXCCPV2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.7638/kqdlxxb-2026.0036" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators</strong>，Stefano Markidis, Qingxin Yang, Erik Åsgrim, Ivy Peng</p>
+<ul>
+<li>重點：針對 Shor 求階演算法量測分佈受量子噪聲扭曲的問題，作者建立電路誤差模型生成合成訓練資料，並設計具可學習增益的傅立葉神經算子以調整高階模態及候選階數相關性分數與理想分佈混合權重。於 1,351 個留出一般模冪模擬案例上精確階數恢復率由 19% 升至 34%、中位 Jensen–Shannon 散度由 0.64 降至 0.32，於五台 IBM 量子處理器實測的 101 個 Mersenne 旋轉電路上正確階數估計數由 35 增至 53。</li>
+<li>連結：<a href="zotero://select/library/items/QTIRDIIH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32923" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜CoMNO: Commutator Memory Neural Operators for Long-Horizon PDE Prediction</strong>，Han Xiao, Xin Zhang, Yuhan Zou, Zhenzhong Wang, Donglin Cao, Dazhen Lin</p>
+<ul>
+<li>重點：為改善神經算子於非線性 PDE 長時域滾動預測中的誤差累積，作者提出 Commutator Memory Neural Operator（CoMNO），藉由對易「先降採樣再滾動預測」與「先滾動預測再降採樣」兩項操作，抽取被降採樣濾除的細尺度動力學細節。架構結合記憶模組沿軌跡儲存並檢索細尺度特徵以產生空間自適應修正，在五個 PDE 系統上提升了預測精度與長時域滾動穩定性。</li>
+<li>連結：<a href="zotero://select/library/items/ESN6598B" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32274" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators</strong>，Stefano Markidis, Qingxin Yang, Erik Åsgrim, Ivy Peng</p>
+<ul>
+<li>重點：針對 Shor 求階演算法中量子噪聲造成量測分佈峰值偏移、展寬或衰減的問題，作者建立電路誤差模型以生成合成訓練資料，並設計具可學習增益的傅立葉神經算子以衰減或放大保留的高階傅立葉模態並修正候選階數相關性分數與理想分佈混合權重。在 1,351 個留出一般模冪模擬案例上精確階數恢復率由 19% 升至 34%、中位 Jensen–Shannon 散度由 0.64 降至 0.32，在五台 IBM 量子處理器實測的 101 個 Mersenne 旋轉電路上正確估計數亦由 35 增至 53。</li>
+<li>連結：<a href="zotero://select/library/items/SRMFWBIR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32923" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜CoMNO: Commutator Memory Neural Operators for Long-Horizon PDE Prediction</strong>，Han Xiao, Xin Zhang, Yuhan Zou, Zhenzhong Wang, Donglin Cao, Dazhen Lin</p>
+<ul>
+<li>重點：為改善神經算子在非線性 PDE 長時域滾動預測中遺失細尺度細節與累積誤差的問題，作者提出 Commutator Memory Neural Operator（CoMNO），利用「先降採樣再預測」與「先預測再降採樣」兩種操作順序之間的對易落差抽取被降採樣濾除的細尺度動力學特徵。架構並以記憶模組沿軌跡儲存這些特徵，於滾動預測時檢索產生空間自適應修正，在五個 PDE 系統上提升了預測精度與長時域滾動穩定性。</li>
+<li>連結：<a href="zotero://select/library/items/UA22R5WS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32274" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li>
+<p><strong>2027｜AdamW-Reptile Based Adaptive Stochastic Physics-Informed Neural Network for Remaining Useful Life Prediction</strong>，Yu Wang, Zhonghua Cheng, Bo Zhu, Zhen Li, Liang Wen, Miao Qin</p>
+<ul>
+<li>重點：針對量測雜訊、有限失效標籤與變工況下的剩餘使用壽命（RUL）預測難題，提出結合 Time Context-Aware Transformer（TCAT）與自適應隨機物理資訊損失（ASPILF）的 AR-ASPINN 框架。該方法以動態權重將訓練由 SDE 隨機擾動正則化漸進轉向物理退化動力學一致性，並透過 AdamW–Reptile 元學習實現少樣本適應，在 C-MAPSS 取得平均 RMSE 12.05、實驗室齒輪箱少樣本測試取得 RMSE 0.0396 ± 0.0064。</li>
+<li>連結：<a href="zotero://select/library/items/K9E5GHRQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.091119" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2027｜Algebraic Methods for Stability and Generalization in Operator Learning.</strong>，Rosalio Artes, Angel Migalbin, Jay D. Buscano, Journey Geolin</p>
+<ul>
+<li>重點：建立將編碼、可訓練係數映射與重建分離的有限維代數框架，證明算子學習的擾動穩定性受經驗 Gram 算子奇異值與預解式控制，而泛化誤差源自正則化係數估計的 replace-one 穩定性。針對固定特徵 DeepONet 與譜神經算子線性讀出層等參數線性模型，推導出含正則化強度、特徵半徑、解碼器範數與樣本數的顯式泛化界線及感測器誤差擾動定理。</li>
+<li>連結：<a href="zotero://select/library/items/Z48EFHXT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.69793/ijmcs/01.2027/ambg" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜TEMPO: Regime-Aware Operator Learning with Locally Adapted POD Bases</strong>，Rodion Akinzhala et al.</p>
+<ul>
+<li>重點：提出兩階段分區感知算子學習框架 TEMPO，離線以 EM 演算法辨識解軌跡的潛在區態並擬合專屬線性或非線性 POD 基底，線上聯合訓練閘控網路與區態分支網路以路由新輸入。在總計 64 個 POD 模態下，TEMPO 於 Burgers 方程將測試誤差由全域 POD 的 19.61% 降至 18.61%，並於 Coanda 流與異質 Helmholtz 方程取得更低誤差。</li>
+<li>連結：<a href="zotero://select/library/items/TVHC6GTS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.21344" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Quantitative approximation for Fourier neural operators in controlled ordinary differential equations</strong>，Dean Zenner, Andreas Rupp, Thomas Schuster</p>
+<ul>
+<li>重點：在 Carathéodory 設定與小性條件等正則性假設下，透過以 FNO 網路層模擬 Picard 疊代並結合離散傅立葉微分公式，證明 GELU-FNO 逼近受控常微分方程 <span class="math inline">\dot{y}=f(y,u)</span> 解算子的規模至多以 <span class="math inline">\varepsilon^{-(1+d/(2(s-1)))}</span>（不計對數因子）成長，在 <span class="math inline">f</span> 足夠平滑時為次二次成長。</li>
+<li>連結：<a href="zotero://select/library/items/3DAEGCWN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.20883" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li>
@@ -292,9 +497,9 @@ SympNets 則直接構造離散時間流映射 <span class="math inline">\Psi_\th
 </details>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-7a3319d6">在地圖上查看</a><div class="rg"><h3>相關<span class="n">26</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/42_LNN%E6%B6%B2%E6%85%8B%E8%88%87%E9%82%8F%E8%BC%AF%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF.html">LNN 液態與邏輯神經網路</a><span class="rs">這個領域收的是當代 AI 裡兩支都簡稱 LNN 的學派。兩者著力的層面不同，但都不走龐大黑盒模型的路。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a><span class="rs">這個領域用兩條互補的路線重寫分析學與微積分的基礎。凝聚數學（Condensed Mathematics）用收斂序列這類探針上的層取代傳統的點集拓…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a><span class="rs">從稀疏、含噪的觀測反推無窮維的隱藏物理場，是病態的不適定問題。貝氏逆問題把它改寫成函數空間上對先驗測度的平滑加權更新，測度傳輸則用確定性最優傳輸…</span></li><li><a href="35_%E5%88%86%E6%95%B8%E9%9A%8E%E5%BE%AE%E7%A9%8D%E5%88%86%E8%88%87%E9%9D%9E%E5%B1%80%E5%9F%9F%E6%93%B4%E6%95%A3.html">分數階微積分與非局域擴散</a><span class="rs">牛頓與萊布尼茲的微積分和布朗運動有兩個簡化假設：只看無窮小的鄰居（空間局域性），以及下一秒就忘記過去（馬可夫無記憶性）。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li></ul><p class="more">另有 14 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-7a3319d6">在地圖上查看</a><div class="rg"><h3>相關<span class="n">27</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/42_LNN%E6%B6%B2%E6%85%8B%E8%88%87%E9%82%8F%E8%BC%AF%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF.html">LNN 液態與邏輯神經網路</a><span class="rs">這個領域收的是當代 AI 裡兩支都簡稱 LNN 的學派。兩者著力的層面不同，但都不走龐大黑盒模型的路。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a><span class="rs">這個領域用兩條互補的路線重寫分析學與微積分的基礎。凝聚數學（Condensed Mathematics）用收斂序列這類探針上的層取代傳統的點集拓…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a><span class="rs">從稀疏、含噪的觀測反推無窮維的隱藏物理場，是病態的不適定問題。貝氏逆問題把它改寫成函數空間上對先驗測度的平滑加權更新，測度傳輸則用確定性最優傳輸…</span></li><li><a href="35_%E5%88%86%E6%95%B8%E9%9A%8E%E5%BE%AE%E7%A9%8D%E5%88%86%E8%88%87%E9%9D%9E%E5%B1%80%E5%9F%9F%E6%93%B4%E6%95%A3.html">分數階微積分與非局域擴散</a><span class="rs">牛頓與萊布尼茲的微積分和布朗運動有兩個簡化假設：只看無窮小的鄰居（空間局域性），以及下一秒就忘記過去（馬可夫無記憶性）。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li></ul><p class="more">另有 15 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

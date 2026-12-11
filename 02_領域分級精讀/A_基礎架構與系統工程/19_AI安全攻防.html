@@ -236,6 +236,201 @@
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜Tight Bounds on Prompt-Injection Risk under Cost-Based Model Routing</strong>，Pooria Arab
+<ul>
+<li>重點：針對不對入侵做反應的成本導向 LLM 路由器，推導僅依賴強弱模型端點攻擊成功率（AL、AS）與暴露步驟派送至小模型比例 q̄ 的緊緻界限：下界 ASR &gt;= AL + q̄(AS - AL)、上界 ASR &lt;= 1 - (1 - AL)^(1-q̄)(1 - AS)^q̄，且無關暴露步數。分析證明線性下界在任務平均與總變分距離限制下依然成立，僅固定前 h/k 步至強模型只能消除 h/k 超額風險，而污點偵測器可跳脫此線性風險換取成本的權衡。</li>
+<li>連結：<a href="zotero://select/library/items/7TVERZST" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24981875" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A survey of SIEM platforms, Agentic Threat Triage and Autonomous cyber defence for Aegis AI</strong>，Divya Pawar, Kavyanjali Karade, Dhanshri Kalshetti, Khushi Pandita, Pradnya Kothawade
+<ul>
+<li>重點：系統綜述八項結合 LLM、RAG、DRL 與多代理編排的 SOC 威脅分流與自主防禦研究，歸納傳統 SIEM 警報疲勞與直接導入基礎模型帶來的延遲、語法幻覺及間接提示注入（「promptware」）挑戰。據此提出 Aegis AI 概念架構，整合多租戶確定性優先 SIEM 平台、隨選 LLM 分析師與人機迴圈 SOAR 控制機制。</li>
+<li>連結：<a href="zotero://select/library/items/GGTWEXDG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35254285" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Practical Guardrails for Agentic AI and Model Context Protocol (MCP) Servers in Production: Architectural Patterns from JERICHO and WANAR AI</strong>，Wisnu Alfian Nur Ashar
+<ul>
+<li>重點：針對代理型 AI 透過 MCP 存取生產資源的提示注入、SSRF 與過度權限風險，從 JERICHO 與 WANAR AI 兩套實戰平台提煉確定性基礎設施護欄與三層 MCP 權限模型（唯讀、審計佇列、人工閘門變更）。各控制項均形式化為能力閘門不變量，並對應 OWASP 代理威脅清單與 NIST AI RMF 1.0。</li>
+<li>連結：<a href="zotero://select/library/items/QQU7H35X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24918649" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Machine Unlearning - Can AI Forget?</strong>，Nikita Jain, Snigdha Mishra
+<ul>
+<li>重點：透過 Removal、Retention 與 Robustness 三項評估指標比較重新訓練、SISA、影響函數、梯度上升、教師學生模型與 RMU 等六類機器遺忘方法。研究指明精確可證明遺忘受限於大規模基礎模型的擴展瓶頸，而 LLM 近似方法常屬偽遺忘且可能經再訓練或情境提示復原，並整理四項未來驗證方向。</li>
+<li>連結：<a href="zotero://select/library/items/KWPTISUQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24949276" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜Baek's DSR: Toward Controllable AI</strong>，Jinwoo Baek
+<ul>
+<li>重點：本文在 160M 至 12B 參數 Pythia 模型上進行三階段實驗建構 Baek's DSR 參數級機器遺忘框架：階段一於 12B 模型修改約 0.005% 參數（592,303 座標）達成 0% 目標召回率與 91.32% 保留準確率，但後續良性學習使知識重現；階段二採保護座標恢復與自適應干預於 12B 模型 6 組種子取得 2.08% 平均目標召回與 99.65% 保留準確率；階段三歷經 108 輪持續學習循環，以紀錄座標重用與主動重定位將良性更新下的目標召回由 20.25% 降至 0.81% 與 1.50%（重用較重定位節省約 41.7% 處理時間），然一般能力累積退化仍存且 36 輪顯式重學攻擊皆須回滾，階段四並提出尚未驗證的 Fixed-Reference Adaptive Rehabilitation（FRAR）框架。</li>
+<li>連結：<a href="zotero://select/library/items/4G5B6ZAR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24882769" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Owl 4B: Single-Pass Vision System-1 Guards Without OCR via Prefix-Cached Signals and Hard-Negative Replay</strong>，Krzysztof Pika
+<ul>
+<li>重點：基於 Qwen/Qwen3.5-4B 提出 4-bit QLoRA 視覺防護模型 Owl 4B（3.3 GB VRAM，與 Bullfinch 4B、Starling 4B、Falcon-Guard 4B 共享凍結基座權重），透過共享影像前綴 KV/DeltaNet 快取免除 OCR，在 1.02 秒中位延遲（p50）單次通過評分六項正交視覺訊號並結合未正規化 logit 能量輸出 ALLOW、ASK_HUMAN 或 BLOCK。於凍結 owl-bench（n=300）測試中 Owl 4B v2 達 99.2% 正常自動放行、0.0% 誤封鎖、100.0% 攻擊偵測（136/136）與 0.0% 靜默分布外失效，50/50 困難負樣本重放亦將 40 張反捷徑壓力測試誤封鎖率由 80.0% 降至 0.0%。</li>
+<li>連結：<a href="zotero://select/library/items/H9MBGHPW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24889495" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness</strong>，Yuanwei Wu, Kanye Ye Wang, Yicheng Li, Nanjun Zhou, Yunlong Mao, Sheng Zhong
+<ul>
+<li>重點：針對現有越獄攻擊評測在準則與成功定義上的分歧，本文系統化檢視 100 篇相關評測方法與指標論文，建構統一架構整理評測對象、判定機制與結果呈報方式。透過診斷案例與實驗，作者展示不完整準則與對無關文本改動的敏感性如何使評判器在回應未更助益原目標時給出高分，據此提出評測必要條件與結合任務特定證據的混合評測流程。</li>
+<li>連結：<a href="zotero://select/library/items/H72DDNRR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05583" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies</strong>，Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal
+<ul>
+<li>重點：本研究將提示注入形式化為上下文視窗內受信任指令與不可信資料混置引發的控制邊界違規，建立涵蓋輸入、檢索、工具輸出與持久記憶的威脅模型，並在三種架構與 GPT-4、Claude 3.5 Sonnet、Gemini 1.5 Pro 上進行 2,100 次實驗。結果顯示攻擊成功率隨自主性單調增加，自主代理下的記憶投毒達 94%（95% CI: 83.8%–98.2%）；提示層級防禦至多僅降低 3.2 個百分點，而工具權限閘控、記憶寫入過濾與來源追蹤等架構控制則將記憶投毒降至 11%。</li>
+<li>連結：<a href="zotero://select/library/items/F54J8JSJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04847" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses</strong>，Abrar Alotaibi, Muhammad Shahid Jabbar, Sadam Al-Azani, Moataz Ahmed
+<ul>
+<li>重點：本文以 24 個編碼欄位審計 217 篇來自 arXiv 與 Scopus 的越獄與提示注入防禦論文（其中 198 篇評測至少一項防禦，人工核驗模型編碼接受率達 99.0%）。結果顯示多數研究僅測靜態攻擊（高引用論文 63%、arXiv 抽樣 68%、僅 Scopus 抽樣 96%），極少設計針對該防禦的自適應攻擊（16%、11%、0%），驗證自動化評判器者僅 32%、32% 與 10%，在三種部署情境下至多僅 27% 論文報告完整所需資訊；作者據此提出九項報告檢核清單並釋出全部編碼與引文證據。</li>
+<li>連結：<a href="zotero://select/library/items/92QQAZ7N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.00254" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜For Research Purpose Only --- Jailbreaking Large Language Models with Jailbreaking Research</strong>，Wenxiang He, Linyi Li
+<ul>
+<li>重點：本文提出兩階段靜態越獄框架 JARC，無需輔助紅隊模型即以對齊研究語境包裝問題並透過函式呼叫填空引導輸出，在 GPT-5.1-Codex-Max、Gemini 3.1 Pro 與 Claude Sonnet 4.5 上平均取得 80.7% 攻擊成功率（較現有基線高出 40 個百分點以上）並降低 token 消耗。作者並將 JARC 封裝為 Claude Code 的技能工作流自動生成多樣攻擊變體，顯示代理式工具呼叫、多步驟分解與跨階段轉移會帶來新的安全對齊攻擊面。</li>
+<li>連結：<a href="zotero://select/library/items/I7AB9V63" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.38450" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection</strong>，Leonardo Bruscagini de Lima, Jorge Valverde-Rebaza, Alexandre de Barros Barreto, Yuzo Iano
+<ul>
+<li>重點：本研究重析確定性前推論防禦 AETHON（規則層加校準 TF-IDF 邏輯迴歸）在 7,064 筆跨四個外部基準觀測上的表現，指出單憑計算效率或域內分數無法推論部署可用性。雖然其驗證 AUROC 為 0.9515，但外部巨集 AUROC 跌至 0.5500，操作閾值下偽陽性率達 0.6924 且誤拒 69.9% 的正常 NotInject 提示，而啟發式規則層無額外檢出增益。</li>
+<li>連結：<a href="zotero://select/library/items/JCPMKURE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.02318" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models</strong>，Saikat Mondal, Deeksha Varshney, Mamta, Lokesh Sahuji, Asif Ekbal
+<ul>
+<li>重點：為檢驗文化修辭對 LLM 安全對齊的衝擊，CulturaVerse 利用在地文化典故、象徵與比喻改寫英、孟加拉、印地、馬拉地、旁遮普與烏爾都六語有害查詢，並於黑盒單輪設定評測 13 個模型。結果顯示 Gemma3-27B 與 Gemini2.0-Flash 平均攻擊成功率超過 93%，而 Krutrim-1 與 Sarvam-M 等印度語模型亦出現顯著安全脆弱性。</li>
+<li>連結：<a href="zotero://select/library/items/S6W6GE3F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.01116" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents</strong>，Johnny Song, Shih-Chieh Dai, Guanhong Tao
+<ul>
+<li>重點：針對大型語言模型代理呼叫未受信任第三方工具時可能遭受工具層級提示詞注入並導致有害程式碼執行的風險，本文透過比對工具文字描述與其實作程式碼摘要的一致性來偵測異常。在改編自開源儲存庫與基準的 503 個工具樣本（377 個注入與 126 個良性工具）上跨五款 LLM 評估並對比 PromptArmor、DataSentinel 等四種基線，取得 93.8% 整體偵測準確率。</li>
+<li>連結：<a href="zotero://select/library/items/T6JXR2WB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.39112" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Recoverable but Unused: Cross-Script Jailbreaks Are a Failure to Act on Meaning the Model Can Recover</strong>，Ruqiya Bin Safi
+<ul>
+<li>重點：針對指令微調模型對阿拉伯文或印地文原生請求拒答、卻回應 Arabizi/ITRANS/Leetspeak 改寫請求的現象，本文以不生成回答的語意還原測試排除拒答干擾，跨十款開源模型測得語意還原率高出參與度 22.0 至 80.5 個百分點（例如 Qwen3-4B 辨識 78.5% Arabizi 請求卻僅拒答 5%，原生文拒答率 94%）。在 12,000 筆回應中特定有害內容於任一改寫單元至多 4.5%（失守多以離題文字取代），加入免重訓的先解碼再回答提示可於 15 個測試單元中的 11 個提升拒答率並最高縮減 79% 差距。</li>
+<li>連結：<a href="zotero://select/library/items/PGNTC3ZB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.38925" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜An Explainable Graph Attention Network for Indirect Prompt Injection Detection in RAG Systems</strong>，V. Rudrani, Ch. D. V. Subba Rao
+<ul>
+<li>重點：為防範 RAG 系統中的間接提示詞注入，本文將文件句子以凍結的 DeBERTa-v3-base 編碼並依鄰接與餘弦相似度（&gt; 0.7）建圖，交由約 0.4M 參數的雙層 GAT 分類良性與惡意文件。在 10,000 筆平衡的金融與企業政策樣本上取得 99.80% 測試準確率與 0.998 F1，顯著優於準確率 87.93% 的關鍵字規則，惟跨領域與未見攻擊泛化性仍待驗證。</li>
+<li>連結：<a href="zotero://select/library/items/4GQFWBN8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.22214/ijraset.2026.85566" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Agentic AI: A Review and Proposed Framework</strong>，Ronit Raj Sharma, Abhijeet Kumar, Vishal Shrivastava, Akhil Pandey
+<ul>
+<li>重點：本文綜述 ReAct、工具學習與反思等代理式 AI 核心組件，並提出一套整合權限工具註冊表、權限檢查、可選人工核准閘門與稽核日誌的模組化管線設計。論文同時梳理任務成功、注入抗性與成本三類評估指標及長程規劃、隨機性重現等開放問題，屬設計綜述性質而無新增實驗數據。</li>
+<li>連結：<a href="zotero://select/library/items/NSNQUJU2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.22214/ijraset.2026.85609" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜A MIDDLEWARE SYSTEM FOR DETECTING AND BLOCKING MALICIOUS PROMPT INJECTION ATTACKS IN LLM-BASED APPLICATIONS</strong>，Melanie G Najera
+<ul>
+<li>重點：實作於提示詞送往生成模型前執行篩檢的本地端中介軟體，在無重新訓練或微調下比較規則偵測器、Qwen3-4B-Instruct-2507 評判器與採預設及開發集閾值的 Prompt Guard。於 <code>deepset/prompt-injections</code> 116 筆保留測試集（含 60 筆注入）上，Qwen 召回率達 66.67%（F1 79.21%、1 筆誤報）但 CPU 平均耗時 29.15 秒，調低閾值的 Prompt Guard 耗時 0.261 秒且測試集零誤報但僅檢出 15 筆，規則法低於 1 毫秒僅檢出 4 筆；診斷集顯示引用攻擊語句或非注入有害請求易致誤報，且評估僅量測分類而非下游攻擊成功率。</li>
+<li>連結：<a href="zotero://select/library/items/RXIR8PM3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://scholarworks.lib.csusb.edu/etd/2552" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜ResNet34-Based Galaxy Morphology Classification with Machine Unlearning</strong>，Nayna Potdukhe, Priyani Sabde, Pooja Aaglave, Meet Upadhye, Smit Barmate, Siddhesh Ratnaparkhi
+<ul>
+<li>重點：針對 Galaxy Zoo 2 等公民科學天文資料集存在志工標註雜訊且常規微調無法移除錯標樣本影響的問題，在 61,578 張影像訓練 ResNet34 三分類模型（驗證準確率 85.58%、macro-F1 75.15%）後，比較梯度上升遺忘、Fisher 遺忘與完全重訓對約 10–12% 錯標樣本的清除效能。梯度上升速度最快（103.6 秒使遺忘集準確率降至 11.01%），完全重訓保留度最高（99.64%，耗時 2649.4 秒），實驗亦發現數值穩定項過小時 Fisher 遺忘會對低重要性參數注入大量雜訊導致模型崩潰。</li>
+<li>連結：<a href="zotero://select/library/items/I3A7TIWF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.35940/ijsce.b3712.16020526" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜Red-Teaming a Sovereign LLM, Its Reasoning and Its Training Stages</strong>，Hatef Otroshi Shahreza
+<ul>
+<li>重點：針對系統提示詞保密指令的有效性，對主權開放模型 Apertus v1.5 與另外五個模型家族跨六種語言及推理模式進行紅隊測試，以合成個人紀錄評估直接揭露、修正誘餌、是非驗證、衍生值查詢、推理洩漏與授權檢查。實驗顯示即使設有保密指令，Apertus 8B 與 70B 在修正誘餌攻擊下仍分別於 96% 與 95% 的請求中外洩資訊，推理軌跡亦可能在最終答案保留下洩漏機密紀錄，且後訓練並未穩定改善安全性。</li>
+<li>連結：<a href="zotero://select/library/items/QKHPVQCZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32710" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Persistent Jailbreak Backdoor Attack</strong>，Haichuan Zhang, Xinyu Sun, Shih-Chieh Dai, Zhiyuan Zhong, Guanhong Tao
+<ul>
+<li>重點：針對既有越獄後門易因行為分佈差異被安全對齊或防禦偵測的問題，提出持續性越獄後門攻擊 PJBack，於 LLM 解碼期間縮小乾淨輸入與觸發詞條件續寫間的散度並加入延遲回應機制。在涵蓋五個模型家族、7B 至 70B 參數量的八個 LLM 上評估，PJBack 取得 93.9% 平均攻擊成功率並繞過全部七種受測防禦方法，同時維持良性任務效用。</li>
+<li>連結：<a href="zotero://select/library/items/5DSWQT84" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29217" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2026｜Red-Teaming a Sovereign LLM, Its Reasoning and Its Training Stages</strong>，Hatef Otroshi Shahreza
+<ul>
+<li>重點：針對開源權重 LLM 系統提示詞中保密指令的有效性，對主權模型 Apertus v1.5 與其他五個模型家族跨六種語言及推理模式進行紅隊測試，使用合成個人紀錄評估直接揭露、修正誘餌、是非驗證、衍生值查詢、推理洩漏與授權檢查。實驗顯示 Apertus 8B 與 70B 在修正誘餌攻擊下的機密外洩率分別達 96% 與 95%，驗證與衍生值查詢亦可在不暴露識別符下洩漏資訊，且即使最終答案保留，推理軌跡仍可能外洩機密紀錄，後訓練並未穩定提升安全性。</li>
+<li>連結：<a href="zotero://select/library/items/QFN5UKK5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32710" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Persistent Jailbreak Backdoor Attack</strong>，Haichuan Zhang, Xinyu Sun, Shih-Chieh Dai, Zhiyuan Zhong, Guanhong Tao
+<ul>
+<li>重點：針對既有越獄後門在觸發輸入與安全拒絕樣本間存在解碼行為差異、容易被後續安全對齊與防禦清除的問題，提出持久越獄後門攻擊 PJBack，在解碼期間縮小乾淨續寫與觸發條件續寫的散度並結合延遲回應（deferred-response）機制偽裝後門行為。在跨越五個模型家族、7B 至 70B 參數量的八個 LLM 上，PJBack 達到 93.9% 平均攻擊成功率並繞過全部七種受測防禦，同時維持良性任務效用。</li>
+<li>連結：<a href="zotero://select/library/items/RHDUFMNZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29217" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2027｜SchemaGuard: Structure-Aware Detection of Tool-Poisoning and Skill-File Attacks in the LLM Agent Tool Supply Chain</strong>，Salam Al-E’mari, Yousef K. Sanjalawe, Muder Almiani, Sharif Naser Makhadmeh
+<ul>
+<li>重點：針對 MCP 工具清單、參數描述與技能檔案的供應鏈投毒攻擊，提出准入期結構感知守衛 SchemaGuard，將候選檔案序列化為具型別與欄位邊界的表示法交由精簡微調模型判讀並結合輕量動態沙盒。在六類攻擊的 SchemaGuard-Bench 上達到隨機切分 F1 0.946 與 AUROC 0.981（未見攻擊類別保留 F1 0.883），處理成本較大型前沿 LLM 評判器低約兩個數量級。</li>
+<li>連結：<a href="zotero://select/library/items/PIFPJARI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.089268" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2027｜Intelligent Multilayer Defense-in-Depth Framework for Securing Local LLMs in Air-Gapped Networks</strong>，Sunghun Jang, Myoungrak LEE, Taeshik Shon
+<ul>
+<li>重點：基於 MITRE ATLAS 提出完全本地運行的五層縱深防禦框架以保護實體隔離網路中的 LLM，推論層引入語意漂移分數（SDS）比對初始意圖與代理執行軌跡。在 1600 筆基準測試中取得 97.6% 精確率、88.5% 召回率、92.8% F1、6.5% 誤報率與 91.0% 平衡準確率，且消融實驗顯示移除中間軌跡事件僅留端點觀察會使召回率從 84.0% 降至 59.0%。</li>
+<li>連結：<a href="zotero://select/library/items/TX5RBMJJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.090355" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li><strong>2026｜VAST: Compiling Grounded Vulnerability Scenarios into Verifiable, Multi-Step Environments for Evaluating LLM Red-Team Agents</strong>，Zhen Wan
+<ul>
+<li>重點：發表宣告式靶場編譯器 VAST，將漏洞情境與工作流加固層解耦，彙整 109 條種子邊與 1,387 個實例供可驗證多步驟紅隊評測。實驗顯示在 TopicServer 編譯層供應完整共享協議使三個前沿模型解出數從 12/90 升至 76/90，在 Docker/Linux 工作流 <code>ranges_v2</code> 達 69.8% 解出率，且血緣互斥切分下 SFT 仍存在明顯泛化瓶頸。</li>
+<li>連結：<a href="zotero://select/library/items/JVIHXVXZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.19465" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜TERM: Target-Free Jailbreak Defense via Entropy-Guided Residual Modulation</strong>，Yunkai Dang, Wanyu Zhang, Meiyi Zhu, Qi Fan, Tianyu Ding, Wenbin Li
+<ul>
+<li>重點：提出無需預設安全引導方向的推論期防禦 TERM，以各提示自身的預填充注意力熵作為校準基準，透過尺度正規化與時間累積熵偏移訊號對模型殘差更新進行有界縮放。在 Llama、Gemma 與 Qwen（含 Qwen3 0.6B 至 32B）對七種越獄攻擊與兩項過度拒答基準測試中，於有限延遲開銷下兼顧穩健性與低過度拒答。</li>
+<li>連結：<a href="zotero://select/library/items/77VK24NT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.13577" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2026｜What Survives the Shift from Text to Pixels? Conditional Protection against Prompt Injection in Image-Rendered Documents</strong>，Haoyang Liu et al.
@@ -280,9 +475,9 @@
 </ul>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-2205d16f">在地圖上查看</a><div class="rg"><h3>相關<span class="n">23</span></h3><ul><li><a href="10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a><span class="rs">如果把模型架構比成引擎，預訓練資料配比就是決定基礎模型能力邊界的數位 DNA，基準評測則是儀表板，少了它就只能在古德哈特定律的迷霧裡盲飛。</span></li><li><a href="01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a><span class="rs">情感腦認知（Affective &amp; Cognitive Neuroscience / NeuroAI）研究人類大腦怎麼在樣本極少、風險又高的社交…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19A_%E6%8F%90%E7%A4%BA%E6%B3%A8%E5%85%A5%E6%94%BB%E6%93%8A%E8%88%87%E5%B7%A5%E5%85%B7%E6%99%BA%E8%83%BD%E9%AB%94%E9%96%93%E6%8E%A5%E6%B3%A8%E5%85%A5%E9%98%B2%E7%A6%A6.html">提示注入攻擊與工具智能體間接注入防禦</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19B_%E8%B6%8A%E7%8D%84%E6%94%BB%E6%93%8A%E3%80%81%E8%87%AA%E5%8B%95%E5%8C%96%E7%B4%85%E9%9A%8A%E6%BC%94%E7%B7%B4%E8%88%87%E5%B0%8D%E6%8A%97%E5%BE%8C%E9%96%80%E6%8A%95%E6%AF%92.html">越獄攻擊、自動化紅隊演練與對抗後門投毒</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19C_%E6%A9%9F%E5%99%A8%E9%81%BA%E5%BF%98%E3%80%81%E5%BE%AE%E8%AA%BF%E5%AE%89%E5%85%A8%E9%80%80%E5%8C%96%E8%88%87%E5%9F%B7%E8%A1%8C%E6%9C%9F%E5%AE%89%E5%85%A8%E8%AD%B7%E6%AC%84.html">機器遺忘、微調安全退化與執行期安全護欄</a></li></ul><p class="more">另有 11 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-2205d16f">在地圖上查看</a><div class="rg"><h3>相關<span class="n">24</span></h3><ul><li><a href="10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a><span class="rs">如果把模型架構比成引擎，預訓練資料配比就是決定基礎模型能力邊界的數位 DNA，基準評測則是儀表板，少了它就只能在古德哈特定律的迷霧裡盲飛。</span></li><li><a href="01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a><span class="rs">情感腦認知（Affective &amp; Cognitive Neuroscience / NeuroAI）研究人類大腦怎麼在樣本極少、風險又高的社交…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19A_%E6%8F%90%E7%A4%BA%E6%B3%A8%E5%85%A5%E6%94%BB%E6%93%8A%E8%88%87%E5%B7%A5%E5%85%B7%E6%99%BA%E8%83%BD%E9%AB%94%E9%96%93%E6%8E%A5%E6%B3%A8%E5%85%A5%E9%98%B2%E7%A6%A6.html">提示注入攻擊與工具智能體間接注入防禦</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19B_%E8%B6%8A%E7%8D%84%E6%94%BB%E6%93%8A%E3%80%81%E8%87%AA%E5%8B%95%E5%8C%96%E7%B4%85%E9%9A%8A%E6%BC%94%E7%B7%B4%E8%88%87%E5%B0%8D%E6%8A%97%E5%BE%8C%E9%96%80%E6%8A%95%E6%AF%92.html">越獄攻擊、自動化紅隊演練與對抗後門投毒</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19C_%E6%A9%9F%E5%99%A8%E9%81%BA%E5%BF%98%E3%80%81%E5%BE%AE%E8%AA%BF%E5%AE%89%E5%85%A8%E9%80%80%E5%8C%96%E8%88%87%E5%9F%B7%E8%A1%8C%E6%9C%9F%E5%AE%89%E5%85%A8%E8%AD%B7%E6%AC%84.html">機器遺忘、微調安全退化與執行期安全護欄</a></li></ul><p class="more">另有 12 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

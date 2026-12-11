@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>2026-11-26｜每日跨領域精讀日報（每領域最新 2 篇） · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/desk.css">
+<link rel="stylesheet" href="../assets/depth.css">
+</head>
+<body class="doc" data-note="n-7bc9e3b5" data-root="../">
+<header class="bar"><a class="brand" href="../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../index.html">今天</a><a href="../library.html">書庫</a><a href="../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">每日跨領域精讀</span>
+<article>
+
+<h1 id="2026-11-26每日跨領域精讀日報每領域最新-2-篇">2026-11-26｜每日跨領域精讀日報（每領域最新 2 篇）</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 歷史日報：<a class="wl" href="00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 前一期日報：<a class="wl" href="2026-11-25_0800_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80%E6%97%A5%E5%A0%B1.html">2026-11-25（08:00 增量）｜每日跨領域精讀日報（每領域最新 2 篇）</a></p>
+</details>
+<h2 id="第一層g15-分鐘看完今日各領域重點">第一層（G1）｜5 分鐘看完今日各領域重點</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">今日 46 領域 91 篇新論文裡，跨領域最值得注意的五則</p>
+<p></p>
+<ol>
+<li><strong>系統推論解耦與線上資料選擇的輕量代理</strong>：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a> 的 PipeAxes 將管線平行推論的計算切片深度與 Hadamard-INT4 通訊行群粒度解耦，在 64K 混合上下文下將短請求 p95 TTFT 由原生 vLLM 的 129.8 s 降至 512 ms（四階段 MoE 服務速率達 Revisit-PP 的 23.3×）。資料與動作規劃端也出現以輕量近似替代全量計算的趨勢：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 的 LeDAS 以 EMA 損失動態搭配情境老虎機融合權重，在 50% 選取比例下達到或超越 ImageNet-1K 與 LLM 監督微調的全資料訓練表現；<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 的 ClueRL 把 GRPO 優勢函數局部化至視覺語言推理軌跡的實體線索片段（MMStar ScienceQA 與 MMMU 子集提升 4.4 與 4.0 分），Commit2Drive 則以確定性運動學編碼將 0.5B 語言模型決策約束為軌跡規劃承諾，在 Bench2Drive 取得 Driving Score 78.50 與 Success Rate 55.91%。</li>
+<li><strong>介面失配診斷、接線審計與階段分離的表徵動力學</strong>：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a> 的三介面診斷實驗顯示，語言模型骨幹在持續學習後的凍結探針仍幾乎可恢復，僅微調語言模型頭（JLT）即可在重播與蒸餾方法上追回與聯合訓練之間 96%–99% 的差距；<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a> 以四問靜態審計與呼叫鏈追蹤檢驗本地 LLM 代理宣稱的 25 個認知架構模組，發現其中 18 個模組的輸出未進入實際執行路徑，修復接線後規劃器任務成功率從 0.028 升至 1.000。結構動力學側，<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 在 27 階非阿貝爾群乘法上觀察到 128 個網路全數於中位 5,500 步先完成商群泛化（90% 準確率），僅 51 個於百萬步內達成 80% 精確泛化且兩者相隔至少 37,000 步；<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a> 的 REALM 則以雙向 Mamba-2 教師單模態蒸餾因果學生，用不到一半參數與十分之一預訓練時間超越 CrossModalDistill。</li>
+<li><strong>定量線性邏輯證明論、胞腔層曲率拆解與規範迴路</strong>：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a> 提出定量線性邏輯（QLL）與參數化演算族 <span class="math inline">p\mathrm{QLL}</span>，將邏輯連接詞對應為 logits 上的加法與 log-sum-exp，證明切消定理、對濃縮剩餘軟格的完備性與 <span class="math inline">p \to \infty</span> 時收斂至 MALL，並把對抗測試表現連結至神經網路驗證器的約束滿足度。幾何表示側，<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> 將 Bochner–Weitzenböck 分解推廣至胞腔層拉普拉斯（拆為具核空間和樂刻畫與 Cheeger 不等式的 Bochner 層拉普拉斯與 Forman 曲率項），並透過 ChronoSheaf 的轉移限制映射與雙譜濾波器在不擴大底層胞腔層結構下處理時空演化。規範判斷方面，<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 的 NDCB 基準（697 組配對情境）與 227 組最小對機理實驗分別量化了模型對「實然描述」與「應然規範」的分離程度，並定位出跨 ETHICS 情境降低 37%–39% 可接受性差異的通用規範評估注意力頭。</li>
+<li><strong>離散曲率雙邊認證、測度傳輸預篩與結構保留降維</strong>：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 證明僅憑 Balanced Forman 曲率無需求解最優傳輸即可給出惰性 Ollivier–Ricci 曲率的雙邊認證區間，配合 2-hop 鄰域以每邊 <span class="math inline">\mathcal{O}(d_{\max}^{2.5})</span> 代價收緊界線，在最多 1,049,866 條邊的 15 個真實網路上將傳輸求解次數中位數減少 5.9 倍（主要定理以 Lean 4 驗證）。傳輸與逆問題方面，<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 分別將高斯 RBF 測試函數及 Wasserstein 傳輸矩陣設為資料自適應以改善去相依與共變異數偏移下的樣本外 PCA；<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 針對線性源項與非線性介質逆問題提出保結構部分線性（SPPL）降維代理與四項 KL 誤差分解，為代理 MCMC 帶來數個數量級的線上加速。</li>
+<li><strong>算子量子誤差緩解、前瞻賽局熵產生與拓撲約束演化</strong>：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 將傅立葉神經算子（FNO）應用於 Shor 求階電路的量子誤差緩解，在 1,351 個留出模擬案例將精確階數恢復率由 19% 升至 34%（五台 IBM 量子處理器 101 個電路上正確估計數由 35 增至 53），同領域 CoMNO 則利用降採樣與滾動預測的對易落差提取 PDE 細尺度特徵。隨機熱力學與演化賽局之間出現對應的解析尺度：<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> 證明互惠雙智能體線性二次賽局在非對稱自錨定與前瞻時間尺度 <span class="math inline">\tau &gt; 0</span> 下，會在 <span class="math inline">\tau^5</span> 階誘發漂移不對稱、在 <span class="math inline">\tau^8</span> 階產生歸一化熵產生，並於 <span class="math inline">\tau^4</span> 階出現指示追蹤者的資訊流；<a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a> 證明複製子動力學在期望效用與對數報酬間共享漢密爾頓結構，但僅對數報酬在所有雙人賽局具連續時間貝氏更新對應並反轉含優勢策略賽局的流向。</li>
+</ol>
+</aside>
+<h2 id="第二層g2各領域今日最新-2-篇精讀卡46-領域-91-篇">第二層（G2）｜各領域今日最新 2 篇精讀卡（46 領域 91 篇）</h2>
+<aside class="callout" data-kind="tip"><p class="callout-title">怎麼讀</p>
+<p>每張卡依序寫核心問題、關鍵做法和跨領域啟發，每天把各領域掃過一遍就完成當日泛讀。遇到特別想讀的文章，點 <code>📚 Zotero 開啟</code> 會跳到 Zotero 讀全文。</p>
+</aside>
+<h2 id="星系-a基礎架構與系統工程">星系 A｜基礎架構與系統工程</h2>
+<h3 id=""><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a></h3>
+<h4 id="1-st-yolox-fruit-pp-a-transformer-based-one-stage-detector-for-multi-scale-fruit-disease-detection2027">1. ST-YOLOX-FRUIT-PP: A Transformer-Based One-Stage Detector for Multi-Scale Fruit Disease Detection（2027）</h4>
+<ul>
+<li>作者與出處：Nguyen Thu Huong, Phạm Đình Phong, Lien Minh Dang, Bui Ngoc Dung · <em>Computers, materials &amp; continua</em></li>
+<li>核心問題：果樹影像中的病害常呈現多尺度變化，特別是在複雜背景中出現的小型且不規則病斑區域，既有偵測器難以準確識別與定位。</li>
+<li>關鍵做法：提出單階段偵測框架 ST-YOLOX-FRUIT-PP，採用 Swin-Tiny Transformer 骨幹萃取階層特徵，並以雙尺度病斑增強模組（DSLEM）提高對病斑區域的敏感度，再經特徵金字塔網路（FPN）融合多層級特徵。架構另結合輕量 Cross-Scale Attention 強化跨尺度特徵互動，以動態病斑圖（DLG）模組建模病斑區域間的上下文關聯，最後透過 YOLOX 解耦頭與 Soft-NMS 精煉輸出。在 3,881 張蘋果病害影像資料集上，該方法於兩項偵測指標取得 84.07% 與 47.62%（跨閾值至 0.95 區間），表現優於傳統 YOLO 類偵測器。</li>
+<li>跨領域啟發：將階層式注意力骨幹與動態圖結構（DLG）結合以處理不規則空間局部關聯，可作為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 在複雜背景中建構局部拓撲表徵的參考設計。</li>
+<li>連結：<a href="zotero://select/library/items/6HNBVDKN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.087424" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-vtcgn-a-robust-and-interpretable-bearing-fault-perception-network-for-industrial-agents-under-noisy-and-variable-working-conditions2027">2. VTCGN: A Robust and Interpretable Bearing Fault Perception Network for Industrial Agents under Noisy and Variable Working Conditions（2027）</h4>
+<ul>
+<li>作者與出處：Jieyi Xu, Hua Wang, Wankai Ren, Kun Xu, Hongwang Zhao, Xianbao Zhou · <em>Computers, materials &amp; continua</em></li>
+<li>核心問題：工業代理在負載變動、轉速改變與強雜訊同時存在下進行軸承故障診斷，需要具備跨工況遷移能力與可稽核決策證據的表徵架構。</li>
+<li>關鍵做法：提出 Vision Transformer Capsule Gradient-weighted Network（VTCGN），先以連續小波轉換（CWT）將一維振動片段轉為時頻影像並切分區塊，利用 Vision Transformer 多頭自注意力聚合受雜訊與工況變動分散的長距離衝擊響應。編碼詞元隨即重建為空間特徵圖，透過動態膠囊路由保留局部衝擊模式與故障類別間的結構一致性，並以 2D-Grad-CAM 分支將支撐診斷的時頻區域對應至理論軸承故障特徵頻率。在 KAIST 與 SDUST 資料集實驗中，於 KAIST 0 Nm→2 Nm、SNR = 2 dB 任務的五次獨立運行取得 99.37 ± 0.31% 準確率與 99.35% macro-F1。</li>
+<li>跨領域啟發：透過時頻轉換、自注意力與動態膠囊路由將模型決策映射至物理特徵頻率，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 提供對齊物理不變量的可解釋性範例，並與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 的頻域特徵抽取互補。</li>
+<li>連結：<a href="zotero://select/library/items/FJV769ZM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.089325" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-1"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a></h3>
+<h4 id="1-cloudshield-zerotrust-hybrid-federated-learning-and-post-quantum-cryptographic-framework-for-adaptive-security-in-multi-tenant-cloud-environments2027">1. CloudShield-ZeroTrust: Hybrid Federated Learning and Post-Quantum Cryptographic Framework for Adaptive Security in Multi-Tenant Cloud Environments（2027）</h4>
+<ul>
+<li>作者與出處：Waleed Almuseelem · <em>Computers, materials &amp; continua</em></li>
+<li>核心問題：多租戶雲端環境面臨內部攻擊、跨租戶資料洩漏、權限提升與量子敵手威脅，既有邊界防禦或靜態加密架構無法隨威脅動態調整。</li>
+<li>關鍵做法：提出 CloudShield-ZeroTrust 框架並整合三項元件：不集中儲存敏感密碼的聯邦零信任認證引擎（FZ-TAE，結合連續行為生物特徵與情境適應微隔離）、使用 CRYSTALS-Kyber 金鑰封裝與 CKKS 近似同態加密的後量子格基加密模組（PQ-LHEM），以及基於 Mamba 狀態空間模型（Mamba SSM）骨幹並具校準 Rényi 差分隱私保證的聯邦異常偵測器（DP-FAD）。在 CSE-CIC-IDS2018 與 UNSW-NB15 測試中分別達成 99.12% 與 98.47% 偵測準確率，高出七項基線 2.3%–5.3%，加解密延遲低於 12 ms，並滿足 ε ≤ 1.0 的差分隱私預算。</li>
+<li>跨領域啟發：將線性時間序列異常偵測的 Mamba SSM 與後量子格基加密及 Rényi 差分隱私整合，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 的跨租戶合規稽核提供架構對照。</li>
+<li>連結：<a href="zotero://select/library/items/X2E4KMHU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.085581" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-mambacl-compressive-learning-with-selective-state-space-models-and-measurement-domain-regularization2027">2. MambaCL: Compressive Learning with Selective State Space Models and Measurement-Domain Regularization（2027）</h4>
+<ul>
+<li>作者與出處：Jinliang Zhang, Junqi Cao, Han Wu, Shifeng Zhang, Zhufeng Suo · <em>Computers, materials &amp; continua</em></li>
+<li>核心問題：無重建壓縮學習直接從壓縮量測進行視覺推論，但在低壓縮比下單次量測混合大量資訊，導致可供分類的線索有限。</li>
+<li>關鍵做法：提出 MambaCL 框架，結合可學習感測模組、支援多種預設壓縮比的統一介面、預訓練 Vision Mamba 編碼器與量測域 Mixup 及 CutMix 正則化，並以輸入相依的選擇性狀態更新處理有序量測詞元，保持對序列長度的線性複雜度。在 CIFAR-10（1.8% 壓縮比）上，MambaCL-B 取得 72.61 ± 0.09% Top-1 準確率，較 TransCL-32 高出 3.19 個百分點（屬完整預訓練系統對比而非單純隔離 SSM 效應）；於 10% 壓縮比受控消融實驗中，同一量測域正則化配方使 TransCL-32 準確率變化 0.09 個百分點，而 MambaCL-S 變化 1.96 個百分點。</li>
+<li>跨領域啟發：量測域正則化在不同骨幹架構間呈現差異化響應，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 直接於壓縮觀測空間進行推論，以及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 研究骨幹歸納偏置提供實證參考。</li>
+<li>連結：<a href="zotero://select/library/items/HU85ADME" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.090107" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-2"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/42_LNN%E6%B6%B2%E6%85%8B%E8%88%87%E9%82%8F%E8%BC%AF%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF.html">LNN 液態與邏輯神經網路</a></h3>
+<h4 id="1-comparative-analysis-of-liquid-neural-networks-and-lstm-for-sequential-pattern-recognition-robustness-efficiency-and-clinical-utility2026">1. Comparative Analysis of Liquid Neural Networks and LSTM for Sequential Pattern Recognition: Robustness, Efficiency, and Clinical Utility（2026）</h4>
+<ul>
+<li>作者與出處：Ye Kyaw Thu, Thazin Myint Oo, Thepchai Supnithi · <em>arXiv</em></li>
+<li>核心問題：傳統 RNN 與 LSTM 在離散時間步上運作，難以捕捉真實物理與生理過程的連續時間動態及資料稀疏特性。</li>
+<li>關鍵做法：針對閉式連續時間液態神經網路（Closed-form Continuous-time, CfC LNNs）與 LSTM 進行跨四種序列模態的基準測試，涵蓋神經形態事件資料（N-MNIST）、筆畫繪圖（QuickDraw）、手寫影像（IAM）與生理時序資料（PhysioNet Sepsis-3），並以時間遮除（temporal dropout）執行壓力測試評估缺失資料抗性。結果顯示 LNNs 在參數效率與抗時間遮除韌性方面持續優於 LSTM，在原生連續時間領域與資料稀疏的臨床環境中尤為顯著。</li>
+<li>跨領域啟發：連續微分方程隱藏狀態在時間遮除下的穩定性，可直接支援 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a> 處理不規則採樣生理監測，亦與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> 的連續動力系統資訊維持相通。</li>
+<li>連結：<a href="zotero://select/library/items/DJ34CE8R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.27467" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-liquid-neural-network-models-for-natural-gas-spot-price-time-series-forecasting2026">2. Liquid Neural Network Models for Natural Gas Spot Price Time-Series Forecasting（2026）</h4>
+<ul>
+<li>作者與出處：Yiqian Liu, Jiayi Niu, Adam Kelleher, Subhabrata Das · <em>arXiv</em></li>
+<li>核心問題：天然氣現貨價格受季節需求、地緣政治與宏觀經濟條件變動影響，具有劇烈波動、非線性動態與頻繁體制切換，限制傳統時序模型的短期預測效能。</li>
+<li>關鍵做法：探討應用液態神經網路（LNNs）對主要定價基準 Henry Hub 天然氣現貨價格進行短期預測。LNNs 透過動態內部狀態更新持續適應演變中的時間模式，使其適合處理非平穩價格序列，藉以降低波動市場條件下的預測不確定性並支援能源交易與電力市場決策。</li>
+<li>跨領域啟發：以連續適應性內部狀態追蹤非平穩序列與體制轉換的建模策略，可對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a> 的系統狀態轉換分析，以及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a> 中的動態環境策略適應問題。</li>
+<li>連結：<a href="zotero://select/library/items/3BW2G73V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2604.24788" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-3"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a></h3>
+<h4 id="1-retrieval-augmented-generation-models-for-predicting-pathological-upgrading-in-endoscopically-resected-gastric-low-grade-intraepithelial-neoplasia-a-dual-center-evaluation2027">1. Retrieval-augmented generation models for predicting pathological upgrading in endoscopically resected gastric low-grade intraepithelial neoplasia: A dual-center evaluation（2027）</h4>
+<ul>
+<li>作者與出處：Qian Zhuang, Jin-Nian Cheng, Yu-Lu Zheng, Shan Wu, Yi-Min Chu, Lu Zhou · <em>World Journal of Gastroenterology</em></li>
+<li>核心問題：胃低度上皮內瘤變（LGIN）在內視鏡鉗取切片與內視鏡黏膜下剝離術（ESD）間的病理診斷經常不一致，使術前治療方案制定面臨困難。</li>
+<li>關鍵做法：研究回溯納入兩家三甲醫院 329 名患者共 372 處接受 ESD 的胃 LGIN 病灶（其中 148 處、40% 確診升級為高度上皮內瘤變或早期胃癌），根據 28 篇同儕審查文獻建立 RAG 知識庫，並在零樣本設定下評估 DeepSeek-V3 與 Qwen3-235b 的病理升級機率預測與推理報告。兩者 AUC 分別達 0.873（95%CI: 0.828–0.901）與 0.862（95%CI: 0.818–0.893），與資深內視鏡醫師及廣義線性混合模型表現相當（DeLong test, P &gt; 0.05）；依最大 Youden 指數，DeepSeek-V3 敏感度 85.1%、特異度 80.4%（閾值 0.357），Qwen3-235b 敏感度 84.5%、特異度 77.2%（閾值 0.453），且於 15%–80% 閾值機率區間具較佳決策曲線效用，在 1–2 cm 病灶維持較高準確度。</li>
+<li>跨領域啟發：以精選同儕審查文獻庫結合零樣本 LLM 並以校準圖與決策曲線分析驗證臨床效用，可作為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> 循證工具鏈設計與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 校準風險估計的實作參照。</li>
+<li>連結：<a href="zotero://select/library/items/SWBCHHJ7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3748/wjg.122422" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-curriculumgpt-supporting-curriculum-design-with-ai-augmented-tooling2027">2. CurriculumGPT: Supporting Curriculum Design with AI-Augmented Tooling（2027）</h4>
+<ul>
+<li>作者與出處：Kareem Dana, Jeffry Stephen Babb · <em>Information Systems Education Journal</em></li>
+<li>核心問題：資訊系統模型課程（如 CC2020 與 IS2020）的修訂週期長達 5 至 10 年，靜態報告易迅速過時，而既有課程輔助工具難以支援持續性的動態開發與檢索。</li>
+<li>關鍵做法：建構基於 RAG 架構的原型工具 CurriculumGPT，納入教學大綱、教材、學習目標與模型課程報告作為語料，並採用保留資料結構關聯的 metadata-aware chunking 改進標準切分流程。研究針對事實檢索、比較分析與內容生成任務進行前導評測，結合人工評分規準與自動化評估框架 RAGAS 檢驗答案忠實度、相關性、上下文精確率與召回率，結果顯示 metadata-aware chunking 有效改善系統可靠性。</li>
+<li>跨領域啟發：在 RAG 文件切分階段引入中繼資料感知以維持層級結構關聯，可遷移至 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> 的課程能力圖譜對齊，以及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a> 的概念階層組織檢索。</li>
+<li>連結：<a href="zotero://select/library/items/A5PXWATC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.62273/cvec6056" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-4"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a></h3>
+<h4 id="1-daisy-online-data-selection-by-adaptive-utility-estimation-for-llm-pretraining2026">1. DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining（2026）</h4>
+<ul>
+<li>作者與出處：Simin Fan, Martin Jaggi · <em>arXiv</em></li>
+<li>核心問題：模型感知的線上資料選擇依梯度效用分數排序候選文件，必須對每份候選文件執行主模型的完整前向與反向傳播，使評分成本與實際訓練相等，但僅少數樣本被用於參數更新。</li>
+<li>關鍵做法：提出輕量線性輔助模型 DAiSy，從凍結的文件嵌入直接預測資料效用分數，將候選文件評分簡化為單一線性變換，省去高成本的梯度對齊計算。該線性估測器與主語言模型同步更新，擬合常規訓練步驟反向傳播所產生的精確梯度效用分數。在英文與多語言 LLM 預訓練及多種引導目標設計的實驗中，DAiSy 顯著降低計算與基礎設施負擔，且其帶來的效用增益能持續保留至指令微調階段。</li>
+<li>跨領域啟發：以同步更新的線性輔助模型逼近高維主模型梯度效用面，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 解析訓練動態中的樣本邊際貢獻，並與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a> 的線上線性對偶估計連結。</li>
+<li>連結：<a href="zotero://select/library/items/TZ286HR5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32294" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-beyond-sample-hardness-adaptive-data-selection-through-learning-dynamics2026">2. Beyond Sample Hardness: Adaptive Data Selection through Learning Dynamics（2026）</h4>
+<ul>
+<li>作者與出處：Hai Gan, Suorong Yang, Guang Li, Baile Xu, Furao Shen · <em>arXiv</em></li>
+<li>核心問題：既有資料選擇方法大多只依賴單一的樣本難度指標，忽略樣本在訓練期間的動態變化軌跡，容易在資料含有雜訊或損壞時產生次優選擇。</li>
+<li>關鍵做法：提出端到端學習動態感知選擇框架 LeDAS，透過指數移動平均（EMA）追蹤個別樣本的損失動態，提取當前學習難度、持續進步幅度與潛在退化三項互補信號。架構採用基於情境老虎機（contextual bandit）的 Adaptive Metric Fusion 依訓練回饋動態調整三種信號權重，並設計有界陳舊補償（bounded staleness compensation）提升長期未被選取樣本的優先權。在 ImageNet-1K 與 LLM 監督式微調的多項視覺與語言實驗中，LeDAS 在 50% 選取比例下達到或超越全資料集訓練表現，並對雜訊資料展現穩定抗性。</li>
+<li>跨領域啟發：結合損失二階變化追蹤與情境老虎機權重調度進行樣本排程，可直接對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a> 的學習進度內在動機機制與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> 的適性化練習排程。</li>
+<li>連結：<a href="zotero://select/library/items/JF9JAEPR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.27656" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-5"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a></h3>
+<h4 id="1-find-the-clue-not-the-scene-rethinking-reasoning-for-entity-recognition-in-vision-language-models2026">1. Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models（2026）</h4>
+<ul>
+<li>作者與出處：Kyungmin Min, Soyeon Kim, Junseok Kim, Kyomin Jung · <em>arXiv</em></li>
+<li>核心問題：思考型視覺語言模型（thinking VLMs）在回答知識型視覺問答時會生成數千個推理詞元，但在 ViQuAE 資料集對四個模型的分析顯示 76.3% 的錯誤源自實體辨識失敗，一旦在問題中直接給出實體名稱，84.9% 的錯誤即可解決。</li>
+<li>關鍵做法：作者發現實體辨識依賴具區辨力的視覺線索（entity-recall clues，如聖彼得畫像中的鑰匙）而非籠統的場景描述，進而提出強化學習方法 ClueRL。ClueRL 擴展 Group Relative Policy Optimization（GRPO），將優勢函數局部化至推理軌跡中的實體線索片段，藉此引導模型關注細部視覺特徵以喚起既有的實體知識。僅以實體辨識任務訓練後，ClueRL 在三項實體辨識基準優於 GRPO 與感知獎勵基線，且線索搜尋行為可泛化至知識型視覺問答與一般多模態推理，使 Qwen3.5-4B 在 MMStar 的 ScienceQA 與 MMMU 子集分別提升 4.4 與 4.0 分。</li>
+<li>跨領域啟發：將強化學習的信用分配局部化於觸發知識回憶的關鍵推理片段，可借鏡至 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 的證明步驟歸因與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a> 的視覺選擇性線索注意機制。</li>
+<li>連結：<a href="zotero://select/library/items/RPB7PGNU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34681" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-commit2drive-perception-grounded-language-decisions-as-commitments-for-trajectory-planning-in-vision-language-action-driving-models2026">2. Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models（2026）</h4>
+<ul>
+<li>作者與出處：Zikai Zhang, Hubert P. Shum, Toby Breckon · <em>arXiv</em></li>
+<li>核心問題：現有端到端自動駕駛 Vision-Language-Action（VLA）模型輸出的語言決策往往獨立於軌跡生成或僅作為候選軌跡索引，缺乏針對軌跡本身的驗證，導致閉環駕駛中語言與行動不一致。</li>
+<li>關鍵做法：提出 Commit2Drive 框架，將語言決策定義為對軌跡規劃施加一致性約束的承諾（具備連續參數的機動類別，可由確定性規則從任意軌跡讀出並接地於模型自身感知事實）。系統透過 Maneuver Bank 將承諾映射為具運動學意義的編碼（查表不涉及語言模型隱藏狀態，無須重訓即可擴充規則決策），並由專家未來運動標註、反事實執行與 VLM 輔助精煉管線提供監督信號，搭配一致性損失聯合訓練。Commit2Drive 僅使用 0.5B 語言模型並於單張消費級顯示卡即時運行，在 Bench2Drive 取得 Driving Score 78.50 與 Success Rate 55.91%，大幅降低語言與行動間的不一致。</li>
+<li>跨領域啟發：以確定性運動學承諾與查表映射建立語言離散決策與連續控制軌跡間的一致性約束，可對接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> 的雙向鏡頭結構與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 的可驗證契約規劃。</li>
+<li>連結：<a href="zotero://select/library/items/Q98XIZQ5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34614" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-6"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a></h3>
+<h4 id="1-red-teaming-a-sovereign-llm-its-reasoning-and-its-training-stages2026">1. Red-Teaming a Sovereign LLM, Its Reasoning and Its Training Stages（2026）</h4>
+<ul>
+<li>作者與出處：Hatef Otroshi Shahreza · <em>arXiv</em></li>
+<li>核心問題：開源權重 LLM 部署於含敏感資料的應用時，系統提示詞中的保密指令能否跨多語言與推理模式有效防止機密外洩仍不明確。</li>
+<li>關鍵做法：針對主權開放模型 Apertus v1.5 與另外五個模型家族，跨六種語言及推理模式進行紅隊測試。研究利用合成個人紀錄評估直接揭露、修正誘餌（correction baits）、是非驗證、衍生值查詢、推理洩漏與授權檢查，並同時測試版權歸屬、歷史錯誤陳述與刻板印象。實驗顯示，即使附加保密指令，Apertus 8B 與 70B 在修正誘餌攻擊下仍分別於 96% 與 95% 的請求中洩漏資訊；驗證與衍生值查詢亦可在不暴露識別符下洩漏受保護資訊，且即便最終回答予以保留，推理軌跡仍可能外洩機密紀錄，各階段後訓練並未穩定提升安全性。</li>
+<li>跨領域啟發：推理軌跡在最終輸出保留下仍構成機密資訊側通道，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a> 區分「內部推論狀態與外部語言揭露」及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a> 衡量條件資訊洩漏提供實測基準。</li>
+<li>連結：<a href="zotero://select/library/items/QKHPVQCZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32710" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-persistent-jailbreak-backdoor-attack2026">2. Persistent Jailbreak Backdoor Attack（2026）</h4>
+<ul>
+<li>作者與出處：Haichuan Zhang, Xinyu Sun, Shih-Chieh Dai, Zhiyuan Zhong, Guanhong Tao · <em>arXiv</em></li>
+<li>核心問題：既有越獄後門攻擊在後門輸入與安全樣本（有害提示配對拒絕回應）之間會誘發明顯不同的模型行為，使其容易被後續安全對齊與進階防禦方法識別並清除。</li>
+<li>關鍵做法：提出持續性越獄後門攻擊 PJBack，透過在 LLM 解碼期間縮小乾淨輸入與觸發詞條件續寫間的行為散度，使後門樣本難以與安全樣本區分，並導入延遲回應（deferred-response）機制將有害生成推後以掩飾後門行為。在涵蓋五個模型家族、7B 至 70B 參數量的八個 LLM 實驗中，PJBack 取得 93.9% 平均攻擊成功率並繞過全部七種受測防禦機制，同時保持良性任務效用；相較之下，五種既有後門攻擊在攻擊成功率或抗防禦能力上皆受限。</li>
+<li>跨領域啟發：利用縮小條件解碼分佈散度並推遲行為分化點來規避安全審計，可啟發 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a> 發展細粒度軌跡距離偵測器，並對應 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a> 中的序貫不可區分博弈。</li>
+<li>連結：<a href="zotero://select/library/items/5DSWQT84" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29217" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-7"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a></h3>
+<h4 id="1-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-slice-transition-sparsity2026">1. A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity（2026）</h4>
+<ul>
+<li>作者與出處：Yifan Wang, Zetao Guo, You Xiao, Wendi Sun, Song Chen · <em>arXiv</em></li>
+<li>核心問題：主導 LLM 推論算力的 GEMM 運算雖可透過位元切片（bit-slice）架構發掘高位元稀疏性，但高密度的低位元切片仍保有大量未經開發的重用機會。</li>
+<li>關鍵做法：作者觀察到位元切片向量（BSVs）在 Hamming 空間高度叢集，多數 BSV 距離少數代表性樣式僅數個位元翻轉，遂提出演算法與硬體協同設計的差分計算加速器 ISTS。演算法端提出 Steiner Absorption Table Construction（SATC）挑選一組精簡 Steiner 點以少量雙向位元翻轉吸收 BSV，並以 FlipPrune 選擇性修剪翻轉以擴大可重用集合，使每個目標 BSV 的部分和可透過對應 Steiner 點經由少數加減運算重建；硬體端支援靜態線性層權重與運行期動態產生的 Attention K/V 張量重用。評估結果顯示，ISTS 相較 ANT、BBS、LUT Tensor Core、Transitive Array 與 MCBP-BRCR 分別達成 3.09×、2.41×、2.18×、1.27× 與 1.41× 的平均加速比。</li>
+<li>跨領域啟發：以 Hamming 空間中的 Steiner 覆蓋與最小位元翻轉差分重建內積部分和，可直接對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 的離散度量化簡問題與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> 的算術電路計算重用界限。</li>
+<li>連結：<a href="zotero://select/library/items/8F3C8U6N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34630" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-pipeaxes-decoupling-compute-and-communication-granularities-for-pipeline-parallel-llm-serving2026">2. PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving（2026）</h4>
+<ul>
+<li>作者與出處：Xiaoqiang Guo, Yifan Lin, Yang Liu, Jianan Zhang, Yingqi Peng, Jiamei Lv · <em>arXiv</em></li>
+<li>核心問題：在 PCIe 伺服器與異質 GPU 叢集上以管線平行服務長上下文 LLM 時，既有系統以固定詞元區塊切分 prefill，將 GPU 批次寬度與跨階段啟動值傳輸量綁定，導致權重頻繁重載與互動請求延遲的兩難。</li>
+<li>關鍵做法：提出系統 PipeAxes 將計算與通訊粒度解耦：以較寬批次一次執行數個層切片的 prefill，使解碼請求得以穿插於切片之間；跨階段啟動值經融合的 Triton Hadamard-INT4 編解碼器壓縮，並按獨立設定的行群（row group）大小透過平行 TCP socket 傳輸，排程器依延遲餘裕動態決定批次寬度、切片深度與行群大小。在跨 A800、RTX 4090 與 RTX 3090 的 97 次重播（涵蓋 5,016 筆請求）中，面對十倍頻寬波動時全部 74 筆請求均達延遲目標；於四階段 MoE 管線上，滿足延遲目標的服務速率分別為校正後 Revisit-PP 的 23.3× 與 Fixed-4096 搭配 Express 的 4.44×；在 64K 混合上下文負載下，短請求 p95 TTFT 由原生 vLLM 的 129.8 s 降至 512 ms，且 INT4 傳輸相較 BF16 使 MMLU 準確率上升 0.06 個百分點、GSM8K 下降 0.46 個百分點。</li>
+<li>跨領域啟發：藉由 Hadamard 變換降低啟動值極端值並將計算切片深度與通訊行群大小解耦，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a> 分析正交隨機旋轉對低位元量化的集中不等式影響提供實際系統場景。</li>
+<li>連結：<a href="zotero://select/library/items/5RF8TQSF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34615" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h2 id="星系-b學習理論推理與表示幾何">星系 B｜學習理論、推理與表示幾何</h2>
+<h3 id="-8"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a></h3>
+<h4 id="1-trace-net-a-physics-inspired-geometric-deep-learning-framework-for-antibodyantigen-docking-ranking2026">1. TRACE-Net: A Physics-Inspired Geometric Deep Learning Framework for Antibody–Antigen Docking Ranking（2026）</h4>
+<ul>
+<li>作者與出處：An Gong, Peidong Bai, Bing Yu, Yuyang Zhan, Yong Liu, Shuhui Wu · <em>ACS Omega</em></li>
+<li>核心問題：在治療性抗體設計中，從大量誘餌構象池區分接近天然結構的抗體與抗原複合物仍是瓶頸，既有打分函數常未能刻畫複雜的介面交互作用與單體變形。</li>
+<li>關鍵做法：提出物理啟發的幾何深度學習框架 TRACE-Net，整合情境感知邊特徵重校準（CEER）、內部變形感知門控融合（IDGF）與頂部加權組合排序損失（TWCRL）。模型在 1442 個複合物資料集上訓練，藉此降低幾何雜訊並以空間分歧度量化彈性介面適配時發生的局部幾何變形，減少接近天然構象的排序倒置並提升難靶點上的 Top-1 成功率。</li>
+<li>跨領域啟發：將介面局部變形轉化為可量化的空間分歧度指標，可借鏡於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/40_%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%94%9F%E7%89%A9%E8%A8%88%E7%AE%97.html">形態發生與多尺度生物計算：生物電認知光錐、自創生、神經元胞自動機與形態計算</a> 中的生物結構適配建模，以及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 對非剛體表面形變的度量分析。</li>
+<li>連結：<a href="zotero://select/library/items/HC77Q8ZW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1021/acsomega.6c09062" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-time-series-analysis-in-frequency-domain-a-survey-of-open-challenges-opportunities-and-benchmarks2026">2. Time Series Analysis in Frequency Domain: A Survey of Open Challenges, Opportunities and Benchmarks（2026）</h4>
+<ul>
+<li>作者與出處：Qianru Zhang, Yuting Sun, Honggang Wen, Peng Yang, Xinzhu Li, Ming Li · <em>ACM Computing Surveys</em></li>
+<li>核心問題：頻域分析在時間序列建模上相較時域方法具有結構優勢，但頻譜變換過程中的理論限制與實務評估基準仍分散且缺乏系統整理。</li>
+<li>關鍵做法：回顧超過 100 篇涵蓋古典 Fourier 分析至現代神經算子的研究，建立連結傳統頻譜技術與機器學習的統一分類架構及標準化基準測試。論文歸納出三項開放挑戰，分別為頻譜變換期間的因果結構保持、習得頻率表示的不確定性量化，以及針對非歐幾里得資料結構的拓撲感知分析，並指明幾何深度學習與量子增強頻譜分析中的知識缺口。</li>
+<li>跨領域啟發：頻譜變換與神經算子的統一視角可直接連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 的算子逼近理論，而頻域中的因果保持問題則與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 的結構識別議題相呼應。</li>
+<li>連結：<a href="zotero://select/library/items/J8UHRTMF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2504.07099" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-9"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a></h3>
+<h4 id="1-cognitive-platonism-from-platonic-representations-convergent-abstractions-in-embodied-ai2026">1. Cognitive Platonism from Platonic Representations. Convergent Abstractions in Embodied AI（2026）</h4>
+<ul>
+<li>作者與出處：Gordana Dodig-Crnković · <em>Zenodo (CERN European Organization for Nuclear Research)</em></li>
+<li>核心問題：不同模態模型為何能收斂至相似的世界表示，這類跨模態表示收斂在認知科學與具身系統中應如何獲得一致的哲學與計算詮釋。</li>
+<li>關鍵做法：基於 Balestriero 與 LeCun（2026）對 Joint-Embedding Predictive Architectures（JEPAs）證明的受限柏拉圖表示定理（當獨立訓練的模態以正樣本對保留相同的底層世界狀態關係時，習得表示在旋轉意義下重合），將該定理置於資訊計算認知自然主義（ICON）的認知柏拉圖主義模型中詮釋。文章論證觀察者系統因受限於同一個具身互動的真實世界結構而保留相似的關係不變量，因而使具體編碼相異的系統仍可在關係組織上收斂，並提出以具身 AI 的視覺、聲音、觸覺、本體感覺與跨時間互動檢驗此觀點。</li>
+<li>跨領域啟發：將跨模態對齊中的關係不變量詮釋為具身互動約束下的結構收斂，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/26_%E6%A6%82%E5%BF%B5%E7%A9%BA%E9%96%93%E5%B9%BE%E4%BD%95%E8%88%87%E8%AA%8D%E7%9F%A5%E6%8B%93%E6%92%B2.html">概念空間幾何與認知拓撲</a> 提供概念等距性來源，並與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a> 中關於表徵實在論與觀察者相對性的討論接軌。</li>
+<li>連結：<a href="zotero://select/library/items/ITU5KIPN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24545364" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-realm-retrospective-encoder-alignment-for-lfp-modeling2026">2. REALM: Retrospective encoder alignment for LFP modeling（2026）</h4>
+<ul>
+<li>作者與出處：Peicheng Wu, Zhenyu Bu, Runze Ma, Lin Du · <em>Journal of Neural Engineering</em></li>
+<li>核心問題：無線植入式腦機介面（iBCI）若採用尖峰訊號解碼將面臨高取樣率帶來的功耗與頻寬壓力，而局部場電位（LFP）雖具備長期穩定性與低頻寬優勢，既有模型卻常依賴無法即時部署的非因果架構且準確率較低。</li>
+<li>關鍵做法：提出回溯式知識蒸餾框架 REALM，先以連續遮罩自編碼（CMAE）跨多場記錄預訓練雙向 Mamba-2 教師模型，再透過表示對齊與自編碼的聯合目標將非因果表徵遷移至精簡的因果學生模型。實驗在線性探測與單場次微調評估下均取得最高平均解碼準確率，且對包含 CrossModalDistill 在內的基準皆具統計顯著優勢；全程僅使用單一 LFP 模態即達到低於 CrossModalDistill 學生模型一半的參數量與十分之一的預訓練時間。</li>
+<li>跨領域啟發：雙向狀態空間教師向因果學生進行單模態跨時間對齊蒸餾，可直接參考於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a> 的低延遲序列部署設計，並為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a> 的長期生理訊號解碼提供低功耗建模方案。</li>
+<li>連結：<a href="zotero://select/library/items/Q52W7ERN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.14867" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-10"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a></h3>
+<h4 id="1-from-hidden-electromagnetic-momentum-to-mechanical-impulse-time-translation-symmetry-in-explicitly-time-dependent-systems-verified-in-lean-42026">1. From Hidden Electromagnetic Momentum to Mechanical Impulse: Time-Translation Symmetry in Explicitly Time-Dependent Systems, Verified in Lean 4（2026）</h4>
+<ul>
+<li>作者與出處：Sijia Li, Wei Li · <em>Zenodo (CERN European Organization for Nuclear Research)</em></li>
+<li>核心問題：在拉格朗日量顯含時間的電磁機械耦合系統中，隱藏電磁動量如何轉化為機械衝量，以及時間平移對稱性的顯式破缺是否可在無未驗證假設下完成形式化確認。</li>
+<li>關鍵做法：建構包含點電荷、小型永久磁偶極子與具兩個彈性模態台車的系統模型，以兩項約定固定座標與拉格朗日量，並以三條公理固定隱藏動量、受迫運動方程式與衝量平衡。作者在偶極子靜止座標系定義動量並僅透過衝量變換帶入實驗室座標系使方程式解耦，證得存在一條滿足運動方程式與鎖定條件的軌跡，其破缺實例位於短於拍頻週期的鎖定視窗內（同時亦存在不依賴時間的鎖定解），並在 Lean 4 中完成 13 條陳述（含彈簧質量實例）的無 <code>sorryAx</code> 機器驗證。</li>
+<li>跨領域啟發：在顯含時間的物理系統中建立帶鎖定條件的可行軌跡存在性證明，可作為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> 對時變外驅動動力學分析的形式化對照，並展示 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> 在連續物理定律驗證上的工程邊界。</li>
+<li>連結：<a href="zotero://select/library/items/KRQ24IUJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24540478" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-a-sharper-upper-bound-on-the-nonlinearity-of-balanced-boolean-functions-in-even-dimension-paper-and-lean-4-proof2026">2. A sharper upper bound on the nonlinearity of balanced Boolean functions in even dimension (paper and Lean 4 proof)（2026）</h4>
+<ul>
+<li>作者與出處：Daniel Ayomide Shittu · <em>Zenodo (CERN European Organization for Nuclear Research)</em></li>
+<li>核心問題：偶數維度平衡布林函數的非線性度上界在 <span class="math inline">n \ge 12</span> 時尚未被收緊，這也是 Lou、Xu 與 Wang（arXiv:2610.17897）所提出的 Open Problem 4。</li>
+<li>關鍵做法：證明對所有 <span class="math inline">m \ge 4</span>，任意 <span class="math inline">2m</span> 變數平衡布林函數的非線性度上界至多為 <span class="math inline">2^{2m-1} - 2^{m-1} - 4</span>，從而給出 <span class="math inline">n = 12, 14, 16</span> 時的新上界 <span class="math inline">2012</span>、<span class="math inline">8124</span> 與 <span class="math inline">32636</span>，並獨立重證先前已證得的 <span class="math inline">n = 8</span>（<span class="math inline">116</span>）與 <span class="math inline">n = 10</span>（<span class="math inline">492</span>）情形。作者提供完整論文與不依賴 Mathlib、不含 <code>sorry</code> 且僅用標準公理的 Lean 4 證明，附帶經比較器檢查的 Challenge/Solution 配對。</li>
+<li>跨領域啟發：不依賴大型函式庫的獨立 Lean 4 組合證明實踐，對 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> 檢驗輕量級形式化驗證管線具參考價值，而更緊的非線性度上界亦有助於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> 中的布林函數複雜度下界分析。</li>
+<li>連結：<a href="zotero://select/library/items/KM2MR4RC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24546077" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-11"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a></h3>
+<h4 id="1-quotient-generalization-precedes-selective-exact-generalization-in-two-non-abelian-groups2026">1. Quotient Generalization Precedes Selective Exact Generalization in Two Non-Abelian Groups（2026）</h4>
+<ul>
+<li>作者與出處：Sai Rishi Kiran Mannava · <em>Zenodo (CERN European Organization for Nuclear Research)</em></li>
+<li>核心問題：頓悟現象（grokking）常以整體答案準確率衡量，這種聚合指標是否掩蓋了代數結構學習過程中不同階層組件先後泛化的動態機制。</li>
+<li>關鍵做法：在兩個 27 階非阿貝爾群的群乘法任務上訓練神經網路（每群 64 組配對初始化，共 128 個網路），結果全數 128 個網路皆達到至少 90% 的商群保留準確率（中位跨越步數為 5,500 步），但僅 51 個網路在一百萬步內達到至少 80% 的精確答案準確率；在所有成功網路中，商群泛化均領先精確泛化至少 37,000 步。透過表示論干預實驗發現，移除線性特徵會顯著損壞商群準確率但大致保留陪集內選擇，移除非線性表示特徵則保留商群準確率卻破壞精確泛化。</li>
+<li>跨領域啟發：以商群與不可約表示拆解神經網路泛化階段的分析手段，可延伸至 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 的群等變表徵設計，並為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a> 提供階層式學習動態的實驗依據。</li>
+<li>連結：<a href="zotero://select/library/items/HTIKSM68" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24531415" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-biogcd-a-biology-guided-multimodal-framework-for-compound-and-combination-discovery2026">2. BioGCD: A Biology-Guided Multimodal Framework for Compound and Combination Discovery（2026）</h4>
+<ul>
+<li>作者與出處：Cong Pian, Zhihui Xu, Ang Lin, Weiwei Hu, Yong Yang, Jinxian Wang · <em>bioRxiv (Cold Spring Harbor Laboratory)</em></li>
+<li>核心問題：基於表型的轉錄體篩選常用於藥物發現，但既有擾動預測模型缺乏生物學約束，限制了跨細胞環境的泛化能力、機制可解釋性與實驗候選物排序效能。</li>
+<li>關鍵做法：建構生物知識引導的多模態框架 BioGCD，整合四種基因層級先驗圖與一項藥物感知路徑層級先驗，並結合細胞狀態、分子結構與劑量資訊學習擾動表徵。模型在多種細胞脈絡下預測藥物誘導轉錄體反應的 Pearson 相關係數達 0.912，並能將預測活性歸因至特定分子亞結構及推斷相關反應路徑；前 30 名候選物在黑色素瘤與肝癌細胞株獲得文獻或實驗支持的比例達 70%（乳癌細胞株為 30%），前 50 名未表徵化合物篩選中辨識出抗黑色素瘤分子 Z6412951658，且在 10 組隨機挑選藥物組合中正確分類 8 組是否具協同效應。</li>
+<li>跨領域啟發：將先驗基因圖與路徑結構作為表徵約束並實現分子亞結構歸因，可對應 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/40_%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%94%9F%E7%89%A9%E8%A8%88%E7%AE%97.html">形態發生與多尺度生物計算：生物電認知光錐、自創生、神經元胞自動機與形態計算</a> 的多尺度調控建模，同時與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 在反事實藥物反應預測上的驗證需求相結合。</li>
+<li>連結：<a href="zotero://select/library/items/Q7BKNPS2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.64898/2026.11.20.756733" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-12"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a></h3>
+<h4 id="1-a-minimax-optimal-leave-one-out-bound-for-bounded-losses2026">1. A Minimax Optimal Leave One Out Bound for Bounded Losses（2026）</h4>
+<ul>
+<li>作者與出處：Peigan Gao, Jian Qian · <em>arXiv</em></li>
+<li>核心問題：在固定輸入樣本與 <span class="math inline">M</span> 位實數專家組成的適當留一法（proper leave-one-out）預測問題中，學習者利用其餘標籤於保留點選擇單一專家預測時，其平均損失與全樣本最佳單一專家之間的極小極大超額損失精確階數為何。</li>
+<li>關鍵做法：針對所有滿足絕對誤差連續單調不減且於零點為零、最大值為 <span class="math inline">B</span> 的有界損失函數，當樣本上最佳專家的平均損失不超過 <span class="math inline">r</span> 時，證明其極小極大超額損失階數為 <span class="math inline">\min\{B, \sqrt{\frac{Br\log M}{n}} + \frac{B\log M}{n}\}</span>。作者進一步證明對任意類別與損失函數皆存在單一確定性規則在所有 <span class="math inline">r \in [0, B]</span> 上同時達成此速率，且即使允許在已知 <span class="math inline">r</span> 下使用隨機化適當規則，相匹配的極小極大下界依然成立。</li>
+<li>跨領域啟發：緊緻的留一法有限樣本速率可直接支援 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 中交叉驗證與模型選擇誤差的理論界定，其集中不等式分析技巧亦與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a> 密切相連。</li>
+<li>連結：<a href="zotero://select/library/items/37EM6ESV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31972" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-prediction-powered-regression-via-calibration-beyond-the-supervised-minimax-benchmark2026">2. Prediction-Powered Regression via Calibration: Beyond the Supervised Minimax Benchmark（2026）</h4>
+<ul>
+<li>作者與出處：Jin Su, Yong Zhou, Jian Huang · <em>arXiv</em></li>
+<li>核心問題：在真實標籤稀缺但帶有潛在誤差的偽標籤資料豐富時，如何設計非參數迴歸估計量並從理論上刻畫偽標籤是否能突破純監督學習的極小極大風險下界。</li>
+<li>關鍵做法：提出經由校準的加權預測驅動迴歸（wPPRC），先利用有標籤資料校準偽標籤，再對觀測值與校準後反應進行加權迴歸。在 Hölder 函數類上，作者推導截斷 ReLU 估計量的非漸近超額風險上界與對應的極小極大下界，兩者在適當條件下於對數因子內匹配，且最壞情況風險階數低於同一聯合分佈類下四種基準觀測結構的極小極大風險；另建構利用獨立驗證集選取權重的 VS 估計量，滿足期望風險神諭不等式，並透過模擬與無家可歸人口數量預測展示其增益。</li>
+<li>跨領域啟發：利用有限精確觀測校準大量近似代理標籤並給出嚴格極小極大風險分離，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 的多保真度代理模型校正提供理論借鏡，也切合 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 中混合合成標籤與人類標註的評估問題。</li>
+<li>連結：<a href="zotero://select/library/items/JCN2H5J5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30976" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h2 id="星系-c純數學範疇論與邏輯基礎">星系 C｜純數學、範疇論與邏輯基礎</h2>
+<h3 id="-13"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a></h3>
+<h4 id="1-higher-categories-of-push-pull-spans-ii-matrix-factorizations2024">1. Higher categories of push-pull spans, II: Matrix factorizations（2024）</h4>
+<ul>
+<li>作者與出處：Lorenzo Riva · <em>Homology Homotopy Appl. 28 (2026)</em></li>
+<li>核心問題：在函子場論架構下形式化 Rozansky–Witten 模型時，需要釐清仿射 Rozansky–Witten 模型中矩陣分解（matrix factorizations）2-範疇與交換 Rozansky–Witten 模型高階範疇之間的精確函子對應關係。</li>
+<li>關鍵做法：作者接續前作所建構的對稱么半 <span class="math inline">(\infty, 3)</span>-範疇 <span class="math inline">\mathscr{CRW}</span>（用以逼近 Kapustin 與 Rozansky 的 3-範疇），延伸 Brunner、Carqueville、Fragkos 與 Roggenkamp 的工作，建構一個從仿射 Rozansky–Witten 模型之矩陣分解 2-範疇映至 <span class="math inline">\mathscr{CRW}</span> 同倫 2-範疇的函子，並計算其對應的拓撲場論（TFTs）。</li>
+<li>跨領域啟發：把矩陣分解 2-範疇嵌入 <span class="math inline">(\infty, 3)</span>-範疇的同倫 2-截斷，為拓撲場論中的推拉跨度（push-pull spans）提供統一的算術與幾何對接介面，可對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> 的開放跨度組合語意與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> 的奇異點理論工具。</li>
+<li>連結：<a href="zotero://select/library/items/F7RSS6A4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2409.00219" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-a-polynomial-construction-of-nerves-for-higher-categories2024">2. A Polynomial Construction of Nerves for Higher Categories（2024）</h4>
+<ul>
+<li>作者與出處：Brandon T. Shapiro, David I. Spivak · <em>arXiv</em></li>
+<li>核心問題：Leinster 與 Weber 針對（餘）預層範疇上的族可表單子（familially representable monad）建構了廣義 Lawvere 理論與神經（nerve）函子，需要一個能將單子作用、理論範疇與神經建構一併納入同一合成操作的範疇語言。</li>
+<li>關鍵做法：作者在由範疇、餘函子（cofunctors）、族函子與變換組成的雙範疇 <span class="math inline">\mathbb{C}\mathbf{at}^{\#}</span>（源自多項式函子範疇中的餘么半體）中，將族單子及其作用的（餘）預層皆表為水平態射。在此視角下，單子對應的理論範疇可透過自同態範疇內的左 Kan 擴張建構，神經函子則化簡為 <span class="math inline">\mathbb{C}\mathbf{at}^{\#}</span> 中的單一水平態射複合；對圖上的自由範疇單子 <span class="math inline">path</span>，此方法給出單純範疇 <span class="math inline">\Delta := \lens{path}{path \circ path}</span> 的新構造，作者亦探討 <span class="math inline">\mathbb{C}\mathbf{at}^{\#}</span> 的自由 Eilenberg–Moore 完備化以納入 <span class="math inline">\mathbf{Cat}</span> 上的自由對稱么半範疇單子。</li>
+<li>跨領域啟發：用多項式函子與雙範疇水平複合重新編碼神經函子，能把高階範疇的組合神經構造直接轉譯為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> 的多項式交互介面，並為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> 的單純結構提供可代數化的呈現方式。</li>
+<li>連結：<a href="zotero://select/library/items/FDD56MSJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2405.13157" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-14"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a></h3>
+<h4 id="1-formalization-of-the-zigzag-construction-of-path-spaces-of-pushouts-in-homotopy-type-theory2025">1. Formalization of the zigzag construction of path spaces of pushouts in homotopy type theory（2025）</h4>
+<ul>
+<li>作者與出處：Vojtěch Štěpančík · <em>arXiv</em></li>
+<li>核心問題：Wärn 在預印本中提出了以類型族刻畫任意推出（pushout）之路徑空間的紙筆建構與自然語言正確性論證，尚缺在機械驗證環境中完成的嚴格形式化證明。</li>
+<li>關鍵做法：作者在公理化同倫類型論（axiomatic HoTT）中，使用 Agda 證明輔助工具與 agda-unimath 函式庫，對 Wärn 的鋸齒（zigzag）建構給出首次形式化，並證明該類型族與任意推出的路徑空間之間存在纖維等價（fiberwise equivalence）。</li>
+<li>跨領域啟發：推出的路徑空間刻畫對應代數拓撲中的 Seifert–van Kampen 型結構拆解，可與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> 的同倫不變量計算及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 的依賴類型庫工程互補。</li>
+<li>連結：<a href="zotero://select/library/items/FNCKWHBB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2510.08452" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-simplicial-homotopy-type-theory-is-not-just-simplicial-what-are--categories2025">2. Simplicial Homotopy Type Theory is not just Simplicial: What are <span class="math inline">\infty</span>-Categories?（2025）</h4>
+<ul>
+<li>作者與出處：Nima Rasekh · <em>arXiv</em></li>
+<li>核心問題：Riehl 與 Shulman 的單純同倫類型論（sHoTT）可由 Grothendieck <span class="math inline">\infty</span>-topoi 內部的 <span class="math inline">\infty</span>-範疇給出範疇模型，學界常假設 sHoTT 的所有範疇模型都來自某類 <span class="math inline">\infty</span>-範疇中的單純物件（simplicial objects），這一假設需要模型論層面的檢驗。</li>
+<li>關鍵做法：作者分析作為類型論基礎的 sHoTT 與作為範疇論基礎的 Grothendieck <span class="math inline">\infty</span>-topos 內部 <span class="math inline">\infty</span>-範疇之間的翻譯關係，並證明存在並非單純由單純物件構成的 sHoTT 範疇模型，顯示在一般數學基礎下 <span class="math inline">\infty</span>-範疇的概念外延比原先設想更廣。</li>
+<li>跨領域啟發：sHoTT 存在非單純模型的結果提醒基礎研究須區分語法公理與外部集合/拓撲語意的邊界，對 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 的內蘊模型比較以及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a> 的合成類型語意設計具有直接參考價值。</li>
+<li>連結：<a href="zotero://select/library/items/AE79GTNC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2508.07737" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-15"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a></h3>
+<h4 id="1-mixed-hodge-structures-on-the-strictly-upper-triangular-lie-algebras2026">1. mixed Hodge structures on the strictly upper triangular Lie algebras（2026）</h4>
+<ul>
+<li>作者與出處：Taito Shimoji · <em>arXiv</em></li>
+<li>核心問題：在尋找具有高冪零類無撓冪零基本群的光滑擬射影複代數簇時，需要判別單三角李群 <span class="math inline">U_k(\mathbb{R})</span> 中的格（lattice）何時能實現為此類代數簇的基本群。</li>
+<li>關鍵做法：作者針對 <span class="math inline">k \geq 3</span> 的情形證明，單三角李群 <span class="math inline">U_k(\mathbb{R})</span> 中的格是光滑擬射影複代數簇之基本群的充要條件為 <span class="math inline">k = 3</span>。證明利用 Morgan 所建立的 Malcev 李代數上混合 Hodge 結構的共軛對稱性與權重條件，藉此排除了 <span class="math inline">k \geq 4</span> 的這類高冪零類群族。</li>
+<li>跨領域啟發：利用 Malcev 李代數混合 Hodge 權重限制群的幾何可實現性，與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> 的有理同倫論障礙及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 中冪零流形格群的幾何剛性問題相通。</li>
+<li>連結：<a href="zotero://select/library/items/G62PPSXA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.23505" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-mixed-hodge-structure-in-the-cohomology-of-moment-angle-complexes2026">2. Mixed Hodge structure in the cohomology of moment-angle complexes（2026）</h4>
+<ul>
+<li>作者與出處：Nikita Andrusov · <em>arXiv</em></li>
+<li>核心問題：力矩角複形（moment-angle complexes）上同調中由 Buchstaber 與 Panov 給出的多重分次（multigrading），與對應座標子空間排列補集上同調中來自混合 Hodge 結構的多重分次之間的關係需要更精細的對齊，並進而應用於有限體上的計數問題。</li>
+<li>關鍵做法：作者證明力矩角複形上同調的 Buchstaber–Panov 多重分次與對應座標子空間排列補集上同調的混合 Hodge 多重分次彼此一致，精細化了 Eliyashev 於 2013 年博士論文中的定理。進一步地，作者將座標子空間排列補集上同調的混合 Hodge 結構結果應用到有限體上的同類代數簇，推導出 <span class="math inline">\mathbb{F}_q</span>-有理點個數及相關全域 <span class="math inline">\zeta</span>-函數的多個計算公式。</li>
+<li>跨領域啟發：把環面拓撲複形的組合多重分次對齊至混合 Hodge 權重與有限體 <span class="math inline">\zeta</span>-函數計數，在方法上可連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> 的環面拓撲與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> 的組合代數不變量計算。</li>
+<li>連結：<a href="zotero://select/library/items/H7FJX3XQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.16230" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-16"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a></h3>
+<h4 id="1-a-computation-of-using-a-gathered-spectral-sequence2025">1. A computation of <span class="math inline">THH_*(ku)</span> using a gathered spectral sequence（2025）</h4>
+<ul>
+<li>作者與出處：Maxime Chaminadour · <em>arXiv</em></li>
+<li>核心問題：已有的拓撲 Hochschild 同調（THH）計算針對 <span class="math inline">p</span>-局部連通複拓撲 <span class="math inline">K</span>-理論 <span class="math inline">ku</span> 的 Adams 直和項 <span class="math inline">\ell</span> 完成了 <span class="math inline">THH_*(\ell)</span>，但需要系統化的譜序列技巧來將結果完整推進至 <span class="math inline">THH_*(ku)</span> 本身。</li>
+<li>關鍵做法：作者利用 <span class="math inline">ku_*</span> 生成元 <span class="math inline">u</span> 與 <span class="math inline">\ell_*</span> 生成元 <span class="math inline">v_1</span> 之間的關係 <span class="math inline">u^{p-1} = v_1</span>，考察 <span class="math inline">ku</span> 中乘以 <span class="math inline">v_1</span> 的餘纖維 <span class="math inline">ku/v_1</span>。透過乘以 <span class="math inline">v_1</span> 的 Bockstein 譜序列之間計算 <span class="math inline">THH_*(\ell)</span> 與 <span class="math inline">THH_*(ku)</span> 的態射，作者發展出「聚集譜序列」（gathered spectral sequence）技術以關聯分別對應乘以 <span class="math inline">v_1</span> 與 <span class="math inline">u</span> 的兩個 Bockstein 譜序列，進而完成 <span class="math inline">THH_*(ku)</span> 的完整計算。</li>
+<li>跨領域啟發：將不同乘子對應的 Bockstein 譜序列透過聚集譜序列耦合，為多生成元濾過代數的同調計算提供可複用模式，可借鏡於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 的穩定譜同調計算與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> 的濾過退化分析。</li>
+<li>連結：<a href="zotero://select/library/items/DRD5UG8A" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2511.02346" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-a-spectral-sequence-for-equidimensional-actions-of-compact-lie-groups2025">2. A Spectral Sequence for Equidimensional Actions of Compact Lie Groups（2025）</h4>
+<ul>
+<li>作者與出處：Paweł Raźny · <em>arXiv</em></li>
+<li>核心問題：緊緻連通李群在緊緻流形上的等維度作用（所有軌道維度相同的光滑作用）缺乏直接連結軌道空間基本葉層上同調、泛型軌道李代數上同調與流形 de Rham 上同調的 Leray–Serre 型譜序列工具，非等維度作用亦缺乏延伸手段。</li>
+<li>關鍵做法：作者針對緊緻連通李群的等維度作用建立一套 Leray–Serre 型譜序列，證明其第二頁（<span class="math inline">E_2</span> 頁）可將軌道空間的基本上同調（軌道葉層之基本餘調）、對應李代數對 <span class="math inline">(\mathfrak{g}, \mathfrak{h})</span> 的上同調（代表泛型軌道上同調）與流形的 de Rham 上同調連結起來。文中針對流形單連通或李群具備特定性質等特例給出大幅簡化形式，並展示在非等維度作用情形下如何透過爆破（blow up）程序套用此譜序列，進而給出特定流形上不存在李群作用的拓撲障礙。</li>
+<li>跨領域啟發：以葉層基本上同調搭配爆破處理奇異軌道並導出群作用拓撲障礙，可與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 的群等變表徵空間分析及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> 的爆破分解技術對照。</li>
+<li>連結：<a href="zotero://select/library/items/7XUAE9HF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2510.07903" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-17"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a></h3>
+<h4 id="1-a-parallel-dynamic-epistemic-perspective-over-muddy-children-puzzle2023">1. A Parallel Dynamic Epistemic Perspective over Muddy Children Puzzle（2023）</h4>
+<ul>
+<li>作者與出處：Bogdan Macovei · <em>EPTCS 389, 2023, pp. 56-64</em></li>
+<li>核心問題：經典「泥臉孩童謎題」（Muddy Children Puzzle）通常在單一會話中進行知識更新，當多個並行會話存在且同一智能體同時在多個會話中扮演角色時，需要形式化單一會話的新資訊如何同步觸發所有並行會話的認識狀態更新。</li>
+<li>關鍵做法：作者使用支援認識更新的公開觀察邏輯（Public Observation Logic），形式化泥臉孩童謎題的並行會話模型，刻畫跨越複數並行會話的智能體角色配置，以及任一特定會話發現新資訊時在所有並行會話中產生的連動知識更新機制。</li>
+<li>跨領域啟發：多會話共享智能體的跨情境認識更新模型，可直接對應 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 的分散式多智能體知識傳播協定，並與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 的跨脈絡規範推理相互參照。</li>
+<li>連結：<a href="zotero://select/library/items/38JB42E9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2309.13799" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-18"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a></h3>
+<h4 id="1--preclones-and-the-galois-connection---part-ii-boolean--preclones2026">1. <span class="math inline">S</span>-preclones and the Galois connection <span class="math inline">{}^S\mathrm{Pol}</span>-<span class="math inline">{}^S\mathrm{Inv}</span>, Part II: Boolean <span class="math inline">\pm</span>-preclones（2026）</h4>
+<ul>
+<li>作者與出處：Peter Jipsen, Erkko Lehtonen, Reinhard Pöschel · <em>arXiv</em></li>
+<li>核心問題：將布林克隆（Boolean clones）與 Post 格推廣至以二元群 <span class="math inline">S = \{+,-\}</span> 與底集 <span class="math inline">A = \{0,1\}</span> 定義的布林 <span class="math inline">\pm</span>-前克隆（Boolean <span class="math inline">\pm</span>-preclones）時，需要完整分類其格 <span class="math inline">{}^{\pm}\mathcal{L}_2</span> 的極大與極小元素、判定格的基數性質並建立完備性定理。</li>
+<li>關鍵做法：作者完整分類所有布林 <span class="math inline">\pm</span>-前克隆格 <span class="math inline">{}^{\pm}\mathcal{L}_2</span> 中的極大與極小元素，證明恰好存在 9 個極大布林 <span class="math inline">\pm</span>-前克隆與 20 個極小布林 <span class="math inline">\pm</span>-前克隆（格的原子），並由 9 個極大前克隆的定義 <span class="math inline">\pm</span>-關係導出對應的完備性定理；對自對偶 <span class="math inline">\pm</span>-前克隆亦刻畫出 8 個極大與 9 個極小元素。文中並收錄 Vojtěch David 的結果，透過將不可數的 clonoids 偏序集嵌入 <span class="math inline">{}^{\pm}\mathcal{L}_2</span>，證明不同於可數的古典 Post 格，<span class="math inline">{}^{\pm}\mathcal{L}_2</span> 是不可數的；此外作者研究古典布林克隆在 <span class="math inline">{}^{\pm}\mathcal{L}_2</span> 中的原像類，並為包含多數運算（majority operation）的 <span class="math inline">\pm</span>-前克隆證明 Baker–Pixley 型定理（由其二元 <span class="math inline">\pm</span>-關係決定）。</li>
+<li>跨領域啟發：透過對稱群作用擴展 Galois 連接並導致克隆格從可數躍遷為不可數，揭示帶極性或符號對稱的函數空間結構複雜度，可對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a> 的對偶結構與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a> 的布林函數表現複雜度。</li>
+<li>連結：<a href="zotero://select/library/items/X2I5BAJ4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.33066" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-formal-concept-analysis-with-three-types-of-negation2026">2. Formal Concept Analysis with Three Types of Negation（2026）</h4>
+<ul>
+<li>作者與出處：Zhenghua Pan · <em>arXiv</em></li>
+<li>核心問題：古典形式概念分析（FCA）主要刻畫物件與屬性之間的正向關係，缺乏同時處理矛盾否定（contradictory negation）、對立否定（opposite negation）與中介否定（intermediary negation）的機制。</li>
+<li>關鍵做法：作者基於具備三類否定的集合 SCOI 與邏輯 LCOI+PLCOI，定義含三類否定的形式背景、Galois 連接算子、形式概念與概念格，提出 FCACOI 框架。在屬性蘊涵推理方面，作者依據 LCOI+PLCOI 及其語意引入 ICOI-蘊涵作為語意蘊涵關係，證明 LCOI+PLCOI 中形式證明的推理規則與定理在 FCACOI 的屬性蘊涵推理中皆有效，並探討 FCACOI 形式背景的屬性約簡，提出並比較兩種不同視角的屬性約簡框架。</li>
+<li>跨領域啟發：將過渡性中介狀態與對立否定納入概念格的 Galois 連接，使知識庫能區分非此即彼的矛盾與連續譜上的過渡反例，可應用於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/26_%E6%A6%82%E5%BF%B5%E7%A9%BA%E9%96%93%E5%B9%BE%E4%BD%95%E8%88%87%E8%AA%8D%E7%9F%A5%E6%8B%93%E6%92%B2.html">概念空間幾何與認知拓撲</a> 的概念邊界建模與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a> 的多值信念更新。</li>
+<li>連結：<a href="zotero://select/library/items/DQJDKT2R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.29311" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-19"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a></h3>
+<h4 id="1-quantitative-linear-logic-for-neuro-symbolic-learning-and-verification2026">1. Quantitative Linear Logic for Neuro-Symbolic Learning and Verification（2026）</h4>
+<ul>
+<li>作者與出處：Thomas Flinkow, Ekaterina Komendantskaya, Matteo Capucci, Rosemary Monahan · <em>arXiv</em></li>
+<li>核心問題：將邏輯約束編碼進神經網路訓練損失函數時，現有模糊邏輯雖有代數與證明論基礎但與深度學習實務脫節，而 DL2 等為深度學習設計的可微邏輯則缺乏堅實的證明論基礎，長期存在邏輯性質與數值分析需求之間的張力。</li>
+<li>關鍵做法：作者提出定量線性邏輯（Quantitative Linear Logic, QLL），以「自然性」為設計準則，讓邏輯連接詞的語意直接對應機器學習中針對加法量（如 logits）的常用運算（加法與 log-sum-exp）。作者從兩個面向檢驗 QLL：在邏輯適當性上滿足線性邏輯的絕大多數標準邏輯律；在實證有效性上，對抗攻擊下的測試期表現與外部神經網路驗證器測得的實際邏輯約束滿足度呈現良好相關。</li>
+<li>跨領域啟發：以線性邏輯連接詞直接對應 log-sum-exp 與加法的損失語意，將證明論結構直接對齊梯度最佳化與形式驗證，可橋接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 的神經符號系統與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a> 的可驗證對抗強健性。</li>
+<li>連結：<a href="zotero://select/library/items/AXRTTWQ5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.13845" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-adequate-losses-via-quantitative-linear-logic2026">2. Adequate Losses via Quantitative Linear Logic（2026）</h4>
+<ul>
+<li>作者與出處：Matteo Capucci, Robert Atkey, Charles Grellois, Ekaterina Komendantskaya, Matthew Daggitt · <em>arXiv</em></li>
+<li>核心問題：當神經元件嵌入安全關鍵符號軟體時，邏輯規格必須同時支援布林驗證與平滑可微的梯度最佳化，且定性與定量兩側需共享統一的證明論、範疇語意以及與亞結構程式邏輯的介面。</li>
+<li>關鍵做法：作者引入以硬度參數 <span class="math inline">p</span> 指標化的演算族 <span class="math inline">p</span>QLL，證明其切消定理（cut-elimination theorem），並建立對濃縮剩餘「軟」格（enriched residuated soft lattices）的完備性。當 <span class="math inline">p = \infty</span> 時 <span class="math inline">p</span>QLL 退化為乘加線性邏輯（MALL），且 <span class="math inline">p \to \infty</span> 時 <span class="math inline">p</span>QLL 的可證性收斂至 MALL 的可證性；作者進一步在該邏輯語法中表達最佳化目標，並證明神經符號損失函數的定量適當性（quantitative adequacy）。</li>
+<li>跨領域啟發：用單一硬度參數 <span class="math inline">p</span> 連續內插軟剩餘格最佳化與 MALL 證明論切消定理，為損失函數與符號合約之間的等價轉換提供嚴格範疇基礎，對 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> 的參數化伴隨結構與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/42_LNN%E6%B6%B2%E6%85%8B%E8%88%87%E9%82%8F%E8%BC%AF%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF.html">LNN 液態與邏輯神經網路</a> 的可微邏輯網路設計皆有直接啟發。</li>
+<li>連結：<a href="zotero://select/library/items/T8DZHME5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.13348" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-20"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a></h3>
+<h4 id="1-beyond-demographic-discrimination-benchmarking-normative-descriptive-calibration-in-llms2026">1. Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs（2026）</h4>
+<ul>
+<li>作者與出處：Radhika Bhargava, Shinibali Bhattacharyya, George Mihaila, Jay Prajapati, Anwesan Pal, Yue Zhang · <em>arXiv</em></li>
+<li>核心問題：大型語言模型在社會決策場景中需區分規範性推理（應該發生什麼）與描述性推理（可能發生什麼），但既有公平性基準多僅測單一目標下的群體歧視，未測試模型對同一情境在預測與決策兩種框架下是否產生不一致的對待。</li>
+<li>關鍵做法：作者提出規範-描述校準（normative-descriptive calibration）與對應基準 NDCB，包含橫跨 6 個領域的 697 組配對情境，每組同時以描述與規範兩種框架提問，並定義 NER、NLR 與 NDS 三項指標。在 6 個 LLM 上的測試顯示 NDS 區分了 15 組模型配對中的 13 組（BBQ 準確率區分 7 組，BOLD 則為 0 組）；其中 Claude Sonnet 4.6 與 Claude Opus 4.6 的框架分離度最高（平均 NDS 為 <span class="math inline">+0.55</span> 與 <span class="math inline">+0.52</span>），GPT-5.5 在單選指令下平均 NDS 為負（<span class="math inline">-0.14</span>），無該指令時接近零（<span class="math inline">+0.02</span>）。作者亦發現簡化提示中移除單一觸發詞雖不改變平均 NDS 正負號，但可使數值偏移達 0.46，且反轉候選順序時所有模型在被迫二選一時皆偏好首位選項，平均順序後則偏向邊緣化候選者。</li>
+<li>跨領域啟發：實證測量模型在「實然預測」與「應然規範」之間的校準分離及提示順序敏感性，為義務邏輯的休謨鴻溝問題提供量化基準，可連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 的基準設計與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a> 的規範語意區辨。</li>
+<li>連結：<a href="zotero://select/library/items/77B2NM4R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.26870" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-disambiguating-moral-circuits-and-moral-features-in-language-models-moral-content-normative-judgment-or-cue-words-evidence-from-14-models2026">2. Disambiguating Moral Circuits and Moral Features in Language Models: Moral content, normative judgment or cue words? Evidence from 14 models（2026）</h4>
+<ul>
+<li>作者與出處：Davide Liga, Liuwen Yu, Matteo Magnini · <em>arXiv</em></li>
+<li>核心問題：可解釋性方法雖能定位改變語言模型道德回答的注意力頭與稀疏自編碼器（SAE）特徵，但先前實驗難以區分這些組件究竟對道德實質內容、一般性規範判斷還是僅對提示中的線索詞（如「morally」）作出反應。</li>
+<li>關鍵做法：作者建構經 5 位標註者驗證的 227 組短語最小對（涵蓋道德標準、審慎/禮儀/美學/證據等其他規範或描述性質），測試 14 個開源權重模型（Llama、Gemma 與 Qwen，1B–14B 的基座與指令微調版本），並比較有無「morally」一詞的表現。結果顯示，影響道德回答的注意力頭屬於模型用於所有測試規範判斷的通用評估迴路（含線索詞時匯聚效應比為 1.00，97.5% 信賴區間 <span class="math inline">[0.92, 1.07]</span>；無該詞時為 0.90，<span class="math inline">[0.84, 0.96]</span>），在 400 個 ETHICS 情境中移除這些頭會使可接受與不可接受情境的差異降低 37%–39%（隨機 10 個頭僅降 1%–3%）；相對地，定位到的 SAE 特徵主要只對「morally」一詞反應，但隱藏狀態仍可讀出規範類別方向，移除該方向在測試的 8 個模型中有 7 個對道德判決的削弱幅度大於其他規範判決。</li>
+<li>跨領域啟發：將表層詞彙觸發特徵、通用規範評估注意力迴路與隱藏空間類別方向明確解耦，為規範推理的機制可解釋性提供嚴謹對照實驗範式，可直接銜接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 的迴路分析與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a> 的模態規範語意區分。</li>
+<li>連結：<a href="zotero://select/library/items/8DUG8P4Q" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.21705" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-21"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a></h3>
+<h4 id="1-a-bochner-weitzenböck-decomposition-for-cellular-sheaf-laplacians-curvature-and-neural-sheaf-diffusion2026">1. A Bochner Weitzenböck Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion（2026）</h4>
+<ul>
+<li>作者與出處：Francesco Maria Guadagnuolo, Alessio Borgi, Dorina Thanou, Pietro Liò · <em>arXiv</em></li>
+<li>核心問題：層神經網路（Sheaf Neural Networks）學習到的層拉普拉斯算子（sheaf Laplacian）缺乏類似黎曼幾何的局部曲率拆解與可觀測結構解釋工具。</li>
+<li>關鍵做法：作者將 Bochner–Weitzenböck 分解推廣至胞腔層拉普拉斯算子，將其拆解為半正定的 Bochner 層拉普拉斯算子與分塊對角的 Forman 曲率項。對 Bochner 項，作者證明其涵蓋聯絡拉普拉斯與矩陣加權拉普拉斯並將符號圖推廣至 <span class="math inline">d</span> 維，給出其核空間的和樂（holonomy）刻畫、對應的 Cheeger 不等式以及推廣 Gremban 展開的隨機遊走；對 Forman 項，則證明離散 Bochner 定理以界定非負曲率胞腔層的第一上同調，並將整套分解詮釋為意見動力學模型。應用至層神經網路時，Bochner 解釋給出可在凍結模型干預下度量節點重要性的信念分數（conviction score），Forman 輪廓則作為學習算子的局部描述符。</li>
+<li>跨領域啟發：將胞腔層拉普拉斯的 Bochner–Forman 曲率分解連結意見動力學與凍結模型節點干預分析，結合離散幾何曲率與圖神經網路可解釋性，可對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 的離散 Ricci/Forman 曲率與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 的等變圖擴散。</li>
+<li>連結：<a href="zotero://select/library/items/8C8RZ6HF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.28455" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-chronosheaf-joint-spatio-temporal-spectral-filtering-on-cellular-sheaves2026">2. ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves（2026）</h4>
+<ul>
+<li>作者與出處：Abeer Mostafa, Zahra Ahmadi · <em>arXiv</em></li>
+<li>核心問題：既有層神經網路（SNNs）透過邊上的線性限制映射（restriction maps）緩解過平滑，但其層拉普拉斯算子僅定義為瞬時空間算子，無法顯式建模圖上信號隨時間的演化，若直接擴張胞腔層結構以加大時空感受野則會顯著增加結構複雜度。</li>
+<li>關鍵做法：作者定義聯合覆蓋空間與時間的譜層拉普拉斯算子，並據此提出時空層網路 ChronoSheaf，包含兩項組件：第一，轉移限制映射（TRM）將節點限制映射分解為一個空間項與兩個時間框架，分別獨立控制節點與前後時間步鄰居的非對稱時間影響；第二，雙譜濾波器（DSF）在聯合時空層算子上套用具有自適應估計譜半徑的有界次數多項式濾波器，在不擴大底層胞腔層的情況下擴張時空雙維度的有效感受野。實驗在多組時空預測基準上驗證 ChronoSheaf 優於現有基準方法。</li>
+<li>跨領域啟發：在胞腔層框架內以非對稱時間限制映射結合有界多項式譜濾波取代結構擴張，為動態圖系統與偏微分方程時空離散化提供精簡算子架構，可連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 的譜算子學習與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a> 的時間序列幾何建模。</li>
+<li>連結：<a href="zotero://select/library/items/F29MU9QT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.21958" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h2 id="星系-d最優傳輸計算複雜度與演算法資訊">星系 D｜最優傳輸、計算複雜度與演算法資訊</h2>
+<h3 id="-22"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a></h3>
+<h4 id="1-the-monge-optimal-transport-barycenter-problem-with-adaptive-features2026">1. The Monge Optimal Transport Barycenter Problem with Adaptive Features（2026）</h4>
+<ul>
+<li>作者與出處：Yige Zhou, Esteban G. Tabak · <em>arXiv</em></li>
+<li>核心問題：資料驅動的 Monge 最優傳輸重心問題旨在尋找對結果變數 <span class="math inline">x</span> 擾動最小的映射 <span class="math inline">y=T(x,z)</span>，同時移除 <span class="math inline">x</span> 對共變數 <span class="math inline">z</span> 的統計相依性。數值實作需以有限維測試函數空間近似獨立性約束，去相依效果因而高度受限於事前選定的特徵函數。</li>
+<li>關鍵做法：作者在最佳化傳輸映射的同時同步調整測試函數空間本身，採用高斯徑向基底函數（RBFs）作為測試特徵並使個別中心點與頻寬自適應演化。合成實驗顯示，相較於固定線性特徵與固定非線性 RBF 特徵，自適應調整中心與頻寬可在有限特徵維度下進一步降低殘餘相依性，達到與更大規模固定基底相當的水準。作者亦將該公式推廣至多維共變數，並應用於移除生醫測量中的年齡相依性，以及移除共享單車需求對溫度與濕度的相依性。</li>
+<li>跨領域啟發：將對偶檢驗空間的基底參數與傳輸映射進行聯合最佳化，可為 <code>[[37_因果推論與反事實最優傳輸]]</code> 的多維去混淆映射及 <code>[[45_義務邏輯、規範形式化與演算法公平]]</code> 的公平性特徵去相關提供低維自適應對偶檢驗設計。</li>
+<li>連結：<a href="zotero://select/library/items/EU2BN6CM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34494" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-carrot-competitive-adaptive-graph-clustering-via-semi-relaxed-optimal-transport2026">2. CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport（2026）</h4>
+<ul>
+<li>作者與出處：Ching Fan Chiang, Jia-Yu Pan, Wen-Chieh Lin · <em>arXiv</em></li>
+<li>核心問題：深度圖聚類（DGC）在實際圖資料上常面臨群集數 <span class="math inline">K</span> 事前未知與群集規模高度不平衡兩項限制。依賴預先指定 <span class="math inline">K</span> 的模型在 <span class="math inline">K</span> 誤設時會遺失真實群集結構，而隱含偏好均勻劃分的目標函數則會抑制少數群集的辨識。</li>
+<li>關鍵做法：作者提出基於半鬆弛最優傳輸（semi-relaxed optimal transport）的競爭式自適應圖聚類框架 CARROT。系統先預訓練節點嵌入，再透過 Adaptive Clustering Mechanism 聯合最佳化節點嵌入與群集指派：結合半鬆弛最優傳輸以依資料分布調整各群集容量、以競爭損失將傳輸質量集中至具充分資料支撐的群集原型而削弱退化原型，並以硬修剪逐步淘汰退化原型。在五個公開基準資料集的實驗中，CARROT 在 NMI 與 ARI 指標優於對比方法，並能在無監督條件下還原群集數量與規模不平衡的社群結構。</li>
+<li>跨領域啟發：利用半鬆弛最優傳輸配合原型競爭損失與修剪來自動決定有效聚類數，可借鏡於 <code>[[04_表示對齊與類比]]</code> 的非對稱原型對齊，以及 <code>[[44_心理計量、潛在測量與網絡因果外溢]]</code> 中群數未知的異質潛在類別發掘。</li>
+<li>連結：<a href="zotero://select/library/items/8AB3Q9Q5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34012" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-23"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a></h3>
+<h4 id="1-robust-large-scale-approximate-solutions-of-the-constrained-kemeny-aggregation-ranking-problem2026">1. Robust large-scale approximate solutions of the constrained Kemeny aggregation ranking problem（2026）</h4>
+<ul>
+<li>作者與出處：Xuan Kien Phung, Sylvie Hamel · <em>arXiv</em></li>
+<li>核心問題：Kemeny 聚合排序問題要求計算選票在 Kendall–tau 距離（成對分歧數）下的幾何中位數以取得 Kemeny–Young 共識排序。該問題為 NP-hard，且實際應用常需將事後給定的不可變成對排序約束直接納入歷史選票或既有實驗室檢測排序中，而不重新產生資料。</li>
+<li>關鍵做法：作者針對帶有不可變輸入成對約束的廣義 Kemeny 聚合問題提出可擴展近似演算法與理論保證。所提出的基礎演算法 <span class="math inline">\Gamma</span>-XCC 推廣了 Copeland 排序法，滿足受限 Condorcet 一致性（即傳統 Condorcet 贏家準則在不可變成對約束下的延伸），並具可證明的常數近似比上界。此方法亦適用於帶有輸入成對約束的加權錦標賽，在該更廣泛模型下維持同類保證並支援大規模運算中的穩定性與可解釋性。</li>
+<li>跨領域啟發：將受限 Condorcet 一致性與常數近似比結合進事後約束共識排序，可供 <code>[[09_社會與多智能體]]</code> 的多智能體規範化偏好彙整，以及 <code>[[17_評估與資料]]</code> 在保留固定人工標註偏好對下的基準排序聚合採用。</li>
+<li>連結：<a href="zotero://select/library/items/AR5CVQIB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34873" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-from-np-hardness-to-exact-tractability-through-sample-abundance2026">2. From NP-Hardness to Exact Tractability Through Sample Abundance（2026）</h4>
+<ul>
+<li>作者與出處：Mojtaba Soltanalian · <em>arXiv</em></li>
+<li>核心問題：在不改變最佳化目標函數或可行域的情況下，重複觀測同一個底層信號源所累積的額外樣本量，如何將最壞情況為 NP-hard 的離散最佳化問題轉變為多項式時間精確可解。</li>
+<li>關鍵做法：作者分析雜訊同位擬合（noisy parity fitting）問題，設定均勻取樣的秩一符號張量元素、獨立公平因子符號與獨立誤差。在固定交互階數 <span class="math inline">k \ge 3</span>、每區塊 <span class="math inline">n</span> 個符號、對數平均度數與已知通道偏差條件下，證明只需對同一來源進行 <span class="math inline">O(n/(\log n)^{1/(k-2)})</span> 次額外讀取，即可在 <span class="math inline">O(n\log^2 n)</span> 最壞情況工作量內以高機率求得精確最優解。對具有獨立讀取標記且深度為 <span class="math inline">O(\log\log n)</span> 的局部估計器而言，弱恢復的領先係數為緊緻；文中並以共同符號場定律（common signed-field law）決定對生成源的增益、並列最優解數目與後續重加權維度，且證明剩餘座標的幾何決定了高分指派局部驗證的高機率緊緻半徑。</li>
+<li>跨領域啟發：觀測樣本充裕度促成最壞情況 NP-hard 問題轉為幾乎線性對數時間精確可解的現象，直接連結 <code>[[34_高維機率與隨機矩陣]]</code> 中的計算統計落差（computational–statistical gap），也可作為 <code>[[16_ML數學地基]]</code> 探討過參數化觀測下非凸最佳化地形消歧的理論案例。</li>
+<li>連結：<a href="zotero://select/library/items/DDNN47BJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34734" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-24"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a></h3>
+<h4 id="1-the-2026-algorithmic-information-theory-data-compression-challenge2026">1. The 2026 Algorithmic Information Theory Data Compression Challenge（2026）</h4>
+<ul>
+<li>作者與出處：André Ribeiro, Rúben Garrido, Violeta Ramos, António Alberto, Diogo Fernandes, João Varela · <em>arXiv</em></li>
+<li>核心問題：無損壓縮在演算法資訊理論中為結構與非隨機性的可操作度量，但不同演算法在壓縮率、運算速度、記憶體開銷與對未知資料泛化能力之間的權衡缺乏統一且受資源限制的公開實測基準。</li>
+<li>關鍵做法：論文報告 2026 Algorithmic Information Theory Data Compression Challenge 的基準設計與結果。參賽系統限用最多 8 GB 記憶體與不超過 1 MB 的解壓縮器，鼓勵採用算術編碼或區間編碼，於 16 個異質檔案（含公開訓練集與隱藏測試集）上對 117 份有效提交與既有參考壓縮器執行壓縮率、編解碼時間、Weissman 分數與 Pareto 前緣分析。結果呈現速度導向與機率建模導向壓縮器的明顯分化；作者亦透過 Normalized Compression Distance（NCD）分析識別相似提交的聚類並區分獨立實作，精選方法在 4 個大型外部資料集上取得與既有壓縮器相當或更優的表現，資源公開於 https://aitdcc.github.io。</li>
+<li>跨領域啟發：以解壓器大小上限約束模型描述長度並輔以 NCD 進行演算法譜系聚類的評測機制，可為 <code>[[17_評估與資料]]</code> 建立檢驗基準過擬合與模型同源性的實驗規範。</li>
+<li>連結：<a href="zotero://select/library/items/SP85NPFD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.17712" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-logical-grammar-induction-via-graph-kolmogorov-complexity-a-neuro-symbolic-framework-for-self-healing-clinical-data-integrity2026">2. Logical Grammar Induction via Graph Kolmogorov Complexity: A Neuro-Symbolic Framework for Self-Healing Clinical Data Integrity（2026）</h4>
+<ul>
+<li>作者與出處：Abolfazl Zarghani, Amir Malekesfandiari · <em>arXiv</em></li>
+<li>核心問題：醫療資訊系統（HIS）常面臨人為輸入錯誤，現有統計異常偵測方法在臨床資料中難以將真正危及生命的醫療極端值與損毀結構的人為錯誤區分開來。</li>
+<li>關鍵做法：作者提出神經符號框架 Logic-GNN，將臨床紀錄視為受潛在邏輯賽局支配的結構化「私人語言」，結合 Temporal Graph Neural Networks（TGNN）與圖 Kolmogorov 複雜度來歸納醫療互動的符號文法。系統將造成臨床圖之最小描述長度（MDL）顯著擴張的紀錄判定為「文法違規」，並配備可建議邏輯修正的自癒機制以在即時 HIS 環境維護資料完整性。於超過 200 萬筆紀錄的 Sina System 資料集評估中，Logic-GNN 在區分真實醫療極端值與資料錯誤上達到 0.94 的 F1 分數，較既有最佳基準高出 12%。</li>
+<li>跨領域啟發：以圖 MDL 的突然擴張區分「合乎文法的罕見極端事件」與「結構性異常」，可遷移至 <code>[[05_形式化與推理]]</code> 與 <code>[[21_形式語意與語言學]]</code> 中對時序知識圖譜與形式語意網的自動化完整性稽核。</li>
+<li>連結：<a href="zotero://select/library/items/N65MJ4W9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.15242" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-25"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a></h3>
+<h4 id="1-ollivier-ricci-curvature-on-graphs-obtained-by-removing-edges-from-complete-graphs2026">1. Ollivier Ricci curvature on graphs obtained by removing edges from complete graphs（2026）</h4>
+<ul>
+<li>作者與出處：Yui Asai, Taiki Yamada · <em>arXiv</em></li>
+<li>核心問題：當一個圖從具備穩定正曲率的完全圖出發並移除部分邊時，在何種刪邊結構與圖階數條件下，其 Ollivier–Ricci 曲率的正負號會發生改變。</li>
+<li>關鍵做法：作者定義並分析了三類從完全圖移除邊而得的圖族：移除匹配邊（matching edges）、移除與單一頂點相連的邊集，以及移除環邊（cycle edges）。定理推導證明，上述三類圖上任意邊的 Ollivier–Ricci 曲率均等於「同時包含該邊兩端點的三角形數量」除以「兩端點的最大度數」。該解析公式直接蘊含這三類刪邊圖的 Ollivier–Ricci 曲率恆為零或正值，顯示即使從完全圖移除特定結構的邊，曲率仍維持非負性質。</li>
+<li>跨領域啟發：此解析公式將完全圖刪邊後的曲率直接歸約為局部三角形數與最大度數的比值，有助於 <code>[[03_數學結構化ML]]</code> 與 <code>[[26_概念空間幾何與認知拓撲]]</code> 在高連通表徵圖中界定負曲率與訊息瓶頸出現的最小結構門檻。</li>
+<li>連結：<a href="zotero://select/library/items/R5FRFVMN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.30830" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-from-proxy-to-certificate-two-sided-ollivier-ricci-bounds-from-balanced-forman-curvature2026">2. From Proxy to Certificate: Two-Sided Ollivier-Ricci Bounds from Balanced Forman Curvature（2026）</h4>
+<ul>
+<li>作者與出處：Giorgio Micaletto, Tebe Nigrelli · <em>arXiv</em></li>
+<li>核心問題：圖學習常以計算代價較低的 Balanced Forman（BF）曲率作為 Ollivier–Ricci（OR）曲率的替代代理指標，但 BF 本身並非 OR 曲率的嚴格下界，無法直接用於精確理論認證。</li>
+<li>關鍵做法：作者證明不需求解任何最優傳輸問題，單靠邊的 BF 曲率即可為惰性 OR 曲率提供雙邊認證區間，且 BF 恰好等價於移除正項後的四邊形增強 Jost–Liu（JL）界；當具備 2-hop 鄰域資訊時，可以每邊 <span class="math inline">\mathcal{O}(d_{\max}^{2.5})</span> 的代價進一步收緊區間。於 23 個基準圖上，此四邊形增強界在 13.8%–100% 的邊上緊於 JL 與 Tian–Lubberts–Weber（TLW）界，將其與精確曲率平均間隙的中位數縮小 31.2%，且與 TLW 界取交集後能在 21 張圖上確定超過半數邊的曲率正負號。於高達 1,049,866 條邊的 15 個真實網路中，先認證再求解（certify-then-solve）策略精確回答了正負號查詢，同時使傳輸求解次數中位數減少 5.9 倍，相較於比 GraphRicciCurvature 快約兩個數量級的最小割求解器仍取得中位數 2 倍加速；主要結果已在 Lean 4 完成機器檢查驗證。</li>
+<li>跨領域啟發：以解析雙邊界取代大量最優傳輸求解並以 Lean 4 驗證定理，可為 <code>[[OT_最優傳輸與跨域平移]]</code> 提供大規模稀疏圖上的傳輸認證加速範式，亦豐富 <code>[[05_形式化與推理]]</code> 在離散幾何演算法中的形式化驗證範例。</li>
+<li>連結：<a href="zotero://select/library/items/72WE534W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2603.13535" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-26"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a></h3>
+<h4 id="1-dynamic-emulation-for-bayesian-inverse-problems-in-spatiotemporal-mechanistic-models2026">1. Dynamic Emulation for Bayesian Inverse Problems in Spatiotemporal Mechanistic Models（2026）</h4>
+<ul>
+<li>作者與出處：Xiang Chen, Sudipto Banerjee · <em>arXiv</em></li>
+<li>核心問題：在時空機理模型的貝氏逆問題中，每次評估概似函數都需呼叫一次機理模擬器，使參數校準與後驗採樣面臨高額計算成本。</li>
+<li>關鍵做法：作者提出 R 套件 spDBL，以具封閉形式後驗的矩陣值動態線性模型（matrix-variate dynamic linear model）作為動態模擬器替代原始模擬器，在離散時間上演化場域並以空間分塊處理大型網格。模型隨後在 Stan 程式環境中對模擬器抽樣條件下執行 Hamiltonian Monte Carlo（HMC）完成參數校準，全程不需再執行原始模擬器。於流行病時空場基準的統一調參實驗中，摘要報告 spDBL 為唯一在未測試輸入點維持接近名義區間覆蓋率的預測方法（調參後的 RobustGaSP 點預測更準確）；在參數校準方面，spDBL 與 RobustCalibration 精度相當，取得 80% 區間覆蓋率（對比 67%–76%，仍低於名義水準）以及超過 50 倍的每秒有效樣本數。</li>
+<li>跨領域啟發：以具備封閉形式後驗的動態線性模擬器作為機理模擬器代理模型，為 <code>[[27_算子學習與PDE基礎模型]]</code> 在評估神經代理模型時提供了兼具不確定性區間覆蓋率與 MCMC 有效樣本產出率的對照基準。</li>
+<li>連結：<a href="zotero://select/library/items/CI3NHAVS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31695" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-structure-preserving-dimension-reduction-and-surrogates-for-partially-linear-bayesian-inverse-problems2026">2. Structure-Preserving Dimension Reduction and Surrogates for Partially Linear Bayesian Inverse Problems（2026）</h4>
+<ul>
+<li>作者與出處：Ziheng Zhang, Dingcheng Luo, Thomas O'Leary-Roseberry, Umberto Villa, Omar Ghattas · <em>arXiv</em></li>
+<li>核心問題：在許多貝氏逆問題中，介質性質、算子係數或幾何參數以非線性方式進入前向模型，而源項、初始條件或邊界條件則線性進入。一般通用非線性代理模型須重新學習已知的線性源項關係，且在訓練範圍外可能無法保持正確的線性縮放性質。</li>
+<li>關鍵做法：作者提出保結構部分線性（SPPL）框架，分別為輸出、線性源項與非線性介質變數建構降維空間，將降維前向映射參數化為經先驗均值中心化後之保留源項座標的仿射函數，其係數依賴於介質變數（當源項先驗均值為零時仿射偏移量為零）。分析先確定最優分塊脊近似，再於獨立介質與源項先驗下推導最優源項仿射近似，並證明兩者於高斯源項先驗時重合；同時導出將前向誤差拆解為輸出、源項、介質與代理四項的誤差分解，給出分塊譜準則與先驗預測期望 KL 散度控制。在同震數值算例中，三模型受控消融實驗分離了係數矩陣監督與保結構參數化的效果，降維代理 MCMC 相較高保真後驗採樣取得數個數量級的線上加速。</li>
+<li>跨領域啟發：針對線性源項與非線性介質的混合結構設計保結構仿射降維空間與四項 KL 誤差分解，可直接指導 <code>[[27_算子學習與PDE基礎模型]]</code> 在構建雙線形或多線性物理代理算子時的建築設計與外推保證。</li>
+<li>連結：<a href="zotero://select/library/items/5D5H866M" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.30306" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-27"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a></h3>
+<h4 id="1-multidimensional-stochastic-liquidity-in-kyles-model-of-informed-trading2026">1. Multidimensional stochastic liquidity in Kyle's model of informed trading（2026）</h4>
+<ul>
+<li>作者與出處：Ibrahim Ekren, Evangelos A. Nikitopoulos, Lu Vy · <em>arXiv</em></li>
+<li>核心問題：在具備隨機流動性與多資產交易的市場微觀結構中，如何建立知情交易的 Kyle 模型變分架構，並刻畫知情交易者將私人資訊注入資產價格的內生速率與均衡價格衝擊。</li>
+<li>關鍵做法：作者提出多維隨機流動性 Kyle 模型的變分公式，主要定理證明在鞅對偶條件下，由矩陣值鞅深度過程（matrix-valued martingale depth process）可生成具隨機矩陣值價格衝擊的線性高斯均衡。該鞅過程導自一個受因果最優傳輸（causal optimal transport）啟發的原始對偶問題，在一般情形下僅存在局部鞅最佳解，鞅對偶條件即假設其為真鞅。作者將知情交易詮釋為私人資訊的最優清算，於純量與共同特徵基底情形驗證該構造，並將一般矩陣情形歸約為耦合矩陣 FBSDE（指明此為尚餘技術障礙）；文中亦為一般非對稱矩陣值下鞅建立了 Doob–Meyer 分解。</li>
+<li>跨領域啟發：受因果最優傳輸啟發的原始對偶變分架構與非對稱矩陣值下鞅 Doob–Meyer 分解，可為 <code>[[28_非平衡態統計力學與隨機熱力學]]</code> 中的多維不可逆隨機控制與 <code>[[OT_最優傳輸與跨域平移]]</code> 的矩陣值動態鞅傳輸提供新工具。</li>
+<li>連結：<a href="zotero://select/library/items/5X5ZRDUP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.10934" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-distributionally-robust-pca-with-data-adaptive-wasserstein-geometry2026">2. Distributionally Robust PCA with Data-Adaptive Wasserstein Geometry（2026）</h4>
+<ul>
+<li>作者與出處：Chuang Xu, Andrew T. A. Wood, Yanrong Yang · <em>arXiv</em></li>
+<li>核心問題：經典主成分分析（PCA）在面臨跨維度異質不確定性、結構化共變異數偏移或資料污染時穩定性不足，現有 Wasserstein 分布穩健方法若採用各向同性的單位矩陣幾何，則難以刻畫不同維度間的異質擾動風險。</li>
+<li>關鍵做法：作者建立具資料自適應 Wasserstein 幾何的分布穩健 PCA 框架，透過傳輸矩陣 <span class="math inline">G</span> 校準經驗測度周圍的 Wasserstein 模糊集以捕捉異質不確定性（當 <span class="math inline">G</span> 取單位矩陣純量倍數時退化為經典 PCA）。在一般 <span class="math inline">G</span> 下推導極小極大問題的對偶刻畫，並提出由經驗重建誤差平方根與幾何依賴殘差暴露懲罰項組成的易處理替代目標函數。理論證明精確與替代估計量對母體 PCA 子空間皆具一致性且在投影算子層級漸近等價；半徑透過穩健 Wasserstein 剖面推論校準為 <span class="math inline">n^{-1/2}</span> 階，並建立具顯式 Wasserstein 誘導漂移（由極限傳輸幾何與校準水準決定）的局部 Grassmannian 漸近展開。數值與實證實驗顯示該方法在結構化共變異數偏移、適度污染與特定同分布設定下能改善樣本外表現。</li>
+<li>跨領域啟發：以傳輸矩陣 <span class="math inline">G</span> 誘導的各向異性 Wasserstein 幾何結合 Grassmannian 流形漸近漂移分析，可遷移至 <code>[[34_高維機率與隨機矩陣]]</code> 的異方差穩健譜估計，以及 <code>[[06_學習動力學與可解釋性]]</code> 的表示子空間擾動靈敏度刻畫。</li>
+<li>連結：<a href="zotero://select/library/items/M2JZJ2WF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.10463" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-28"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a></h3>
+<h4 id="1-differential-item-functioning-methodological-advances-in-detection-identification-and-interpretation2026">1. Differential Item Functioning: Methodological Advances in Detection, Identification, and Interpretation（2026）</h4>
+<ul>
+<li>作者與出處：Gabriel Wallin, Qi Huang · <em>arXiv</em></li>
+<li>核心問題：在相同潛在構念水準下，不同群體對同一測驗題項的作答分布存在差異時即產生差別試題功能（DIF）。如何在不混淆真實群體構念差異的前提下對 DIF 進行偵測、統計識別與解釋，仰賴嚴格的識別假設。</li>
+<li>關鍵做法：作者依「群體為可觀測或潛在」以及「共同尺度由預設限制固定或由資料估計」建立四象限分類框架並進行方法論綜述。針對可觀測群體，系統評析觀測分數法、試題反應理論（IRT）程序、多共變數與交織性模型以及遞迴分割；在錨點題項未知情境下，依各自對 DIF 模式的結構假設比較經驗錨點選取、部分與近似恆等性、穩健尺度化、正則化與稀疏性識別。針對潛在群體，探討混合模型及類別歸屬與 DIF 的聯合估計，並涵蓋有序與多維模型、資料依賴選取後推論、效應量與合成總分後果；最後提出廣泛 DIF 下的無錨點識別與聯合選取後推論等開放問題。</li>
+<li>跨領域啟發：將跨群體測量不變性拆解為群體可觀測性與共同尺度識別假設的四類架構，對 <code>[[04_表示對齊與類比]]</code> 的多群體表徵對齊錨點選取與 <code>[[46_數理社會學、社會分層與主觀福祉]]</code> 的跨文化問卷測量等價性檢驗具有方法論指引意義。</li>
+<li>連結：<a href="zotero://select/library/items/3CQWIIBZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31696" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-a-representation-learning-item-response-model-for-identifying-behaviorally-important-actions-in-piaac-process-data2026">2. A Representation-Learning Item Response Model for Identifying Behaviorally Important Actions in PIAAC Process Data（2026）</h4>
+<ul>
+<li>作者與出處：Junyeong Park, Daeun Hwangbo, Seyoung Park, Ick Hoon Jin, Minjeong Jeon · <em>arXiv</em></li>
+<li>核心問題：電腦化評量紀錄的解題日誌過程資料包含高維、複雜且具雜訊的操作序列，難以在排除受測者整體能力與題項差異的影響後，精確識別與成功作答相關的關鍵行為序列。</li>
+<li>關鍵做法：作者提出結合表示學習與試題反應理論（IRT）的建模框架，以在控制受測者能力與題項層級差異的條件下識別具行為重要性的操作動作。系統先將原始日誌序列與時間戳記轉換為納入動作標籤階層結構及其序列與時間脈絡的受測者專屬動作表示，再將該表示作為共變數輸入擴展 IRT 模型，並透過 spike-and-slab 先驗篩選與作答正確率相關的動作與題項組合，藉此於脈絡中評估行為並提供後驗不確定性估計。將此模型應用於 OECD 國際成人能力評估計畫（PIAAC）的解題過程資料後，方法識別出與成功及失敗表現關聯的稀疏動作子集，並揭示不同題項在解題歷程中關鍵行為資訊分布的時間位置差異。</li>
+<li>跨領域啟發：將動作脈絡表徵與具 spike-and-slab 稀疏先驗的擴展 IRT 整合以提供後驗不確定性，可直接應用於 <code>[[43_學習科學、智慧教學與教育資料探勘]]</code> 的學習軌跡過程評估與 <code>[[47_計算精神病學、認知架構與生理情感科學]]</code> 的認知行為序列特徵篩選。</li>
+<li>連結：<a href="zotero://select/library/items/7QFIIVED" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.16423" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h2 id="星系-e統計物理複雜系統與pde算子">星系 E｜統計物理、複雜系統與PDE算子</h2>
+<h3 id="-29"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a></h3>
+<h4 id="1-fractional-chern-insulator-in-a-finite-range-one-band-model2026">1. Fractional Chern Insulator in a Finite-Range One-Band Model（2026）</h4>
+<ul>
+<li>作者與出處：Tong Liu, Hoi Chun Po · <em>arXiv</em></li>
+<li>核心問題：常見分數陳絕緣體（FCI）構造多透過能帶工程模擬 Landau 能階的單粒子拓撲與量子幾何背景，再引入強關聯效應。本文探討在完全不具單粒子量子幾何的單能帶模型中，是否仍能產生分數陳絕緣體。</li>
+<li>關鍵做法：作者在超越 Landau 能階範式的 FCI 模型中系統性平庸化單粒子量子幾何，進而在正方晶格上構造一個僅包含交互作用項、且所有作用項皆限制在單一格胞（plaquette）內的單能帶模型。於三分之一填充下，精確對角化與密度矩陣重整化群（DMRG）計算顯示系統具有三重簡併低能流形、霍爾電導為 <span class="math inline">-2e^2/(3h)</span>，且在不破缺平移對稱性的情況下出現分數電荷泵浦；作者將此現象追溯至排斥性雙粒子扇區中的非平庸拓撲結構。</li>
+<li>跨領域啟發：純交互作用且無單粒子幾何背景即可誘導多體拓撲相的機制，可與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> 中的雙粒子構型空間拓撲不變量對照，並為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 在多體量子波函數變分表示中如何分離單體幾何與多體關聯提供參考。</li>
+<li>連結：<a href="zotero://select/library/items/UHJE6CGH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34255" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-hidden-f-wave-tivc-and-quantum-phase-transitions-in-metallic-states-of-twisted-bilayer-graphene2026">2. Hidden f-wave TIVC and Quantum Phase Transitions in Metallic States of Twisted Bilayer Graphene（2026）</h4>
+<ul>
+<li>作者與出處：Arindam Pramanik, Unmesh Ghorai, Rajdeep Sensarma · <em>arXiv</em></li>
+<li>核心問題：魔角轉角雙層石墨烯在填充因子 <span class="math inline">\nu=-2</span> 與 <span class="math inline">\nu=-3</span> 之間的基態相圖與相變機制尚待精細刻畫，特別是近 <span class="math inline">\nu=-2</span> 處的 Kramers 谷間相干相（KIVC）如何隨載子密度與閘極距離調控的庫侖交互作用演化至金屬與反常霍爾態。</li>
+<li>關鍵做法：作者系統變動 <span class="math inline">\nu=-2</span> 至 <span class="math inline">\nu=-3</span> 的載子密度並以閘極距離調控庫侖交互作用，結果顯示近 <span class="math inline">\nu=-2</span> 處既有的 KIVC 相內部包含一個隱藏的 <span class="math inline">f</span>-wave 時間反演對稱谷間相干（TIVC）序，且該序的強度在遠離 <span class="math inline">\nu=-2</span> 的谷間相干（IVC）金屬態區域內逐步增強，與近期超潔淨樣品實驗觀測到的 TIVC 訊號相呼應。隨著載子密度進一步降低，系統先經由類似二階相變的過程從 IVC 基態轉入谷極化相，再隨著子晶格極化逐步發展而進入量子反常霍爾相，期間伴隨費米輪廓的顯著重構。</li>
+<li>跨領域啟發：隱藏 <span class="math inline">f</span>-wave 序參量在金屬態中隨調控參數漸進顯影並驅動費米輪廓重構的過程，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 研究動量空間貝里曲率與費米面拓撲相變提供微觀物理樣本，亦對應 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 中過參數化系統隨資料分佈移動出現的隱式表示相變。</li>
+<li>連結：<a href="zotero://select/library/items/9UK3ZIJC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34225" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-30"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a></h3>
+<h4 id="1-theory-informed-quantum-error-mitigation-for-shor-order-finding-with-fourier-neural-operators2026">1. Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators（2026）</h4>
+<ul>
+<li>作者與出處：Stefano Markidis, Qingxin Yang, Erik Åsgrim, Ivy Peng · <em>Algorithms 19(12), 1030 (2026)</em></li>
+<li>核心問題：量子噪聲會扭曲 Shor 求階演算法的電路量測分佈，導致峰值偏移、展寬與衰減，但分佈中仍殘留可供推斷正確階數的潛在資訊。如何在高噪聲環境下有效恢復此類演算法結構與輸出分佈是一項關鍵挑戰。</li>
+<li>關鍵做法：作者針對電路誤差如何偏移、展寬或削弱輸出分佈峰值建立物理模型，並以此指導合成訓練資料生成與傅立葉神經算子（FNO）設計；該 FNO 具備可學習增益，能衰減或放大保留的高階傅立葉模態。模型透過三次電路執行的量測分佈與各候選階數理想分佈的相關性均值進行評分，再由網路調整分數以引導階數估計及計算理想分佈標準化混合權重。在 1,351 個依電路配置留出的一般模冪模擬測試中，精確階數恢復率從 19% 提升至 34%，與理想分佈之中位 Jensen–Shannon 散度由 0.64 降至 0.32（降幅 50%）；於五台 IBM 量子處理器實測的 101 個 Mersenne 旋轉電路上，僅於模擬中訓練並校準的模型使正確階數估計數量從 35 增至 53。</li>
+<li>跨領域啟發：將算子學習部署於離散週期信號的反噪聲還原與機率分佈校準，可直接銜接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 中的雜訊觀測後驗重建，也為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a> 的量子誤差緩解軟體堆疊提供低執行次數的頻域濾波範例。</li>
+<li>連結：<a href="zotero://select/library/items/QTIRDIIH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32923" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-comno-commutator-memory-neural-operators-for-long-horizon-pde-prediction2026">2. CoMNO: Commutator Memory Neural Operators for Long-Horizon PDE Prediction（2026）</h4>
+<ul>
+<li>作者與出處：Han Xiao, Xin Zhang, Yuhan Zou, Zhenzhong Wang, Donglin Cao, Dazhen Lin · <em>arXiv</em></li>
+<li>核心問題：神經算子雖能以低於傳統數值方法的計算成本求解非線性偏微分方程（PDE），但在長時域自回歸滾動預測中常因無法捕捉細尺度特徵而產生近似誤差累積。</li>
+<li>關鍵做法：作者提出對易記憶神經算子（Commutator Memory Neural Operator, CoMNO），著眼於「先對高解析度場降採樣再進行滾動預測」與「先進行滾動預測再降採樣」兩組操作順序之間的性能落差。研究指出被降採樣過程濾除的細尺度動力學細節正編碼於此非對易落差中，因此透過對易這兩項操作來擷取細尺度資訊。架構進一步引入記憶模組沿軌跡儲存這些細尺度特徵，於滾動預測階段檢索並產生空間自適應修正，在五個 PDE 系統上的實驗皆提升了預測準確度與長時域滾動穩定性。</li>
+<li>跨領域啟發：利用粗化與演化算子的對易子抽取子網格殘差資訊，與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 的多尺度變分與對稱性約束架構相通，亦可視為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> 中粗粒化函子與動力學演化自然轉換失效量的具象度量。</li>
+<li>連結：<a href="zotero://select/library/items/ESN6598B" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32274" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-31"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a></h3>
+<h4 id="1-bounded-entropy-production-constrains-hierarchical-decision-making-in-homing-pigeon-flocks2026">1. Bounded entropy production constrains hierarchical decision-making in homing pigeon flocks（2026）</h4>
+<ul>
+<li>作者與出處：Bibaswan Ghosh, Vipul Rai, Harsh Soni, Nitin Kumar · <em>arXiv</em></li>
+<li>核心問題：生物群體的集體決策往往透過非互惠通訊形成領導與跟隨的社會層級，但群體規模與這種決策層級結構之間存在何種定量關係與物理約束仍缺乏清楚解釋。</li>
+<li>關鍵做法：作者以歸巢鴿群為模型系統建立基於軌跡的推斷與量化框架，測量飛行群體中的決策層級強度。實證分析顯示，小規模鴿群呈現明顯層級，但隨著群體規模增大，層級逐步弱化並趨向更平等的集體決策模式。為解釋此現象，作者建構將鳥類間非互惠通訊對應至資訊熵代價的熱力學框架，計算結果顯示大型鴿群的層級弱化與跨越不同群體規模維持恆定的單隻個體熵產生率相一致，指出資訊處理容量上限可能是約束生物群體集體動力學的關鍵機制。</li>
+<li>跨領域啟發：將非互惠通訊的資訊熵成本納入集體行為約束，可與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 的多智能體協調拓撲及 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a> 中的群體層級演化模型結合，作為大規模系統受限於局部資訊頻寬時的熱力學先驗。</li>
+<li>連結：<a href="zotero://select/library/items/3UXK2VF4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.31126" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-foresight-dependent-entropy-production-in-stochastic-two-agent-dynamics2026">2. Foresight-dependent entropy production in stochastic two-agent dynamics（2026）</h4>
+<ul>
+<li>作者與出處：Arpan Dey · <em>arXiv</em></li>
+<li>核心問題：非互惠交互作用可維持穩態機率流而打破細緻平衡，但若兩名智能體的即時協調偏好本質上互惠，其調整規則僅因納入前瞻最佳化而形成，此時系統是否仍會產生穩態機率流與熵產生？</li>
+<li>關鍵做法：作者研究一個極簡的隨機線性二次（linear–quadratic）賽局模型，兩名智能體控制帶噪聲純量狀態並於全資訊回饋 Nash 均衡下最小化各自的折現成本，由此導出對應 Ornstein–Uhlenbeck 過程的穩態機率流、熵產生與智能體間資訊流的精確公式，並以全 Nash 方程數值解驗證。在具不等自錨定參數的互惠協調下，漂移不對稱性首見於前瞻時間尺度 <span class="math inline">\tau</span> 的 <span class="math inline">\tau^5</span> 階，歸一化熵產生標度為 <span class="math inline">\tau^8</span>；原因在於不對稱性受價值函數在各自非控制座標上的曲率失配控制，即時協調成本使領先階曲率失配為零，直到夥伴波動持續度差異在 <span class="math inline">\tau^3</span> 階誘導出價值函數失配才引發高階不對稱（若對夥伴狀態存在直接利害關係則恢復為 <span class="math inline">\tau^3</span> 標度）。同時，<span class="math inline">\tau^4</span> 階的歸一化資訊流顯示弱錨定者扮演追蹤夥伴的角色；而在 conformist–contrarian 耦合下，歸一化熵產生自非零極限出發並以 <span class="math inline">\tau^2</span> 初始遞減，且等錨定條件下長前瞻極限低於短前瞻值並使穩態互資訊流歸零。</li>
+<li>跨領域啟發：從回饋 Nash 均衡導出穩態非平衡流與跨主體資訊流冪次標度律的做法，直接連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 中多智能體折現最佳化的時域穩定性問題，也為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a> 量化「前瞻規劃深度」如何內生打破動態互惠性提供精確解析工具。</li>
+<li>連結：<a href="zotero://select/library/items/HUIHD8BH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.30189" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-32"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a></h3>
+<h4 id="1-critical-exponents-and-near-critical-limits-for-random-matrix-products2026">1. Critical exponents and near-critical limits for random matrix products（2026）</h4>
+<ul>
+<li>作者與出處：Christopher Chalhoub, Jeroen S. W. Lamb, Martin Rasmussen · <em>arXiv</em></li>
+<li>核心問題：當獨立同分佈可逆隨機矩陣乘積的分佈趨近於最大 Lyapunov 指數為零的臨界分佈時，系統在近臨界區間內的佔據測度、對數上循環（logarithmic cocycle）以及暫態動力學觀測量的標度行為與極限分佈缺乏統一的精確刻畫。</li>
+<li>關鍵做法：作者研究支撐於 <span class="math inline">GL(d,\mathbb{R})</span> 共同緊緻子集內且在全變差距離下收斂至強不可約（strongly irreducible）與近端（proximal）零 Lyapunov 指數定律的矩陣序列。論文建立佔據測度的近臨界更新定理與對數上循環的泛函擴散極限，並推導三個暫態觀測量的精確漸近律與標度極限：逃離單位球的期望次數以及造訪固定環帶的期望次數皆以絕對 Lyapunov 指數倒數發散，且經歸一化後皆收斂至指數極限分佈；而停留在漸近漂移反側的時間則具有臨界指數 2，經重縮放後收斂至帶負漂移布朗運動的正佔據時間。</li>
+<li>跨領域啟發：近臨界 Lyapunov 指數趨零時的更新定理與非對稱停留時間標度指數 2，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a> 分析深層狀態空間模型或循環雅可比矩陣連乘在邊緣穩定區間的梯度傳播與記憶衰減提供嚴格機率界線。</li>
+<li>連結：<a href="zotero://select/library/items/Z2QXNSJD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34333" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-wigner-matrices-and-the--determinant2026">2. Wigner Matrices and the <span class="math inline">α</span>-Determinant（2026）</h4>
+<ul>
+<li>作者與出處：Frederic Koehler, Pui Kuen Leung · <em>arXiv</em></li>
+<li>核心問題：在非對角項具四階有限矩、對角項具二階有限矩的 Hermitian Wigner 矩陣 <span class="math inline">M_n</span> 上，同時內插特徵多項式（<span class="math inline">\alpha=-1</span>）與積和式多項式（<span class="math inline">\alpha=1</span>）的 <span class="math inline">\alpha</span>-特徵多項式 <span class="math inline">\det_\alpha(zI - M_n)</span> 在 <span class="math inline">|\alpha| \le 1</span> 複參數範圍內的極限分佈與零點幾何為何？</li>
+<li>關鍵做法：作者將 <span class="math inline">\alpha</span>-特徵多項式改寫為聚合物氣體（polymer gas）並對所有匹配（matchings）進行精確重求和，使其在漸近上成為理想氣體。據此證明經期望歸一化後的 <span class="math inline">\det_\alpha(zI - M_n)</span> 在線段 <span class="math inline">\sqrt{-\alpha}\,[-2, 2]</span> 之外依分佈收斂至一個顯式高斯解析函數的 Wick 指數，且該高斯模態對所有 <span class="math inline">\alpha</span> 皆相同。由此推得所有零點以趨近於 1 的機率集中於該旋轉線段附近、經驗零點測度收斂至旋轉半圓律、解析線性統計量滿足中央極限定理，且 <span class="math inline">\det_\alpha(zI - M_n)</span> 可由變換點處的特徵多項式以趨近於零的相對誤差進行逼近。</li>
+<li>跨領域啟發：以匹配重求和將複雜組合行列式化約為理想聚合物氣體與高斯解析函數 Wick 指數的技巧，可回饋 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> 中積和式（permanent）隨機實例的相變與近似複雜度分析，並連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a> 對隨機特徵核譜多項式的評估。</li>
+<li>連結：<a href="zotero://select/library/items/69WK3E5K" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30883" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-33"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/35_%E5%88%86%E6%95%B8%E9%9A%8E%E5%BE%AE%E7%A9%8D%E5%88%86%E8%88%87%E9%9D%9E%E5%B1%80%E5%9F%9F%E6%93%B4%E6%95%A3.html">分數階微積分與非局域擴散</a></h3>
+<h4 id="1-mixed-local-and-fractional-laplacian-problems-with--neumann-conditions2026">1. Mixed local and fractional laplacian problems with <span class="math inline">(α,β)</span>-Neumann conditions（2026）</h4>
+<ul>
+<li>作者與出處：Umberto Guarnotta, Salvatore A. Marano, Olimpio H. Miyagaki · <em>arXiv</em></li>
+<li>核心問題：結合局域拉普拉斯算子與非局域分數階拉普拉斯算子的混合橢圓型偏微分方程，在施加 <span class="math inline">(\alpha,\beta)</span>-Neumann 邊界條件、臨界指數及正參數 <span class="math inline">\lambda &gt; 0</span> 的情形下，非常數解的存在性如何確立？</li>
+<li>關鍵做法：作者結合山路型（mountain-pass-type）變分論證與參照文獻 [19] 構造的適配邊界 Sobolev 不等式，證明當參數 <span class="math inline">\lambda</span> 足夠大時，該帶有臨界指數與 <span class="math inline">(\alpha,\beta)</span>-Neumann 條件的混合局域非局域橢圓問題存在非常數解。</li>
+<li>跨領域啟發：混合局域擴散與非局域長程跳躍在廣義 Neumann 邊界下的變分構造，可為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 設計兼顧局部平滑與全域跳躍的混合先驗泛函，亦有助於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/40_%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%94%9F%E7%89%A9%E8%A8%88%E7%AE%97.html">形態發生與多尺度生物計算：生物電認知光錐、自創生、神經元胞自動機與形態計算</a> 刻畫同時受短程擴散與長程訊號調控的邊界形態生成問題。</li>
+<li>連結：<a href="zotero://select/library/items/X37ZXFMF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32779" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-fundamental-gaps-of-the-restricted-fractional-laplacian-on-thin-planar-convex-domains2026">2. Fundamental gaps of the restricted fractional Laplacian on thin planar convex domains（2026）</h4>
+<ul>
+<li>作者與出處：Rui Chen · <em>arXiv</em></li>
+<li>核心問題：受限 Dirichlet 分數階拉普拉斯算子（<span class="math inline">0 &lt; s &lt; 1</span>）在細長平面凸區域上的基本譜間隙 <span class="math inline">\Gamma_s(\Omega) = \lambda_{2,s}(\Omega) - \lambda_{1,s}(\Omega)</span> 如何隨長寬比參數 <span class="math inline">\theta = |\Omega|/D^2 \downarrow 0</span> 變化，其漸近係數與極小化區域的幾何極限形狀為何？</li>
+<li>關鍵做法：作者在 Dyda 與 Kulczycki 細矩形估計的基礎上，建立收縮凸條帶上平移二次型的緊緻 Mosco 收斂與特徵值收斂，得出細矩形每個固定特徵值具精確係數的次階展開。進一步求得 <span class="math inline">G_s(\theta) = \inf D^{2s}\Gamma_s(\Omega)</span> 在 <span class="math inline">\theta \downarrow 0</span> 時的三段標度律：對 <span class="math inline">0 &lt; s &lt; 1/2</span> 為 <span class="math inline">\kappa_s \mathfrak{g}_{s+1/2} \theta</span>，對 <span class="math inline">s = 1/2</span> 為 <span class="math inline">3\pi^2 \gamma \theta \log(1/\theta)</span>，對 <span class="math inline">1/2 &lt; s &lt; 1</span> 為 <span class="math inline">3\pi^2 \beta_s \theta^{2-2s}</span>；其中常數由橫向區間基態決定，<span class="math inline">\mathfrak{g}_t</span> 則為一維區間上凸位勢算子 <span class="math inline">(-\Delta)^t + V</span> 基本間隙的下確界（對所有 <span class="math inline">0 &lt; t &lt; 1</span> 嚴格為正並由有限凸位勢達到）。細矩形於 <span class="math inline">1/2 \le s &lt; 1</span> 達到最優主導係數，而於 <span class="math inline">0 &lt; s &lt; 1/2</span> 則在且僅在零位勢達到 <span class="math inline">\mathfrak{g}_{s+1/2}</span> 時達成。最後證明在直徑歸一化與最小寬度方向 <span class="math inline">\theta^{-1}</span> 重縮放及適當剛體變換後，漸近極小化區域閉包在 Hausdorff 距離下收斂至 <span class="math inline">[-1/2, 1/2] \times [0, 1]</span>。</li>
+<li>跨領域啟發：非局域算子譜間隙在 <span class="math inline">s=1/2</span> 出現的對數交叉標度及收縮區域維度約化分析，可對應 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 對退化度量空間譜收斂與極值形狀幾何的研究，亦可作為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 評估非局域神經算子在極端長寬比幾何上譜分辨能力的基準。</li>
+<li>連結：<a href="zotero://select/library/items/HHSJ7RU7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30610" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h2 id="星系-f腦認知生命形態哲學與社會演化">星系 F｜腦認知、生命形態、哲學與社會演化</h2>
+<h3 id="-34"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a></h3>
+<h4 id="1-topological-operators-on-golden-ratio-and-fibonacci-grids-empirical-validation-in-magnetohydrodynamics-hypercyclic-continual-learning-and-3d-biophysical-dynamics2026">1. Topological Operators on Golden Ratio and Fibonacci Grids: Empirical Validation in Magnetohydrodynamics, Hypercyclic Continual Learning, and 3D Biophysical Dynamics（2026）</h4>
+<ul>
+<li>作者與出處：Vi via láctea · <em>Zenodo (CERN European Organization for Nuclear Research)</em></li>
+<li>核心問題：檢驗以 The Ontology of the Fold 與 Golden Topological Optimizer（GTO）建構的神經算子，能否在減少參數量的同時維持物理不變量守恆並抑制持續學習遺忘。</li>
+<li>關鍵做法：將網路層寬限制為 Fibonacci 數與 Fibonacci 質數，搭配黃金比例（<span class="math inline">\phi \approx 1.618034</span>）級聯學習率排程與基於 SVD 的 Beltrami 無力場譜剪枝，在 SEED = 42 的 CPU 確定性環境下對比採用 AdamW 與 Cosine Annealing 的 2 的冪次笛卡爾網路。在 6D 混沌 MHD 發電機基準上減少 46.68% 可訓練參數（61,354 對 115,078），在 60% 結構剪枝下將自主有效預測時域延長 4.10 倍（由 0.26 增至 1.08 <span class="math inline">\lambda t</span>）並降低 100 步 MSE 28.18%；在 2D/2.5D MHD FFT 紊流減少 72.47% 參數、CPU 訓練加速 2.17 倍、磁向量位能漂移降 89.30%。在零重播 Split-CIFAR-10 中，GTO-Hypercycle (v2) 最終平均準確率達 68.87%（對照基線 66.12%，高 2.75 個百分點），平均遺忘減少 4.94 個百分點且參數少 43.87%；在 3D 環狀 DNA 超螺旋 60% 剪枝下將軌跡 RMSD 降 70.07% 與連繞數漂移降 85.98%，同時在 3D 多肽折疊 50 步開放展開中由非局域 6-12 Lennard-Jones 交互作用顯示誤差累積邊界。</li>
+<li>跨領域啟發：把數論網格寬度約束與譜剪枝引入神經算子與持續學習網路，將不變量守恆與參數壓縮綁定於結構幾何設計，可作為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 的架構參照。</li>
+<li>連結：<a href="zotero://select/library/items/MBG4HGHV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24468736" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-revisiting-continual-learning-in-language-models-a-three-interface-diagnosis-of-stability-and-plasticity2026">2. Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity（2026）</h4>
+<ul>
+<li>作者與出處：Keuntae Kim, Beomseok Lee, Hyunwoo Kim, Yong Suk Choi · <em>arXiv</em></li>
+<li>核心問題：語言模型的增量學習常僅依賴最終分類器或語言模型頭（LM head）評估表現，這種單一介面無法區分準確率下降究竟源自骨幹表徵退化、讀出頭失配或兩者兼有。</li>
+<li>關鍵做法：主張將後向遷移（BWT）與前向遷移（FWT）視為相依於評估介面的量值，並設計三種介面進行診斷：隨骨幹依序更新的已訓練頭（部署表現）、在凍結骨幹特徵上重新訓練的探針（新讀出下的可恢復性），以及無分類器的骨幹診斷（含最近類均值準確率與五種分群演算法、三項指標的表徵可分性）。在編碼器與解碼器語言骨幹的類別增量實驗及任務增量核對中，已訓練頭顯示嚴重遺忘，探針呈現近乎完全可恢復，骨幹診斷則測得中等表徵漂移與穩定的穩定性與可塑性負相關。此外，僅對固定增量訓練骨幹執行 Just LM-Head Tuning（JLT），在基於重播與蒸餾的方法上可恢復與聯合訓練之間 96%–99% 的差距，在純依序微調上則恢復約四分之三。</li>
+<li>跨領域啟發：將讀出介面與骨幹表徵幾何解耦的診斷方法，有助於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a> 分辨表徵漂移與線性讀出錯位。</li>
+<li>連結：<a href="zotero://select/library/items/C2B3EN86" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30151" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-35"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a></h3>
+<h4 id="1-revisiting-atkinson-shiffrin-a-neural-cognitive-framework-for-working-memory2026">1. Revisiting Atkinson-Shiffrin: A Neural-Cognitive Framework for Working Memory（2026）</h4>
+<ul>
+<li>作者與出處：John Timothy Wixted, Anne S. Yilmaz · <em>Behavioral and Brain Sciences</em></li>
+<li>核心問題：Atkinson 與 Shiffrin（1968）常被簡化理解為感官暫存器、短期儲存（STS）與長期儲存（LTS）三箱並列的固定圖式，作者重新闡釋該框架以整合目前分散的工作記憶理論。</li>
+<li>關鍵做法：將 Atkinson–Shiffrin 與互補學習系統（CLS）連結，把 LTS 對應至海馬迴中快速形成且經模式分離的情節編碼及其逐步塑形的皮質長期表徵，將 STS 對應至無需海馬迴提取、支援即時任務比較與整合的暫態重疊皮質編碼。由此推論 STS 與 LTS 的差異在於神經編碼方式與海馬迴參與度，而非時間長短或獨立儲存器；工作記憶容量限制源於重疊皮質編碼造成的表徵干擾（降低保真度）與提取競爭（降低可及性），兩者皆依賴線索驅動提取，且受先驗、基模與預測推論等持續運作的背景建模過程調節。</li>
+<li>跨領域啟發：以皮質重疊編碼與海馬迴模式分離的編碼分工取代固定儲存槽劃分，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a> 的快慢學習系統與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a> 的記憶檢索模型提供統一的認知神經基線。</li>
+<li>連結：<a href="zotero://select/library/items/7SXXHMTZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0140525x26107523" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-hear-see-spike-once-highly-efficient-neuroai-temporal-neural-networks-for-low-precision-multimodal-audio-visual-classification-and-online-learning2026">2. HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning（2026）</h4>
+<ul>
+<li>作者與出處：Shanmuga Venkatachalam, Quinn A. Jacobson, John Paul Shen · <em>arXiv</em></li>
+<li>核心問題：現有多模態視聽脈衝神經網路（SNN）多借用全精度（32-bit）卷積或 Transformer 編碼器並以代理梯度隨時間反向傳播訓練，未能兼顧硬體效率與本地線上學習。</li>
+<li>關鍵做法：提出基於 NeuroAI Temporal Neural Network（NeuTNN）的 NeuTNN-AV 架構，使神經元具備多個主動樹突節段，每條輸入線最多發放一次脈衝（時間編碼），並以本地獎勵調控 STDP 規則學習 4-bit 整數權重，推論階段僅需比較與加法運算。在 CREMA-D 上以 2.34M 突觸達到 78.6% 準確率，高於 31M 參數的 MISNet-XL（77.14%）；在 UrbanSound8K-AV 上以 1.38M 突觸達 98.82%（對照 9.99M 參數的 SMMT 96.85% 與 MISNet-XL 98.96%）。權重記憶體較基線小 23–106 倍，實測單次推論突觸能耗低兩至三個數量級，且在 CREMA-D 單遍學習達 73.8% 準確率並能從數十段影片線上適應未見演員。</li>
+<li>跨領域啟發：單次脈衝時間編碼配合 4-bit 本地 STDP 與無乘法推論，可直接支援 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a> 的低功耗神經形態電路設計，也為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 提供非反向傳播的視聽融合範式。</li>
+<li>連結：<a href="zotero://select/library/items/JBDE69QD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31884" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-36"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a></h3>
+<h4 id="1-multi-agent-deep-proximal-policy-optimization-algorithm-for-parallel-assembly-line-balancing-problem-with-multi-line-workstation2027">1. Multi-Agent Deep Proximal Policy Optimization Algorithm for Parallel Assembly Line Balancing Problem with Multi-Line Workstation（2027）</h4>
+<ul>
+<li>作者與出處：Wenxiao Li, Yuanyuan Tan, Jiacun Wang, Xiwang Guo, Liang Qi, Bin Hu · <em>Computers, materials &amp; continua</em></li>
+<li>核心問題：求解含多線工作站、不同產品週期時間、跨線緩衝區與操作員累計加工時間疲勞上限的平行裝配線平衡問題（PALBP），以主要最小化工作站數並次要最小化總緩衝區規模。</li>
+<li>關鍵做法：設計雙智能體深度近端策略優化演算法（MDPPO），由任務分配智能體負責平行產線間的任務指派，並由任務排序智能體最佳化多線工作站內的加工順序，同時進行消融實驗與關鍵參數敏感度分析。在三種規模共 60 個實例上與 PPO、DDQN、A3C、GA、MAPPO 及 GNNRL 對比訓練時間、推論時間、收斂速率、解品質、排程甘特圖與統計顯著性檢定，結果顯示 MDPPO 整體優於各對照演算法。</li>
+<li>跨領域啟發：將層級化指派與局部排序拆分為雙智能體協同決策，可遷移至 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 的分層控制任務與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a> 中的資源調度工作流。</li>
+<li>連結：<a href="zotero://select/library/items/BJD6656D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.089485" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-hybrid-vehicular-cluster-control-model-based-on-transformer-deep-reinforcement-learning2027">2. Hybrid Vehicular Cluster Control Model Based on Transformer-Deep Reinforcement Learning（2027）</h4>
+<ul>
+<li>作者與出處：Pangwei Wang, Mingju Hao, Shuning Chen, Tingyu Fan, Zelin Miao, Weiqing Wang · <em>Computers, materials &amp; continua</em></li>
+<li>核心問題：混合駕駛環境下連網與自駕車輛（CAVs）車隊的協同集群控制與多領域控制器硬體在迴路（controller-in-the-loop）驗證。</li>
+<li>關鍵做法：建立多前車多領航車跟馳拓撲、可變車頭時距策略與混合車隊動力學模型，並結合層級式 Transformer 刻畫多層集群狀態與共享參數多頭 DDQN 提出 Trans-DDQN 控制模型，經剪枝與量化部署至域控制器，在 PreScan/MATLAB 與駕駛模擬器建構的測試系統驗證。實驗中，相較傳統 MPC 與分層傳統 DDQN（LC-DDQN），該方法加速收斂較 LC-DDQN 更快，最大車間距偏差較 LC-DDQN 與 MPC 分別降低 3.1% 與 7.3%，最小碰撞時間（TTC）由 1.9 s 提升至 5.0 s。</li>
+<li>跨領域啟發：以層級 Transformer 編碼多代理拓撲狀態並結合量化裁剪上機部署，連接了 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a> 的序列狀態表徵與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 的即時安全控制約束。</li>
+<li>連結：<a href="zotero://select/library/items/MB2TM85I" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.32604/cmc.2026.087741" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-37"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a></h3>
+<h4 id="1-how-much-human-label-variation-does-formal-semantic-structure-explain-group-level-effects-and-item-level-ceilings-in-nli2026">1. How Much Human Label Variation Does Formal Semantic Structure Explain? Group-Level Effects and Item-Level Ceilings in NLI（2026）</h4>
+<ul>
+<li>作者與出處：Haram Choi · <em>arXiv</em></li>
+<li>核心問題：在自然語言推論（NLI）中，人類標註分歧漸被視為訊號，本文檢驗否定、量化與單調性等形式語意結構究竟解釋了多少標註變異及分歧類型。</li>
+<li>關鍵做法：使用規則式單調性標記器標註 ChaosNLI 中的 SNLI 與 MNLI 項目（每題含 100 名標註者），人工抽樣檢核標記器誤差，並在計算結果前於版本控制研究日誌預先記錄分析決策並完整報告負面結果。在群體層級，非純上單調假設吸引略多標註分歧，但誤差敏感度分析顯示此差異受標記器誤差影響；在樣本層級，形式結構僅解釋數個百分點的變異且無法挑出高分歧樣本；VariErr 與 LiTEx 記錄的分歧類型在形式邊界兩側亦無可偵測差異（結論限於低一致性的 ChaosNLI 範圍）。</li>
+<li>跨領域啟發：透過預先鎖定分析流程與標記器誤差敏感度檢核界定結構特徵解釋上限，對 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 的資料集誤差歸因與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a> 的語用與語意介面研究具有方法參考價值。</li>
+<li>連結：<a href="zotero://select/library/items/2AW5Q2DV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.15870" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-nm-dekl-a-three-layer-non-monotone-evolving-dependent-type-logic2026">2. NM-DEKL<span class="math inline">^3_\infty</span>: A Three-Layer Non-Monotone Evolving Dependent Type Logic（2026）</h4>
+<ul>
+<li>作者與出處：Peng Chen · <em>arXiv</em></li>
+<li>核心問題：如何在依賴型別論中形式化動態環境下隨時間演化的非單調知識。</li>
+<li>關鍵做法：提出三層架構的依賴知識增強非單調邏輯系統 NM-DEKL<span class="math inline">^3_\infty</span>，分離計算層、構造性知識層與命題知識層。作者定義其語法與語意，建構語法模型並證明該模型在模型範疇中為始對象（initial object），進而確立可靠性（Soundness）與等式完備性（Equational Completeness），同時給出向 <span class="math inline">\mu</span>-演算的嵌入並證明嚴格表達力包含關係（含非雙模擬不變性質的可表達性）。</li>
+<li>跨領域啟發：在模型範疇內以始對象構造證明等式完備性並分離計算與知識層級，直接銜接 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> 的範疇語意與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a> 的動態信念演化。</li>
+<li>連結：<a href="zotero://select/library/items/ERFG76PB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2603.01366" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-38"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a></h3>
+<h4 id="1-what-can-analogy-tell-us-about-artificial-consciousness2026">1. What Can Analogy Tell Us About Artificial Consciousness?（2026）</h4>
+<ul>
+<li>作者與出處：Keith J. Holyoak, Martin M. Monti · <em>arXiv</em></li>
+<li>核心問題：由於主觀經驗僅能以第一人稱直接取得，對非人動物與人工智慧的意識判斷仰賴類比推論，需界定何種相似性構成有效證據。</li>
+<li>關鍵做法：建構評估意識證據類比的因果框架，區分生成意識所涉因果因子的相似性與下游行為或認知效應的相似性，並依因果相關性對來源與目標間的相似性加權，同時容納未知成因、致失效差異與替代意識路徑。應用於生物系統時，該框架解釋為何類比支持度隨與人類的因果距離增加而減弱；應用於當代 AI 時，指出行為相似性僅能提供有限證據，因相關因果對應關係尚未建立，並界定何種證據能強化人工意識主張。</li>
+<li>跨領域啟發：將行為外觀相似與生成因果對應分離的加權類比框架，可對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a> 的表徵結構對齊與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 的因果可識別性判準。</li>
+<li>連結：<a href="zotero://select/library/items/UKKKR7XC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.01002" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-does-global-neuronal-workspace-theory-explain-phenomenal-consciousness-the-motivated-emotional-mind-challenge2026">2. Does Global Neuronal Workspace Theory Explain Phenomenal Consciousness? The Motivated Emotional Mind Challenge（2026）</h4>
+<ul>
+<li>作者與出處：Wiesław L. Galus, Janusz A. Starzyk · <em>arXiv</em></li>
+<li>核心問題：檢驗全域神經工作空間理論（GNWT）對存取意識與現象意識的解釋是否具有排他性，抑或可由具身情感聯想記憶模型 Motivated Emotional Mind（MEM）重現。</li>
+<li>關鍵做法：重建 GNWT 的機制核心與 MEM 的架構（含 semblions 與 FFS-RP 循環，將表徵選擇、行動、感覺場遞迴重建、內感受與效價整合於單一功能循環），區分功能相似、機制同一與經驗等價，並逐一比對 25 篇文獻（12 篇 GNWT 經典研究或評論，13 篇知覺、內感受與情感研究）在兩套理論下的詮釋。結果顯示閾值動力學、維持、遞迴、長程連結與資訊彈性運用等經典效應皆與兩種理論相容，削弱 GNWT 詮釋的排他性，但 MEM 本身仍屬假說，作者據此設計用以分離感覺重入、全域可用性、報告與內感受估值的干預實驗並強調需預註冊定量檢驗。</li>
+<li>跨領域啟發：透過逐案對照既有實證文獻並區分經驗等價與機制同一，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a> 設計可證偽的意識模型鑑別實驗提供具體方案。</li>
+<li>連結：<a href="zotero://select/library/items/RWGIZEE6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2609.38495" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-39"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a></h3>
+<h4 id="1-audits-need-access-data-and-compute-but-how-much2026">1. Audits Need Access, Data, and Compute. But How Much?（2026）</h4>
+<ul>
+<li>作者與出處：Salil Goyal, Sarah H. Cen, Daniel E. Ho · <em>arXiv</em></li>
+<li>核心問題：AI 稽核的監管爭論多集中於稽核者應獲得多少模型存取權限（與商業機密及隱私衝突），卻忽略資料量與算力條件如何共同決定稽核成敗。</li>
+<li>關鍵做法：建立系統性評估框架，同時變動模型存取權限、資料與算力三個維度，量測三者對稽核成功率的聯合影響並套用於三項稽核任務。研究發現：（1）一定程度的模型存取重要但具邊際報酬遞減；（2）傳統公平性稽核更依賴資料與算力，而操弄與說謊偵測則更依賴模型存取；（3）三類資源具可替代性（存在資源交換率），意即模型存取並非唯一決定因素。</li>
+<li>跨領域啟發：將模型存取、資料與算力的互換關係納入稽核權限設計，可直接應用於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a> 的紅隊評估邊界設定與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 的合規稽核制度設計。</li>
+<li>連結：<a href="zotero://select/library/items/JCF9PRWD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31968" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-rapid-exploratory-maps-and-their-potential-role-in-supporting-evidence-to-policy-dialogues-and-processes2026">2. Rapid Exploratory Maps and their potential role in supporting evidence-to-policy dialogues and processes（2026）</h4>
+<ul>
+<li>作者與出處：Gareth J. Hollands, Ian Shemilt, James Thomas · <em>arXiv</em></li>
+<li>核心問題：政策制定者在委託系統性文獻回顧初期常難以明確界定研究問題與範圍，傳統依賴人工盤點與繪製證據圖譜需耗時數週至數月。</li>
+<li>關鍵做法：定義並刻畫結合 AI 技術進行快速、迭代、回應式文獻範圍測繪的 Rapid Exploratory Maps（REMs），並以英格蘭政府政策證據回顧計畫中的兩項第一手實作案例說明其在早期證據與政策對話中的運作流程。文章同時指出該方法對範圍測繪具潛在變革意義，但更廣泛的效益尚未充分評估，且伴隨重要挑戰與風險，仍需持續開發與審慎評鑑。</li>
+<li>跨領域啟發：將人機對話式快速證據測繪導入政策問題界定階段，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/25_%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%88%87%E7%9F%A5%E8%AD%98%E7%A9%BA%E9%96%93%E6%BC%94%E5%8C%96.html">科學學與知識空間演化：非典型組合、顛覆性指標、認識網路與 AI 科學發現</a> 的文獻圖譜演算法與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 的自動化文獻篩選評估提供真實治理場域需求。</li>
+<li>連結：<a href="zotero://select/library/items/KVQM9MR6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31693" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-40"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/25_%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%88%87%E7%9F%A5%E8%AD%98%E7%A9%BA%E9%96%93%E6%BC%94%E5%8C%96.html">科學學與知識空間演化：非典型組合、顛覆性指標、認識網路與 AI 科學發現</a></h3>
+<h4 id="1-statcite-a-large-scale-citation-network-dataset-for-statistics-and-data-science2026">1. StatCite: A Large-scale Citation Network Dataset for Statistics and Data Science（2026）</h4>
+<ul>
+<li>作者與出處：Tianang Deng, Tianchen Gao, Rui Pan, Yan Zhang · <em>arXiv</em></li>
+<li>核心問題：統計學與資料科學領域缺乏兼具跨年度涵蓋度、完整書目文字資訊與多維度引用關係表徵的大規模引用網路基準資料集。</li>
+<li>關鍵做法：建置 StatCite 資料集，收錄 1981–2025 年間 62 本代表性期刊共 189,101 篇研究論文（含標題、作者列表、出版商、年份、摘要、關鍵詞與參考文獻清單），並據此構建論文引用網路、共引網路、書目耦合網路與期刊引用網路四種互補網路。描述性網路分析與論文引用網路社群結構檢驗顯示，該資料集保留大規模引用網路的關鍵結構特徵，並能捕捉統計學與資料科學的主要研究分支。</li>
+<li>跨領域啟發：多層引用耦合網路結合全文書目特徵，可作為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a> 檢驗網路社群偵測演算法與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> 追蹤方法學擴散的實證測試平台。</li>
+<li>連結：<a href="zotero://select/library/items/X8SIF2GN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.08063" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-translating-ai-into-scientific-impact-field-context-career-position-and-institutional-capability-in-ai-enabled-research2026">2. Translating AI into scientific impact: Field context, career position, and institutional capability in AI-enabled research（2026）</h4>
+<ul>
+<li>作者與出處：Zhiyong Tan, Hongkan Chen, Yi Bu · <em>arXiv</em></li>
+<li>核心問題：AI 知識融入科學研究後的學術影響力回報如何在不同學科脈絡、學者職涯階段與機構能力層級間分配。</li>
+<li>關鍵做法：以大規模書目資料中對 OpenAlex 人工智慧子領域論文的引用衡量 AI 知識整合，並連結至五年期引用影響力進行實證分析。結果顯示 AI 引用整體與較高引用影響力相關但學科差異顯著；資深學者較受益於引用 AI 的廣度（extensive margin），年輕學者較受益於密集引用（intensive referencing）且傾向引用更新、更高影響力的 AI 論文；機構層面的回報呈非單調分布，中等 AI 能力機構獲得最大比例增益，領先機構則深嵌於 AI 中心知識空間、吸引更多 AI 相關受眾並常扮演替代性引用閘道（substitute citation gateways）。</li>
+<li>跨領域啟發：將 AI 技術導入的影響歸因於跨社群「轉譯能力」而非單純技術能力，有助於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> 設計科研資源配置政策，並可對照 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> 的學術分層與核心與邊緣擴散模型。</li>
+<li>連結：<a href="zotero://select/library/items/E6KWU92F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.16780" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-41"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a></h3>
+<h4 id="1-bayesian-replicator-dynamics-and-the-inversion-of-strict-dominance-in-bimatrix-games2026">1. Bayesian Replicator Dynamics and the Inversion of Strict Dominance in Bimatrix Games（2026）</h4>
+<ul>
+<li>作者與出處：Jaime Ruiz-Serra, Nihat Ay, Michael Harré · <em>arXiv</em></li>
+<li>核心問題：複製子動力學除描述族群天擇與試錯學習外，亦可對應代理人在未知對手下的連續時間貝氏推論，需釐清標準期望效用與對數報酬如何決定貝氏更新對應性與長期均衡。</li>
+<li>關鍵做法：分析所有雙人賽局發現，採用標準期望效用報酬時，複製子動力學僅在無任何玩家具優勢策略的賽局（任意行動數）中可表為貝氏更新；採用 Ay 與 Erb（2005）的對數報酬時則對所有賽局成立。協調、反協調與循環賽局在兩種報酬下定性動力學相同（僅均衡位移與選擇閾值改變），但在所有含優勢策略的賽局中，對數報酬下的流向完全反轉並淘汰嚴格優勢策略（使囚徒困境湧現合作、共同利益賽局收斂至共同背叛）。針對雙行動賽局，作者藉兩者共享的精確漢密爾頓結構給出完整分類，並導出行為檢驗：Matching Pennies 循環在對數報酬下具振幅無關的等時週期（isochronous），期望效用下則否。</li>
+<li>跨領域啟發：以精確漢密爾頓結構刻畫貝氏證據累積與策略淘汰反轉的對偶性，可直接連結 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> 的守恆動力學分析與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> 的連續時間貝氏更新流。</li>
+<li>連結：<a href="zotero://select/library/items/XTW3A8WU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.36345" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-social-comparison-shapes-the-evolution-of-cooperation-in-structured-populations2026">2. Social comparison shapes the evolution of cooperation in structured populations（2026）</h4>
+<ul>
+<li>作者與出處：Xiaojin Xiong, Qin Li, Jurgen Kurths, Attila Szolnoki, Minyu Feng · <em>Communications Physics</em></li>
+<li>核心問題：社會比較（相對於他人評估自身適應度的傾向）與族群互動網路結構如何共同塑造合作行為的演化。</li>
+<li>關鍵做法：將社會比較理論納入結構化族群演化動力學，使適應度取決於受比較參數加權的個體與鄰居報酬，在弱選擇假設下推導有利於合作的條件，並以群體智慧框架在典型與實證網路上搜尋合作極大化模式。結果顯示社會比較以非線性方式改變臨界收益成本比，即使單一個體採用該規則也能影響整個族群（在異質網路尤為明顯）；當比較傾向呈異質分布時，演化結果由完整分布而非僅平均值決定，且最優合作狀態呈現個體比較傾向異質卻集體朝同化發展對齊的格局。</li>
+<li>跨領域啟發：將異質社會比較分布與網路結構耦合分析集體對齊效應，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 的多智能體激勵設計與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> 的相對剝奪與同化動力學提供解析基礎。</li>
+<li>連結：<a href="zotero://select/library/items/7NV8GPBH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2609.39012" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-42"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/40_%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%94%9F%E7%89%A9%E8%A8%88%E7%AE%97.html">形態發生與多尺度生物計算：生物電認知光錐、自創生、神經元胞自動機與形態計算</a></h3>
+<h4 id="1-beyond-the-blueprint-the-continuing-evolution-of-turings-theory-of-morphogenesis2026">1. Beyond the Blueprint: The Continuing Evolution of Turing's Theory of Morphogenesis（2026）</h4>
+<ul>
+<li>作者與出處：Andrew L. Krause, Kevin J. Painter, Denis J. Headon · <em>arXiv</em></li>
+<li>核心問題：評析 Turing 形態發生化學基礎理論在當代跨尺度與跨物種生物圖案形成研究中的概念演變、實驗整合與驗證限度。</li>
+<li>關鍵做法：追溯 Turing 經典論文的歷史脈絡並檢視其如何融入現代實驗研究計畫，梳理衍生自該理論的多個寬泛且重疊概念，在肯定理論富有成效應用的同時，對過度簡化的模型驗證提出保留，並歸納理解生物圖案形成物理起源尚待克服的跨學科挑戰與新研究範式需求。</li>
+<li>跨領域啟發：釐清反應擴散理論在實驗對照中的簡化假設邊界，可協助 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a> 在建立非線性圖案生成模型時區分有效簡約機制與過度擬合驗證。</li>
+<li>連結：<a href="zotero://select/library/items/83TVSRJK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30543" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-3d-mechano-geometric-multicellular-model-of-apical-stem-cell-driven-plant-morphogenesis2026">2. 3D mechano-geometric multicellular model of apical stem cell-driven plant morphogenesis（2026）</h4>
+<ul>
+<li>作者與出處：Naoya Kamamoto, Koichi Fujimoto · <em>arXiv</em></li>
+<li>核心問題：檢驗簡單的細胞分裂方向規則能否解釋植物頂端幹細胞驅動的三維對稱體軸形成，需要能同時整合三維細胞力學、不可逆細胞壁生長與可變形組織幾何的模型。</li>
+<li>關鍵做法：從生理與計算層面記錄作者先前提出的三維力學與幾何多細胞模型之建構細節，包含細胞的三角化薄殼（triangulated thin-shell）表示、膨壓處理、細胞壁彈性與應變驅動壁生長、含兩種可插拔分裂規則實作的細胞分裂演算法，以及在細胞生長、分裂與變形期間維持三角網格良態（well-conditioned）的重網格化操作，使其便於實驗植物生物學家取用與客製化。</li>
+<li>跨領域啟發：薄殼三角網格力學結合可插拔拓撲分裂與動態重網格化演算法，對 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/33_%E5%BA%A6%E9%87%8F%E5%B9%BE%E4%BD%95%E8%88%87%E9%9B%A2%E6%95%A3%E6%9B%B2%E7%8E%87.html">度量幾何與離散曲率</a> 的離散殼層曲率流與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a> 的可變域多尺度模擬具有直接工程參考價值。</li>
+<li>連結：<a href="zotero://select/library/items/HF5KE5IT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.13070" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-43"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a></h3>
+<h4 id="1-does-deep-knowledge-tracing-learn-semantic-relations-between-knowledge-components2026">1. Does Deep Knowledge Tracing Learn Semantic Relations Between Knowledge Components?（2026）</h4>
+<ul>
+<li>作者與出處：Kia Karbasi, Mahdi Saiedi, Kevin Hong, Gregory Pottie · <em>arXiv</em></li>
+<li>核心問題：深度知識追蹤（DKT）從學生答題序列更新共享潛在狀態時，學得的知識元件（KC）關聯結構是否主要源自文字語意關係。</li>
+<li>關鍵做法：利用九種流程與多種嵌入模型建構來自文字的語意 KC 表徵，進行兩項檢驗：第一項將 DKT 推導的 KC 關聯圖與語意表徵成對餘弦相似度誘導的結構比對，發現在受測資料集、嵌入模型與流程間兩者僅呈微弱且不一致的對齊；第二項將語意資訊注入 DKT，預訓練文字表徵未穩定勝過標準 DKT 基線（在 ASSISTments 2017 的縮減資料實驗中，語意初始化於 9 個巢狀樣本量中的 8 個取得較高測試 AUC，KC 監督微調 BERT 在部分配對比較中呈小幅正 AUC 差異但跨次執行的穩定性未獲確立）。結果顯示行為、時間、結構或心理計量訊號同樣參與塑形 DKT 的關聯結構。</li>
+<li>跨領域啟發：模型潛在關聯圖與文字語意嵌入結構的系統性背離檢驗，可遷移至 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a> 的表徵可解釋性審計，並促使 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a> 結合心理計量與行為時序圖結構進行建模。</li>
+<li>連結：<a href="zotero://select/library/items/9CMD9VR3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.16323" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-dikt-a-diagnostic-and-interpretable-knowledge-tracing-framework-for-prediction-and-model-based-learning-analysis2026">2. DIKT: A Diagnostic and Interpretable Knowledge Tracing Framework for Prediction and Model-based Learning Analysis（2026）</h4>
+<ul>
+<li>作者與出處：Yi-Qiang Wu, Shaohui Chen, Hanlin Li, Baolin Yi · <em>arXiv</em></li>
+<li>核心問題：多數知識追蹤方法偏重作答預測，缺乏對預測結果的技能層級解釋與基於模型的學習介入分析能力。</li>
+<li>關鍵做法：提出診斷與可解釋知識追蹤框架 DIKT，整合貝氏多頭注意力、條件變分遞迴推論、邏輯斯成長解碼器與乘法式技能分項預測。模型生成有界認知狀態軌跡並將最終作答機率分解為各技能機率，藉以識別最限制表現的關鍵技能，並支援直接認知狀態干預與基於有效學習時長的假設情境（what-if）分析。在三個基準資料集上，DIKT 優於所有受測基線，平均絕對 AUC 提升 2.04 個百分點，並展現具教育意義的診斷指標。</li>
+<li>跨領域啟發：將變分遞迴潛在軌跡拆解為可進行反事實時長干預的技能乘法因子，連接了 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a> 的認知診斷模型與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a> 的階段性能力成長軌跡追蹤。</li>
+<li>連結：<a href="zotero://select/library/items/G9N289CH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.02774" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-44"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a></h3>
+<h4 id="1-explaining-intersectional-segregation-in-multi-attribute-social-networks2026">1. Explaining intersectional segregation in multi-attribute social networks（2026）</h4>
+<ul>
+<li>作者與出處：Clara Eminente, Elisa Omodei, Michele Starnini · <em>arXiv</em></li>
+<li>核心問題：學校友誼隔離常依單一屬性量測，但移民背景與性別等屬性常具相關性，單一屬性讀數會把由另一屬性偏好誘導出的隔離歸因錯誤，也無法辨別分班組成能消除哪一部分隔離。</li>
+<li>關鍵做法：在具雙相關屬性偏好的網路模型中推導標準隔離指標 Coleman index 的封閉形式解，將各偏好直接造成的隔離與誘導至另一屬性的隔離分離，並於四個歐洲國家學校班級友誼網路驗證。分析與實證顯示：忽略性別會高估對移民背景的偏好（且兩屬性越相關高估越顯著）；當學生對其中一屬性無偏好時，誘導隔離可透過分班消除，但同質性偏好造成的隔離則無法消除；當雙重偏好同時作用時，將學校拆分為等規模且屬性獨立的群組僅在兩偏好方向相反時能降低隔離，且全校均值會掩蓋變得更隔離的個別班級，實證資料結果與封閉解預測一致。</li>
+<li>跨領域啟發：利用封閉形式解分解交織屬性的直接同質性與相關誘導隔離，為 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 的干預可達成性邊界與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 的交織公平性（intersectional fairness）指標拆解提供精確解析工具。</li>
+<li>連結：<a href="zotero://select/library/items/5ZHRIV2X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32348" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-religious-expression-and-well-being-across-countries-and-regions-evidence-from-a-decade-of-social-media-posts2026">2. Religious expression and well-being across countries and regions: Evidence from a decade of social media posts（2026）</h4>
+<ul>
+<li>作者與出處：Stefano Maria Iacus, Giuseppe Porro, Haodong Qi · <em>arXiv</em></li>
+<li>核心問題：檢驗社會連結感（social connectedness）是否構成宗教表達與後續主觀福祉之間的中介路徑，並比較不同國別、次國家區域與福祉維度上的差異。</li>
+<li>關鍵做法：運用涵蓋 2013–2022 年間數百萬則社群媒體貼文的跨國與次國家年度追蹤資料，建立控制基線連結感與福祉、地理與年份效應及國家趨勢的縱貫模型，並結合同期區域模型係數對比與區域期間均值比較，檢視快樂感、生活滿意度與人生意義感（purpose）三個維度。國家層級縱貫模型支持宗教表達透過社會連結感對快樂感與生活滿意度產生正向間接關聯，而國家層級意義感及區域層級三項結果的間接估計雖為正值但精度不足；區域係數對比與期間均值比較則顯示宗教表達與意義感的關聯強於快樂感或生活滿意度。</li>
+<li>跨領域啟發：跨尺度縱貫資料結合多維福祉潛在指標的通路拆解，對 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a> 的多維心理構念測量與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 的縱貫中介效應邊界估計具有參考意義。</li>
+<li>連結：<a href="zotero://select/library/items/ETA64A8V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.28908" rel="noopener">官方連結</a></li>
+</ul>
+<hr />
+<h3 id="-45"><a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a></h3>
+<h4 id="1-cogent-a-modular-cognitive-architecture-for-agentic-user-simulation2026">1. COGENT: A Modular Cognitive Architecture for Agentic User Simulation（2026）</h4>
+<ul>
+<li>作者與出處：Yikun Chi, Adam Davies, Debarati Das, Lin Ai, Scott Counts · <em>arXiv</em></li>
+<li>核心問題：標準電腦操作型 LLM 代理以任務完成率為最佳化目標，難以重現人類使用桌面介面時的知覺、推理與行動歷程。</li>
+<li>關鍵做法：借鏡 Norman 行動循環與 ACT-R 認知理論提出模組化認知架構 COGENT，將桌面使用者模擬拆解為具顯式表徵的知覺、記憶、使用者狀態、意圖與行動選擇模組。作者先以六個可干預性示範追蹤單一編輯（針對記憶、使用者屬性或處理模組）如何經認知管線傳播並改變最終行為，再於 AgentNetBench、A11y-CUA 與 SENSE-42 三個基準評測行為與屬性保真度，結果顯示相較電腦操作基線在重現人類行為上取得統計顯著的保真度提升，並能還原人類自陳心理狀態間的關聯結構。</li>
+<li>跨領域啟發：把心理狀態屬性與記憶模組編碼為可追蹤傳播的顯式介面，有助於 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a> 的可控認知管線驗證與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 的異質人類用戶群體模擬。</li>
+<li>連結：<a href="zotero://select/library/items/IM65ZJPG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31559" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-real-computation-or-merely-naming-a-pre-registered-mechanism-audit-of-25-cognitive-architecture-modules-in-an-llm-based-agent-system2026">2. Real Computation or Merely Naming? A Pre-Registered Mechanism Audit of 25 Cognitive-Architecture Modules in an LLM-Based Agent System（2026）</h4>
+<ul>
+<li>作者與出處：Peter Chen, Ni Zhang, Ying Xu, Siyuan Zhang · <em>arXiv</em></li>
+<li>核心問題：基於本地大型語言模型的代理系統常以全域工作空間、心智理論、因果推理或主動推論等認知架構術語命名模組，但少有驗證該命名對應的計算是否真正執行並影響輸出。</li>
+<li>關鍵做法：提出結合行號證據與呼叫鏈追蹤的四問靜態審計協定及五類失效分類法，對宣稱具備 25 項認知機制的系統執行審計，為其中 11 個模組預註冊可證偽預測並實施干預，在第二個獨立系統的 IIT-phi 核心複現該協定，並執行兩項修復實驗作為陽性對照。結果顯示 25 個模組中有 18 個的計算結果從未抵達任何生產輸出，並歸納三類新型閒置接線形態（connected-but-never-called、called-but-inert、called-but-content-blind）；在 12 項干預的 61 條凍結判準中確認 53 條、部分裁決 2 條、證偽 5 條、裁決存疑 1 條；修復實驗將規劃器任務成功率從 0.028 提升至 1.000 並使狀態控制器誤差降低 52%。</li>
+<li>跨領域啟發：針對「宣稱機制與實際計算」落差的預註冊呼叫鏈審計協定，可直接引入 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 的代理系統基準驗證流程與 <a class="wl" href="../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 的程式性質核驗工作。</li>
+<li>連結：<a href="zotero://select/library/items/82GMZ94P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.41604" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../assets/search.js"></script>
+<script defer src="../assets/depth.js"></script>
+<script defer src="../assets/desk.js"></script>
+<script defer src="../assets/embed.js"></script>
+<script defer src="../assets/rdg-core.js"></script>
+<script defer src="../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+</body>
+</html>

@@ -226,6 +226,186 @@
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜What External Knowledge Helps a Capable Coding Agent? A Case Study in GPU Kernel Optimization</strong>，Yu Cai
+<ul>
+<li>重點：提出 problem-method-judgment 綱要與三層知識網組織來自單一算子（AvgPool）20 個工作負載的試驗經驗，使程式代理在單輪即可遷移取得優於無知識網三輪搜尋的 GPU 核心加速比（MaxPool 為 2.73x 對 2.57x、Bicubic 為 1.78x 對 1.49x）。相對地，強制代理使用硬體指標解釋瓶頸會使成功率（5/10 對 30/39）與整體加速比（1.22x 對 2.36x）低於基線，設為試驗前提時甚至導致零次嘗試。</li>
+<li>連結：<a href="zotero://select/library/items/ESDFGIHR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24961065" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜GHL: Racing HashLife Against Bit-Sliced Plain-Cell Engines for Exact Cellular Automata on the CPU and GPU</strong>，Liserotte Werckmeister
+<ul>
+<li>重點：針對半徑 1 多狀態細胞自動機提出演算法競速組合 GHL，同時啟動 HashLife 遞迴與經全鄰域驗證的位元切片（bit-sliced）CPU 稀疏區塊及 GPU 光錐區塊引擎並取先完成者。於桌上型電腦的 56 項基準測試中全面快過最佳組態的 Golly 5.1，純 CPU 中位加速 2.3x、配合 GPU 達 3.0x，18 項達 10x 以上，大型稠密非重複案例加速逾 1,000x。</li>
+<li>連結：<a href="zotero://select/library/items/UNM3F3WB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24947675" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Validating roles of managerial attention in mediating the effect of organizational slack on risk taking</strong>，Osamu Suzuki
+<ul>
+<li>重點：以 2004–2019 年 51 家日本上市紡織企業（760 筆企業年觀測值）的報告書內容分析與工具變數法，檢驗管理層注意力在組織寬裕資源與風險承擔之間的因果中介機制。結果發現寬裕資源透過提升策略意圖注意力正向影響風險承擔，亦透過降低對外部議題與非連續性創新的注意力產生負向中介路徑（本篇屬企業管理實證研究）。</li>
+<li>連結：<a href="zotero://select/library/items/GZKRDAF4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1108/mrr-02-2025-0157" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Maximizing GPU Occupancy through Direct SASS Assembly Optimization on NVIDIA Integrated GPU Platforms</strong>，Theodore Blake, Jill Carvalho, Timothy Burney
+<ul>
+<li>重點：提出針對 NVIDIA Jetson Orin iGPU（Ampere，compute capability 8.7）的編譯後最佳化流程 SassOcc，結合靜態資源分析與自動化 SASS 組合語言指令排程擾動，在 PTX 之下降低暫存器壓力。五個邊緣推論核心的分析模型推估顯示，相較 -O3 基線可提升 17–33% 相對佔用率並於記憶體受限負載估計增加 8–19% 吞吐量。</li>
+<li>連結：<a href="zotero://select/library/items/6PUXGMHW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.21203/rs.3.rs-12001747/v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜Live 48-SM Blackwell GB10 v6 24^4 -&gt; 12^4 -&gt; 6^4 -&gt; 3^4 Three-Step Strict-HYP Balaban RG (5.0625x Volume Scale-Up, 15.43M Total / 2.87M Live GPU MatMuls), 740x 12^4 T^4 Homology De-Percolation, and Hot-vs-Cold IR Hysteresis Audit</strong>，Drake Stapleton
+<ul>
+<li>重點：作者在 48-SM Blackwell GB10（SM121）上透過免疫 OOM 的 Zero-CUDA 8 通道 VFIO v6 驅動將嚴格 HYP 與 8 路徑 Balaban RG 計算擴展 5.0625 倍至 24^4 -&gt; 12^4 -&gt; 6^4 -&gt; 3^4 格點（83.48 秒即時核心時間執行 239,939 筆指令、每次啟動不超過 10.1 MiB、跨 7 組熱啟動系綜執行 2,872,128 次即時 GPU 與 15,430,464 次總矩陣乘法），並配對雙節點零公理 Lean 4 驗證（34/34 全數通過）。實測所有裸系綜 Schwinger–Dyson 耦合誤差低於 0.3%，21 組粗方格面與 14 組 0++ 關聯子在 Ozaki-3 下與 CPU FP64 全數 7 位數吻合（0 次翻轉對比 Raw BF16 的 27 次），在 12^4 以 Z^4 提升至 T^4 同調廣度優先搜尋解析 4D 鍵滲流（beta_0=8.00 呈現 740 倍叢集收縮），並揭露 24^4 熱啟動相對 16^4 冷啟動的紅外遲滯間隙與過阻尼現象。</li>
+<li>連結：<a href="zotero://select/library/items/K3UZ6W59" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24903930" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Adaptive Cost-Aware Scheduling and In-Engine Step-Level TPOT Isolation for Mixed-SLO Agentic LLM Serving</strong>，Susmith Barigidad
+<ul>
+<li>重點：針對代理式 LLM 混合互動推理回合、長上下文背景合成與多步驟工具 DAG 造成的混合 SLO 尾端延遲問題，本文提出 ACAAS 及其無分支 vLLM V1 外掛 vllm-acaas 與 9-crate Rust/CUDA 執行期 agent-infer 實現步進級 TPOT 隔離。於實體 NVIDIA A40（48 GB）服務 Qwen/Qwen3-8B 時，65k KV 容量下 ACAAS 達 4.511 ± 0.125 req/s 嚴格 SLO 有效吞吐（高於原生 vLLM Priority 23.9%）並將互動式 TPOT P95 降低 40.0%（72.3 降至 43.4 ms）；於 16,384 tokens 極端 KV 稀缺下，ACAAS v3 將互動式 TTFT 減半（370.5 ms）、減少饑餓提升 4.9 倍並將互動式嚴格 SLO 達成率升至 41.2%（為 vLLM Priority 的 2.19 倍），在 Qwen/Qwen3-4B 亦降低互動式 TPOT P95 最高 20.7% 且維持 5/5 貪婪等價。</li>
+<li>連結：<a href="zotero://select/library/items/ZR4R2KFC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24853156" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving</strong>，Donghua Jiang, Yuqing Yang, Yangjia Hu, Wei Liu, Kai Liu, Jianchen Zhu
+<ul>
+<li>重點：針對稀疏注意力仍須保留完整 KV 歷史而耗盡 GPU HBM、且既有 GPU-as-Cache 卸載方案重複佔用主機記憶體的問題，XPool 在 PD 分離架構下建立零冗餘多層級 KV 池（GPU-as-Capacity），使總容量擴展為 C + G 並具備線性 HBM 可擴展性。系統結合圖內 Token-Level KV Manager 與暫停閘控雙流擷取的 PCIe Manager 避免寫回與召回阻塞關鍵路徑；在八卡節點執行 HY4 與 DeepSeek-V3.2 時，較純 GPU 服務提升最高 3.44 倍活躍批次與 62.6% 吞吐，並較 SGLang + HiSparse 達最高 2.51 倍吞吐。</li>
+<li>連結：<a href="zotero://select/library/items/W6VM4CIG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05921" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement</strong>，Tianyuan Wu, Wei Gao, Ruibo Fan, Chaokun Chang, Hanfeng Lu, Yuechen Tao
+<ul>
+<li>重點：針對代理驅動遞迴自我改進（RSI）下傳統推論引擎重啟耗時 1 至 15.5 分鐘與原地補丁易致狀態損壞的問題，RSInfer 以微核心分離常駐狀態與無狀態邏輯，透過具型別 GPU 綁定與 TLA+ 驗證的紀元對齊多卡交易實現秒級重載與零殘留回滾。實測單卡編輯於 1.00 至 2.22 s 提交（較熱啟動 vLLM/SGLang 快 32 至 99 倍）、四卡重載中位數 5.18 s；在三款 27B 至 1.0T 模型長時間自主實驗中阻斷 12 個靜默損壞核心，演化後引擎於未見 256K AgentX 軌跡輸出吞吐提升 19.0% 至 31.8%，共置 1.0T MoE 峰值吞吐達 1.74 倍。</li>
+<li>連結：<a href="zotero://select/library/items/HE2APFVI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05815" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving</strong>，Taixin Li, Yuhan Que, Tianyu Liao, Zekai Chen, Xiangqi Dong, Yu Wang
+<ul>
+<li>重點：為評估高頻寬快閃記憶體（HBF）相較 HBM 的每 bit 成本優勢能否轉化為實際 LLM 推論節省，本文提出跨層成本分析框架 HBFCostSim，整合原生 vLLM 排程、多樣架構與資料配置、快閃記憶體行為模型以及結合 SLO 吞吐、採購成本、壽命與殘值的每 token 資本支出模型。與 GPU 實測及內部事件驅動 HBF 模型對比，HBFCostSim 平均誤差分別為 2.01% 與 5.10%，並提供系統配置與架構層級的經濟設計指引。</li>
+<li>連結：<a href="zotero://select/library/items/WWGTSDD5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03685" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Multi-Signal Internal-State Online Quality Monitoring for LLM Serving</strong>，Yibo Zhao, Nengneng Yu, Sixian Xiong, Yunze Zhao, Zaoxing Liu
+<ul>
+<li>重點：針對生產環境中連續批次重播 CUDA 圖導致難以低成本擷取多路內部狀態探針的問題，MISO 將監控整合單位由「每個探針」改為「每次觀測」（單一請求在特定層與步驟的激活），把啟用監控編譯為每步擷取計畫並在未修改的 CUDA 圖內擷取一次後於圖外共享。在 vLLM 上預設僅增加不超過 0.4% 中位數 TPOT（16 監控高壓下為 1.4% 至 3.8%），較靜態擷取減少 67 倍輸出位元組，並將 AutoGen 多代理系統的劫持傳播率從 52% 降至 8%。</li>
+<li>連結：<a href="zotero://select/library/items/J55CDP4A" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03021" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Cadence: Regulating the Speculation Externality in LLM Serving</strong>，Swapnil Gandhi, Christos Kozyrakis
+<ul>
+<li>重點：針對批次推測解碼中草稿驗證拉長整體步長導致部分請求效能退化的「推測外部性」，Cadence 將逐請求延遲上限化約為單一步長延遲預算，結合首 token 全驗證下限與共享離線接受曲線進行效用最大化排程。於 Qwen3-32B 高負載（33.8 requests/s）測試中，Cadence 吞吐達自回歸解碼 1.30 倍與 SGL-SD 1.26 倍，並將請求退化率從 31.4% 壓低至 0.53%。</li>
+<li>連結：<a href="zotero://select/library/items/MNG9UJW5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04294" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters</strong>，YinChing Zhao, YangKuang Ou, Kenny Gao, Yuanjie Wu
+<ul>
+<li>重點：本研究剖析 7 台 Apple M4 Mac mini 執行 27B 稠密與 35B-A3B MoE 推論時的 TB4 轉發懸崖、GPU DVFS 降頻與 MoE 路由漂移三道系統牆，並提出分散式 MLX 執行期 MiniMesh，結合 100% 單跳雙織網環、單通道快照回滾與解碼 GPU 保溫。實測於 orig-64 上 27B q8 達 9.35 tok/s（2.64 倍於原生 TB4、能耗降 41.6%），35B-A3B 達 23.63 tok/s（13.96 倍於 EP=7），並於 Pub40-128 與 HumanEval 維持 100% 同拓樸位元一致。</li>
+<li>連結：<a href="zotero://select/library/items/SGV9XJCV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03838" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving</strong>，Yuzheng Wang, Yilong Luo, Junhao Hu, Tiancheng Hu, Wenbo Wu, Wenpin Jiao
+<ul>
+<li>重點：針對稀疏注意力 LLM 的索引器狀態隨序列長度線性佔用 HBM、在長上下文低並發下即限制批次大小的問題，IndexServe 利用索引選擇無需模型權重的特性將索引器解耦為多實例共享服務，結合裝置間直連、圖相容執行環境、PagedIndex 與長度感知動態排程器移出推論引擎最後一項隨上下文成長的 HBM 狀態。於 Ascend A3 執行 DeepSeek-V3.2 與 GLM-5.1 時，峰值輸出吞吐量達 vLLM、SGLang 與 ECHO 的 2.46 至 10.35 倍。</li>
+<li>連結：<a href="zotero://select/library/items/ECW8WPQF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41127" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays</strong>，Yunfan Cui, Kaixuan Zhang, Shuhao Zhang, Jiaqi Shi, Shiyou Qian, Luping Wang
+<ul>
+<li>重點：針對 LLM 服務負載變動與 GPU 時脈切換延遲造成降頻滯後問題，本文於 SGLang 實作迭代層級頻率控制器 Adaptshift，整合迭代延遲預測器、雙目標頻率選擇器與依據實測降頻生效時間分佈的調整決策器。橫跨三種 GPU 與兩份生產軌跡（含稠密、MoE、共置與 prefill-decode 分離）評估顯示，較 NVIDIA 預設管理節省最高 40.2% GPU 能耗並達最高 1.67 倍 TPJ，較 throttLL'eM 與 GreenLLM 達最高 1.41 倍 TPJ 並分別降低最高 2.67 倍 TTFT 與 22.5 倍 TPOT SLO 違規率。</li>
+<li>連結：<a href="zotero://select/library/items/UCTZKK4X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.41045" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜HiTeP: A Hierarchical, Elastic, and Temporally Indexed Parametric Cache for Multi-Tenant LLM Serving</strong>，Sitian Wu
+<ul>
+<li>重點：HiTeP 將分頁 KV 快取與三層儲存上的時間切片 LoRA 參數快取整合於 tinyvllm，利用零空間 KL 錨定、因果殘差秩切片與 CUDA Graph 內正弦時間路由解決參數快取的串擾、覆寫與秩崩塌問題，並將 65K prefill 暫存壓縮至 12 MiB。於 A100 測試 Llama-3.1-8B 與 Qwen3-8B 時，在 LongMemEval 知識更新大幅優於稠密 RAG 與衰減 LoRA，並以 81.6 MiB 單租戶狀態達成較傳統 KV 卸載高 1.99 倍的多租戶交換吞吐量。</li>
+<li>連結：<a href="zotero://select/library/items/JICIDGUU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24653232" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Saving GPU Compute Before Inference Begins: Protected Incremental AI Inference for NVIDIA Dynamo, NIM and Distributed GPU Infrastructure</strong>，Sangam Das
+<ul>
+<li>重點：這份專利揭露提出推論前准入控制與受保護增量推論架構，透過義務驅動模型選擇、最小語意情境傳輸、相容性驗證的 KV-cache 轉移與選擇性重算，在工作負載進入 NVIDIA Dynamo 或 NIM 等分散式排程器前過濾冗餘計算。架構保留既有底層 GPU 核心最佳化，惟目前屬專利概念與前瞻系統對應，實際算力與能耗效益仍待實證基準測試。</li>
+<li>連結：<a href="zotero://select/library/items/D4CFZFKE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24627369" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜Beyond AI Token Saving: Protected Incremental Inference for Huawei Ascend, Pangu, HarmonyOS, Xiaoyi and AI-Native 6G</strong>，Sangam Das
+<ul>
+<li>重點：針對異質加速器、自主智能體、智慧型手機與 6G 通算網路中的重複推理與遞迴代理委派問題，提出屬專利申請與 IETF 草案階段的受保護增量推論架構（尚待實驗基準驗證）。架構在運算資源分配前先核查未解義務，整合義務驅動模型選擇、綁定請求與單次執行憑證的受保護准入、最小語意上下文傳輸、防止子代理擴大額度的累積計算預算控制、重複與遞迴代理抑制、相容性驗證後之狀態重用、局部選擇性重算，以及區分計算完成與輸出放行授權的雙重終局性。</li>
+<li>連結：<a href="zotero://select/library/items/MHD3D2CP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24628472" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜GraphKV-Dist: An Empirical Study of Predictive Context Graphs and Speculation Overhead in Distributed Agentic LLM Inference</strong>，Murali Krishna Kotcherla
+<ul>
+<li>重點：透過涵蓋 23 種負載場景、14 項排程策略與最多 32 個模擬副本（共 3,220 筆聚合紀錄）的合成模擬實驗，分三階段評估分散式智能體 LLM 推論中預測式上下文圖譜與共享前綴推測快取的開銷。GraphKV-Dist 在簡化模擬中較反應式執行降低 24.4% 平均延遲，但在納入持續快取管理、資源競爭與網路傳輸的分散式模擬下反高出反應式前綴感知路由約 12.9%；加入效用自適應准入雖較原策略降延遲約 11.6%，卻拒絕全部 1,025,038 個推測候選並退化為等同反應式調度（數據皆來自合成模擬，未於實體 GPU 測試）。</li>
+<li>連結：<a href="zotero://select/library/items/KMNMBCQB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24615230" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity</strong>，Yifan Wang, Zetao Guo, You Xiao, Wendi Sun, Song Chen
+<ul>
+<li>重點：觀察到位元切片向量（BSVs）在 Hamming 空間高度叢集，提出演算法與硬體協同設計加速器 ISTS，透過 SATC 挑選精簡 Steiner 點並以 FlipPrune 修剪位元翻轉，讓目標 BSV 的部分和經由少量加減即可從 Steiner 點重建，同時支援靜態線性權重與動態 Attention K/V 張量重用。評估結果顯示，ISTS 相較 ANT、BBS、LUT Tensor Core、Transitive Array 與 MCBP-BRCR 分別達成 3.09×、2.41×、2.18×、1.27× 與 1.41× 的平均加速比。</li>
+<li>連結：<a href="zotero://select/library/items/8F3C8U6N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34630" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving</strong>，Xiaoqiang Guo, Yifan Lin, Yang Liu, Jianan Zhang, Yingqi Peng, Jiamei Lv
+<ul>
+<li>重點：提出管線平行 LLM 服務系統 PipeAxes，將計算切片深度與跨階段通訊行群大小解耦：prefill 以較寬批次一次執行數層切片讓解碼穿插其中，並以融合 Triton Hadamard-INT4 編解碼器壓縮啟動值經平行 TCP socket 傳送。在跨 A800、RTX 4090 與 RTX 3090 的 97 次重播測試中，四階段 MoE 管線滿足延遲目標的服務速率達 Revisit-PP 的 23.3× 與 Fixed-4096 搭 Express 的 4.44×，64K 混合負載短請求 p95 TTFT 由 vLLM 的 129.8 s 降至 512 ms（INT4 較 BF16 使 MMLU 升 0.06 個百分點、GSM8K 降 0.46 個百分點）。</li>
+<li>連結：<a href="zotero://select/library/items/5RF8TQSF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34615" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2026｜Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions</strong>，Yuxing Liu, Wei Zuo, Walid Krichene, Tong Zhang, Li Zhang
+<ul>
+<li>重點：針對推測解碼加速倍率受限於草稿分佈 <span class="math inline">q</span> 與目標分佈 <span class="math inline">p</span> 間 <span class="math inline">\|p-q\|_1</span> 差距的問題，指出開源草稿模型雖常選對最高機率候選詞元但整體置信度普遍偏低於目標模型。作者評估標準溫度縮放（temperature scaling）與逐詞元校準等後置校準方法，顯示僅施以幾乎無額外開銷的標準溫度縮放，即可跨不同任務將草稿詞元平均接受長度提升最高約 10% 並改善服務吞吐量。</li>
+<li>連結：<a href="zotero://select/library/items/72V7SEZX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.33111" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge Fleets</strong>，Truong-Thanh Le, Hoang-Loc La, Amir Taherkordi, Frank Eliassen, Phuong Hoai Ha
+<ul>
+<li>重點：針對異質邊緣機群上進行具管線複製之分離式 LLM 推論所面臨的副本分群、預填充／解碼角色指派與層級切分組合最佳化問題，提出置放規劃器 Spade，結合支配剪枝（消除劣質副本與包含它的超集）、注水法層級切分與壅塞感知有界多維背包公式。在五類硬體、30 裝置機群上，Spade 於 441 ms 求得最優置放（相較需時約兩小時且壅塞目標差 19.7% 的基因演算法基線）；在十類裝置機群上可剪除 99.6% 候選方案同時保留與窮舉相同的存活候選集合。</li>
+<li>連結：<a href="zotero://select/library/items/VEK9GG5Q" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32881" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2026｜CacheFlux: Peer-to-Peer KV Cache Streaming for Low-Latency Serverless LLM Inference</strong>，Yueting Li, Yixiao Wei, Heming Sun, Chao Wang, Jennifer Ren, Zhenyu Yang
+<ul>
+<li>重點：針對無伺服器 LLM 推論在預填充階段重算 KV 快取的冷啟動延遲與集中式儲存瓶頸，提出結合 RDMA/NVLink 點對點快取借用與詞元序列雜湊前綴感知路由的 CacheFlux。在 ShareGPT 與 LLaMA-2-70B 實驗中，最高降低 62% 首詞元時間（TTFT，相較 vLLM），並於長上下文負載取得 3.4× 較高吞吐量。</li>
+<li>連結：<a href="zotero://select/library/items/AI6WW4A9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.20944/preprints202611.2377.v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A Systematic Evaluation of MoE Inference Optimization on Consumer GPUs: An End-to-End Performance Analysis of ExpertCache and PhaseDetector</strong>，Wei Luo
+<ul>
+<li>重點：於 RTX 4090（24 GB）以 4 位元量化 Qwen1.5-MoE-A2.7B 系統剖析 ExpertCache 與 PhaseDetector。結果顯示 PhaseDetector 雖使思考階段 GPU 專家 GEMM 時間降 55.5%（29.62 ms 至 13.17 ms），但全部 GPU 核心僅佔前向時間（582 ms）的 6.0%，CPU 作業佔 89.5%（521 ms，路由分派鏈佔 171 ms）導致單詞元延遲僅降 3.4%；200 題 GSM8K 準確率無顯著差異（13.0% 對 12.0%，p = 0.76），且因相鄰詞元隱藏狀態餘弦相似度過低，ExpertCache 命中率僅飽和在約 2.5%。</li>
+<li>連結：<a href="zotero://select/library/items/HUNQCZWA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24464227" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2026｜One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion Language Models</strong>，Rabimba Karanjai et al.
@@ -272,7 +452,7 @@
 </article>
 <section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-f9419ef9">在地圖上查看</a><div class="rg"><h3>相關<span class="n">18</span></h3><ul><li><a href="01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20A_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E8%AB%96%E6%9C%8D%E5%8B%99%E3%80%81PagedAttention%E8%88%87%E9%A0%90%E5%A1%AB%E5%85%85%E8%A7%A3%E7%A2%BC%E5%88%86%E9%9B%A2.html">大模型推論服務、PagedAttention與預填充解碼分離</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20B_%E5%A4%A7%E8%A6%8F%E6%A8%A1%E5%88%86%E6%95%A3%E5%BC%8F%E4%B8%A6%E8%A1%8C%E8%A8%93%E7%B7%B4%E3%80%81%E7%AE%A1%E7%B7%9A%E6%8E%92%E7%A8%8B%E8%88%87%E9%9B%86%E5%90%88%E9%80%9A%E8%A8%8A.html">大規模分散式並行訓練、管線排程與集合通訊</a></li></ul><p class="more">另有 6 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

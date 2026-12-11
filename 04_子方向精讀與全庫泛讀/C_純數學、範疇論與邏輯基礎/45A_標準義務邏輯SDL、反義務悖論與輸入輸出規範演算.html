@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>45A｜標準義務邏輯SDL、反義務悖論與輸入輸出規範演算 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-df1846dc" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="45a標準義務邏輯sdl反義務悖論與輸入輸出規範演算">45A｜標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> ｜ 科學庫全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a>
+同領域子方向：<a class="wl" href="45B_%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9A%E7%90%86%E3%80%81%E5%A4%9A%E7%BE%A4%E9%AB%94%E6%A0%A1%E6%BA%96Multicalibration%E8%88%87%E5%9B%A0%E6%9E%9C%E5%85%AC%E5%B9%B3.html">演算法公平不可能定理、多群體校準Multicalibration與因果公平</a> · <a class="wl" href="45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a>
+跨領域關聯子方向：<a class="wl" href="31A_%E5%8B%95%E6%85%8B%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AFDEL%E3%80%81%E5%85%AC%E5%85%B1%E5%AE%A3%E5%91%8A%E8%88%87%E9%AB%98%E9%9A%8E%E7%BE%A4%E9%AB%94%E7%9F%A5%E8%AD%98.html">動態認識邏輯DEL、公共宣告與高階群體知識</a> · <a class="wl" href="39A_Girard%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E3%80%81%E8%AD%89%E6%98%8E%E7%B6%B2Proof%20Nets%E8%88%87%E7%9B%B8%E7%A9%BA%E9%96%93%E4%BB%A3%E6%95%B8%E8%AA%9E%E6%84%8F.html">Girard線性邏輯、證明網Proof Nets與相空間代數語意</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05A_%E4%BA%92%E5%8B%95%E5%BC%8F%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E%E5%99%A8Lean%E3%80%81Isabelle%E8%88%87Coq%E7%A5%9E%E7%B6%93%E5%B0%8E%E8%88%AA.html">互動式定理證明器Lean、Isabelle與Coq神經導航</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向在 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 中負責「規範、權利、違約補救與成文法典的嚴格邏輯演算」，梳理從 von Wright 的標準模態義務邏輯（SDL）與價值算子分析出發，歷經好撒瑪利亞人與反義務悖論（Contrary-to-Duty, CTD）的證明論重構、Kanger–Lindahl 規範位置計算、資源敏感自由選擇許可，一路推進至無真值的輸入輸出邏輯（Input/Output Logics）、商業契約違約形式化與法律專用編譯語言 <code>Catala</code>。</p>
+</aside>
+<ul>
+<li>核心問題：在資料庫存取控制、分散式系統策略管理、商業契約與國家稅法補助條文中，規範系統必須同時表達三件事：(1) 誰對誰擁有何種義務、許可、授權或豁免；(2) 當基礎義務已經遭到違反時，哪一條次優補救或罰則應當接手而不讓整個推理系統因矛盾崩潰；(3) 當一般原則與散落各章節的多重例外條件重疊時，如何機械化檢查是否存在未定義的規範衝突。標準義務邏輯（<span class="math inline">\mathbf{KD}</span>）在古典蘊涵與單層理想世界語意下無法妥善處理這三類問題。</li>
+<li>直覺模型：標準義務邏輯只把可能世界二分法切成「完全守法的理想世界」與「違法的壞世界」，一旦踏進壞世界，所有燈號就全黑或亂閃；現代規範演算則用三種精密零件改造它：輸入輸出邏輯把規範做成單向繼電器（輸入當前事實，輸出當下生效的義務，不強求規範本身有真假值），違規次結構邏輯（<code>Logic of Violations</code>）為每條規則串接「首選軌道 <span class="math inline">\to</span> 違約備援軌道」，而 <code>Catala</code> 則把整部成文法編譯成一棵經過定理證明器核驗的優先預設決策樹。</li>
+<li>分階段閱讀路線：第一階段讀 von Wright（1951）、Fitch（1963）、Åqvist（1967）、Feldman（1990）與 Hansen, Pigozzi 與 van der Torre（2007），完整掌握 SDL 公理、認識義務與反義務悖論根源及義務邏輯十大哲學難題；第二階段讀 Wieringa 與 Meyer（1994）、Moffett 與 Sloman（1994）及 Sergot（2001），理解計算機科學如何區分實際行為與理想行為、偵測分散式策略衝突並自動化 Kanger–Lindahl 規範位置；第三階段精讀 Makinson 與 van der Torre（2000）、Barker（2010）、Governatori 與 Milošević（2006）、Governatori 與 Rotolo（2022）及 Merigoux et al.（2021 <code>Catala</code>），掌握輸入輸出閉包、線性邏輯許可、反義務無切割矢列演算與法律形式編譯器。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+  A[&quot;模態義務邏輯 SDL 公理與價值算子分析 (von Wright 1951, Fitch 1963)&quot;] --&gt; B[&quot;好撒瑪利亞人、認識義務與反義務悖論診斷 (Åqvist 1967, Feldman 1990, Hansen et al. 2007)&quot;]
+  B --&gt; C[&quot;計算機規範系統與 Kanger-Lindahl 規範位置自動化 (Wieringa &amp; Meyer 1994, Moffett &amp; Sloman 1994, Sergot 2001)&quot;]
+  B --&gt; D[&quot;無真值條件規範：輸入輸出邏輯 IOL 四階閉包 (Makinson &amp; van der Torre 2000)&quot;]
+  B --&gt; E[&quot;次結構邏輯路線：線性邏輯自由選擇許可與違規 Gentzen 演算 (Barker 2010, Governatori 2006 &amp; 2022)&quot;]
+  C --&gt; F[&quot;優先預設邏輯與機械化法律編譯器 Catala (Merigoux et al. 2021)&quot;]
+  D --&gt; F
+  E --&gt; F
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>標準義務邏輯（SDL）與反義務（Contrary-to-Duty）悖論根源</strong></p>
+<ul>
+<li>直覺理解：SDL 把「應當 <span class="math inline">\varphi</span>」解釋為「在所有道德理想可及世界中 <span class="math inline">\varphi</span> 皆為真」。只要規則集中同時包含「應當不偷竊 <span class="math inline">O\neg s</span>」、「若未偷竊則不應道歉 <span class="math inline">O(\neg a \mid \neg s)</span>」、「若已偷竊則應當道歉 <span class="math inline">\neg\neg s \to O a</span>」以及事實「某人確實偷了東西 <span class="math inline">s</span>」（Chisholm 悖論），用實質蘊涵或單一模態算子寫出來就會要麼推出矛盾 <span class="math inline">O a \land O\neg a</span>，要麼讓條件規則變成邏輯冗餘。</li>
+<li>機制或核心表達式：SDL 為正規模態邏輯 <span class="math inline">\mathbf{KD}</span>，由必然化規則（<span class="math inline">\vdash \varphi \Rightarrow \vdash O\varphi</span>）、分配公理 <span class="math inline">K: O(\varphi \to \psi) \to (O\varphi \to O\psi)</span> 與無衝突公理 <span class="math inline">D: O\varphi \to P\varphi</span>（其中 <span class="math inline">P\varphi \equiv \neg O\neg\varphi</span>）公理化（von Wright, 1951）。單調性規則 <span class="math inline">\vdash \varphi \to \psi \Rightarrow \vdash O\varphi \to O\psi</span> 直接導致 Ross 悖論（<span class="math inline">O p \vdash O(p \lor q)</span>）與好撒瑪利亞人悖論：「應當幫助被搶劫的甲」在邏輯上蘊含「有人被搶劫」，經單調提升竟然推出「應當有人被搶劫」（Åqvist, 1967；Feldman, 1990 以可能世界整體價值排序重構簡化解法；十大核心問題總覽見 Hansen et al., 2007）。</li>
+<li>能做到什麼，代價是什麼：SDL 簡潔刻畫無例外靜態理想狀態，並啟發行動與義務複合的 Kanger–Lindahl 細粒度權利義務位置自動枚舉（Sergot, 2001）及授權與義務分離的分散式管理策略衝突檢測（Moffett &amp; Sloman, 1994；Wieringa &amp; Meyer, 1994）；代價是面對真實契約與法規中的違約與例外時無法直接使用。</li>
+</ul>
+</li>
+<li>
+<p><strong>輸入輸出邏輯（Input/Output Logics）與次結構違規／許可演算</strong></p>
+<ul>
+<li>直覺理解：輸入輸出邏輯放棄為規範指派真假值，直接將條件規範集表示為把「已知事實輸入」轉成「生效義務輸出」的規則對 <span class="math inline">(a, x)</span>。透過限制輸入端強化、連言合併與輸出重填回輸入（reusable output）的閉包強度，就能精確控制條件規範何時串接；而針對契約違約鏈與自由選擇許可，次結構邏輯則移除古典弱化或收縮規則以貼合資源與補救語意。</li>
+<li>機制或核心表達式：給定生成對集合 <span class="math inline">G \subseteq \mathcal{L} \times \mathcal{L}</span>，Makinson 與 van der Torre（2000）由推理規則刻畫四種基本輸出算子：在簡單心智輸出 <span class="math inline">\mathrm{out}_1</span>（滿足輸入強化 SI、輸出弱化 WO 與輸出合取 AND）之上，加上輸入析取 OR 得到 <span class="math inline">\mathrm{out}_2</span>，加上累積傳遞 CT（<span class="math inline">(a, x), (a \land x, y) \vdash (a, y)</span>）得到可重用輸出 <span class="math inline">\mathrm{out}_3</span>；當事實集 <span class="math inline">A</span> 與輸出衝突時，再以最大無矛盾子集（maxfamily）實施受限輸入輸出推理以消解 CTD 悖論。在次結構證明論方向，Governatori 與 Milošević（2006）及 Governatori 與 Rotolo（2022）定義非交換補救算子 <span class="math inline">A_1 \otimes A_2 \otimes \dots \otimes A_n</span>（若違反 <span class="math inline">A_1</span> 則次要義務 <span class="math inline">A_2</span> 生效），給出滿足切消性質的 Gentzen 矢列系統；Barker（2010）則利用 Girard 線性邏輯的加性與乘性連接詞，將「你可以選蘋果或梨子」解釋為消耗單張許可資源換取任一選項的線性蘊涵，避免古典邏輯推出「你可以吃核彈」或「兩樣全拿」的荒謬推論。</li>
+<li>能做到什麼，代價是什麼：同時支援機器可執行的違約罰則推導與資源敏感權限管理；代價是當規則庫規模龐大且帶有多層互斥例外時，最大無矛盾子集枚舉可能具有較高組合複雜度。</li>
+</ul>
+</li>
+<li>
+<p><strong>基於優先預設邏輯的法律程式語言 <code>Catala</code>（Prioritized Default Compilation）</strong></p>
+<ul>
+<li>直覺理解：真實稅法、社會福利與教育補助條文的結構是「第 1 條規定基本算法，第 14 條規定單親家庭例外，第 38 條規定收入超過門檻時覆寫第 14 條」。傳統工程師把所有條文揉成一大段 <code>if-else</code> 後，既沒人能逐條核對母法，法規微調時也極易改壞其他分支。<code>Catala</code> 讓每段程式碼緊貼對應法條原文（文學式編程），底層用優先預設邏輯自動組合散落各處的定義，並在兩條例外同級衝突時直接報錯提醒立法或法務人員。</li>
+<li>機制或核心表達式：Merigoux, Chataing 與 Protzenko（2021）在 <code>Catala</code> 中將每個法規變數建模為一組帶布林前置條件與偏序優先關係 <span class="math inline">\prec</span> 的預設項 <span class="math inline">\langle e_1 \mid \dots \mid e_n \rangle</span>：求值時篩選出當前事實下前置條件為真的分支子集 <span class="math inline">E_{\mathrm{active}}</span>；若 <span class="math inline">E_{\mathrm{active}} = \emptyset</span> 則回傳空預設，若存在唯一最大優先分支則採用其值，若出現兩個互不可比的激活分支則拋出顯式規範衝突異常（Conflict Error）。整套核心演算的形式語意與無預設標準精簡編譯器已在證明助理 F*（及 Coq）中完成機械化健全性驗證。</li>
+<li>能做到什麼，代價是什麼：消除公部門演算法黑盒實作與成文法原文之間的轉譯錯誤，並可作為 AI 系統外部硬性合規引擎；代價是只能處理成文化、條件可判定的規則結構，對「誠實信用、合理注意」等開放式法律標準仍需人類裁量接地。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>為何在標準義務邏輯 <span class="math inline">\mathbf{KD}</span> 中無法一致表達 Chisholm 反義務四元組</strong>：設 <span class="math inline">h</span> 表「去幫助鄰居」，<span class="math inline">t</span> 表「事先打電話告知會去」。考慮四條日常極為合理的句子：(1) 應當去幫鄰居 <span class="math inline">O h</span>；(2) 若去幫鄰居則應當打電話告知；(3) 若不去幫鄰居，則不應打電話告知 <span class="math inline">\neg h \to O\neg t</span>；(4) 事實上沒去幫鄰居 <span class="math inline">\neg h</span>。試說明在 <span class="math inline">\mathbf{KD}</span> 中分別把 (2) 寫成 <span class="math inline">O(h \to t)</span> 或 <span class="math inline">h \to O t</span> 各會出什麼問題？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>若將 (2) 寫成 <span class="math inline">O(h \to t)</span>：由 (1) <span class="math inline">O h</span> 與分配公理 <span class="math inline">K</span> 立刻推出 <span class="math inline">O t</span>；另一方面由 (4) <span class="math inline">\neg h</span> 與 (3) <span class="math inline">\neg h \to O\neg t</span> 經假言推理推出 <span class="math inline">O\neg t</span>，兩者合起來違反無衝突公理 <span class="math inline">D</span>（<span class="math inline">O t \land O\neg t</span> 矛盾）。若改將 (2) 寫成 <span class="math inline">h \to O t</span>：則由 (4) <span class="math inline">\neg h</span> 在古典實質蘊涵下直接使 <span class="math inline">h \to O t</span> 恆真，導致 (2) 完全變成可由 (4) 推導出的廢話（失去獨立規範資訊）。這正是 Makinson &amp; van der Torre（2000）轉向輸入輸出邏輯、Governatori &amp; Rotolo（2022）引入次結構違規連接詞的形式動機。</p>
+</details>
+<ol start="2">
+<li><strong>線性邏輯如何自然解決「自由選擇許可（Free Choice Permission）」</strong>：在標準義務邏輯中，<span class="math inline">P(A \lor B) \equiv \neg O\neg(A \lor B)</span> 等價於 <span class="math inline">P A \lor P B</span>，為何這與日常語言說「你可以拿蘋果或梨子」的意思不符？Barker（2010）如何用資源敏感視角解決？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>在日常語意中，被告知「你可以拿蘋果或梨子」蘊含「你可以拿蘋果」且「你可以拿梨子」（<span class="math inline">P A \land P B</span>，選擇權在你手上，而非說話者忘記哪一個才被允許的認識不確定性 <span class="math inline">P A \lor P B</span>），但同時又不蘊含「你可以把蘋果跟梨子兩個都拿走」<span class="math inline">P(A \land B)</span>。古典布林邏輯若強加 <span class="math inline">P(A \lor B) \to P A \land P B</span> 會因單調替換崩潰；Barker（2010）將「一張許可證 <span class="math inline">\pi</span>」視為不可無中生有複製的線性邏輯資源，透過加性合取 <span class="math inline">\pi \multimap (A \binampersand B)</span> 精確刻畫「單份許可資源可由主體自由擇一兌換 <span class="math inline">A</span> 或兌換 <span class="math inline">B</span>，但兌換一次即消耗完畢，無法同時兌換 <span class="math inline">A \otimes B</span>」。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>規範與認識狀態耦合時的「認識義務悖論」</strong>：Åqvist（1967）與 Fitch（1963）早年即揭示，當義務算子與知識算子交織（例如「醫生應當知道病患過敏史 <span class="math inline">O K p</span>」），由於知識蘊含真理性（<span class="math inline">K p \to p</span>），在標準單調模態系統中竟然會推出「病患應當有過敏史 <span class="math inline">O p</span>」的荒謬結論；如何在動態多主體系統（<a class="wl" href="31A_%E5%8B%95%E6%85%8B%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AFDEL%E3%80%81%E5%85%AC%E5%85%B1%E5%AE%A3%E5%91%8A%E8%88%87%E9%AB%98%E9%9A%8E%E7%BE%A4%E9%AB%94%E7%9F%A5%E8%AD%98.html">動態認識邏輯DEL、公共宣告與高階群體知識</a>）中同時處理資訊獲取義務與反義務修復，仍是形式邏輯的活躍研究問題。</li>
+<li><strong>大規模成文法規形式化的人機協作瓶頸</strong>：<code>Catala</code>（Merigoux et al., 2021）與商業契約語言分析（Governatori &amp; Milošević, 2006）證明法條與例外可精確編譯，但將數千頁歷史遺留稅法與醫療給付規則轉寫為形式碼仍需法學家與程式語言專家雙人配對逐句詮釋；如何利用大模型輔助草擬形式規範並用定理證明器攔截幻覺，是當代法律資訊學的焦點。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>由 <code>Catala</code> 與輸入輸出邏輯遷移至 AI 教學與自主代理硬性護欄</strong>：在 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a> 中，蘇格拉底導師需要遵守「預設禁止給答案，但當學習者連續多次建構失敗或陷入嚴重挫折時例外給予底層示範」的分層規範；將此規範用優先預設邏輯或輸入輸出閉包編譯為外部動作遮罩，可避免單純強化學習獎勵加權在邊界情境下洩題（詳見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）。</li>
+<li><strong>Fitch 價值與可知性算子向構造性邏輯與認識論遷移</strong>：Fitch（1963）第 5 定理證明的「若每個真命題皆可知，則每個真命題皆已被知（<span class="math inline">\forall p(p \to \Diamond K p) \vdash \forall p(p \to K p)</span>）」，不僅連結價值與義務分析，也深刻推動了 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> 與直覺主義邏輯對古典排中律與反實在論真理觀的重新審視。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-deontic-logic1951">1. Deontic Logic（1951）</h4>
+<ul>
+<li>作者與出處：Georg Henrik von Wright · <em>Mind</em></li>
+<li>核心問題：倫理學與法學中的義務、許可與禁止概念長期停留在非形式自然語言討論，缺乏像模態真理論一樣嚴格的符號公理化系統。</li>
+<li>關鍵做法：觀察規範模態（義務、許可、禁止）與真值模態（必然、可能、不可能）的形式對偶結構，建立以行動類型為對象的現代模態義務邏輯公理與真值表判定程序。</li>
+<li>跨領域啟發：開創現代義務邏輯學科，為後續所有計算機規範系統、存取控制與機器倫理邏輯提供共同起點。</li>
+<li>連結：<a href="zotero://select/library/items/BM6TVSDA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/mind/LX.237.1" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-good-samaritans-contrary-to-duty-imperatives-and-epistemic-obligations1967">2. Good Samaritans, Contrary-to-Duty Imperatives, and Epistemic Obligations（1967）</h4>
+<ul>
+<li>作者與出處：Lennart Åqvist · <em>Noûs</em></li>
+<li>核心問題：既有義務邏輯系統在面對好撒瑪利亞人情境、違規後的反義務命令（Chisholm 悖論）以及涉及知識的認識義務時紛紛推導出違反直覺或自相矛盾的結果。</li>
+<li>關鍵做法：證明這三類看似獨立的著名難題其實源自同一結構根源（單層理想世界無法分層表達次優補救與事實前提隔離），並提出分層模態重構方案。</li>
+<li>跨領域啟發：精確標定標準義務邏輯的能力邊界，直接催生偏好可能世界語意、輸入輸出邏輯與次結構違規演算。</li>
+<li>連結：<a href="zotero://select/library/items/98NSJ9IA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2214624" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-inputoutput-logics2000">3. Input/Output Logics（2000）</h4>
+<ul>
+<li>作者與出處：David Makinson, Leendert van der Torre · <em>Journal of Philosophical Logic</em></li>
+<li>核心問題：規範命題本質上不具真假值，強行套用古典真值條件語意與逆否律會使條件義務在事實違規時崩潰。</li>
+<li>關鍵做法：提出輸入輸出邏輯（IOL），將條件規範集視為由事實輸入推導義務輸出的算子，系統刻畫 <code>out1</code> 至 <code>out4</code> 四類閉包及其證明論等價規則，並透過一致性約束自然處理反義務情境。</li>
+<li>跨領域啟發：成為多智能體規範推理、自主系統硬性合規檢查與政策衝突分析的核心形式引擎。</li>
+<li>連結：<a href="zotero://select/library/items/Q9MEAFN8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/A:1004748624537" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-a-computational-theory-of-normative-positions2001">4. A computational theory of normative positions（2001）</h4>
+<ul>
+<li>作者與出處：Marek J. Sergot · <em>ACM Transactions on Computational Logic</em></li>
+<li>核心問題：在組織制度與法律條文中，「權利、職責、特權、無權利」等關係涉及多主體行動算子與義務算子的複雜組合，人工推演極易遺漏隱含歧義。</li>
+<li>關鍵做法：推廣 Kanger–Lindahl 規範位置理論，結合義務邏輯與行動代理邏輯建立可自動展開細粒度規範關係圖譜的計算理論與符號演算法，並示範實際制度規格分析。</li>
+<li>跨領域啟發：為軟體工程需求分析、電子契約與多代理存取權限矩陣提供完備的組合枚舉工具（可對照 Moffett &amp; Sloman, 1994 的分散式策略衝突分析）。</li>
+<li>連結：<a href="zotero://select/library/items/XVRNC274" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/383779.383786" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-catala-a-programming-language-for-the-law2021">5. Catala: A Programming Language for the Law（2021）</h4>
+<ul>
+<li>作者與出處：Denis Merigoux, Nicolas Chataing, Jonathan Protzenko · <em>ICFP 2021</em></li>
+<li>核心問題：稅法與社會福利算法由散落各章節的「基礎規則＋多層例外」構成，公部門以傳統命令式語言重寫時頻傳邊界計算錯誤且難以維護審計。</li>
+<li>關鍵做法：基於優先預設邏輯設計領域專用語言 <code>Catala</code>，採用法條原文與程式碼逐段交織的文學式結構，並在證明助理 F*/Coq 中機械化驗證其形式語意與編譯器正確性，自動攔截例外優先序衝突。</li>
+<li>跨領域啟發：將義務與預設邏輯真正落地為通過形式驗證的國家級公共政策編譯工具（見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> 第八節）。</li>
+<li>連結：<a href="zotero://select/library/items/GPRWX2NQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2103.03198" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-logic-of-violations-a-gentzen-system-for-reasoning-with-contrary-to-duty-obligations2022">6. Logic of Violations: A Gentzen System for Reasoning with Contrary-To-Duty Obligations（2022）</h4>
+<ul>
+<li>作者與出處：Guido Governatori, Antonino Rotolo · <em>The Australasian Journal of Logic</em></li>
+<li>核心問題：商業契約與法規普遍包含「主契約義務被違反後啟動賠償或補救義務」的鏈式條款，需要具備良好結構證明論性質的演算系統直接推理違規異常。</li>
+<li>關鍵做法：借鏡次結構邏輯定義刻畫補救義務的非古典連接詞，建構專門推理反義務（CTD）規範的 Gentzen 矢列演算系統，並在經典反義務基準謎題上驗證其健全表現。</li>
+<li>跨領域啟發：與作者早年商業契約語言形式分析（Governatori &amp; Milošević, 2006）前後呼應，為智慧合約與自動合規驗證提供無切割證明搜尋基礎。</li>
+<li>連結：<a href="zotero://select/library/items/QSTUDVQH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.26686/ajl.v4i0.1780" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-13-篇">G5｜本子方向全量文獻泛讀清單（共 13 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>以下完整列出本子方向收錄的全部 13 篇文獻（含開放存取 PDF 3 篇），每篇均附真實 Zotero 條目直達連結。泛讀時掃描標題後的一句話重點；想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-奠基經典專著與核心演進13-篇">A. 奠基經典、專著與核心演進（13 篇）</h3>
+<ul>
+<li><strong>1963｜A logical analysis of some value concepts</strong>，Frederic Brenton Fitch（<em>Journal of Symbolic Logic</em>，549 引）：結合嚴格蘊涵與模態邏輯形式化追求、行動、信念、知識、能力、義務與價值等概念的邏輯關聯，並推導出著名的可知性限制定理。 <a href="zotero://select/library/items/B35P24VM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2271594" rel="noopener">官方連結</a></li>
+<li><strong>1994｜Policy conflict analysis in distributed system management</strong>，Jonathan Moffett, Morris S. Sloman（<em>Journal of Organizational Computing and Electronic Commerce</em>，161 引）：建立區分管理授權（權限）與管理責任（義務）的分散式系統政策模型，分類並自動化偵測多管理域重疊時的模態衝突與目標衝突。 <a href="zotero://select/library/items/WM2VWCN9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/10919399409540214" rel="noopener">官方連結</a></li>
+<li><strong>1967｜Good Samaritans, Contrary-to-Duty Imperatives, and Epistemic Obligations</strong>，Lennart Åqvist（<em>Noûs</em>，154 引）：揭示好撒瑪利亞人悖論、反義務命令與認識義務難題在標準義務邏輯中的共同形式根源，並提出分層語意化解途徑。 <a href="zotero://select/library/items/98NSJ9IA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2214624" rel="noopener">官方連結</a></li>
+<li><strong>2001｜A computational theory of normative positions</strong>，Marek J. Sergot（<em>ACM Transactions on Computational Logic</em>，133 引）：推廣結合義務邏輯與行動代理邏輯的 Kanger–Lindahl 規範位置理論，建立可自動精細化義務、權利與職責複合概念的計算方法與實例。 <a href="zotero://select/library/items/XVRNC274" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/383779.383786" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Free choice permission as resource-sensitive reasoning</strong>，Chris Barker（<em>Semantics and Pragmatics</em>，129 引）：將許可視為有限資源，運用 Girard 線性邏輯的資源敏感連接詞精確解釋自然語言與義務邏輯中的自由選擇許可現象。 <a href="zotero://select/library/items/WMNFHH9Z" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3765/sp.3.10" rel="noopener">官方連結</a></li>
+<li><strong>1994｜Applications of deontic logic in computer science: a concise overview</strong>，Roel J. Wieringa, John‐Jules Ch. Meyer（<em>Deontic Logic in Computer Science</em>，127 引）：系統梳理義務邏輯在計算機科學中刻畫系統實際行為與理想規範行為差異的分類框架，涵蓋法規知識庫、資料庫完整性約束與存取控制。 <a href="zotero://select/library/items/GFHNQNVA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://www.researchgate.net/profile/John-jules_Meyer/publication/2490857_Applications_of_Deontic_Logic_in_Computer_Science_A_Concise_Overview/links/0c96051c6c68de1812000000.pdf" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Logic of Violations: A Gentzen System for Reasoning with Contrary-To-Duty Obligations</strong>，Guido Governatori, Antonino Rotolo（<em>The Australasian Journal of Logic</em>，127 引）：將反義務規範視為特殊規範例外，借鏡次結構邏輯定義補救義務新連接詞並建立相應的 Gentzen 矢列證明演算系統。 <a href="zotero://select/library/items/QSTUDVQH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.26686/ajl.v4i0.1780" rel="noopener">官方連結</a></li>
+<li><strong>2006｜A FORMAL ANALYSIS OF A BUSINESS CONTRACT LANGUAGE</strong>，Guido Governatori, Zoran Milošević（<em>International Journal of Cooperative Information Systems</em>，112 引）：建立推理契約違約與罰則的反義務形式系統，並將其映射至商業契約規格語言（Business Contract Language）的核心政策語意。 <a href="zotero://select/library/items/372SK75T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1142/s0218843006001529" rel="noopener">官方連結</a></li>
+<li><strong>2007｜Ten Philosophical Problems in Deontic Logic</strong>，Jörg W. Hansen, Gabriella Pigozzi, Leendert van der Torre（<em>DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)</em>，100 引）：系統評析義務邏輯十大核心哲學與形式難題，涵蓋規範表徵、規範集一致性、衝突消解、反義務建模、二元條件算子、多種許可概念與時間行動整合。 <a href="zotero://select/library/items/S2D23QRG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://drops.dagstuhl.de/entities/document/10.4230/DagSemProc.07122.28" rel="noopener">官方連結</a></li>
+<li><strong>1990｜A Simpler Solution to the Paradoxes of Deontic Logic</strong>，Fred Feldman（<em>Philosophical Perspectives</em>，99 引）：分析義務邏輯諸多所謂悖論在自然語言翻譯與形式推論間的錯位結構，提出基於可能世界價值比較且語意簡明的統一消解方案。 <a href="zotero://select/library/items/CK52FD46" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2214197" rel="noopener">官方連結</a></li>
+<li><strong>1951｜Deontic Logic</strong>，Georg Henrik von Wright（<em>Mind</em>）：創立現代模態義務邏輯系統，公理化義務、許可與禁止算子的布林組合與可互定義關係。 <a href="zotero://select/library/items/BM6TVSDA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/mind/LX.237.1" rel="noopener">官方連結</a></li>
+<li><strong>2000｜Input/Output Logics</strong>，David Makinson, Leendert van der Torre（<em>Journal of Philosophical Logic</em>）：提出無真值假設的輸入輸出邏輯框架以刻畫條件規範推理，克服 Jørgensen 兩難與標準義務邏輯在違規情境下的反義務悖論。 <a href="zotero://select/library/items/Q9MEAFN8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/A:1004748624537" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Catala: A Programming Language for the Law</strong>，Denis Merigoux, Nicolas Chataing, Jonathan Protzenko（<em>ICFP 2021</em>）：設計基於優先預設邏輯並具 F*/Coq 機械化形式語意的領域專用程式語言 <code>Catala</code>，精確編譯含例外優先序的成文法條並自動偵測規範衝突。 <a href="zotero://select/library/items/GPRWX2NQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2103.03198" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-df1846dc">在地圖上查看</a><div class="rg"><h3>相關<span class="n">5</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a><span class="rs">認識邏輯處理「世界實際是什麼」，義務邏輯與演算法公平則處理「系統應當做什麼、禁止做什麼，以及多條規範或誤差指標在數學上何時彼此衝突」；本領域串聯…</span></li><li><a href="31A_%E5%8B%95%E6%85%8B%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AFDEL%E3%80%81%E5%85%AC%E5%85%B1%E5%AE%A3%E5%91%8A%E8%88%87%E9%AB%98%E9%9A%8E%E7%BE%A4%E9%AB%94%E7%9F%A5%E8%AD%98.html">動態認識邏輯DEL、公共宣告與高階群體知識</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a><span class="rs">同倫類型論（HoTT）把三樣東西合而為一：程式／資料型別、邏輯命題／證明、拓撲空間／連續路徑，影響遍及邏輯、計算機科學與幾何學。</span></li><li><a href="45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

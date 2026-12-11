@@ -231,6 +231,211 @@ Bartl &amp; Wiesel (2023) 給出多期隨機最佳化與最優停時對 <span cl
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜From causal diagrams to estimation: a tutorial on structural causal models</strong>，Mehmet Eren Ahsen, Erick Scott, Gustavo A. Stolovitzky
+<ul>
+<li>重點：這篇結構因果模型（SCM）實作導讀章節系統講解模型表述、假設條件、因果識別策略與估計方法。作者以視覺化平台 cStructure 主辦的真實資料競賽為實例，逐步示範因果圖建構、結構方程、干預與反事實分析、模型驗證以及手動與自動混淆因子調整流程。</li>
+<li>連結：<a href="zotero://select/library/items/Z2SDJDS9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1108/fttom-04-2025-1209" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection</strong>，Jayanth Shreekumar, Sabine Brunswicker
+<ul>
+<li>重點：提出結合變分自編碼器與狀態空間結構因果模型的即時異常偵測架構 PIC-VAE，以物理先驗約束潛在狀態依賴並學習未知非線性因果機制，透過結構感知門控傳播支援僅依上下文重建、遺漏量測恢復與反事實「what-if」診斷。在重型無人機遙測資料上其正常態預測誤差優於微調後的 Moirai Transformer 基準且能在持續損毀下維持偵測，於 DAMADICS 工業致動器基準亦可調整因果圖偵測實測故障。</li>
+<li>連結：<a href="zotero://select/library/items/GAM42VI5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.11664" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives</strong>，Bowen Deng, Jingyu Yang, Daifeng Li
+<ul>
+<li>重點：提出由結構因果模型窮舉求解、包含 1,000 題規則與 3,000 篇對應敘事的 CausalNarrative 反事實推理基準測試（抽樣人工驗證 92.17% 敘事保持答案一致）。實驗顯示三個大型語言模型在明確規則與等長延伸規則上平均準確率分別達 97.38% 與 97.01%，但在對應自然語言敘事上降至 32.46%。</li>
+<li>連結：<a href="zotero://select/library/items/G4JSPAU5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.07472" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees</strong>，Di Hou, Kim-Chuan Toh
+<ul>
+<li>重點：提出 Lazy-DPP 演算法求解情境樹上的離散適應性最優傳輸與重心，僅在當前最優轉移計畫經過的節點對求解子傳輸問題而以有效下界替代其餘節點對，並證明其全局最優性保證。結合閉式解、Bregman ADMM 與單純形法，該方法將 3x10^6 路徑樹的實際求解節點對由 7.1x10^9 減至約 5.9x10^3，並可在三分鐘內算完總計約 1.1x10^9 葉節點的四樹重心。</li>
+<li>連結：<a href="zotero://select/library/items/2WACMM84" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.07654" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜Causal identification in retrieval-augmented generation: latent confounding, positivity failure and a policy-value estimand</strong>，A.Jethose Vijayakumar, T. Rajendran, S. Ramkumar, Manikandan Rajagopal
+<ul>
+<li>重點：針對 RAG 管線受詞彙重疊、實體流行度與語料共現偽關聯偏誤的影響，作者提出基於結構因果模型的 CR-RAG 框架，結合低秩混淆因子後門調整、逆傾向加權、反事實資料增強與 do-干預因果段落評分器。在 Natural Questions、TriviaQA、HotpotQA 與 PopQA 四項基準上，CR-RAG 一致優於既有強基準並於長尾罕見實體問題取得最大增益，同時在低流行度區間將無根據幻覺回答相對減少最高達 <span class="math inline">43\%</span>。</li>
+<li>連結：<a href="zotero://select/library/items/XP7HXMSX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11135-026-03247-2" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Spatiotemporal reconfiguration of estuarine multi-reservoir systems under extreme saltwater intrusion: A distributionally robust approach</strong>，Chang Yu, Kang Xie, Ruimin He, Qian Cheng, Cuishan Liu, Guoqing WANG
+<ul>
+<li>重點：針對非平穩鹹潮入侵下長江口多水庫供水系統面臨的分布偏移與鹽度尾部風險，本文提出自適應 Wasserstein 分布穩健最佳化（WDRO）框架，平衡缺水、成本與鹽度條件風險值（CVaR）。該模型透過空間解耦將內陸金澤水庫作為水動力緩衝區並強化青草沙水庫預防蓄水，經 2022 年極端鹹潮事件驗證能有效壓制鹽度尾部風險，產出經濟型、平衡型與保守型三級應急調度協議。</li>
+<li>連結：<a href="zotero://select/library/items/2M6PWDMX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.ejrh.2026.104289" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2025｜Convergence of the adapted empirical measure for mixing observations</strong>，Ruslan Mirmominov, Johannes Wiesel
+<ul>
+<li>重點：針對標準經驗測度不具適配 Wasserstein（<span class="math inline">\mathcal{AW}</span>）一致性的問題，本文將適配經驗測度 <span class="math inline">\widehat\mu^N</span> 的 <span class="math inline">\mathcal{AW}</span>-一致性由獨立同分佈設定推廣至滿足廣義 <span class="math inline">\eta</span>-混合條件的相依觀測。作者為 <span class="math inline">\mathcal{AW}(\mu,\widehat\mu^N)</span> 建立動差界與次指數集中不等式並證明一致性，同時將 Kontorovich 與 Ramanan 的 <span class="math inline">\eta</span>-混合 Bounded Differences 不等式延伸至不可數空間。</li>
+<li>連結：<a href="zotero://select/library/items/AG7TSTU5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2512.18838" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2025｜Counterfactual Identifiability via Dynamic Optimal Transport</strong>，Fabio De Sousa Ribeiro, Ainkaran Santhirasekaram, Ben Glocker
+<ul>
+<li>重點：針對高維多變量觀測資料下反事實推論缺乏可辨識性的問題，本文在涵蓋非 Markov 設定的連續時間流架構下建立多變量反事實可辨識性基礎。作者運用動態最優傳輸刻畫流匹配產生唯一、單調且保秩反事實傳輸映射的條件以保證估計一致性，並於具反事實真值的受控場景與真實影像中驗證公理化反事實健全性。</li>
+<li>連結：<a href="zotero://select/library/items/GX3X6WIS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2510.08294" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Stability of supermartingale optimal transport problems</strong>，Shuoqing Deng, Gaoyue Guo, Dominykas Norgilas
+<ul>
+<li>重點：本文研究實數軸 <span class="math inline">\mathbb{R}</span> 上滿足 <span class="math inline">\mu\le_{cd}\nu</span> 之機率測度間弱上鞅最優傳輸（WSOT）問題 <span class="math inline">V_S^C(\mu,\nu):=\inf_{\pi\in\Pi_S(\mu,\nu)}\int_{\mathbb{R}}C(x,\pi_x)\,\mu(dx)</span> 的穩定性。主要貢獻為建立適配 Wasserstein 距離下的逼近結果：當邊際分佈 <span class="math inline">(\mu^k,\nu^k)</span> 在 <span class="math inline">W_r</span> 意義下收斂至 <span class="math inline">(\mu,\nu)</span> 且滿足 <span class="math inline">\mu^k\le_{cd}\nu^k</span> 時，任意 <span class="math inline">\pi\in\Pi_S(\mu,\nu)</span> 皆可由 <span class="math inline">\pi^k\in\Pi_S(\mu^k,\nu^k)</span> 逼近使 <span class="math inline">\mathcal{AW}_r(\pi^k,\pi)\to 0</span>，進而推導價值泛函 <span class="math inline">(\mu,\nu)\mapsto V_S^C(\mu,\nu)</span> 的連續性與 WSOT 的單調性原理。</li>
+<li>連結：<a href="zotero://select/library/items/DDIWNTCP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2603.27940" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The geometry of the adapted Bures--Wasserstein space</strong>，Beatrice Acciaio, Daniel Bartl, Anne Grass, Songyan Hou, Gudmund Pammer
+<ul>
+<li>重點：本文針對配備適配 Wasserstein 距離的高斯過程空間（即適配 Bures–Wasserstein 空間）建立系統性幾何理論。文中證明該空間為非負曲率的 Alexandrov 空間並給出切錐與指數映射的顯式刻畫，同時證明滿足自然非退化條件的高斯過程構成測地凸子空間，且該子空間精確對應於切錐呈線性並與切空間重合的幾何性質。</li>
+<li>連結：<a href="zotero://select/library/items/R792P2MZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2602.00623" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Adapted Wasserstein Barycenters of Gaussian Processes</strong>，Madhu Gunasingam, Francesco Mattesini, Johannes Wiesel, Ting-Kam Leonard Wong
+<ul>
+<li>重點：本文研究適應 Wasserstein 空間中過濾高斯過程的加權 Fréchet 重心，證明未受限問題存在具高斯底層分布的擴增過濾高斯過程解，且可分解為有限個逐期新息協方差的經典 Bures–Wasserstein 重心子問題。針對受限於普通過濾高斯過程的重心，作者提出與未受限解一致的秩與共同雜訊條件、唯一性充分條件與一階最優性，並在鞅約束下藉鞅投影給出顯式解。</li>
+<li>連結：<a href="zotero://select/library/items/68FXF6KD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2604.22453" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Causal Optimal Coupling for Gaussian Input-Output Distributional Data</strong>，Daran Xu, Amirhossein Taghvaei
+<ul>
+<li>重點：為從輸入輸出分布資料辨識因果動態系統，作者將具邊際與時間因果約束的最優耦合公式化為對先驗最小化 KL 散度的 Schrödinger Bridge。在高斯邊際與一般時變二次代價函數下，作者推導出完整可計算且收斂至最優耦合的 Sinkhorn 迭代刻畫。</li>
+<li>連結：<a href="zotero://select/library/items/Z72KRAF6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2604.01406" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜Projected McKean--Vlasov Dynamics for Entropic Weak Optimal Transport</strong>，Nathan Sauldubois, Xin Zhang
+<ul>
+<li>重點：針對代價非線性依賴條件分佈的弱最優傳輸問題，本文從適配 Wasserstein 空間的形式切空間與邊際耦合投影推導出耦合 McKean–Vlasov 隨機微分方程。方程中的投影項在每個 <span class="math inline">Y</span> 位置平均依賴條件分佈的弱傳輸力以維持邊際分佈，作者證明該方程具弱解存在性與分佈唯一性、在適配 Wasserstein 拓撲下收斂至唯一極小化子，並提出粒子近似與鞅最優傳輸範例。</li>
+<li>連結：<a href="zotero://select/library/items/6KATMAIG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.30560" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Sinkhorn Treatment Effects: A Causal Optimal Transport Measure</strong>，Medha Agarwal, Alex Luedtke
+<ul>
+<li>重點：本文提出衡量反事實分佈整體差異的熵最優傳輸指標 Sinkhorn 處理效應，並證明其可表為適當核下反事實均值嵌入的平滑變換。藉此建立一般情形下的一階路徑可微性與反事實分佈相等虛無假設下的二階路徑可微性，進而建構去偏估計量、固定正則化參數檢定以及跨正則化參數網格的聚合檢定，於模擬與影像資料展現優勢。</li>
+<li>連結：<a href="zotero://select/library/items/5K4T7E79" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.08485" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Terminal Values and Interventions in the Future in Causal Systems</strong>，Jacob Mathew
+<ul>
+<li>重點：本文透過引入「終端值」來表徵不可逆變更，擴展 Pearl 的結構因果模型以區分反事實干預與未來干預，並為具唯一解的因果模型建立健全且完備的公理系統。該形式架構為利用干預性研究辨識反事實因果量提供了清晰的語意基礎。</li>
+<li>連結：<a href="zotero://select/library/items/52Z2VZ5N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24621283" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A More Expressive Logic for Causality</strong>，Jacob Mathew
+<ul>
+<li>重點：本文提出基於時間序列詮釋的結構因果模型邏輯，區分初始、當前與干預後狀態並分離反事實與未來干預記號，藉此形式化表達以當前狀態為條件的預防性干預與隨機實驗。文中亦系統比較遞迴、唯一可解與平衡態因果模型的關聯，並規劃重複干預與公理化的後續路徑。</li>
+<li>連結：<a href="zotero://select/library/items/4I4KEED4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24621502" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜TwinAlign: Cross-Domain Consistency Detection of Reality-Drift and Adversarial Synchronisation Attacks in Digital Twin Cyber-Physical Systems</strong>，Ezekiel Ologunde</p>
+<ul>
+<li>重點：針對數位孿生參與控制迴路時物理端或模型端遭破壞的跨域不一致問題，提出 TwinAlign 框架，結合能量守恆與運動學等跨域不變量、多模態正常一致分布學習、變點時間漂移偵測及結構因果模型（SCM）反事實查詢以區分感測器故障與模型損毀。在智慧電網、工業製程與自主系統校正模擬器上達成 0.918 偵測 AUROC（單一來源基準為 0.531–0.624）與 84% 因果歸因定位準確率（預印本附模擬與未實地部署之方法學揭露）。</li>
+<li>連結：<a href="zotero://select/library/items/H8WMAECP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24581028" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Reinforcement Learning for Cryptographic Agility: An MDP Framework with Causal Migration-Timing Analysis Under Evolving Threats</strong>，Ezekiel Ologunde</p>
+<ul>
+<li>重點：將動態威脅下的密碼演算法替換決策形式化為部分可觀測馬可夫決策過程（POMDP），狀態融合威脅情資、系統效能遙測與合規態勢，獎勵分解為安全風險、效能影響、遷移成本與合規對齊，並以結構因果模型（SCM）進行遷移時機反事實推理。在四種威脅情境的校正模擬中，DQN 策略較靜態基準降低 41% 累積風險暴露且較規則基準降低 23% 遷移成本，定位為人機協同推薦系統（預印本附模擬資料揭露）。</li>
+<li>連結：<a href="zotero://select/library/items/KXKGNU7B" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24581154" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Multidimensional stochastic liquidity in Kyle's model of informed trading</strong>，Ibrahim Ekren, Evangelos A. Nikitopoulos, Lu Vy</p>
+<ul>
+<li>重點：建立支援隨機流動性與多資產交易的 Kyle 知情交易模型變分公式，證明在鞅對偶條件下由受因果最優傳輸啟發之原始對偶問題導出的矩陣值鞅深度過程可生成線性高斯均衡。作者於純量與共同特徵基底情形驗證該構造、將一般矩陣情形歸約為耦合矩陣 FBSDE，並為一般非對稱矩陣值下鞅建立 Doob–Meyer 分解。</li>
+<li>連結：<a href="zotero://select/library/items/5X5ZRDUP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.10934" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Distributionally Robust PCA with Data-Adaptive Wasserstein Geometry</strong>，Chuang Xu, Andrew T. A. Wood, Yanrong Yang</p>
+<ul>
+<li>重點：提出以資料自適應傳輸矩陣 <span class="math inline">G</span> 校準 Wasserstein 模糊集的分布穩健 PCA，導出極小極大對偶刻畫與含幾何依賴殘差暴露懲罰的替代目標函數，並透過穩健 Wasserstein 剖面推論選取 <span class="math inline">n^{-1/2}</span> 階半徑。文中證明精確與替代估計量於投影算子層級漸近等價，建立具顯式 Wasserstein 誘導漂移的局部 Grassmannian 漸近性質，並在結構化共變異數偏移與適度污染實驗改善樣本外表現。</li>
+<li>連結：<a href="zotero://select/library/items/M2JZJ2WF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.10463" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Multidimensional stochastic liquidity in Kyle's model of informed trading</strong>，Ibrahim Ekren, Evangelos A. Nikitopoulos, Lu Vy</p>
+<ul>
+<li>重點：建立包含隨機流動性與多資產交易的 Kyle 知情交易模型變分公式，證明在鞅對偶條件下，由受因果最優傳輸啟發之原始對偶問題導出的矩陣值鞅深度過程可生成線性高斯均衡。作者在純量與共同特徵基底情形驗證該構造、將一般矩陣情形歸約為耦合矩陣 FBSDE，並為一般非對稱矩陣值下鞅建立 Doob–Meyer 分解。</li>
+<li>連結：<a href="zotero://select/library/items/R7SUISQS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.10934" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Distributionally Robust PCA with Data-Adaptive Wasserstein Geometry</strong>，Chuang Xu, Andrew T. A. Wood, Yanrong Yang</p>
+<ul>
+<li>重點：提出以資料適應性傳輸矩陣 <span class="math inline">G</span> 校準 Wasserstein 模糊集的分布穩健 PCA，導出極小極大對偶刻畫與易處理替代目標函數，並以穩健 Wasserstein 剖面推論選取階數為 <span class="math inline">n^{-1/2}</span> 的半徑。文中證明精確與替代估計量於投影算子層級漸近等價且建立含顯式傳輸誘導漂移的局部 Grassmannian 漸近性質，實驗亦顯示其在結構化共變異數偏移與適度污染下能改善樣本外表現。</li>
+<li>連結：<a href="zotero://select/library/items/XRFQJT8P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.10463" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Postmodern Physics of Hamzah Information.(376)</strong>，Shila Jalali</p>
+<ul>
+<li>重點：提出 HQI-1155 架構第 31 部分的因果推論與反事實引擎，利用 11 節點嚴格下三角結構因果模型 SCM-1155、干預行歸零的圖切除算子 <span class="math inline">\mathrm{do}(X_k=v)</span> 與 <code>unified_bridge</code> 阻尼函數分離統計相關性與因果干預。文中實作包含外生雜訊溯因 <span class="math inline">U = (I - A) X_{\mathrm{obs}}</span>、圖切除與前向預測的三階段反事實演算法，並以 C++20 程式於 10 種混淆衝擊情境下完成數值測試。</li>
+<li>連結：<a href="zotero://select/library/items/GKMZE8GS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24461157" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Limit distributions and bootstrap for smooth adapted Wasserstein distances</strong>，Xiaozhen Wang</p>
+<ul>
+<li>重點：建立高斯核平滑後 <span class="math inline">d</span> 維 <span class="math inline">T</span> 期適應 Wasserstein 距離的極限定理，證明緊支撐律下對所有 <span class="math inline">1 &lt; p &lt; \infty</span> 滿足 <span class="math inline">\sqrt{n}\,\mathrm{AW}_p(P_n, P) \Rightarrow Q_{P,p}(G)^{1/p}</span>、全路徑自助法一致性及一階與 <span class="math inline">p</span> 階矩收斂。作者透過雙端點局部雙因果傳輸展開將結論推及非緊支撐律（<span class="math inline">1 &lt; p \le 2</span> 對強對數凹微擾不限頻寬，<span class="math inline">p &gt; 2</span> 給出充分尾部條件並構造小頻寬失效反例），並應用於平滑模型最優停止值的漸近誤差界。</li>
+<li>連結：<a href="zotero://select/library/items/CTPSRF88" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.28468" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging</strong>，Luca Di Persio, Francesco Mattesini</p>
+<ul>
+<li>重點：以適應 Wasserstein 距離量化債券價格相同但資訊揭露時間結構不同的信用模型分歧，證明可違約債券的距離平方等於兩違約指標分歧的最小機率，導出評級審查閉式解、多期動態規劃原理及控制拔靴避險誤差的顯式距離公式，並以 S&amp;P 轉移資料與 Monte Carlo 驗證。</li>
+<li>連結：<a href="zotero://select/library/items/UKM3GE59" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.18677" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Fixed Points for the <span class="math inline">q</span>-Bass Martingale: Existence, Stability, and Convergence</strong>，Beatrice Acciaio, Antonio Marini</p>
+<ul>
+<li>重點：針對滿足凸序的一般一維初末邊際分佈，在 <span class="math inline">q \ll \lambda</span> 條件下證明 <span class="math inline">q</span>-Bass 鞅不動點分佈的存在性、唯一性、穩定性與 <span class="math inline">\mathcal{W}_\infty</span>-收斂性及支撐直徑估計，並將鞅 Benamou–Brenier 公式推廣至任意加性參考過程 <span class="math inline">X</span> 以給出適應 Wasserstein 投影詮釋。</li>
+<li>連結：<a href="zotero://select/library/items/SN38BCPJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2609.07351" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li>
@@ -291,9 +496,9 @@ Bartl &amp; Wiesel (2023) 給出多期隨機最佳化與最優停時對 <span cl
 </ul>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-77312670">在地圖上查看</a><div class="rg"><h3>相關<span class="n">21</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a><span class="rs">認識邏輯與信念修正是一套形式微積分，刻畫兩件事：誰知道誰知道什麼（高階心智理論 Theory of Mind），以及新證據和舊世界觀衝突時，理性…</span></li><li><a href="OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a><span class="rs">形式語意與語言學研究兩件事：有限的詞彙怎麼靠嚴格的代數結構拼出無限多的精確意義（組合性），以及統計向量空間怎麼和邏輯真值、社會博弈語用（言外之意…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37A_%E7%B5%90%E6%A7%8B%E5%9B%A0%E6%9E%9C%E6%A8%A1%E5%9E%8BSCM%E3%80%81Do%E6%BC%94%E7%AE%97%E8%88%87%E5%9B%A0%E6%9E%9C%E5%9C%96%E7%99%BC%E7%8F%BE.html">結構因果模型SCM、Do演算與因果圖發現</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37B_%E9%81%A9%E9%85%8DWasserstein%E8%B7%9D%E9%9B%A2%E3%80%81%E5%9C%96%E5%9B%A0%E6%9E%9C%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E5%A4%9A%E7%B6%AD%E5%8F%8D%E4%BA%8B%E5%AF%A6%E4%BC%B0%E8%A8%88.html">適配Wasserstein距離、圖因果最優傳輸與多維反事實估計</a></li><li><a href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M32_%E7%B5%B1%E8%A8%88%E6%8E%A8%E8%AB%96%E3%80%81%E8%BF%B4%E6%AD%B8%E8%88%87%E6%BD%9B%E5%9C%A8%E7%B5%90%E6%9E%9C.html">統計推論、迴歸與潛在結果</a><span class="tag-plan">計劃</span><span class="rs">Wasserman 其餘：第 7–8 章（CDF 估計、Bootstrap）、第 9 章其餘、第 11–14 章（Bayes 推論、決策理論、線…</span></li><li><a href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M38_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%B7%EF%BC%9A%E5%9B%A0%E6%9E%9C%E5%9C%96%E8%88%87%E5%BE%8C%E9%96%80%E6%BA%96%E5%89%87.html">因果推斷：因果圖與後門準則</a><span class="tag-plan">計劃</span><span class="rs">因果推斷其餘：Pearl, Glymour, Jewell 的 *Primer*；Hernán &amp; Robins 的 *What If* 其餘選…</span></li></ul><p class="more">另有 9 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-77312670">在地圖上查看</a><div class="rg"><h3>相關<span class="n">31</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a><span class="rs">認識邏輯與信念修正是一套形式微積分，刻畫兩件事：誰知道誰知道什麼（高階心智理論 Theory of Mind），以及新證據和舊世界觀衝突時，理性…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a><span class="rs">認識邏輯處理「世界實際是什麼」，義務邏輯與演算法公平則處理「系統應當做什麼、禁止做什麼，以及多條規範或誤差指標在數學上何時彼此衝突」；本領域串聯…</span></li><li><a href="OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a><span class="rs">形式語意與語言學研究兩件事：有限的詞彙怎麼靠嚴格的代數結構拼出無限多的精確意義（組合性），以及統計向量空間怎麼和邏輯真值、社會博弈語用（言外之意…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37A_%E7%B5%90%E6%A7%8B%E5%9B%A0%E6%9E%9C%E6%A8%A1%E5%9E%8BSCM%E3%80%81Do%E6%BC%94%E7%AE%97%E8%88%87%E5%9B%A0%E6%9E%9C%E5%9C%96%E7%99%BC%E7%8F%BE.html">結構因果模型SCM、Do演算與因果圖發現</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37B_%E9%81%A9%E9%85%8DWasserstein%E8%B7%9D%E9%9B%A2%E3%80%81%E5%9C%96%E5%9B%A0%E6%9E%9C%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E5%A4%9A%E7%B6%AD%E5%8F%8D%E4%BA%8B%E5%AF%A6%E4%BC%B0%E8%A8%88.html">適配Wasserstein距離、圖因果最優傳輸與多維反事實估計</a></li><li><a href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M32_%E7%B5%B1%E8%A8%88%E6%8E%A8%E8%AB%96%E3%80%81%E8%BF%B4%E6%AD%B8%E8%88%87%E6%BD%9B%E5%9C%A8%E7%B5%90%E6%9E%9C.html">統計推論、迴歸與潛在結果</a><span class="tag-plan">計劃</span><span class="rs">Wasserman 其餘：第 7–8 章（CDF 估計、Bootstrap）、第 9 章其餘、第 11–14 章（Bayes 推論、決策理論、線…</span></li></ul><p class="more">另有 19 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

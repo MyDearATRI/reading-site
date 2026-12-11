@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>48C｜代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-f2e72078" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="48c代數資料庫c-sets開放動力系統operad組合與組合式賽局實作">48C｜代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>
+同領域子方向：<a class="wl" href="48A_Gr%C3%B6bner%E5%9F%BA%E5%BA%95%E3%80%81%E6%B6%88%E5%8E%BB%E7%90%86%E8%AB%96%E3%80%81%E8%87%AA%E7%94%B1%E5%88%86%E8%A7%A3%E8%88%87%E8%A8%88%E7%AE%97%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95.html">Gröbner基底、消去理論、自由分解與計算代數幾何</a> · <a class="wl" href="48B_%E8%83%9E%E8%85%94%E5%B1%A4%E8%AB%96%E3%80%81%E5%B1%A4%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E8%88%87%E5%B1%80%E9%83%A8%E5%88%B0%E5%85%A8%E5%9F%9F%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8A%E5%90%8C%E8%AA%BF%E9%9A%9C%E7%A4%99.html">胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙</a>
+跨領域關聯子方向：<a class="wl" href="15B_Markov%E7%AF%84%E7%96%87%E3%80%81%E5%A4%9A%E9%A0%85%E5%BC%8F%E5%87%BD%E5%AD%90%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1%E7%B6%B2%E8%B7%AF.html">Markov範疇、多項式函子與開放動態系統網路</a> · <a class="wl" href="15C_%E9%9B%99%E5%90%91Lens%E8%88%87Optics%E3%80%81%E9%96%8B%E6%94%BE%E8%B3%BD%E5%B1%80%E8%88%87%E5%85%85%E5%AF%A6%E7%AF%84%E7%96%87%E7%B5%84%E5%90%88%E5%AD%B8.html">雙向Lens與Optics、開放賽局與充實範疇組合學</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09A_%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92MARL%E3%80%81%E9%9B%86%E4%B8%AD%E8%A8%93%E7%B7%B4%E5%88%86%E6%95%A3%E5%9F%B7%E8%A1%8C%E8%88%87%E5%8D%94%E4%BD%9C%E5%8D%9A%E5%BC%88.html">多智能體強化學習MARL、集中訓練分散執行與協作博弈</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43A_%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E7%B3%BB%E7%B5%B1ITS%E3%80%81%E8%98%87%E6%A0%BC%E6%8B%89%E5%BA%95%E5%B0%8E%E5%B8%AB%E7%AD%96%E7%95%A5%E8%88%87%E6%95%99%E5%AD%B8%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92.html">智慧教學系統ITS、蘇格拉底導師策略與教學強化學習</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a> · <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a>
+科學庫與課程章節：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S36_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與開放動力系統</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M55_%E7%AF%84%E7%96%87%E8%AB%96%EF%BC%88Riehl%EF%BC%89.html">範疇論</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S32_%E7%AF%84%E7%96%87%E9%82%8F%E8%BC%AF%E3%80%81%E5%9E%8B%E5%88%A5%E8%AB%96%E8%88%87%E7%B5%84%E5%90%88%E6%80%A7.html">範疇邏輯、型別論與組合性</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向聚焦「開放系統（Open Systems）」從物理與認知形式化到範疇組合軟體實作的完整譜系：一方面梳理開放動力系統在空間 <span class="math inline">1/f</span> 頻譜、暫態混沌熵產生、量子混沌弛豫、量子計量極限、具身認知軌跡、RNN 萬有逼近與數位孿生上的基礎性質；另一方面透過布線圖 Operad、裝飾跨度開放反應網、雙向光學組合式賽局、範疇控制論，以及 AlgebraicJulia（<code>Catlab.jl</code> 的 <code>ACSets</code> 與 <code>AlgebraicDynamics.jl</code>），將開放系統接線與模組化求解轉化為可執行的科學計算工程。</p>
+</aside>
+<ul>
+<li>核心問題：古典動力系統理論與賽局理論習慣假設邊界封閉：整個系統由單一自治微分方程 <span class="math inline">\dot{x} = f(x)</span> 或單一封閉收益矩陣描述。然而真實工程與生命現象（從含粒子逃逸的開放混沌散射、與環境持續交換感運動訊號的具身主體、跨區域耦合的流行病傳播，到嵌入多層制度的經濟賽局與數位孿生）本質上都是開放的。若缺乏嚴格區分「介面語法（wiring syntax）」與「內部行為語意（dynamical semantics）」的代數結構，每次把兩個模型拼在一起就必須人工重導耦合方程，既容易出錯也無法保證局部性質如何傳遞到整體。</li>
+<li>直覺模型：把封閉模型想成一體成型的家電，壞了一個零件或想外接感測器就得整台拆焊；把本子方向的組合框架想成工業級模組化機櫃：
+<ol>
+<li><strong>資料結構層（<code>ACSets</code>）</strong> 用統一的範疇圖表描述機櫃裡所有圖、反應網與接線圖，把兩個組件沿共用端子焊在一起，在數學上就是一次標準的推出（pushout）運算。</li>
+<li><strong>連續動力層（布線圖 Operad / 開放反應網）</strong> 負責單向與無向物質能量流組合，自動把各子盒子的局部微分方程組裝成整體狀態方程。</li>
+<li><strong>控制與賽局層（開放賽局 / 範疇控制論）</strong> 則配備雙向排線：順向送出行動與狀態預測，逆向回傳未來效用或梯度誤差，使多主體納許均衡與梯度下降學習共用同一套雙向組合介面。</li>
+</ol>
+</li>
+<li>分階段閱讀路線：第一階段先讀 Vagner, Spivak 與 Lerman（2015）的布線圖 Operad 開放動力系統代數，以及 Baez 與 Pollard（2017）的開放化學反應網裝飾跨度框架。第二階段讀 Ghani 等人（2018）的組合式賽局理論與 Capucci 等人（2022）的範疇控制論基礎，理解雙向光學如何統一開放賽局與開放學習器。第三階段讀 Patterson, Lynch 與 Fairbanks（2022）的 <code>ACSets</code> 技術計算資料結構與 Libkind 等人（2022）的結構化流行病代數建模，並對照 Hotton 與 Yoshimi（2010）具身認知開放系統、Schäfer 與 Zimmermann（2007）RNN 開放系統萬有逼近、Emmert-Streib（2023）數位孿生定義，以及 Breymann 等人（1996）、Casati 等人（1997）、Li（1989）與 Tsang（2013）在開放物理與量子系統上的定理。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;開放物理、神經與具身基礎：1/f 譜 (Li, 1989)、開放暫態混沌熵產生與量子弛豫 (Breymann et al., 1996 / Casati et al., 1997)、開放量子計量 (Tsang, 2013)&quot;] --&gt; B[&quot;開放狀態空間表徵：RNN 開放動力系統萬有逼近 (Schäfer &amp; Zimmermann, 2007)、具身認知開放系統 (Hotton &amp; Yoshimi, 2010) 與數位孿生統一架構 (Emmert-Streib, 2023)&quot;]
+    C[&quot;有向與無向接線語法：布線圖 Operad 開放系統代數 (Vagner, Spivak &amp; Lerman, 2015) 與開放反應網裝飾跨度 (Baez &amp; Pollard, 2017)&quot;] --&gt; D[&quot;雙向策略與控制論：組合式賽局 Open Games (Ghani et al., 2018) 與範疇控制論雙向互動 (Capucci et al., 2022)&quot;]
+    B --&gt; E[&quot;函子資料庫與科學軟體落地：屬性 C-Sets / Catlab.jl (Patterson et al., 2022) 與結構化流行病 Operad 建模 (Libkind et al., 2022)&quot;]
+    C --&gt; E
+    D --&gt; E
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>布線圖 Operad、開放反應網路與屬性範疇資料庫 <code>ACSets</code>（Operadic Open Systems &amp; Functorial Data Structures）</strong></p>
+<ul>
+<li>直覺理解：要把多個微分方程子系統接起來，有兩種基本接法：一種是「有向訊號流」（甲系統的輸出端餵入乙系統的參數輸入端），另一種是「無向資源共享」（兩個區域流行病模型或兩段化學反應共享同一群邊界物種）。Operad 代數把「怎麼接線」與「盒子裡裝什麼方程」明確分開；而在電腦記憶體裡，所有的接線圖與反應網（Petri nets）都可以表示為概型範疇 <span class="math inline">\mathsf{C}</span> 到集合的函子，再加上連往資料型別的屬性映射，即 <code>ACSets</code>。</li>
+<li>機制或核心表達式：在 Vagner, Spivak 與 Lerman（2015）中，每個盒子介面由輸入空間與輸出空間對 <span class="math inline">(X_{\mathrm{in}}, X_{\mathrm{out}})</span> 指定，布線態射 <span class="math inline">\varphi: (X_1, \dots, X_k) \to Y</span> 由供應映射與讀出映射給出；開放連續動力系統構成 Operad 代數 <span class="math inline">(S_i, f_i: S_i \times X_{i,\mathrm{in}} \to TS_i, r_i: S_i \to X_{i,\mathrm{out}})</span>，複合後的整體狀態空間直接為笛卡兒積 <span class="math inline">\prod_{i=1}^k S_i</span>。在 Baez 與 Pollard（2017）與 Libkind 等人（2022）的無向資源共享框架中，開放反應網表為腳部標記邊界物種的跨度 <span class="math inline">I \rightarrow N \leftarrow O</span>，兩個開放網沿公共物種集 <span class="math inline">M</span> 的串接由餘極限推出（pushout）完成，質量作用速率向量場函子性地保持加法合成。在底層實作（Patterson et al., 2022）中，給定概型範疇 <span class="math inline">\mathsf{C}</span> 與離散資料型別範疇 <span class="math inline">\mathsf{K}</span> 上的子類，一個 <span class="math inline">\mathsf{C}</span>-集合是函子 <span class="math inline">X: \mathsf{C} \to \mathsf{Set}</span>，在 Julia 中自動編譯為稠密欄位表格索引與通用推出演算法。</li>
+<li>能做到什麼，代價是什麼：讓科學家在 <code>AlgebraicDynamics.jl</code> 與 <code>AlgebraicPetri.jl</code> 中用十幾行宣告式程式碼就能將 SEIR 疾病傳播核心與年齡分層、地理通勤矩陣正交組合，不需手寫上百條耦合常微分方程；同時可對照 RNN 狀態空間對一般離散時間開放系統 <span class="math inline">s_{t+1}=g(s_t, u_t), y_t=h(s_t)</span> 的萬有逼近定理（Schäfer &amp; Zimmermann, 2007）做資料驅動替代建模。代價是當邊界埠存在代數約束迴圈（algebraic loops）或跨尺度剛性耦合時，需額外引入微分代數方程（DAE）指標約化。</li>
+</ul>
+</li>
+<li>
+<p><strong>組合式賽局雙向光學、範疇控制論與開放系統非平衡物理界（Open Games, Categorical Cybernetics &amp; Open Physics Bounds）</strong></p>
+<ul>
+<li>直覺理解：一般動力系統只有隨時間往前推進的因果流，但「有目標的控制系統、學習器與理性賽局玩家」同時受過去狀態與未來預期回饋牽引。開放賽局用雙向光學（Lens）將每個參與者包裝成雙通道盒子：順向通道把觀測到的歷史環境狀態轉成當步行動，逆向通道接收下游傳回的未來結果效用並折算回上游報酬，再由均衡算子判斷當前策略在給定歷史與未來延續函數下是否無偏離誘因。而在物理底層，開放邊界帶來的粒子或資訊逃逸則直接決定熵產生率與量子感測精度上限。</li>
+<li>機制或核心表達式：在 Ghani 等人（2018）中，型別為 <span class="math inline">(X, S) \to (Y, R)</span> 的開放賽局 <span class="math inline">\mathcal{G} = (\Sigma_{\mathcal{G}}, P_{\mathcal{G}}, C_{\mathcal{G}}, E_{\mathcal{G}})</span> 包含策略集 <span class="math inline">\Sigma_{\mathcal{G}}</span>、順向行動函數 <span class="math inline">P_{\mathcal{G}}: \Sigma_{\mathcal{G}} \times X \to Y</span>、逆向餘行動函數 <span class="math inline">C_{\mathcal{G}}: \Sigma_{\mathcal{G}} \times X \times R \to S</span>，以及對每個觀測脈絡 <span class="math inline">(x \in X, k: Y \to R)</span> 判定最佳反應的子集 <span class="math inline">E_{\mathcal{G}}(x, k) \subseteq \Sigma_{\mathcal{G}}</span>；Capucci 等人（2022）將此推廣為參數化雙向過程（涵蓋梯度下降開放學習器與開放賽局）。在開放物理系統端，Breymann, Tél 與 Vollmer（1996）證明具暫態混沌之開放散射系統的不可逆熵產生率正比於混沌鞍上平均正 Lyapunov 指數和與逃逸率 <span class="math inline">\kappa</span> 的差值（KantZ–Grassberger 關係連結宏觀擴散輸運）；Tsang（2013）則透過開放量子動力系統純化方法證明，一旦存在光學損耗退相干，動態相位與力感測誤差下界將從無損 Heisenberg 標度退回散粒雜訊（shot-noise）標度。</li>
+<li>能做到什麼，代價是什麼：一方面為多層制度設計、AI 教學回饋閉環（<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）與具身代理環境耦合軌跡（Hotton &amp; Yoshimi, 2010）提供嚴格模組化語言；另一方面由開放統計物理與量子計量給出不可跨越的資訊與耗散物理邊界。代價是純集合版開放賽局在尋找混合策略納許均衡時需進一步提升至機率 Markov 範疇光學，計算複雜度隨策略空間維度上升。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>「有向布線圖組合」與「無向資源共享跨度組合」在物理守恆律上有什麼本質區別</strong>：在 <code>AlgebraicDynamics.jl</code>（Libkind et al., 2022；Baez &amp; Pollard, 2017）中，如果要把「甲城市的感染人口遷往乙城市」與「氣象溫度訊號影響甲乙兩城傳染率」放進同一個模型，這兩種耦合分別該用哪一種範疇介面？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>氣象溫度影響傳染率屬於「資訊訊號讀取」：甲乙兩城讀取同一溫度輸出埠，並不會把溫度「消耗掉」，因此適合用有向布線圖 Operad（Vagner, Spivak &amp; Lerman, 2015），同一個輸出埠可扇出（fan-out）複製給多個輸入埠而不改變源系統方程。相反地，人口遷移或化學物質跨槽流動必須嚴格滿足總人數／總質量守恆（甲城減少的人數必須精確等於乙城增加的人數，共享邊界狀態上的向量場直接相加），這時必須使用裝飾跨度（decorated cospans）與無向布線圖透過推出（pushout）黏合共享邊界物種，否則單向訊號複製會憑空造出不守恆的人口。</p>
+</details>
+<ol start="2">
+<li><strong>為何傳統博弈樹（Extensive-form Game Tree）一旦串接下游制度就得重算，而開放賽局（Open Games）可以模組化複合</strong>：在 Ghani 等人（2018）的定義中，逆向映射 <code>coplay</code> 與延續函數 <span class="math inline">k: Y \to R</span> 扮演了什麼關鍵角色？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>傳統博弈樹把「終端葉節點的固定支付向量」寫死在樹底，因此若把一個拍賣子賽局的結果接到另一個二手轉售市場賽局，原本的葉節點不再是終點，整棵樹的逆向歸納就必須拆掉重寫。開放賽局不寫死終端支付，而是把單一模組的最佳反應均衡定義成對「環境餵入的歷史狀態 <span class="math inline">x \in X</span>」以及「代表下游未知制度如何把輸出 <span class="math inline">y \in Y</span> 轉成回傳效用 <span class="math inline">r \in R</span> 的任意延續函數（continuation）<span class="math inline">k: Y \to R</span>」做參數化：<span class="math inline">E_{\mathcal{G}}(x, k)</span>。當兩個開放賽局 <span class="math inline">\mathcal{G}</span> 與 <span class="math inline">\mathcal{H}</span> 串聯時，下游 <span class="math inline">\mathcal{H}</span> 的順向與逆向映射自動為上游 <span class="math inline">\mathcal{G}</span> 組裝出所需的延續函數，使納許均衡檢查具備嚴格的局部複合性。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>數位孿生（Digital Twins）的概念氾濫與開放資料同化形式化缺口</strong>：Emmert-Streib（2023）系統檢視製造業、醫療與氣候領域的數位孿生文獻指出，大量研究將普通的離線模擬模型直接改稱數位孿生，忽略數位孿生之所以成立的核心條件在於「實體物理系統與虛擬模型之間具備隨時間演化的雙向資料同化與介入控制通道」（本質上即隨機開放動力系統與範疇控制論迴路）；如何為高維非線性數位孿生建立可驗證的介面規格與不確定性傳遞界，仍待範疇系統論與統計資料科學合流解決。</li>
+<li><strong>具身認知與開放量子／古典耗散系統的多尺度粗粒化</strong>：Hotton 與 Yoshimi（2010）在具身認知中區分「主體加環境總封閉系統」與「受時變環境參數驅動的主體開放系統（重疊軌跡族）」，而物理端從空間 <span class="math inline">1/f</span> 長程關聯生成（Li, 1989）到量子混沌逃逸弛豫時間標度 <span class="math inline">t_q \propto g^\alpha</span>（Casati, Maspero &amp; Shepelyansky, 1997）都顯示開放邊界會顯著改變內部譜統計與記憶衰減。當微觀開放系統被粗粒化為宏觀馬可夫或微分代數模組時，何時會產生非馬可夫記憶核洩漏，仍是開放系統合成的深層問題。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong><code>ACSets</code> 函子型記憶體資料庫 → 多模態知識圖譜與科學模擬工作流重構（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a>）</strong>：傳統科學程式常在關聯式 SQL 表、NetworkX 物件與稀疏矩陣之間反覆手動轉換；採用 <code>Catlab.jl</code> 的屬性 <span class="math inline">\mathsf{C}</span>-集合設計模式，能用資料遷移函子（<span class="math inline">\Delta, \Sigma, \Pi</span> Kan 擴展）以宣告式規則自動重構跨領域知識圖譜與計算網格。</li>
+<li><strong>範疇控制論（Categorical Cybernetics）→ 統一強化學習、自動微分與賽局機制設計（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a>）</strong>：Capucci 等人（2022）展示監督式梯度下降學習器與博弈代理人在參數化雙向光學範疇中具有完全相同的外部介面型別，這意味著可在同一張弦圖裡混合組裝「正在用梯度下降訓練的 AI 模型」與「正在對 AI 策略做理性最佳反應的人類使用者」（直接支撐策略性分類與教學對齊分析）。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-recurrent-neural-networks-are-universal-approximators2007">1. RECURRENT NEURAL NETWORKS ARE UNIVERSAL APPROXIMATORS（2007）</h4>
+<ul>
+<li>作者與出處：Anton Maximilian Schäfer, Hans-Georg Zimmermann · <em>International Journal of Neural Systems</em></li>
+<li>核心問題：前饋神經網路的萬有逼近定理僅適用於靜態函數映射，狀態空間形式的循環神經網路（RNN）是否能以任意精度逼近一般離散時間開放動力系統的完整輸入輸出狀態軌跡。</li>
+<li>關鍵做法：給出狀態空間形式標準 RNN 對一般開放動力系統萬有逼近能力的嚴格數學證明，並將該定理進一步推廣至誤差修正型與正規化循環神經網路架構。</li>
+<li>跨領域啟發：為使用序列神經網路作為未知開放物理或生理子系統的資料驅動代理模組（surrogate component）提供理論保證。</li>
+<li>連結：<a href="zotero://select/library/items/X2R3HXDT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1142/s0129065707001111" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-algebras-of-open-dynamical-systems-on-the-operad-of-wiring-diagrams2015">2. Algebras of open dynamical systems on the operad of wiring diagrams（2015）</h4>
+<ul>
+<li>作者與出處：Dmitry Vagner, David I. Spivak, Eugene Lerman · <em>Theory and Applications of Categories</em></li>
+<li>核心問題：控制工程中廣泛使用的方塊接線圖如何升級為嚴格的代數對象，使得將簡單微分方程組裝成複雜互連系統的過程具備無歧義的函子語意。</li>
+<li>關鍵做法：建構對稱么半範疇與對應的有色布線圖 Operad <span class="math inline">\mathcal{O}_{\mathbf{W}}</span>，將帶輸入輸出埠的確定性連續動力系統定義為該 Operad 上的代數，並證明接線圖的巢狀替換與微分方程向量場代換嚴格相容。</li>
+<li>跨領域啟發：奠定應用範疇論開放動力系統學派與 <code>AlgebraicDynamics.jl</code> 有向組合引擎的理論基石。</li>
+<li>連結：<a href="zotero://select/library/items/MRJKWWEZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1408.1598" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-a-compositional-framework-for-reaction-networks2017">3. A compositional framework for reaction networks（2017）</h4>
+<ul>
+<li>作者與出處：John C. Baez, Blake S. Pollard · <em>Reviews in Mathematical Physics</em></li>
+<li>核心問題：古典化學反應網路與 Petri 網假設反應容器封閉，無法直接模組化組合具有物種流入與流出邊界的開放生化反應系統。</li>
+<li>關鍵做法：以裝飾跨度（decorated cospans）建構開放反應網路與開放速率方程的對稱么半範疇，並定義從語法網路打向非線性質量作用微分方程的「黑盒化（black-boxing）」函子。</li>
+<li>跨領域啟發：串聯化學動力學、流行病倉室模型與電網類比，直接實作於 <code>AlgebraicPetri.jl</code>。</li>
+<li>連結：<a href="zotero://select/library/items/82T7J8RG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1704.02051" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-compositional-game-theory2018">4. Compositional Game Theory（2018）</h4>
+<ul>
+<li>作者與出處：Neil Ghani, Jules Hedges, Viktor Winschel, Philipp Zahn · <em>LICS 2018</em></li>
+<li>核心問題：傳統賽局理論缺乏子模組邊界抽象，每當把局部市場或投票機制嵌入更大制度環境時都無法重用既有的局部均衡結構。</li>
+<li>關鍵做法：運用雙向光學（play 與 coplay）與受環境脈絡及未來延續函數索引的均衡關係，建構開放賽局（Open Games）對稱么半範疇與對應二維弦圖語法。</li>
+<li>跨領域啟發：成為分析區塊鏈協議、多層公共治理與 AI 教學激勵相容性（<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）的核心工具，實作於 <code>OpenGamesEngine</code>。</li>
+<li>連結：<a href="zotero://select/library/items/RWZAQMIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1603.04641" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-towards-foundations-of-categorical-cybernetics2022">5. Towards Foundations of Categorical Cybernetics（2022）</h4>
+<ul>
+<li>作者與出處：Matteo Capucci, Bruno Gavranović, Jules Hedges, Eigil Fjeldgren Rischel · <em>Electronic Proceedings in Theoretical Computer Science</em></li>
+<li>核心問題：機器學習中的反向傳播學習器、最優控制系統與開放賽局都涉及「順向與環境互動＋逆向接收回饋更新內部控制器」的雙向過程，能否收斂於單一範疇公理體系。</li>
+<li>關鍵做法：提出基於參數化雙向光學（parametrized optics）的範疇控制論基礎框架，將控制器（如梯度下降優化器或複合賽局代理人）與受控雙向環境過程分離並給出統一複合定律。</li>
+<li>跨領域啟發：銜接 <a class="wl" href="15C_%E9%9B%99%E5%90%91Lens%E8%88%87Optics%E3%80%81%E9%96%8B%E6%94%BE%E8%B3%BD%E5%B1%80%E8%88%87%E5%85%85%E5%AF%A6%E7%AF%84%E7%96%87%E7%B5%84%E5%90%88%E5%AD%B8.html">雙向Lens與Optics、開放賽局與充實範疇組合學</a>、深度學習自動微分與多智能體賽局的共同控制論底座。</li>
+<li>連結：<a href="zotero://select/library/items/7RBTAQRV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2105.06332" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-categorical-data-structures-for-technical-computing2022">6. Categorical Data Structures for Technical Computing（2022）</h4>
+<ul>
+<li>作者與出處：Evan Patterson, Owen Lynch, James Fairbanks · <em>Compositionality (Catlab.jl &amp; ACSets)</em></li>
+<li>核心問題：科學計算軟體常為圖、有向多圖、Petri 網與接線圖重複撰寫特設資料結構，導致跨模型黏合、查詢與序列化難以互通且效能低落。</li>
+<li>關鍵做法：引入屬性 <span class="math inline">\mathsf{C}</span>-集合（Attributed C-Sets, <code>ACSets</code>）統一推廣圖與關聯式記憶體資料庫，在 <code>Catlab.jl</code> 中透過範疇概型元編程自動生成高效欄位儲存、同態搜尋與餘極限組合程式碼。</li>
+<li>跨領域啟發：將抽象範疇論轉化為高性能 Julia 技術計算基礎設施（對應 <code>R01 Catlab.jl</code> 與 <code>R02 AlgebraicDynamics.jl</code>）。</li>
+<li>連結：<a href="zotero://select/library/items/REEHMH3W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2106.04703" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-13-篇">G5｜本子方向全量文獻泛讀清單（共 13 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>以下完整列出本子方向收錄的全部 13 篇文獻（含開放存取 PDF 8 篇），每篇均附真實 Zotero 條目直達連結。泛讀時掃描標題後的一句話重點；想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-奠基經典專著與核心演進12-篇">A. 奠基經典、專著與核心演進（12 篇）</h3>
+<ul>
+<li><strong>2007｜RECURRENT NEURAL NETWORKS ARE UNIVERSAL APPROXIMATORS</strong>，Anton Maximilian Schäfer, Hans-Georg Zimmermann（<em>International Journal of Neural Systems</em>，212 引）：證明狀態空間形式的循環神經網路（含誤差修正與正規化變體）能夠以任意精度逼近一般開放動力系統。 <a href="zotero://select/library/items/X2R3HXDT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1142/s0129065707001111" rel="noopener">官方連結</a></li>
+<li><strong>2017｜A compositional framework for reaction networks</strong>，John C. Baez, Blake S. Pollard（<em>Reviews in Mathematical Physics</em>，139 引）：將化學反應網路與 Petri 網推廣至允許物種自指定邊界流入流出的開放反應網路，並建立組合非線性質量作用速率方程的函子框架。 <a href="zotero://select/library/items/82T7J8RG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1704.02051" rel="noopener">官方連結</a></li>
+<li><strong>2013｜Quantum metrology with open dynamical systems</strong>，Mankei Tsang（<em>New Journal of Physics</em>，130 引）：以改良純化方法推導退相干與光學損耗存在時開放量子動力感測器的相位與力估計誤差下界，證明現實損耗條件下精度受散粒雜訊標度制約。 <a href="zotero://select/library/items/ANCHT8NZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1301.5733" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Algebras of open dynamical systems on the operad of wiring diagrams</strong>，Dmitry Vagner, David I. Spivak et al.（<em>Theory and applications of categories</em>，78 引）：由對稱么半布線範疇建構黑盒輸入輸出接線圖 Operad，並以 Operad 代數嚴格刻畫開放動力系統的層級互連組裝。 <a href="zotero://select/library/items/MRJKWWEZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1408.1598" rel="noopener">官方連結</a></li>
+<li><strong>1989｜Spatial 1/ f Spectra in Open Dynamical Systems</strong>，Wentian Li（<em>Europhysics Letters (EPL)</em>，65 引）：在基於極簡上下文無關文法複製與轉置操作的離散開放動力系統中，揭示長程關聯保持與破壞競爭生成空間 <span class="math inline">1/f</span> 功率譜的機制。 <a href="zotero://select/library/items/SZ7WSFNJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1209/0295-5075/10/5/001" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Extending Dynamical Systems Theory to Model Embodied Cognition</strong>，Scott Hotton, Jeff Yoshimi（<em>Cognitive Science</em>，62 引）：形式化具身認知的開放動力系統框架，明確區分「主體加環境總系統」與「受時變環境耦合的主體系統」並提供分析狀態空間重疊路徑族的幾何工具。 <a href="zotero://select/library/items/96V3FFRC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/j.1551-6709.2010.01151.x" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Towards Foundations of Categorical Cybernetics</strong>，Matteo Capucci, Bruno Gavranović et al.（<em>Electronic Proceedings in Theoretical Computer Science</em>，61 引）：提出同時與環境及內部控制器雙向互動過程的範疇控制論框架，統一梯度下降開放學習器與組合式開放賽局。 <a href="zotero://select/library/items/7RBTAQRV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2105.06332" rel="noopener">官方連結</a></li>
+<li><strong>1997｜Relaxation process in a regime of quantum chaos</strong>，Giulio Casati, Giulio Maspero et al.（<em>Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics</em>，59 引）：證明古典混沌開放動力系統的量子弛豫過程受介於 Ehrenfest 時間與 Heisenberg 時間之間、與系統電導呈冪律關係的特徵量子弛豫時間尺度支配。 <a href="zotero://select/library/items/TRMVZZAT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/cond-mat/9706103" rel="noopener">官方連結</a></li>
+<li><strong>1996｜Entropy Production for Open Dynamical Systems</strong>，Wolfgang Breymann, Tamás Tél et al.（<em>Physical Review Letters</em>，53 引）：利用條件機率密度定義具暫態混沌之開放動力系統的熵產生率，證明其正比於混沌鞍平均 Lyapunov 指數和與粒子逃逸率之差並連結宏觀輸運性質。 <a href="zotero://select/library/items/TKDUJ3WW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevlett.77.2945" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Compositional Game Theory</strong>，Neil Ghani, Jules Hedges et al.（<em>LICS 2018</em>）：以順向行動（play）與逆向效用回傳（coplay）雙向光學建構開放賽局對稱么半範疇，使納許均衡能夠跨制度介面模組化組合。 <a href="zotero://select/library/items/RWZAQMIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1603.04641" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Categorical Data Structures for Technical Computing</strong>，Evan Patterson, Owen Lynch et al.（<em>Compositionality (Catlab.jl &amp; ACSets)</em>）：在 <code>Catlab.jl</code>／AlgebraicJulia 中提出屬性 <span class="math inline">\mathsf{C}</span>-集合（<code>ACSets</code>），提供支援餘極限組合的函子型記憶體內圖、Petri 網與布線圖資料結構。 <a href="zotero://select/library/items/REEHMH3W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2106.04703" rel="noopener">官方連結</a></li>
+<li><strong>2022｜An Algebraic Framework for Structured Epidemic Modeling</strong>，Sophie Libkind, Andrew Baas et al.（<em>Philosophical Transactions of the Royal Society A (AlgebraicDynamics.jl)</em>）：在 <code>AlgebraicDynamics.jl</code> 與 <code>AlgebraicPetri.jl</code> 中展示透過無向與有向布線 Operad 模組化組合分層結構化開放連續流行病模型。 <a href="zotero://select/library/items/ZW2G6RKE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2203.16345" rel="noopener">官方連結</a></li>
+</ul>
+<h3 id="b-20232026-近期推進與前沿文獻1-篇">B. 2023–2026 近期推進與前沿文獻（1 篇）</h3>
+<ul>
+<li><strong>2023｜Defining a Digital Twin: A Data Science-Based Unification</strong>，Frank Emmert‐Streib（<em>Machine Learning and Knowledge Extraction</em>，89 引）：針對跨製造、醫療與氣候領域數位孿生概念定義混亂的問題，從資料科學與動態系統互動角度釐清數位孿生區別於靜態模擬的核心雙向更新條件。 <a href="zotero://select/library/items/C2GS4DE2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3390/make5030054" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-f2e72078">在地圖上查看</a><div class="rg"><h3>相關<span class="n">5</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a><span class="rs">這個領域將交換代數、層上同調與範疇論轉化為可在電腦上精確執行與組合的代數演算法：以 Gröbner 基底、自由分解與多項式同倫延拓求解非線性代數…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="15C_%E9%9B%99%E5%90%91Lens%E8%88%87Optics%E3%80%81%E9%96%8B%E6%94%BE%E8%B3%BD%E5%B1%80%E8%88%87%E5%85%85%E5%AF%A6%E7%AF%84%E7%96%87%E7%B5%84%E5%90%88%E5%AD%B8.html">雙向Lens與Optics、開放賽局與充實範疇組合學</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

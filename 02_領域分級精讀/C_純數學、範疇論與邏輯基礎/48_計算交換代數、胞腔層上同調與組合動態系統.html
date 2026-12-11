@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>48｜計算交換代數、胞腔層上同調與組合動態系統 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-bf9e9cf1" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="48計算交換代數胞腔層上同調與組合動態系統">48｜計算交換代數、胞腔層上同調與組合動態系統</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 C：純數學、範疇論與邏輯基礎</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 科學庫全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a>
+相關領域：<a class="wl" href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> · <a class="wl" href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> · <a class="wl" href="15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> · <a class="wl" href="38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a> · <a class="wl" href="45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>這個領域將交換代數、層上同調與範疇論轉化為可在電腦上精確執行與組合的代數演算法：以 Gröbner 基底、自由分解與多項式同倫延拓求解非線性代數方程組，以圖與胞腔複形上的胞腔層（cellular sheaves）及層拉普拉斯算子量化局部資料黏合為全域一致解的上同調障礙，並以屬性範疇資料庫（<code>ACSets</code>）、布線圖 Operad 與雙向光學實作開放動力系統及組合式賽局。</p>
+</aside>
+<ul>
+<li>這個領域要解決什麼問題？
+現代科學計算、圖機器學習與複雜制度建模各自卡在三個結構瓶頸上：
+<ol>
+<li><strong>非線性多項式約束的符號消去與複雜度控制</strong>：機器人逆運動學、代數密碼分析、幾何定理證明與組合圖不變量最後都會歸結為多變數多項式方程組 <span class="math inline">f_1(x)=\dots=f_m(x)=0</span>。高斯消去法只適用於線性系統，而非線性理想在最壞情況下具有雙指數級次數增長，需要在精確符號約化（Buchberger 與 Faugère <code>F5</code> 演算法）與數值同倫延拓之間建立可分析的計算框架。</li>
+<li><strong>異質網路上局部相容但全域矛盾的幾何表徵</strong>：普通圖神經網路假設相鄰節點特徵應該趨於相同（平滑同質性假設），遇到異質圖、分散式多任務異維度特徵或表面共識下的私下分歧便會過度平滑（over-smoothing）。把節點與邊升級為帶有線性或格值限制映射的胞腔層，才能區分「零階全域一致截面 <span class="math inline">H^0</span>」與「一階不可消解迴圈障礙 <span class="math inline">H^1</span>」。</li>
+<li><strong>開放動態模型與策略互動的無縫軟體組裝</strong>：流行病學、化學反應網與教學制度賽局通常被寫成一整塊耦合程式碼，只要更換一個局部模組就得全部重寫。透過 <code>Catlab.jl</code> 的函子資料庫 <code>ACSets</code>、開放動力系統 Operad 代數與開放賽局雙向 Lens，子系統就能沿介面餘極限嚴格黏合並保有數學語意。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+這三條支線剛好構成一套從「局部方程」到「全域拼接」再到「動態互連」的代數工程學：
+<ol>
+<li><strong>Gröbner 基底是「非線性多項式世界的高斯列階梯形」</strong>：給定選定單項式序後，無論按什麼順序做多項式帶餘除法，只要對理想的一組 Gröbner 基底取餘式，結果都唯一確定，且能逐步消去變數或讀出解空間維度與合衝（syzygies）關係。</li>
+<li><strong>胞腔層與層拉普拉斯是「帶座標轉換器的網路拼圖檢查儀」</strong>：圖上每個節點有自己的局部向量空間（或偏序格），每條邊是一台把兩端局部資料翻譯到公共比較空間的轉換器。如果繞一圈回到原點時轉換器對不攏（類似潘洛斯無限階梯），上邊緣算子就會測出非零能量，層拉普拉斯算子的核空間與非零譜則同時捕捉拓撲調和不變量與多尺度幾何形變。</li>
+<li><strong><code>ACSets</code> 與開放系統 Operad 是「帶型別檢查的科學積木底板」</strong>：每個微分方程、Petri 網或賽局參與者都是盒子上留有外露接口的開放組件，布線圖只負責聲明哪個輸出埠接到哪個輸入埠，組合後的整體向量場或納許均衡檢查由範疇函子自動生成。</li>
+</ol>
+</li>
+<li>其他領域的研究者為什麼要關心它？它和哪些領域相接？
+<ul>
+<li>對接 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a> 與生物分子建模：Hansen 與 Gebhart 的層神經網路（Sheaf Neural Networks）、Battiloro 等人的切叢卷積網路，以及 Wei 團隊的持續層拉普拉斯（Persistent Sheaf Laplacian）已直接用於異質圖學習、個人化聯邦學習、SARS-CoV-2 變異株分析與蛋白質柔性預測。</li>
+<li>對接 <a class="wl" href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a>、<a class="wl" href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> 與 <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41E_%E5%B9%BE%E4%BD%95%E8%A4%87%E9%9B%9C%E5%BA%A6%E7%90%86%E8%AB%96GCT%E3%80%81%E7%A9%8D%E5%92%8C%E5%BC%8F%E8%88%87%E4%BB%A3%E6%95%B8%E9%9B%BB%E8%B7%AF%E5%88%86%E9%9B%A2.html">幾何複雜度理論GCT、積和式與代數電路分離</a>：Dubé 的最壞雙指數次數界、Faugère–Bardet–Salvy 的半正則正則度漸近估計與 Dotsenko–Khoroshkin 的 Operad Gröbner 基底，連結了純交換代數、同調代數與計算複雜度下界（參見 <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S36_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與開放動力系統</a>）。</li>
+<li>對接 <a class="wl" href="15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a>、<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> 與 <a class="wl" href="45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>：開放動力系統、範疇控制論與組合式賽局為「學生、AI 導師與規範護欄」的雙向回饋閉環提供了嚴格模組化語言（參見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）。</li>
+</ul>
+</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph ALG[&quot;支線一：計算交換代數、多胞形與代數系統求解 (48A)&quot;]
+        A1[&quot;理想錐分解與複雜度界：Dubé (1990) 雙指數次數界與 Gritzmann-Sturmfels (1993) Minkowski 和及狀態多胞形&quot;] --&gt; A2[&quot;高速符號與數值求解：Li (1997) 多項式同倫延拓、Faugère et al. (2004) 半正則 F5 正則度分析&quot;]
+        A2 --&gt; A3[&quot;組合與神經符號推進：Postnikov-Shapiro (2004) 停車函數合衝、Dotsenko-Khoroshkin (2010) Operad 基底、Ohtani (2011) 二階子式圖理想與 Kera et al. (2024) Transformer 學習 Gröbner 基底&quot;]
+    end
+
+    subgraph SHF[&quot;支線二：胞腔層論、層拉普拉斯與異質圖學習 (48B)&quot;]
+        B1[&quot;組合層論與網路編碼：Ghrist-Hiraoka (2011) 層正合序列、Curry (2013) 胞腔層與餘層對偶與 Hansen-Ghrist (2019) 層譜理論&quot;] --&gt; B2[&quot;動力學與神經算子：Sheaf Neural Networks (2020)、言論層意見動力學 (2021)、格值層 Tarski 拉普拉斯 (2022) 與互易圖解靜力學餘層 (2023)&quot;]
+        B2 --&gt; B3[&quot;多尺度拓撲與分散式學習：持續層拉普拉斯與 PETLS (Wei et al., 2023-2025)、切叢卷積 (2024)、貝氏與異質層網路 (2024)、聯邦多任務層方法與範疇等變萬有逼近 (2025)&quot;]
+    end
+
+    subgraph SYS[&quot;支線三：代數資料庫 C-Sets、開放動力系統與組合式賽局 (48C)&quot;]
+        C1[&quot;開放物理與認知系統源流：1/f 譜 (1989)、開放混沌熵產生 (1996, 1997)、RNN 開放系統萬有逼近 (2007)、具身開放系統 (2010) 與開放量子計量 (2013)&quot;] --&gt; C2[&quot;Operad 與範疇控制論基礎：Vagner-Spivak-Lerman (2015) 布線圖 Operad、Baez-Pollard (2017) 開放反應網、Ghani et al. (2018) 組合式賽局與 Capucci et al. (2022) 範疇控制論&quot;]
+        C2 --&gt; C3[&quot;計算科學軟體與數位孿生落地：Patterson et al. (2022) ACSets/Catlab.jl、Libkind et al. (2022) 結構化流行病建模與數位孿生資料科學統一 (2023)&quot;]
+    end
+
+    A3 --&gt; UNI[&quot;可驗證結構化科學計算生態：Macaulay2 / OSCAR × PETLS / TopoX × AlgebraicJulia&quot;]
+    B3 --&gt; UNI
+    C3 --&gt; UNI
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>Gröbner 基底、半正則正則度與多項式同倫延拓（Gröbner Bases, Degree of Regularity &amp; Homotopy Continuation）</strong></p>
+<ul>
+<li>直覺理解：在多項式環 <span class="math inline">K[x_1, \dots, x_n]</span> 上選定容許單項式序 <span class="math inline">\prec</span> 後，理想 <span class="math inline">I</span> 的 Gröbner 基底 <span class="math inline">G = \{g_1, \dots, g_s\}</span> 滿足其首項生成的單項式理想等於整個 <span class="math inline">I</span> 的首項理想 <span class="math inline">\langle \mathrm{LT}(G) \rangle = \langle \mathrm{LT}(I) \rangle</span>。傳統 Buchberger 演算法在計算 S-多項式時會產生大量最後約化為零的冗餘列；Faugère 的 <code>F5</code> 演算法利用合衝（syzygy）簽章判準提前剔除平凡約化，而數值同倫延拓則避開符號係數膨脹，將容易求解的起始系統解曲線平滑追蹤至目標系統的全部孤立解。</li>
+<li>機制或核心表達式：Dubé（1990）透過理想錐分解給出一般多項式理想 Gröbner 基底最大總次數的精確雙指數上界 <span class="math inline">2\bigl(\frac{d^2}{2} + d\bigr)^{2^{n-1}}</span>。然而在密碼學與工程常見的超定半正則序列（semi-regular sequences，<span class="math inline">m &gt; n</span>）中，Faugère, Bardet 與 Salvy（2004）證明 <code>F5</code> 無冗餘矩陣消去的最高階數（正則度 <span class="math inline">d_{\mathrm{reg}}</span>）由截斷級數第一個非正係數的指標決定：
+<div class="math inline">\left[ \frac{\prod_{i=1}^{m} (1 - z^{d_i})}{(1 - z)^n} \right]_+</div>
+在幾何與數值端，Gritzmann 與 Sturmfels（1993）將跨所有單項式序的泛 Gröbner 基底連結至牛頓多胞形的 Minkowski 和狀態多胞形；Li（1997）的多項式多面體同倫則以混合體積（mixed volume，緊於古典 Bézout 界 <span class="math inline">\prod d_i</span>）精確給出代數環面 <span class="math inline">(\mathbb{C}^*)^n</span> 上的孤立根路徑數。Dotsenko 與 Khoroshkin（2010）更把單項式序與鑽石引理推廣至置換運算元（shuffle operads），用以判定對稱 Operad 的 Koszul 性質。</li>
+<li>能做到什麼，代價是什麼：精確符號方法可判定理想隸屬、主分解（如 Ohtani, 2011 構造圖二階子式理想路徑基底）、自由分解合衝（Postnikov &amp; Shapiro, 2004）與消去投影；近期 Kera 等人（2024）透過逆向幺模轉換生成無偏資料集，更讓 Transformer 湧現（grokking）出精確 Gröbner 基底計算能力。代價是一般稠密系統在變數增多時符號空間與時間開銷仍受正則度指數增長制約，大規模實數工程問題常需與數值同倫混合使用。</li>
+</ul>
+</li>
+<li>
+<p><strong>胞腔層、Hodge 層拉普拉斯與持續層譜分析（Cellular Sheaves, Sheaf Laplacian &amp; Persistent Sheaf Laplacians）</strong></p>
+<ul>
+<li>直覺理解：圖 <span class="math inline">G=(V,E)</span> 上的向量空間胞腔層 <span class="math inline">\mathcal{F}</span> 為每個頂點 <span class="math inline">v</span> 配置莖空間 <span class="math inline">\mathcal{F}(v)</span>、每條邊 <span class="math inline">e</span> 配置空間 <span class="math inline">\mathcal{F}(e)</span>，並為每對關聯關係 <span class="math inline">v \trianglelefteq e</span> 指定線性限制映射 <span class="math inline">\mathcal{F}_{v \trianglelefteq e}: \mathcal{F}(v) \to \mathcal{F}(e)</span>。若所有相鄰頂點的局部指派在邊空間上都相等，該指派就是零階上同調 <span class="math inline">H^0(G;\mathcal{F})</span> 中的全域一致截面；若不一致，層拉普拉斯算子的熱擴散會將意見或特徵推向最接近一致的調和投影，而一階上同調 <span class="math inline">H^1</span> 則刻畫無法靠局部微調消除的全域不一致障礙。</li>
+<li>機制或核心表達式：根據 Curry（2013）與 Hansen 與 Ghrist（2019），取定定向後上邊緣算子 <span class="math inline">\delta^0: C^0(G;\mathcal{F}) \to C^1(G;\mathcal{F})</span> 在邊 <span class="math inline">e = u \to v</span> 上作用為 <span class="math inline">(\delta^0 x)_e = \mathcal{F}_{v \trianglelefteq e} x_v - \mathcal{F}_{u \trianglelefteq e} x_u</span>。由此定義零階層拉普拉斯算子 <span class="math inline">L_{\mathcal{F}} = (\delta^0)^\top \delta^0</span>，其二次型度量全網局部不一致總能量：
+<div class="math inline">\langle x, L_{\mathcal{F}} x \rangle = \lVert \delta^0 x \rVert_2^2 = \sum_{e=(u,v) \in E} \bigl\lVert \mathcal{F}_{v \trianglelefteq e} x_v - \mathcal{F}_{u \trianglelefteq e} x_u \bigr\rVert_2^2, \qquad \ker L_{\mathcal{F}} \cong H^0(G; \mathcal{F})</div>
+將此算子嵌入神經訊息傳遞即得層神經網路（Hansen &amp; Gebhart, 2020）及其貝氏變分（Gillespie et al., 2024）、異質圖（Braithwaite et al., 2024）與分散式聯邦多任務（Ben Issaid et al., 2025）擴展；若將莖空間從向量空間換成完備格與 Galois 連接，Ghrist 與 Riess（2022）構造出以不動點計算離散上同調的 Tarski 拉普拉斯算子；若在濾過複形 <span class="math inline">K_t \subseteq K_{t+p}</span> 上引入舒爾補上拉算子，Wei 與 Wei（2024, 2025）建立持續層拉普拉斯算子，其零特徵值重數精確重現持續 Betti 數，正特徵值譜則額外編碼多尺度幾何形變（實作於 <code>PETLS</code>，Jones &amp; Wei, 2025）。</li>
+<li>能做到什麼，代價是什麼：克服了普通圖拉普拉斯算子只能處理純量同維度平滑擴散的限制，能自然表達負相關異質邊、旋轉平行移動（Battiloro et al., 2024 切叢卷積）、言論公開表達與私下信念分離（Hansen &amp; Ghrist, 2021）以及桁架靜力學互易圖對偶（Cooperband, Ghrist &amp; Hansen, 2023）。代價是每條邊需學習或指定維度為 <span class="math inline">d_e \times d_v</span> 的限制矩陣，邊參數開銷與譜分解計算量高於純量圖網路。</li>
+</ul>
+</li>
+<li>
+<p><strong>屬性範疇資料庫 <code>ACSets</code>、開放動力系統 Operad 與組合式賽局（Attributed C-Sets, Open Dynamical Systems &amp; Compositional Games）</strong></p>
+<ul>
+<li>直覺理解：傳統關聯式資料庫與圖資料結構在記憶體裡各自為政；Patterson, Lynch 與 Fairbanks（2022）證明有向圖、Petri 網、布線圖與有限元素網格全都是從有限概型範疇 <span class="math inline">\mathsf{C}</span> 打進集合與資料型別的函子（稱為 <code>ACSets</code>）。當兩個開放系統要沿共享邊界拼接時，不需要手寫索引合併迴圈，直接計算範疇論的推出（pushout / colimit）即可。在行為與策略層，布線圖 Operad 負責組合連續微分方程向量場，雙向光學（Lens）則負責組合帶環境觀測與未來效用回傳的開放賽局與梯度學習器。</li>
+<li>機制或核心表達式：在 Vagner, Spivak 與 Lerman（2015）與 Libkind 等人（2022，<code>AlgebraicDynamics.jl</code>）中，布線圖構成有色 Operad <span class="math inline">\mathcal{O}_{\mathbf{W}}</span>，賦予每個介面盒子 <span class="math inline">X = (X_{\mathrm{in}}, X_{\mathrm{out}})</span> 開放連續動力系統代數（狀態空間 <span class="math inline">S</span>、讀出映射 <span class="math inline">r: S \to X_{\mathrm{out}}</span> 與參數化向量場 <span class="math inline">u: S \times X_{\mathrm{in}} \to TS</span>），布線態射直接誘導複合向量場。在 Baez 與 Pollard（2017）中，開放反應網路以裝飾跨度（decorated cospans）組合質量作用速率方程。在策略與控制端，Ghani 等人（2018）的開放賽局 <span class="math inline">\mathcal{G}: (X, S) \to (Y, R)</span> 與 Capucci 等人（2022）的範疇控制論將每個參與模組寫成由策略參數 <span class="math inline">\Sigma</span> 索引的雙向傳遞：
+<div class="math inline">\mathrm{play}_\sigma: X \longrightarrow Y, \qquad \mathrm{coplay}_\sigma: X \times R \longrightarrow S, \qquad \mathcal{E}_X(x, k): \Sigma \longrightarrow \{\top, \bot\}</div>
+其中最佳反應均衡謂詞 <span class="math inline">\mathcal{E}</span> 可沿串聯與並聯么半複合嚴格分解。</li>
+<li>能做到什麼，代價是什麼：把流行病分齡分區模型（Libkind et al., 2022）、開放物理耗散與量子計量系統（Breymann et al., 1996；Tsang, 2013）、具身認知軌跡（Hotton &amp; Yoshimi, 2010）與多制度賽局統一在模組化軟體工程中。代價是純語法層面的推出與 Lens 複合不自動替非線性耦合微分方程提供全域數值穩定性保證，實際模擬時仍需與剛性求解器及數位孿生資料同化管線（Emmert-Streib, 2023）結合。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>從資料自動學習胞腔層限制映射時的過擬合與可識別性</strong>：在分子點雲或流形離散化中（如 Hayes et al., 2025；Battiloro et al., 2024），限制映射可由局部幾何座標直接構造；但在一般社交、推薦或聯邦學習圖上，真實限制矩陣未知而須由神經網路隨節點特徵動態預測。Gillespie 等人（2024）指出確定性點估計學習到的層結構極易對輸入雜訊過度敏感，雖可引入變分貝氏層分佈緩解，但在缺乏先驗群對稱約束時，何種正交或低秩限制族能在表達力與泛化界之間取得最優平衡（參照 Maruyama, 2025 範疇等變萬有逼近框架）仍待釐清。</li>
+<li><strong>神經符號計算代數的泛化邊界（Grokking Gröbner Bases 的規模外推）</strong>：Kera 等人（2024）突破了「隨機生成多項式對應的 Gröbner 基底因係數與項數爆炸而無法構成平衡訓練集」的障礙，證實 Transformer 能在小變數環上學會精確多項式理想約化；然而面對接近 Dubé 雙指數下界或高正則度半正則系統時，序列神經模型究竟只是學會了短鏈 S-多項式消去啟發式，還是能與 <code>Macaulay2</code>／<code>OSCAR</code> 的符號矩陣 <code>F4</code>/<code>F5</code> 引擎形成可驗證的選主元（pivot/pair selection）混合加速，仍是計算代數與 AI 交界的核心挑戰。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>言論層（Discourse Sheaves）與上同調分歧追蹤 → 多智能體輿論極化與規範衝突診斷（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> / <a class="wl" href="45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>）</strong>：Hansen 與 Ghrist（2021）區分行動者的「內部真實信念空間」與「對外公開表達空間」，證明只要表達映射非恆等，即使沿層熱方程擴散，群體仍可收斂至具非平凡 <span class="math inline">H^1</span> 障礙的永久極化或表面假共識。這套工具可直接診斷多代理協商或學生跨單元迷思概念的局部自洽迴圈（參見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）。</li>
+<li><strong>逆向幺模變換生成資料集（Backward Dataset Generation）→ 形式化數學推理訓練資料合成（<a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>）</strong>：Kera 等人（2024）示範了一個通用技巧：當正向問題（由任意生成元算 Gröbner 基底）複雜度失控時，改從結構簡潔的目標標準型出發，乘上可控複雜度的可逆上三角多項式矩陣逆向生成輸入題目，即可免費獲得 100% 精確且規模受控的監督資料對。</li>
+<li><strong>持續層拉普拉斯譜特徵 → 生物大分子與材料多尺度構象表徵（<a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a>）</strong>：當單純持續同調因忽略鍵長角度與原子物理屬性（如部分電荷、B-factor）而丟失定量幾何細節時，以物理屬性加權構造胞腔層並提取持續層拉普拉斯的最小正特徵值與零特徵值軌跡（Wei et al., 2023, 2024, 2025），能同時保留拓撲不變性與局部剛性資訊。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。實作計算環境可對照 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> 的 <code>Macaulay2</code>、<code>OSCAR</code>、<code>Singular</code>、<code>Catlab.jl</code>、<code>AlgebraicDynamics.jl</code>、<code>PySheaf</code>、<code>TopoX</code> 與 <code>PETLS</code>。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-39-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 39 篇）</h3>
+<p>本領域全部 39 篇文獻已按問題結構拆分為 3 個可獨立學習的子方向筆記，每篇均含 15 分鐘精讀骨架、自測題與 100% 綁定 Zotero 的全量泛讀清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48A_Gr%C3%B6bner%E5%9F%BA%E5%BA%95%E3%80%81%E6%B6%88%E5%8E%BB%E7%90%86%E8%AB%96%E3%80%81%E8%87%AA%E7%94%B1%E5%88%86%E8%A7%A3%E8%88%87%E8%A8%88%E7%AE%97%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95.html">Gröbner基底、消去理論、自由分解與計算代數幾何</a></td>
+<td style="text-align:center">8（OA 4）</td>
+<td style="text-align:center">經典 7 / 近期 1</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48B_%E8%83%9E%E8%85%94%E5%B1%A4%E8%AB%96%E3%80%81%E5%B1%A4%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E8%88%87%E5%B1%80%E9%83%A8%E5%88%B0%E5%85%A8%E5%9F%9F%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8A%E5%90%8C%E8%AA%BF%E9%9A%9C%E7%A4%99.html">胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙</a></td>
+<td style="text-align:center">18（OA 17）</td>
+<td style="text-align:center">經典 7 / 近期 11</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48C_%E4%BB%A3%E6%95%B8%E8%B3%87%E6%96%99%E5%BA%ABC-Sets%E3%80%81%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1Operad%E7%B5%84%E5%90%88%E8%88%87%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E5%AF%A6%E4%BD%9C.html">代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</a></td>
+<td style="text-align:center">13（OA 8）</td>
+<td style="text-align:center">經典 12 / 近期 1</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a> · <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a> · <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A508_%E5%B9%BE%E4%BD%95%E6%8B%93%E6%92%B2%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E3%80%81%E8%B7%A8%E7%A9%BA%E9%96%93%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E6%A6%82%E5%BF%B5%E5%A4%9A%E8%83%9E%E5%BD%A2.html">幾何拓撲深度學習、跨空間表示對齊與概念多胞形（層論網路、柏拉圖表示與概念格）</a></li>
+<li>關聯學習章節與研究主脊：<a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S36_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與開放動力系統</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M54_%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%EF%BC%88Atiyah%E2%80%93Macdonald%EF%BC%89.html">交換代數</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M55_%E7%AF%84%E7%96%87%E8%AB%96%EF%BC%88Riehl%EF%BC%89.html">範疇論</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M56_%E5%B1%A4%E8%88%87%E6%8B%93%E6%92%B2%E6%96%AF.html">層與拓撲斯</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M59_%E6%A6%82%E5%BD%A2%E8%AB%96%EF%BC%88Vakil%EF%BC%89.html">概形論</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S31_%E5%B9%BE%E4%BD%95%E8%88%87%E4%BB%A3%E6%95%B8%E8%A4%87%E9%9B%9C%E5%BA%A6.html">幾何與代數複雜度</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S32_%E7%AF%84%E7%96%87%E9%82%8F%E8%BC%AF%E3%80%81%E5%9E%8B%E5%88%A5%E8%AB%96%E8%88%87%E7%B5%84%E5%90%88%E6%80%A7.html">範疇邏輯、型別論與組合性</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a> · <a class="wl" href="../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1990</td>
+<td><strong>The Structure of Polynomial Ideals and Gröbner Bases</strong>，Thomas W. Dubé</td>
+<td>利用純組合的多項式理想錐分解，證出一般理想 Gröbner 基底最高次數的精確雙指數上界。</td>
+<td><code>G2 複雜度基石</code></td>
+<td><a href="zotero://select/library/items/VR6W65PC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/0219053" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1997</td>
+<td><strong>Numerical solution of multivariate polynomial systems by homotopy continuation methods</strong>，T.Y. Li</td>
+<td>數值代數幾何的標準綜述，完整講解多面體同倫與混合體積如何避開符號消去瓶頸找出多項式系統全部孤立根。</td>
+<td><code>G1–G2 數值代數必讀</code></td>
+<td><a href="zotero://select/library/items/PWTG926D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0962492900002749" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2004</td>
+<td><strong>On the complexity of Gröbner basis computation of semi-regular overdetermined algebraic equations</strong>，Jean‐Charles Faugère, Magali Bardet, Bruno Salvy</td>
+<td>精確分析 <code>F5</code> 演算法在超定半正則代數系統上的行為並給出正則度漸近展開，奠定現代代數密碼分析複雜度基準。</td>
+<td><code>G2–G3 演算法核心</code></td>
+<td><a href="zotero://select/library/items/KQ6PPKIA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://www-polsys.lip6.fr/~jcf/Papers/43BF.pdf" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2013</td>
+<td><strong>Sheaves, Cosheaves and Applications</strong>，Justin Michael Curry</td>
+<td>應用胞腔層與餘層理論的奠基專著，系統建立有限胞腔複形上可計算層上同調、對偶性與感測器及持續同調應用。</td>
+<td><code>G1–G2 層論入門首選</code></td>
+<td><a href="zotero://select/library/items/XZE245GK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1303.3255" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2015</td>
+<td><strong>Algebras of open dynamical systems on the operad of wiring diagrams</strong>，Dmitry Vagner, David I. Spivak, Eugene Lerman</td>
+<td>將布線圖形式化為有色 Operad、開放微分方程系統形式化為其上代數，奠定組合動態系統的嚴格函子語意。</td>
+<td><code>G1–G2 開放系統基石</code></td>
+<td><a href="zotero://select/library/items/MRJKWWEZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1408.1598" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2018</td>
+<td><strong>Compositional Game Theory</strong>，Neil Ghani, Jules Hedges, Viktor Winschel, Philipp Zahn</td>
+<td>以雙向光學（play 與 coplay）建構開放賽局對稱么半範疇，使納許均衡檢查能像電路元件一樣沿介面組合。</td>
+<td><code>G2 賽局組合核心</code></td>
+<td><a href="zotero://select/library/items/RWZAQMIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1603.04641" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2019</td>
+<td><strong>Toward a spectral theory of cellular sheaves</strong>，Jakob Hansen, Robert Ghrist</td>
+<td>建立胞腔層上的 Hodge 拉普拉斯譜理論，連結調和全域截面、上同調一致性障礙與網路擴散動力學。</td>
+<td><code>G1–G2 層譜必讀</code></td>
+<td><a href="zotero://select/library/items/SM28QXWA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1808.01513" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2022</td>
+<td><strong>Categorical Data Structures for Technical Computing</strong>，Evan Patterson, Owen Lynch, James Fairbanks</td>
+<td>提出屬性 <span class="math inline">\mathsf{C}</span>-集合（<code>ACSets</code>）與 <code>Catlab.jl</code> 架構，以範疇餘極限統一科學計算中的圖、Petri 網與接線圖記憶體結構。</td>
+<td><code>G2 軟體實作核心</code></td>
+<td><a href="zotero://select/library/items/REEHMH3W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2106.04703" rel="noopener">官方連結</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作</summary>
+<p></p>
+<ul>
+<li><strong>1993｜Minkowski Addition of Polytopes: Computational Complexity and Applications to Gröbner Bases</strong>，Peter Gritzmann, Bernd Sturmfels（<em>SIAM Journal on Discrete Mathematics</em>，227 引）：確定凸多胞形 Minkowski 和的計算複雜度，並應用於動態與泛 Gröbner 基底的多面體偵測演算法。 <a href="zotero://select/library/items/ZJVIBFQA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/0406019" rel="noopener">官方連結</a></li>
+<li><strong>2007｜RECURRENT NEURAL NETWORKS ARE UNIVERSAL APPROXIMATORS</strong>，Anton Maximilian Schäfer, Hans-Georg Zimmermann（<em>International Journal of Neural Systems</em>，212 引）：在狀態空間形式下嚴格證明循環神經網路（RNN）對一般開放動力系統具備萬有逼近性質。 <a href="zotero://select/library/items/X2R3HXDT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1142/s0129065707001111" rel="noopener">官方連結</a></li>
+<li><strong>2011｜Graphs and Ideals Generated by Some 2-Minors</strong>，Masahiro Ohtani（<em>Communications in Algebra</em>，201 引）：針對有限圖邊集合對應的 <span class="math inline">2\times n</span> 未定元矩陣二階子式理想，利用圖路徑顯式構造 Gröbner 基底與準素分解。 <a href="zotero://select/library/items/GBZC2VNC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0911.2549" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Trees, parking functions, syzygies, and deformations of monomial ideals</strong>，Alexander Postnikov, Boris Shapiro（<em>Transactions of the American Mathematical Society</em>，196 引）：建立維數等於圖生成樹數目的單項式與線性型冪商代數，揭示 <span class="math inline">G</span>-停車函數基底與最小自由分解合衝結構。 <a href="zotero://select/library/items/T8CZ6VK4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/math/0301110" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Gröbner bases for operads</strong>，Vladimir Dotsenko, Anton Khoroshkin（<em>Duke Mathematical Journal</em>，190 引）：引入置換合成么半結構（shuffle operads），建立 Operad 版本的鑽石引理、Buchberger 演算法與同調計算工具。 <a href="zotero://select/library/items/78CUTPPI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0812.4069" rel="noopener">官方連結</a></li>
+<li><strong>2017｜A compositional framework for reaction networks</strong>，John C. Baez, Blake S. Pollard（<em>Reviews in Mathematical Physics</em>，139 引）：以裝飾跨度範疇將質量作用化學反應網路與 Petri 網推廣為可沿輸入輸出埠組合速率方程的開放反應網路。 <a href="zotero://select/library/items/82T7J8RG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1704.02051" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Persistent sheaf Laplacians</strong>，Xiaoqi Wei, Guo‐Wei Wei（<em>Foundations of Data Science</em>，62 引）：結合持續拓撲拉普拉斯與胞腔層理論建立持續層拉普拉斯算子，以調和與非調和譜同步刻畫點雲的拓撲不變量與幾何物理屬性。 <a href="zotero://select/library/items/RTBKMQJ9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2112.10906" rel="noopener">官方連結</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜Procedural Justice and Substantive Justice with Re-Epistemic Possibility of Spacetime Events: Evolutionary Relational Archives in Two-Complex Field Models</strong>，Wanhong HUANG
+<ul>
+<li>重點：作者在配備六日期憑證、憲政鎖定胞腔、胞腔層與耦合非平衡有效場作用量的雙時態二維複形上建模演化關係檔案，將程序正義對應至邊界冪零性與非阿貝爾曲率、實質正義對應至 Stratum I 尊嚴下限與多元雙角形，並以相對整數同調長正合序列刻畫再認識可能性。論文證明程序與實質互不化約定理及四類認識封閉障礙，並在三世代填海造陸案例（78.9% 層摩擦降低、4.7 倍敏感度擴展）與 7,430 份政策檔案、2,209 份和平協議及 600 次對抗測試等實證語料上驗證。</li>
+<li>連結：<a href="zotero://select/library/items/SKHK4E96" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.17613/r2hgw-76n51" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜CW-Complex Models of Evolutionary Relational Archives: Algebraic Topology, Formal Generative Grammars, and Homological Verification</strong>，Wanhong HUANG
+<ul>
+<li>重點：本文將演化關係檔案建模為有限維與餘極限 CW-複形 <code>CW-Arch</code>，建立分層生成文法 <code>CW-AGG</code>（分離上下文無關 <code>CF-CBRG</code> 與上下文相關 <code>CS-CW-AGG</code>），並劃定高維 <span class="math inline">\pi_1</span> 等價的 Novikov–Boone 不可判定性與 Smith 標準型多項式時間整數同調之邊界。系統結合胞腔層、Hodge Laplacian、保護胞腔 Forman 離散 Morse 壓縮（無約束最高 138 倍、受保護 24 倍）與 12 條文法謂詞保護的 Merkle CW-DAG，並於 109 場衝突之 2,209 份和平協議等語料驗證拓撲閉包與五年和平存活率的單調關聯。</li>
+<li>連結：<a href="zotero://select/library/items/9CZPMPJT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.17613/dhd4x-eyk61" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Exact stratification and closure geometry of exceptional parallel-sum directions in dimension three</strong>，Zixuan He
+<ul>
+<li>重點：作者針對三維複冪零矩陣固定和平行和擾動的例外線性截面建立精確分層演算法，將係數賦值與特徵值階條件轉化為 S(F, P) = V(F) ∩ {P ≠ 0}，並以輔助變元字典序 Gröbner 基底算得飽和閉包 V(E) 與層維數。研究在對角截面給出完整指數分類，並指出較高係數賦值未必蘊含閉包包含。</li>
+<li>連結：<a href="zotero://select/library/items/VPRTPWM9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24958871" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Mineur's Method Revisited: Exact Cubature Formulas on the Square and Certified Formulas Through Degree 23</strong>，Abdelhamid Taieb Zaidi
+<ul>
+<li>重點：作者以不變矩系統、有理數體 Gröbner 基底憑證與 Krawczyk 區間測試重訪正方形上的 Mineur 求積法，證明 9 次與 11 次實節點全對稱公式最少需 20 與 25 節點（閉域正權重為 20 與 28），並給出直至 23 次的認證內點正權重公式。研究另發現三個 11 次公式因 Galois 群為 S_7 而無根式解，並建立下界 M(k) + [k ≡ 2 (mod 4)]。</li>
+<li>連結：<a href="zotero://select/library/items/I7NE664T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.20944/preprints202612.0607.v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜The Weak Lefschetz Property in Characteristic Zero for Codimension-Three Artinian Gorenstein Algebras of Socle Degree at Most Eight and Arbitrary-Sperner Slope-Two Peaks</strong>，Aditya Reddy Pullagurla
+<ul>
+<li>重點：在特徵零體 <span class="math inline">K</span> 上，本文證明所有底座次數 <span class="math inline">d\le 8</span> 的餘維三標準分次 Artinian Gorenstein 代數皆滿足弱 Lefschetz 性質（WLP），將既有結論從 <span class="math inline">d\le 6</span> 推進至 <span class="math inline">d\le 8</span>。透過 BMMNZ 化約、<span class="math inline">7\times 7</span> Buchsbaum–Eisenbud 分層的合衝叢辛化約及 <span class="math inline">5\times 5</span> 二次 Pfaffian 分層上秩 4 辛合衝叢 <span class="math inline">\mu</span>-半穩定性與分裂型 <span class="math inline">(1,0,0,-1)</span> 分析，作者排除各移動核次數，並對任意斜率為 2 的奇數高峰證明無 Sperner 上界之 WLP（附正特徵反例），將 Sperner 充分界推進至 <span class="math inline">s(A)\le\lfloor(3d-4)/2\rfloor</span>；四支無浮點數 Python/SymPy 腳本（總執行時間低於 10 秒）檢驗矩陣秩、Pfaffian 與 Gröbner 基次數，作者並註明該預印本未經同儕審查、核心幾何與交換代數推導未經機器形式化驗證，且 <span class="math inline">d\ge 9</span> 一般情形仍開放。</li>
+<li>連結：<a href="zotero://select/library/items/KHKBFCVI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24908680" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜From Promise to Practice: Interlocking Pathways for AI-Driven Development, Innovation, and Entrepreneurship in South Asia</strong>，Syed Muntasir Mamun
+<ul>
+<li>重點：這部專論結合南亞七國宏觀與微觀實證基線（含 2025 年印度 160 億美元創投佔印孟巴披露總額 99.0% 與 IT 業 651 家公司 55% 縮減初階招募等不對稱現況）與六項制度機制，建構區域 AI 發展與治理架構。其中「流動制度主義」將譜圖理論、胞腔層（cellular sheaves）與多尺度障礙歸因應用於監管沙盒與區域合作；「受限演算法發展型國家」編碼不可最佳化人類保留區、可爭辯上同調核、有界 Fisher–Rao 曲率與五項 KSCCN 因果控制原則；並結合解決 <span class="math inline">1.57\times</span> 至 <span class="math inline">13.72\times</span> 多語詞元稅的主權 AI 方案與區隔已稽核基線、數學構造、模擬財務及 2027–2030 年假說的認識驗證帳本。</li>
+<li>連結：<a href="zotero://select/library/items/4H57SCM5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24857986" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2025｜Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves</strong>，Alessio Borgi, Fabrizio Silvestri, Pietro Liò
+<ul>
+<li>重點：針對神經層擴散因 SVD 正規化與每邊密集限制映射產生的維度擴展瓶頸與梯度脆性，本文提出多項式神經層擴散（PolyNSD），透過譜縮放正規化層拉普拉斯算子的 <span class="math inline">K</span> 次正交多項式三項遞迴實現單層 <span class="math inline">K</span>-hop 感受野與可訓練凸組合譜濾波器。結合殘差與門控路徑，PolyNSD 僅用對角限制映射即在同質與異質基準上超越既有神經層擴散表現，使效能不再受制於大莖維數並降低時間與記憶體成本。</li>
+<li>連結：<a href="zotero://select/library/items/JD79AE4Q" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2512.00242" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2025｜Cellular Sheaves on Higher-Dimensional Structures</strong>，Chuan-Shen Hu
+<ul>
+<li>重點：本文將胞腔層從一維圖結構推廣至包含三角形、四面體等高維單純形的單純複形，提出結合幾何物理與代數兩路的方法。在幾何物理路徑中，受各向異性網路模型（ANM）啟發構造出 0 階層拉普拉斯還原經典 ANM Hessian 矩陣且高階層拉普拉斯編碼多向交互的層結構；在代數路徑中，則運用交換代數與環化空間上的理想層與模層建構組合代數層架構，用於單純複形上的多尺度資料分析。</li>
+<li>連結：<a href="zotero://select/library/items/2FQ995V2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2505.23993" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Persistent Sheaf Laplacian Analysis of Protein Stability and Solubility Changes upon Mutation</strong>，Yiming Ren, Junjie Wee, Xi Chen, Grace Qian, Guo-Wei Wei
+<ul>
+<li>重點：針對基因突變引起的蛋白質結構、穩定性與溶解度變化預測，本文提出結合拓撲深度學習與持續層拉普拉斯（PSL）的預測框架 SheafLapNet。不同於對異質資訊較不敏感的標準持續同調，PSL 將部分電荷等物理化學資訊直接編碼進拓撲分析，並與蛋白質 Transformer 特徵及輔助物理描述符融合。在穩定性回歸基準（S2648、S350）與溶解度分類基準（PON-Sol2，標註增加、減少或中性變化）上，SheafLapNet 取得優於基準的表現，顯示層理論不變量能提升預測的可解釋性與泛化能力。</li>
+<li>連結：<a href="zotero://select/library/items/V5KZT983" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2601.12219" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2025｜Heterogeneous Multi-Agent Multi-Target Tracking using Cellular Sheaves</strong>，Tyler Hanks, Cristian F. Nino, Joana Bou Barcelo, Austin Copeland, Warren Dixon, James Fairbanks
+<ul>
+<li>重點：針對具非線性動態、外部擾動與異質狀態空間維度（傳統圖拉普拉斯難以處理）的多智能體多目標追蹤問題，本文將既有基於胞腔層的協作共識框架延伸至非合作多目標追蹤。作者將追蹤多個未知目標表述為胞腔層上的調和延拓問題（harmonic extension problem），利用層拉普拉斯導出分散式控制律，並透過 Lyapunov 穩定性分析保證追蹤誤差收斂且以模擬驗證。</li>
+<li>連結：<a href="zotero://select/library/items/SN5Q2HPZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2512.24886" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜On the Necessity of Learnable Sheaf Laplacians</strong>，Ferran Hernandez Caralt, Mar Gonzàlez i Català, Adrián Bazaga, Pietro Liò
+<ul>
+<li>重點：本文以所有限制映射固定為恆等映射的 Identity Sheaf Network 作為基準，對層神經網路（SNNs）學習限制映射的必要性進行消融檢驗。在五個常用異質圖基準上，該恆等基準的效能與多種 SNN 變體相當，且透過 Rayleigh 商量測已訓練網路的過度平滑顯示，層擴散理論預測的行為未在實證出現，恆等基準亦未呈現更嚴重的過度平滑。</li>
+<li>連結：<a href="zotero://select/library/items/H45DDKTI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2603.05395" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Multi-dimensional Persistent Sheaf Laplacians for Image Analysis</strong>，Xiang Xiang Wang, Guo-Wei Wei
+<ul>
+<li>重點：針對 PCA 等降維法對維度選擇高度敏感的問題，本文提出單純複形上的多維持續層拉普拉斯（MPSL）框架，在多個降維維度擷取多尺度局域拓撲譜並跨尺度與維度聚合統計摘要。於 COIL20 與 ETH80 影像分類基準的實驗顯示，MPSL 在廣泛降維範圍內較為穩定，且於中等維度區間對 PCA 基準取得一致改進。</li>
+<li>連結：<a href="zotero://select/library/items/IB459EW9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2602.14846" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜Equivariant Cellular Sheaves for Molecular Electronic Structure: Bridging Sheaf Cohomology and E(3)-Equivariant Hamiltonian Learning</strong>，Krishna Harish
+<ul>
+<li>重點：作者證明分子單粒子哈密頓量在局部原子軌域基底下經平移成為半正定後，恰為分子正規胞腔複形上胞腔層的拉普拉斯算子，且取 <span class="math inline">O(3)</span>-可導向雙中心核作為限制映射即可特化出 Slater–Koster 形式並獲得 <span class="math inline">E(3)</span>-與排列等變算子。論文證明等變性、表達力與上同調對應定理，並驗證該嵌入與 <span class="math inline">O(3)</span>-等變性皆達機器精度、零階層上同調在 11 個共軛分子上精確重現非鍵結軌域計數，同時在定向電子目標上展現較低誤差與旋轉泛化能力。</li>
+<li>連結：<a href="zotero://select/library/items/BRBMK392" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.23571" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Sheaf-Laplacian Obstruction and Projection Hardness for Cross-Modal Compatibility on a Modality-Independent Site</strong>，Tibor Sloboda
+<ul>
+<li>重點：為刻畫跨模態表示對齊的非遞移性，作者在固定鄰域站點上定義投影難度 <span class="math inline">H_{a\to b}(\varepsilon)</span> 與層拉普拉斯障礙 <span class="math inline">C_{a\to b}(\varepsilon)</span> 兩個有向不變量，並將後者連結至站點譜間隙與全域映射超額誤差。論文構造出展示非遞移相容性與分階段對直接寬度二次分離的 ReLU 範例，並在合成校正實驗中重現難度分離與割集誘發之障礙縮放行為。</li>
+<li>連結：<a href="zotero://select/library/items/X3GW5IFU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2604.07632" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Commutative bishuffle algebras and Pattern Avoidance</strong>，Anton Khoroshkin
+<ul>
+<li>重點：本文提出線性化經典排列模式迴避的交換雙洗牌代數，證明自由代數對反對稱元 <span class="math inline">e_k</span> 的商對所有 <span class="math inline">k</span> 具 Noether 性，並透過構造形如 <span class="math inline">e_k \oplus \tau</span> 的 Gröbner 基給出 Backelin–West–Xin 定理的代數證明。</li>
+<li>連結：<a href="zotero://select/library/items/7F4MH8IX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29782" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The Rank-Nullity Ring of a Matroid</strong>，Tara Fife, Eline Mannino, Felipe Rincón
+<ul>
+<li>重點：本文定義擬陣 <span class="math inline">M</span> 在排列多面體環面簇 Chow 環中的秩零化子環，證明其包含 <span class="math inline">M</span> 的重言 Chern 類；針對均勻擬陣，作者證明該環與 <span class="math inline">S_n</span>-不變量子環重合，並顯式計算出其 Hilbert 函數與關係理想的 Gröbner 基。</li>
+<li>連結：<a href="zotero://select/library/items/D3ZTFWKB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2601.11246" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜Electro-Thermal Demand, Conventional Energy Supply, and Effective Descent for a Sovereign AI Factory in Bangladesh (2027–2035): Coupling Sheaf-Theoretic Grid Security with Thermodynamics-Constrained Compute Architecture in the Post-Hormuz Era</strong>，Syed Muntasir Mamun
+<ul>
+<li>重點：評估 2027–2035 年孟加拉主權 AI 工廠（BSAIF）在化石能源受限下的電熱需求與電網穩定條件，對比 <span class="math inline">45^\circ\text{C}</span> D2C 液冷（PUE 1.14，年耗 77,894 MWh）與熱帶氣冷（PUE 1.65，年耗 112,741 MWh）。作者於兩條正式命題中證明層拉普拉斯（Sheaf-Laplacian）模型到電網數位孿生與能源輸送 Grothendieck 站點之耦合定理，論證結合液冷、20 MW 太陽能 PPA、24 MWh 儲能、DCFlex 削峰與核電基載可將算力轉化為穩定電網調度的有效下降態射。</li>
+<li>連結：<a href="zotero://select/library/items/HNF2BH5S" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24629805" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜On the solving degree and complexity of Gröbner Basis computation over finite fields</strong>，Irene Di Muzio, Igor A. Semaev
+<ul>
+<li>重點：研究 Buchberger 準則對消去冗餘多項式對的效果，證明結合線性代數與原始 Buchberger 演算法求解有限體上多元多項式方程組時，其求解次數嚴格受限於所涉多項式首項型定義的正則度上界。該結果為代數密碼分析採用正則度估計複雜度提供嚴格證成，並建立更緊的待處理多項式對數目上界。</li>
+<li>連結：<a href="zotero://select/library/items/R7PG8TDQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32456" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜A Bochner Weitzenböck Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion</strong>，Francesco Maria Guadagnuolo, Alessio Borgi, Dorina Thanou, Pietro Liò
+<ul>
+<li>重點：將 Bochner–Weitzenböck 分解推廣至胞腔層拉普拉斯算子，拆解為半正定 Bochner 層拉普拉斯項與分塊對角 Forman 曲率項；對 Bochner 項給出核空間和樂刻畫、Cheeger 不等式與隨機遊走，對 Forman 項證明離散 Bochner 定理並詮釋為意見動力學模型，進而為層神經網路提供節點信念分數與局部 Forman 輪廓描述符。</li>
+<li>連結：<a href="zotero://select/library/items/8C8RZ6HF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.28455" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves</strong>，Abeer Mostafa, Zahra Ahmadi
+<ul>
+<li>重點：針對既有層神經網路僅具瞬時空間拉普拉斯算子的限制，提出聯合時空譜層拉普拉斯算子與 ChronoSheaf 架構，結合非對稱前後時間控制之轉移限制映射（TRM）與自適應譜半徑有界多項式之雙譜濾波器（DSF），在不擴大底層胞腔層結構下於多組時空預測基準優於現有基準模型。</li>
+<li>連結：<a href="zotero://select/library/items/F29MU9QT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.21958" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-初始建庫與近期前沿選讀">2026-11-25 初始建庫與近期前沿選讀</h4>
+<ul>
+<li><strong>2025｜Categorical Equivariant Deep Learning: Category-Equivariant Neural Networks and Universal Approximation Theorems</strong>，Yoshihiro Maruyama
+<ul>
+<li>重點：建立以帶 Radon 測度拓撲範疇中自然性（naturality）定義等變性的範疇等變神經網路（CENNs）統一理論，將群與群胚等變網路、偏序格等變網路、圖神經網路與胞腔層神經網路納入同一形式框架，並證明有限深度 CENNs 對連續範疇等變映射具備萬有逼近定理。</li>
+<li>連結：<a href="zotero://select/library/items/GPB6TSR7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2511.18417" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2025｜PETLS: PErsistent Topological Laplacian Software</strong>，Benjamin Jones, Guo-Wei Wei
+<ul>
+<li>重點：針對持續拓撲拉普拉斯算子透過核空間重現持續 Betti 數並以正特徵值編碼多尺度幾何資訊的計算需求，提出高效 C++ 演算法框架與 Python 綁定軟體庫 <code>PETLS</code>，統一支援多種過濾複形與持續拉普拉斯矩陣求解。</li>
+<li>連結：<a href="zotero://select/library/items/Q3ZFRQTM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2508.11560" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2025｜Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach</strong>，Chaouki Ben Issaid, Praneeth Vepakomma, Mehdi Bennis
+<ul>
+<li>重點：針對無中心伺服器聯邦多任務學習中各客戶端特徵空間維度與樣本分佈異質的難題，以胞腔層結構將客戶端局部模型映射至共享邊比較空間，在不交換原始隱私資料的前提下透過層正則化協同優化異質任務。</li>
+<li>連結：<a href="zotero://select/library/items/QTRU6ECG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2502.01145" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2024｜Transformer Grokking Gröbner Bases</strong>，Hiroshi Kera, Yuki Ishihara, Yuta Kambe, Tristan Vaccon, Kazuhiro Yokoyama
+<ul>
+<li>重點：研究神經序列模型直接從多項式理想生成元計算 Buchberger Gröbner 基底的能力，提出由簡約 Gröbner 基底經幺模上三角變換逆向生成非基底生成集的演算法，解決隨機資料集係數爆炸問題並觀察到 Transformer 的精確泛化現象。</li>
+<li>連結：<a href="zotero://select/library/items/KT6MA74K" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2311.12904" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-bf9e9cf1">在地圖上查看</a><div class="rg"><h3>相關<span class="n">26</span></h3><ul><li><a href="45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a><span class="rs">認識邏輯處理「世界實際是什麼」，義務邏輯與演算法公平則處理「系統應當做什麼、禁止做什麼，以及多條規範或誤差指標在數學上何時彼此衝突」；本領域串聯…</span></li><li><a href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a><span class="rs">代數幾何與 Hodge 理論研究的是，怎麼在離散的多項式代數、連續的複流形微積分和有限域上的算術數論這三個看似不相干的領域之間，建立像羅塞塔石碑…</span></li><li><a href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a><span class="rs">代數拓撲把可以任意拉扯扭曲的連續幾何形狀，轉換成剛性的離散代數不變量，像是替形狀取指紋。</span></li><li><a href="15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a><span class="rs">形式概念分析（FCA）與格論替人和機器的概念（Concept）給出一個零參數的代數定義。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a><span class="rs">這個領域研究人類概念重組與技能習得的認知機制，並將其工程化為具備步驟級診斷的智慧教學系統（Intelligent Tutoring System…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41E_%E5%B9%BE%E4%BD%95%E8%A4%87%E9%9B%9C%E5%BA%A6%E7%90%86%E8%AB%96GCT%E3%80%81%E7%A9%8D%E5%92%8C%E5%BC%8F%E8%88%87%E4%BB%A3%E6%95%B8%E9%9B%BB%E8%B7%AF%E5%88%86%E9%9B%A2.html">幾何複雜度理論GCT、積和式與代數電路分離</a></li><li><a href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S36_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與開放動力系統</a><span class="tag-plan">計劃</span><span class="rs">S3 候選方向，題目到時由學習者選。路線檔註記：主脊 2、1；2026-11-25 增補</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a><span class="rs">這個領域用動力系統、網絡矩陣代數與微觀計量資料回答三個相連的社會科學核心問題：溫和的個體偏好如何經局部互動生成宏觀隔離與集體行動相變，社會網絡的…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48A_Gr%C3%B6bner%E5%9F%BA%E5%BA%95%E3%80%81%E6%B6%88%E5%8E%BB%E7%90%86%E8%AB%96%E3%80%81%E8%87%AA%E7%94%B1%E5%88%86%E8%A7%A3%E8%88%87%E8%A8%88%E7%AE%97%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95.html">Gröbner基底、消去理論、自由分解與計算代數幾何</a></li></ul><p class="more">另有 14 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

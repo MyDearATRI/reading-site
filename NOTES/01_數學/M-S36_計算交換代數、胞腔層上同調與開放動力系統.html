@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>M-S36｜計算交換代數、胞腔層上同調與開放動力系統 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-b8bb8ac4" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">NOTES · 數學</span>
+<article>
+
+<h1 id="m-s36計算交換代數胞腔層上同調與開放動力系統">M-S36｜計算交換代數、胞腔層上同調與開放動力系統</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>筆記星圖：<a class="wl" href="../00_NOTES_%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98%E6%98%9F%E5%9C%96.html">NOTES 學習筆記星圖</a> ｜ 本線：<a class="wl" href="00_%E6%95%B8%E5%AD%B8_%E8%B7%AF%E7%B7%9A%E7%B4%A2%E5%BC%95.html">數學路線索引</a> ｜ 閱讀庫總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a>
+上一章：<a class="wl" href="M-S35_%E5%8A%A0%E6%80%A7%E7%B5%84%E5%90%88%E8%88%87%E6%93%AC%E9%9A%A8%E6%A9%9F%E6%80%A7.html">M-S35 加性組合與擬隨機性</a>
+本線先備：<a class="wl" href="M52_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2%EF%BC%9A%E5%9F%BA%E6%9C%AC%E7%BE%A4%E8%88%87%E5%90%8C%E8%AA%BF.html">M52 代數拓撲：基本群與同調</a> · <a class="wl" href="M54_%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%EF%BC%88Atiyah%E2%80%93Macdonald%EF%BC%89.html">M54 交換代數（Atiyah–Macdonald）</a> · <a class="wl" href="M55_%E7%AF%84%E7%96%87%E8%AB%96%EF%BC%88Riehl%EF%BC%89.html">M55 範疇論（Riehl）</a> · <a class="wl" href="M56_%E5%B1%A4%E8%88%87%E6%8B%93%E6%92%B2%E6%96%AF.html">M56 層與拓撲斯</a>
+研究主脊：<a class="wl" href="../00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a>
+閱讀庫相關領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> · <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a></p>
+</details>
+<aside class="callout" data-kind="info"><p class="callout-title">路線上的計劃（摘自 <code>Learning/curriculum/01-math.md:278</code>；這一格是計劃，不代表已學到）</p>
+<p></p>
+<ul>
+<li>內容：S3 候選方向，題目到時由學習者選。路線檔註記：主脊 2、1；2026-11-25 增補</li>
+<li>先備：M52、M54、M55、M56</li>
+<li>過關證據：L5：一份可以投稿或公開的原創結果草稿，交猜想主管紅隊</li>
+<li>依序要讀的核心文獻：
+<ol>
+<li>Cox, Little, O'Shea，<em>Ideals, Varieties, and Algorithms</em>（第 4 版，Springer UTM，2015）：Gröbner 基底、Buchberger 演算法與消去理論，搭配 <code>Macaulay2</code> 或 <code>OSCAR</code> 驗算。</li>
+<li>Eisenbud，<em>The Geometry of Syzygies</em>（Springer GTM 229，2005）：自由分解與 Hilbert 合衝定理的顯式幾何計算。</li>
+<li>Hansen &amp; Ghrist，2019，&quot;Toward a spectral theory of cellular sheaves&quot;，J. Appl. Comput. Topol. 3:315–358（arXiv 1808.01513）。 <a href="zotero://select/library/items/SM28QXWA" class="zotero">📚 Zotero 開啟</a></li>
+<li>Hansen &amp; Ghrist，2021，&quot;Opinion Dynamics on Discourse Sheaves&quot;，SIAM J. Appl. Math. 81(5):2033–2060（arXiv 2005.04339）：以胞腔層 <span class="math inline">H^0, H^1</span> 刻畫局部共識與全域障礙。 <a href="zotero://select/library/items/47CVMGG5" class="zotero">📚 Zotero 開啟</a></li>
+<li>Patterson, Lynch, Fairbanks，2022，&quot;Categorical Data Structures for Technical Computing&quot;，Compositionality 4(5)（arXiv 2106.04703）：屬性範疇資料庫 <code>ACSets</code> 與 <code>Catlab.jl</code> / <code>AlgebraicDynamics.jl</code>。 <a href="zotero://select/library/items/REEHMH3W" class="zotero">📚 Zotero 開啟</a></li>
+<li>Oudot，<em>Persistence Theory: From Quiver Representations to Data Analysis</em>（AMS，2015）：持續同調穩定性定理，搭配 <code>GUDHI</code> 與 <code>Ripser</code> 實作。</li>
+</ol>
+</li>
+</ul>
+</aside>
+<h2 id="正文">正文</h2>
+<!-- BODY_START：教師回報本章完成後，筆記主管才寫這一區。只記學習者實際學到、做到的。 -->
+<aside class="callout" data-kind="note"><p class="callout-title">尚未學到</p>
+<p>這一章還在路線上。t-math 回報完成後，這裡會依 ledger 與教師通知補寫。</p>
+</aside>
+<h3 id="選定的題目與理由">選定的題目與理由</h3>
+<h3 id="核心文獻閱讀紀錄">核心文獻閱讀紀錄</h3>
+<h3 id="自己的問題與結果">自己的問題與結果</h3>
+<h3 id="與其他節點的連結">與其他節點的連結</h3>
+<!-- BODY_END -->
+<h2 id="待完成與延伸">待完成與延伸</h2>
+<!-- EXTENSION_START：這一節與正文分開。寫正文時不動它，之後只在各小節末尾追加。 -->
+<h3 id="待完成">待完成</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> 過關證據：L5：一份可以投稿或公開的原創結果草稿，交猜想主管紅隊</li>
+</ul>
+<h3 id="學習者專門要求">學習者專門要求</h3>
+<h3 id="教師-subnote">教師 subnote</h3>
+<h3 id="未來探索提示">未來探索提示</h3>
+<!-- EXTENSION_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><div class="rg"><h3>先讀<span class="n">4</span></h3><ul><li><a href="M52_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2%EF%BC%9A%E5%9F%BA%E6%9C%AC%E7%BE%A4%E8%88%87%E5%90%8C%E8%AA%BF.html">代數拓撲：基本群與同調</a><span class="tag-plan">計劃</span><span class="rs">Hatcher，*Algebraic Topology* 第 0–2 章：基本群、覆蓋空間、同調</span></li><li><a href="M54_%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%EF%BC%88Atiyah%E2%80%93Macdonald%EF%BC%89.html">交換代數</a><span class="tag-plan">計劃</span><span class="rs">Atiyah &amp; Macdonald 第 1–7 章與習題</span></li><li><a href="M55_%E7%AF%84%E7%96%87%E8%AB%96%EF%BC%88Riehl%EF%BC%89.html">範疇論</a><span class="tag-plan">計劃</span><span class="rs">Riehl，*Category Theory in Context*</span></li><li><a href="M56_%E5%B1%A4%E8%88%87%E6%8B%93%E6%92%B2%E6%96%AF.html">層與拓撲斯</a><span class="tag-plan">計劃</span><span class="rs">Mac Lane &amp; Moerdijk，*Sheaves in Geometry and Logic* 第 I–IV、VI 章</span></li></ul></div><div class="rg"><h3>相關<span class="n">7</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a><span class="rs">這個領域將交換代數、層上同調與範疇論轉化為可在電腦上精確執行與組合的代數演算法：以 Gröbner 基底、自由分解與多項式同倫延拓求解非線性代數…</span></li><li><a href="../00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A2_%E7%B5%84%E5%90%88%E6%80%A7%E8%88%87%E7%AF%84%E7%96%87.html">主脊2_組合性與範疇</a><span class="rs">下面列出路線上與這條主脊相關的章節，依學習線分組。歸屬由路線檔的「主脊」標註與內容關鍵詞推定；寫正文時會再核對。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a><span class="rs">兩個物件「以哪一種方式同構」（見證路徑、路徑之間的變形，乃至無窮階相容性），在數學裡到處出現，傳統集合論卻把它抹平。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a><span class="rs">這個領域用兩條互補的路線重寫分析學與微積分的基礎。凝聚數學（Condensed Mathematics）用收斂序列這類探針上的層取代傳統的點集拓…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a><span class="rs">代數拓撲把可以任意拉扯扭曲的連續幾何形狀，轉換成剛性的離散代數不變量，像是替形狀取指紋。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a><span class="rs">代數幾何與 Hodge 理論研究的是，怎麼在離散的多項式代數、連續的複流形微積分和有限域上的算術數論這三個看似不相干的領域之間，建立像羅塞塔石碑…</span></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+</body>
+</html>

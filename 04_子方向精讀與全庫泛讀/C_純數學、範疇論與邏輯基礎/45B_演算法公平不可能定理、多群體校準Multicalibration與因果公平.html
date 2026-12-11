@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>45B｜演算法公平不可能定理、多群體校準Multicalibration與因果公平 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-472981b4" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="45b演算法公平不可能定理多群體校準multicalibration與因果公平">45B｜演算法公平不可能定理、多群體校準Multicalibration與因果公平</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> ｜ 科學庫全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a>
+同領域子方向：<a class="wl" href="45A_%E6%A8%99%E6%BA%96%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AFSDL%E3%80%81%E5%8F%8D%E7%BE%A9%E5%8B%99%E6%82%96%E8%AB%96%E8%88%87%E8%BC%B8%E5%85%A5%E8%BC%B8%E5%87%BA%E8%A6%8F%E7%AF%84%E6%BC%94%E7%AE%97.html">標準義務邏輯SDL、反義務悖論與輸入輸出規範演算</a> · <a class="wl" href="45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a>
+跨領域關聯子方向：<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24B_%E6%A8%A1%E5%9E%8B%E5%8D%A1%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%AD%9C%E7%B3%BB%E6%96%87%E6%AA%94%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E9%80%8F%E6%98%8E%E5%BA%A6%E5%AF%A9%E8%A8%88.html">模型卡、資料集譜系文檔與演算法透明度審計</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37A_%E7%B5%90%E6%A7%8B%E5%9B%A0%E6%9E%9C%E6%A8%A1%E5%9E%8BSCM%E3%80%81Do%E6%BC%94%E7%AE%97%E8%88%87%E5%9B%A0%E6%9E%9C%E5%9C%96%E7%99%BC%E7%8F%BE.html">結構因果模型SCM、Do演算與因果圖發現</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46C_%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E5%86%8D%E7%94%9F%E7%94%A2%E3%80%81%E6%95%99%E8%82%B2%E9%81%B8%E6%93%87Boudon%E6%A8%A1%E5%9E%8B%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E7%B6%93%E6%BF%9F%E5%AD%B8.html">社會分層再生產、教育選擇Boudon模型與主觀福祉經濟學</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向在 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> 中負責「預測與決策演算法的統計相容邊界、計算複雜度校準理論與真實制度落地審計」，主線從風險分數三大公平條件的代數不可能定理（Kleinberg et al., 2017）及哲學法學剖析（Hedden, 2021；Wachter et al., 2020；Green, 2022）出發，推進至理論計算機科學的多群體校準（Multicalibration）、萬能預測器與結果不可區分性（Omnipredictors / Outcome Indistinguishability），並對接臨床醫療指引、癌症復發模型、金融信貸、預測性警務與跨越十年的「公平性漂移」實證。</p>
+</aside>
+<ul>
+<li>核心問題：社會制度在司法、信貸與臨床醫療部署風險預測模型時，同時面臨數學與制度兩端挑戰：數學端，當不同人口群體的真實結果基礎率不等時，群體內校準與錯誤率平衡無法並存，且粗粒度邊際公平（只看單一性別或單一種族）會掩蓋交叉弱勢子群體（intersectional subgroups）的嚴重失準；制度端，單純把種族欄位遮蔽、或套用僵化統計等式而不考慮下游臨床介入指引與時間分佈漂移，反而可能損害受保護群體的實質健康與福祉。</li>
+<li>直覺模型：不可能定理就像在兩座海拔不同的山城之間畫水位線：如果兩地的真實降雨頻率（基礎率）本來就不同，任何未達百分之百全知的氣壓計，都不可能同時做到「讀數 70 在兩地都精確代表 70% 下雨率」又讓「沒下雨日子的平均讀數在兩地完全相等」。多群體校準（Multicalibration）與結果不可區分性則把目標改為：對任何多項式時間演算法能挑出來的複雜子群體（例如「海拔高＋靠海＋春季」），氣壓計讀數都保證無偏校準，使得下游無論是怕淋雨還是怕白帶傘的人（不同凸損失函數），都能直接拿這個讀數設自己的最優門檻（Omniprediction）。</li>
+<li>分階段閱讀路線：第一階段讀 Kleinberg, Mullainathan 與 Raghavan（2017）、Hedden（2021）與 Pierson（2017），推導並掌握不可能定理的代數恆等式、哲學統計判準辨析以及公眾價值分歧根源；第二階段讀 Hébert-Johnson et al.（2018）、Gopalan et al.（2021, 2022）、Kim et al.（2022）與 Creager et al.（2020），掌握多群體校準、萬能預測器、結果不可區分性、跨母體普適適應推論與無標籤環境不變學習；第三階段讀 Altman et al.（2018）、Wachter et al.（2020）、Green（2022）、Foryciarz et al.（2022）、Khor et al.（2023）、Trinh 與 Zhang（2024）、Almasoud 與 Idowu（2024）及 Davis et al.（2025），銜接歐盟非歧視法、實質公平、臨床指引互動與長期公平性漂移維護。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+  A[&quot;基礎率差異下的風險分數不可能定理 (Kleinberg, Mullainathan &amp; Raghavan 2017)&quot;] --&gt; B[&quot;統計公平判準哲學辨析與公眾偏好分歧 (Pierson 2017, Hedden 2021)&quot;]
+  A --&gt; C[&quot;多群體校準 Multicalibration 保護交織子群體 (Hébert-Johnson 2018)&quot;]
+  C --&gt; D[&quot;萬能預測器 Omnipredictors 與結果不可區分性 OI (Gopalan 2021 &amp; 2022)&quot;]
+  C --&gt; E[&quot;跨母體普適適應推論與無環境標籤不變學習 (Creager 2020, Kim 2022)&quot;]
+  B --&gt; F[&quot;反事實傷害減緩、歐盟非歧視法與實質公平轉向 (Altman 2018, Wachter 2020, Green 2022)&quot;]
+  D --&gt; G[&quot;臨床指引、刪去族裔風險、金融警務審計與 11 年公平性漂移 (Foryciarz 2022, Khor 2023, Trinh 2024, Almasoud 2024, Davis 2025)&quot;]
+  F --&gt; G
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>風險分數三大公平條件的代數不可能定理（Risk Score Impossibility Theorem）</strong></p>
+<ul>
+<li>直覺理解：把一個群體所有人收到的風險分數全部加起來，若分數在群體內是誠實校準的，總分數就必定等於該群體真實陽性總人數；同時若把全體拆成陽性者與陰性者兩半，總分數也等於陽性者平均分乘以陽性人數加上陰性者平均分乘以陰性人數。這條簡單的期望值分解，直接鎖死了不同基礎率群體間的誤差平衡空間。</li>
+<li>機制或核心表達式：對群體 <span class="math inline">t \in \{a, b\}</span>，設真實陽性率（基礎率）為 <span class="math inline">\mu_t = \mathbb{E}[Y \mid G=t] \in (0, 1)</span>，分配到的風險分數為 <span class="math inline">R \in [0,1]</span>。
+<ol>
+<li><strong>群體內校準（Calibration within groups）</strong>蘊含期望無偏：<span class="math inline">\mathbb{E}[R \mid G=t] = \mu_t</span>。</li>
+<li>設 <span class="math inline">x_t = \mathbb{E}[R \mid Y=0, G=t]</span> 為陰性類平均分數，<span class="math inline">y_t = \mathbb{E}[R \mid Y=1, G=t]</span> 為陽性類平均分數。由全期望定律得線性恆等式：
+<div class="math inline">\mu_t = (1 - \mu_t)x_t + \mu_t y_t \iff (1 - \mu_t)x_t = \mu_t(1 - y_t)</div>
+Kleinberg, Mullainathan 與 Raghavan（2017）據此指出：若同時要求負類平衡（<span class="math inline">x_a = x_b = x</span>）與正類平衡（<span class="math inline">y_a = y_b = y</span>），當 <span class="math inline">\mu_a \neq \mu_b</span> 時，兩條直線方程唯有在 <span class="math inline">x = 0</span> 且 <span class="math inline">y = 1</span>（即零誤差精確分類）才有共同解，且近似鬆弛版亦受 <span class="math inline">\lvert\mu_a - \mu_b\rvert</span> 下界嚴格制約。Hedden（2021）在硬幣構造思想實驗上進一步證明，除校準之外的諸多純統計誤差率相等判準，甚至會在完全無偏且同構的隨機機制上誤判為不公。</li>
+</ol>
+</li>
+<li>能做到什麼，代價是什麼：終結了試圖純靠調演算法同時滿足所有統計公平指標的徒勞嘗試，迫使決策者明確交代價值取捨（Pierson, 2017）；代價是單純滿足邊際群體校準仍可能對細分交織群體嚴重失準（例如對整體女性校準，卻對高齡少數族裔女性系統性低估）。</li>
+</ul>
+</li>
+<li>
+<p><strong>多群體校準、萬能預測器與結果不可區分性（Multicalibration, Omnipredictors &amp; Outcome Indistinguishability）</strong></p>
+<ul>
+<li>直覺理解：既然無法對每個單一個體計算真實條件機率 <span class="math inline">p^*(x) = \mathbb{P}(Y=1 \mid X=x)</span>，Hébert-Johnson et al.（2018）借鏡密碼學偽隨機性思想：只要沒有任何屬於複雜度類 <span class="math inline">\mathcal{C}</span>（例如深度有界決策樹或小型神經網路）的審計器能找出一個子群體 <span class="math inline">S \in \mathcal{C}</span> 在特定預測分箱內存在顯著殘差，這套預測器在計算有界的觀察者眼中就與真實自然機率 <span class="math inline">p^*(x)</span> 無法區分。</li>
+<li>機制或核心表達式：設 <span class="math inline">\mathcal{C} \subseteq 2^{\mathcal{X}}</span> 為子群體指示函數族。迭代推進演算法維護對數勝算預測器，每當存在 <span class="math inline">S \in \mathcal{C}</span> 與預測區間 <span class="math inline">I_v</span> 使條件殘差 <span class="math inline">\lvert\sum_{x \in S \cap f^{-1}(I_v)} (y(x) - f(x))\rvert &gt; \alpha n</span>，即沿該子集方向更新預測並嚴格降低潛勢函數 <span class="math inline">\mathbb{E}[(p^*(X) - f_t(X))^2]</span>，故至多在 <span class="math inline">O(1/\alpha^2)</span> 步內停機收斂。
+Gopalan et al.（2021, 2022）證明：若預測器 <span class="math inline">\tilde{p}</span> 對由假設類 <span class="math inline">\mathcal{H}</span> 衍生之檢驗族滿足結果不可區分性（OI），則對任意凸損失 <span class="math inline">\ell(y, a)</span>，只需選取貝葉斯最佳後處理動作 <span class="math inline">k_\ell(p) = \arg\min_a [p\ell(1,a) + (1-p)\ell(0,a)]</span>，即可對所有 <span class="math inline">h \in \mathcal{H}</span> 同時保證：
+<div class="math inline">\mathbb{E}\bigl[\ell\bigl(Y, k_\ell(\tilde{p}(X))\bigr)\bigr] \le \mathbb{E}\bigl[\ell(Y, h(X))\bigr] + \epsilon</div>
+同一套多群體精度思想還可推廣為不依賴未知目標母體傾向分數的「普適適應性（Universal Adaptability）」重加權推論（Kim et al., 2022），並與無環境標籤下的對抗環境推斷不變學習 <code>EIIL</code>（Creager et al., 2020）互補。</li>
+<li>能做到什麼，代價是什麼：把「演算法公平校準」與「多目標損失最小化及分佈偏移穩健推論」統一為同一個計算不可區分性定理；代價是樣本複雜度與審計時間隨檢驗類 <span class="math inline">\mathcal{C}</span> 的 VC 維度及校準容忍度 <span class="math inline">\alpha^{-1}</span> 增長。</li>
+</ul>
+</li>
+<li>
+<p><strong>制度脈絡對接：臨床指引耦合、省略敏感變數陷阱與長期公平性漂移（Clinical Guidelines, Omission Trap &amp; Fairness Drift）</strong></p>
+<ul>
+<li>直覺理解：把公平演算法放進真實醫院、銀行或警政系統時，三個簡化假設會失效：第一，風險分數後面接的是固定的臨床處置門檻（如心血管疾病 10 年風險 <span class="math inline">\ge 7.5\%</span> 開立降血脂藥），在訓練時強加均等化約束若破壞群體校準，反而會讓部分族群跨錯臨床門檻（Foryciarz et al., 2022）；第二，直接刪掉種族變數並不等於消除偏誤，反而可能惡化少數族裔預後判斷（Khor et al., 2023）；第三，上線時檢驗合格的模型，隨十年間醫療行為與人口結構演變會長出新的子群體偏誤（Davis et al., 2025）。</li>
+<li>機制或核心表達式：在臨床決策效用框架下（Altman et al., 2018；Foryciarz et al., 2022），當臨床指引固定以單一閾值 <span class="math inline">\tau</span> 觸發干預 <span class="math inline">d = \mathbf{1}\{\hat{p}(X) \ge \tau\}</span> 時，個體淨臨床效益取決於 <span class="math inline">\hat{p}(X)</span> 是否在各子群體對齊真實風險 <span class="math inline">\tau</span>；強制壓平跨族群陽性預測率（demographic parity）或誤差率常導致校准偏移與淨效益下降。Khor et al.（2023）在大腸直腸癌復發風險預測世代中比較保留與刪除種族／族裔特徵，發現單純省略敏感特徵會改變少數族裔風險分層與臨床追蹤決策；Davis et al.（2025）則在跨越 11 年的全國世代資料中追蹤模型性能與子群體誤差軌跡，將「公平性漂移（fairness drift）」確立為持續重校準維護的核心指標（金融信貸與預測性警務的偏誤緩解實務另見 Trinh &amp; Zhang, 2024；Almasoud &amp; Idowu, 2024）。</li>
+<li>能做到什麼，代價是什麼：推動演算法問責從靜態單次測試轉向涵蓋法規比例原則（Wachter et al., 2020）、實質制度改革（Green, 2022）與全生命週期漂移監控的治理工程（工具鏈見 <code>Fairlearn</code>、<code>AIF360</code>）。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>為何在存在固定臨床處置門檻（如 ASCVD <span class="math inline">7.5\%</span> 開藥指引）時，強迫模型滿足人口統計均等（Demographic Parity）可能傷害弱勢群體</strong>：結合 Kleinberg et al.（2017）與 Foryciarz et al.（2022）說明其中的機制衝突。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>臨床指引閾值 <span class="math inline">\tau = 7.5\%</span> 是依據藥物副作用成本與預防心血管事件收益推算出的真實機率損益平衡點：唯有真實風險 <span class="math inline">&gt; 7.5\%</span> 的病患服藥才有正期望淨效益。若某弱勢族裔因社會結構與健康決定因子而具有較高真實疾病基礎率，強迫模型輸出的高風險比例與低基礎率群體相等（或強壓假陽性率相等），必然破壞該群體的風險校準（使真實風險已達 <span class="math inline">10\%</span> 的患者被壓低到 <span class="math inline">6\%</span>），導致最需要預防用藥的弱勢病患低於臨床門檻而錯失治療（Khor et al., 2023 在癌症復發模型省略族裔變數時亦觀察到類似的臨床決策扭曲）。</p>
+</details>
+<ol start="2">
+<li><strong>萬能預測器（Omnipredictor）如何顛倒傳統監督學習「先選損失函數、再訓練模型」的流程</strong>：依 Gopalan et al.（2021, 2022），若下游有十個部門各自關心不同的非對稱假陽性／假陰性成本比，傳統做法與多群體校準做法有何差異？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>傳統經驗風險最小化（ERM）必須針對每個部門的特定損失函數 <span class="math inline">\ell_m</span> 在假設類 <span class="math inline">\mathcal{H}</span> 上各自重新訓練十個不同分類器 <span class="math inline">h_m^*</span>。Omnipredictor 定理則證明：只要在訓練階段一次學出相對於 <span class="math inline">\mathcal{H}</span> 滿足多群體校準（或結果不可區分性）的單一機率預測器 <span class="math inline">\tilde{p}(x)</span>，在推論階段每個部門只需對純量輸出 <span class="math inline">\tilde{p}(x) \in [0,1]</span> 套用簡單的閉式單調轉換（如對非對稱分類損失取對應成本閾值），保證在全部十種凸損失上同時追平甚至優於各自專屬訓練的最佳假設 <span class="math inline">\min_{h \in \mathcal{H}}\mathbb{E}[\ell_m(Y, h(X))]</span>。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>歐盟情境式反歧視法與自動化公平指標的法理斷裂</strong>：Wachter, Mittelstadt 與 Russell（2020）指出，歐盟法院裁定間接歧視時並無固定數值比率公式，而是依賴比較群體界定、不利影響嚴重度與目的正當性的脈絡權衡；因此企圖在軟體中寫死單一「合規公平約束」在法理上不可行，能自動化的應是提供一致的跨群體分佈審計證據（conditional demographic disparity）供人類法庭與監管者審查。</li>
+<li><strong>形式演算法修補與上游結構性不平等的邊界</strong>：Green（2022）論證，過度執著於在既有受偏見污染的司法或警務資料集（Almasoud &amp; Idowu, 2024）上微調分類邊界（formal fairness），會把制度問題窄化為數學最佳化題；實質演算法公平（substantive fairness）必須追問演算法介入本身是否擴大社會分層（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46C_%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E5%86%8D%E7%94%9F%E7%94%A2%E3%80%81%E6%95%99%E8%82%B2%E9%81%B8%E6%93%87Boudon%E6%A8%A1%E5%9E%8B%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E7%B6%93%E6%BF%9F%E5%AD%B8.html">社會分層再生產、教育選擇Boudon模型與主觀福祉經濟學</a>），並納入不部署演算法或改變上游資源分配的反事實比較（Altman et al., 2018）。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>多群體校準向智慧教學知識追蹤與早期預警系統遷移</strong>：在 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a> 中，若知識追蹤模型對非母語或特殊需求學生的掌握度預估系統性偏高，外迴圈就會提早結束其練習而造成基礎缺漏；引入 Multicalibration 對所有計算可識別的學習行為與背景交叉子群體做後處理校準，能同時保障精熟門檻決策與不及格預警的跨群體可靠性（見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A513_%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1%E3%80%81%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E3%80%81%E7%BE%A9%E5%8B%99%E8%A6%8F%E7%AF%84%E8%88%87AI%E6%95%99%E5%AD%B8%E5%9B%9E%E9%A5%8B%E9%96%89%E7%92%B0.html">開放動力系統、組合式賽局、義務規範與AI教學回饋閉環</a>）。</li>
+<li><strong>無環境標籤不變學習 <code>EIIL</code> 與普適適應性向觀察性因果推論遷移</strong>：Creager et al.（2020）從殘差自動挖掘隱藏分佈偏移子集，以及 Kim et al.（2022）用多群體精確度取代傾向分數估計處理抽樣選擇偏誤，可直接遷移至 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37A_%E7%B5%90%E6%A7%8B%E5%9B%A0%E6%9E%9C%E6%A8%A1%E5%9E%8BSCM%E3%80%81Do%E6%BC%94%E7%AE%97%E8%88%87%E5%9B%A0%E6%9E%9C%E5%9C%96%E7%99%BC%E7%8F%BE.html">結構因果模型SCM、Do演算與因果圖發現</a> 與跨機構臨床試驗外推。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-inherent-trade-offs-in-the-fair-determination-of-risk-scores2017">1. Inherent Trade-Offs in the Fair Determination of Risk Scores（2017）</h4>
+<ul>
+<li>作者與出處：Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan · <em>ITCS 2017</em></li>
+<li>核心問題：在保釋風險評估（如 COMPAS 爭議）與信貸評分中，各界同時要求模型對不同族群滿足校準、假陽性平衡與假陰性平衡，亟需釐清這些直覺合理的公平條件在數學上能否並存。</li>
+<li>關鍵做法：將群體內校準、正類平衡與負類平衡形式化為條件期望約束，嚴格證明除「兩群體真實基礎率完全相等」或「模型達成零誤差精確預測」兩種退化情況外，三者恆不相容，並推導近似滿足時的精確下界。</li>
+<li>跨領域啟發：奠定整個演算法公平領域的第一性原理，迫使後續研究轉向多群體校準、因果路徑分解或明確成本權衡（哲學延伸剖析見 Hedden, 2021）。</li>
+<li>連結：<a href="zotero://select/library/items/N9XBB5J2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1609.05807" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-multicalibration-calibration-for-the-computationally-identifiable-masses2018">2. Multicalibration: Calibration for the (Computationally-Identifiable) Masses（2018）</h4>
+<ul>
+<li>作者與出處：Ursula Hébert-Johnson, Michael P. Kim, Omer Reingold, Guy N. Rothblum · <em>ICML 2018</em></li>
+<li>核心問題：傳統群體校準僅檢查少數預先列出的粗粒度受保護類別，攻擊者或現實制度仍可在性別、年齡、地區與病史的交織子群體上產生嚴重預測偏差。</li>
+<li>關鍵做法：提出「多群體校準（Multicalibration）」，以複雜度有界的電路或學習器族定義所有計算可識別子群體，設計基於弱不可知學習器的升壓式迭代後處理演算法，在多項式樣本與步數內達成全面同時校準且不傷整體準確率。</li>
+<li>跨領域啟發：開創以計算複雜度界定公平與統計有效性的理論分支，直接通往萬能預測器與結果不可區分性。</li>
+<li>連結：<a href="zotero://select/library/items/EZAIVHFU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1711.08513" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-omnipredictors2021">3. Omnipredictors（2021）</h4>
+<ul>
+<li>作者與出處：Parikshit Gopalan, Adam Tauman Kalai, Omer Reingold, Vatsal Sharan, Udi Wieder · <em>ITCS 2022 / DROPS</em></li>
+<li>核心問題：標準機器學習範式要求在訓練前先固定單一損失函數，一旦下游決策者的風險厭惡度或假陽性／假陰性代價改變就必須重新訓練模型。</li>
+<li>關鍵做法：引入「萬能預測器（Omnipredictor）」概念，證明相對於假設類 <span class="math inline">\mathcal{H}</span> 滿足多群體校準的預測器，只需在推論時對預測值做依損失而定的簡單單變數後處理，即可對所有凸 Lipschitz 損失函數同時逼近或超越 <span class="math inline">\mathcal{H}</span> 內的專屬最優分類器（後續於 Gopalan et al., 2022 以結果不可區分性推廣）。</li>
+<li>跨領域啟發：揭示「多群體公平校準」並非犧牲準確率的額外負擔，反而等價於跨一切凸決策目標的統計充分摘要。</li>
+<li>連結：<a href="zotero://select/library/items/FFU3QVXD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2109.05389" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-environment-inference-for-invariant-learning2020">4. Environment Inference for Invariant Learning（2020）</h4>
+<ul>
+<li>作者與出處：Elliot Creager, Joern-Henrik Jacobsen, Richard S. Zemel · <em>ICML 2021 / arXiv</em></li>
+<li>核心問題：不變風險最小化（IRM）等分佈外泛化方法依賴訓練資料已預先標好「環境／領域」分群，但真實資料往往缺少顯式環境標籤或受保護子群標記。</li>
+<li>關鍵做法：提出兩階段環境推斷不變學習框架 <code>EIIL</code>，先利用參考模型找出最大化不變性違背的最壞情況軟環境劃分，再於該劃分上學習不變特徵表徵，統一連結領域泛化、分佈強健最佳化與無敏感屬性公平學習。</li>
+<li>跨領域啟發：架起 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a> 不變表徵學習與無顯式人口標籤下子群體偏誤防禦的橋樑。</li>
+<li>連結：<a href="zotero://select/library/items/EKAS6GSQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2010.07249" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-escaping-the-impossibility-of-fairness-from-formal-to-substantive-algorithmic-fairness2022">5. Escaping the Impossibility of Fairness: From Formal to Substantive Algorithmic Fairness（2022）</h4>
+<ul>
+<li>作者與出處：Ben Green · <em>Philosophy &amp; Technology</em></li>
+<li>核心問題：不可能定理常被解讀為演算法促進社會公平的死胡同，亟需釐清問題究竟出在技術極限，還是將公平狹隘定義為分類器內部數學等式的「形式主義」框架。</li>
+<li>關鍵做法：批判純數學形式公平觀忽視歷史階層不平等與制度干預後果，提出「實質演算法公平（Substantive Algorithmic Fairness）」，將分析視野擴展至演算法與上下游公共政策如何共同影響社會關係與資源分配（可配合 Wachter et al., 2020 歐盟法分析合讀）。</li>
+<li>跨領域啟發：連接理論計算機公平性與 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> 的制度分層視角。</li>
+<li>連結：<a href="zotero://select/library/items/HMWAGVCE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2107.04642" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-emerging-algorithmic-bias-fairness-drift-as-the-next-dimension-of-model-maintenance-and-sustainability2025">6. Emerging algorithmic bias: fairness drift as the next dimension of model maintenance and sustainability（2025）</h4>
+<ul>
+<li>作者與出處：Sharon E. Davis, Chad A. Dorn, Daniel Park et al. · <em>Journal of the American Medical Informatics Association</em></li>
+<li>核心問題：臨床預測模型上線後的整體準確率衰退已廣受關注，但各人口子群體間的表現差異如何隨時間非對稱惡化、進而滋生新偏誤，長期缺乏縱貫實證刻畫。</li>
+<li>關鍵做法：在跨越 11 年的全國臨床世代資料上追蹤預測模型跨子群體的時間演變，定義並量化「公平性漂移（fairness drift）」，並對比持續重校準與模型更新維護策略對抑制新興偏誤的效果。</li>
+<li>跨領域啟發：將演算法公平從部署前一次性驗收擴展為縱貫生命週期監測指標，對醫療 AI 與教育學習分析長期維運皆具指導意義。</li>
+<li>連結：<a href="zotero://select/library/items/GH743ZTT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/jamia/ocaf039" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-17-篇">G5｜本子方向全量文獻泛讀清單（共 17 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>以下完整列出本子方向收錄的全部 17 篇文獻（含開放存取 PDF 9 篇），每篇均附真實 Zotero 條目直達連結。泛讀時掃描標題後的一句話重點；想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-奠基經典專著與核心演進13-篇">A. 奠基經典、專著與核心演進（13 篇）</h3>
+<ul>
+<li><strong>2020｜Artificial Intelligence (AI) Ethics</strong>，Keng Leng Siau, Weiyu Wang（<em>Journal of Database Management</em>，928 引）：全面梳理人工智慧技術在低可解釋性、資料偏見、資安隱私與社會影響上的倫理風險，探討開發者與治理機構的倫理準則建構。 <a href="zotero://select/library/items/QHXM3XK9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4018/jdm.2020040105" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Environment Inference for Invariant Learning</strong>，Elliot Creager, Joern-Henrik Jacobsen, Richard S. Zemel（<em>arXiv</em>，469 引）：針對缺乏先驗環境分區標籤的訓練資料提出環境推斷不變學習（<code>EIIL</code>），自動挖掘區分領域特定與領域不變特徵的最壞環境劃分以促進分佈偏移穩健性與公平性。 <a href="zotero://select/library/items/EKAS6GSQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2010.07249" rel="noopener">官方連結</a></li>
+<li><strong>2021｜On statistical criteria of algorithmic fairness</strong>，Brian Hedden（<em>Philosophy &amp;amp Public Affairs</em>，195 引）：從哲學與機率決策論檢驗各類演算法公平統計判準，透過理想化無偏模型構造論證除校準外的純統計誤差平衡條件並非公平的必要判準。 <a href="zotero://select/library/items/ZV4GRVTI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/papa.12189" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Escaping the Impossibility of Fairness: From Formal to Substantive Algorithmic Fairness</strong>，Ben Green（<em>Philosophy &amp; Technology</em>，151 引）：剖析公平不可能定理背後的狹隘形式主義預設，主張公共政策中的演算法正義須轉向檢視社會階層脈絡與制度改革後果的實質公平框架。 <a href="zotero://select/library/items/HMWAGVCE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2107.04642" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Demographics and discussion influence views on algorithmic fairness</strong>，Emma Pierson（<em>arXiv</em>，83 引）：透過系列問卷與課堂討論實驗探究人們為何對互斥的演算法公平定義抱持不同偏好，揭示人口統計背景與審議討論對公平價值權衡的影響。 <a href="zotero://select/library/items/K9WPM83I" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1712.09124" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Universal adaptability: Target-independent inference that competes with propensity scoring</strong>，Michael P. Kim, Christoph A. Kern et al.（<em>Proceedings of the National Academy of Sciences</em>，69 引）：提出無需事先知道目標母體分佈即可由偏誤來源資料進行有效統計推論的「普適適應性」方法，在跨母體推論上達到與傾向分數重加權匹敵的表現。 <a href="zotero://select/library/items/K5XSXFXR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1073/pnas.2108097119" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Omnipredictors</strong>，Parikshit Gopalan, Adam Tauman Kalai et al.（<em>DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)</em>，68 引）：提出萬能預測器概念並證明多群體校準預測器可在訓練時未知具體損失函數的條件下，同時為一族凸損失提供相對於假設類的損失最小化保證。 <a href="zotero://select/library/items/FFU3QVXD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2109.05389" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Why Fairness Cannot Be Automated: Bridging the Gap Between EU Non-Discrimination Law and AI</strong>，Sandra Wachter, Brent Mittelstadt, Chris Russell（<em>LawArXiv (OSF Preprints)</em>，64 引）：對照歐盟非歧視法與機器學習公平指標，指出司法情境化審查無法簡化為自動化硬門檻，並提出條件人口統計差異作為對接歐盟法理的基線證據工具。 <a href="zotero://select/library/items/8QKZTC8V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.31228/osf.io/jq2b6" rel="noopener">官方連結</a></li>
+<li><strong>2018｜A Harm-Reduction Framework for Algorithmic Fairness</strong>，Micah Altman, Alexandra Wood, Effy Vayena（<em>IEEE Security &amp; Privacy</em>，55 引）：提出演算法公平的傷害減緩框架，主張評估演算法公平性必須對系統設計、部署與替代制度對個體福祉造成的真實影響執行反事實分析。 <a href="zotero://select/library/items/7PE3UQRD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/msp.2018.2701149" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Loss Minimization Through the Lens Of Outcome Indistinguishability</strong>，Parikshit Gopalan, Lunjia Hu et al.（<em>DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)</em>，49 引）：從結果不可區分性（Outcome Indistinguishability）視角重構損失最小化與萬能預測理論，給出學習滿足結果不可區分保證預測器的通用演算法模板。 <a href="zotero://select/library/items/CHQZIVGE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2210.08649" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Evaluating algorithmic fairness in the presence of clinical guidelines: the case of atherosclerotic cardiovascular disease risk estimation</strong>，Agata Foryciarz, Stephen R. Pfohl et al.（<em>BMJ Health &amp; Care Informatics</em>，47 引）：以動脈粥樣硬化心血管疾病（ASCVD）十年風險評估指引為例，評估公平約束模型與固定臨床用藥門檻互動時對各族裔性別子群體校準與臨床效用的影響。 <a href="zotero://select/library/items/H3483HEV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1136/bmjhci-2021-100460" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Inherent Trade-Offs in the Fair Determination of Risk Scores</strong>，Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan（<em>ITCS 2017</em>）：嚴格證明群體內風險校準、正類平衡與負類平衡三項公平條件在群體基礎率相異且預測有誤差時存在數學不可能定理。 <a href="zotero://select/library/items/N9XBB5J2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1609.05807" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Multicalibration: Calibration for the (Computationally-Identifiable) Masses</strong>，Ursula Hebert-Johnson, Michael P. Kim et al.（<em>ICML 2018</em>）：提出多群體校準（Multicalibration）框架與迭代後處理演算法，保證預測分數在所有計算可識別的交織子群體上同時維持校準。 <a href="zotero://select/library/items/EZAIVHFU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1711.08513" rel="noopener">官方連結</a></li>
+</ul>
+<h3 id="b-20232025-近期推進與前沿文獻4-篇">B. 2023–2025 近期推進與前沿文獻（4 篇）</h3>
+<ul>
+<li><strong>2024｜Algorithmic Fairness in Financial Decision-Making: Detection and Mitigation of Bias in Credit Scoring Applications</strong>，Toan Khang Trinh, Daiyang Zhang（<em>Journal of Advanced Computing Systems</em>，91 引）：分析機器學習信用評分系統如何複製或放大既有社會偏誤而損害弱勢社群融資權益，並系統評比統計偏誤偵測與緩解技術。 <a href="zotero://select/library/items/SMC29PUN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.69987/jacs.2024.40204" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Algorithmic fairness in predictive policing</strong>，Ahmed S. Almasoud, Jamiu Adekunle Idowu（<em>AI and Ethics</em>，69 引）：採兩階段設計系統綜述預測性警務中的演算法公平策略（領域知識、概似懲罰、反事實推理等），並針對年齡相關偏誤實作緩解分析。 <a href="zotero://select/library/items/FXIMERT6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s43681-024-00541-3" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Racial and Ethnic Bias in Risk Prediction Models for Colorectal Cancer Recurrence When Race and Ethnicity Are Omitted as Predictors</strong>，Sara Khor, Eric C. Haupt et al.（<em>JAMA Network Open</em>，68 引）：實證檢驗在大腸直腸癌復發風險預測模型中省略種族與族裔預測變數是否影響少數族裔病患的風險校準與臨床照護決策。 <a href="zotero://select/library/items/5MEERSRJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1001/jamanetworkopen.2023.18495" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Emerging algorithmic bias: fairness drift as the next dimension of model maintenance and sustainability</strong>，Sharon E. Davis, Chad A. Dorn et al.（<em>Journal of the American Medical Informatics Association</em>，68 引）：於跨越 11 年的全國臨床世代中系統刻畫部署後跨子群體效能非對稱演變所引發的「公平性漂移（fairness drift）」，比較有無維護更新下的偏誤控制策略。 <a href="zotero://select/library/items/GH743ZTT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/jamia/ocaf039" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-472981b4">在地圖上查看</a><div class="rg"><h3>相關<span class="n">9</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a><span class="rs">認識邏輯處理「世界實際是什麼」，義務邏輯與演算法公平則處理「系統應當做什麼、禁止做什麼，以及多條規範或誤差指標在數學上何時彼此衝突」；本領域串聯…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46C_%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E5%86%8D%E7%94%9F%E7%94%A2%E3%80%81%E6%95%99%E8%82%B2%E9%81%B8%E6%93%87Boudon%E6%A8%A1%E5%9E%8B%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E7%B6%93%E6%BF%9F%E5%AD%B8.html">社會分層再生產、教育選擇Boudon模型與主觀福祉經濟學</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43B_%E7%9F%A5%E8%AD%98%E8%BF%BD%E8%B9%A4BKT%E8%88%87DKT%E3%80%81%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98%E8%88%87%E5%AD%B8%E7%BF%92%E5%88%86%E6%9E%90%E5%9B%9E%E9%A5%8B.html">知識追蹤BKT與DKT、教育資料探勘與學習分析回饋</a></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37A_%E7%B5%90%E6%A7%8B%E5%9B%A0%E6%9E%9C%E6%A8%A1%E5%9E%8BSCM%E3%80%81Do%E6%BC%94%E7%AE%97%E8%88%87%E5%9B%A0%E6%9E%9C%E5%9C%96%E7%99%BC%E7%8F%BE.html">結構因果模型SCM、Do演算與因果圖發現</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/16_ML%E6%95%B8%E5%AD%B8%E5%9C%B0%E5%9F%BA.html">機器學習數學地基</a><span class="rs">這個領域為所有學習系統劃出三條數學邊界：有限樣本下需要多少資訊才能保證結論不是自欺（泛化理論），有限梯度步數下能多快找到好解（最佳化理論），以及…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a><span class="rs">這個領域用動力系統、網絡矩陣代數與微觀計量資料回答三個相連的社會科學核心問題：溫和的個體偏好如何經局部互動生成宏觀隔離與集體行動相變，社會網絡的…</span></li><li><a href="45C_%E6%A9%9F%E5%99%A8%E5%80%AB%E7%90%86%E7%B4%84%E6%9D%9F%E9%A9%97%E8%AD%89%E3%80%81%E8%A6%8F%E7%AF%84%E8%A1%9D%E7%AA%81%E6%B6%88%E8%A7%A3%E8%88%87%E7%B2%BE%E7%A2%BA%E6%A9%9F%E7%8E%87%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96.html">機器倫理約束驗證、規範衝突消解與精確機率形式認識論</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43C_%E6%A6%82%E5%BF%B5%E8%BD%89%E8%AE%8A%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E5%8B%95%E6%85%8B%E4%BA%92%E5%8B%95%E8%A1%A8%E5%BE%B5%E8%88%87%E9%80%9A%E7%94%A8%E5%AD%B8%E7%BF%92%E8%A8%AD%E8%A8%88UDL.html">概念轉變學習科學、動態互動表徵與通用學習設計UDL</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46B_%E7%A4%BE%E6%9C%83%E7%B6%B2%E7%B5%A1%E7%B5%90%E6%A7%8B%E6%B4%9E%E3%80%81%E5%90%8C%E8%B3%AA%E6%80%A7%E9%9A%94%E9%9B%A2%E8%88%87%E5%9C%B0%E4%BD%8D%E9%9A%8E%E5%B1%A4%E6%B9%A7%E7%8F%BE%E5%8B%95%E5%8A%9B%E5%AD%B8.html">社會網絡結構洞、同質性隔離與地位階層湧現動力學</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

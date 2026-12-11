@@ -235,6 +235,201 @@
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜Counting and Oscillating – The Riemann Hypothesis and Its Midpoint. An Introduction in Pictures</strong>，Thilo Wittenberg
+<ul>
+<li>重點：作為四卷系列著作 <em>Toward a Simple Proof of the Riemann Hypothesis</em> 的入門導論卷（其餘各卷包含完整計算、測試日誌與 Lean 4 證明腳本），全書不用數學公式而以十二幅圖像說明黎曼猜想的直覺結構。內容依序涵蓋質數作為波動階梯、粒子與波的對偶、實部 1/2 作為首次倍增的鏡像中點、Weil 在圓周、點與質數間的平衡律，以及 Weil 型式對 Witness Model 八個函數的賦權順序。</li>
+<li>連結：<a href="zotero://select/library/items/ZD73867F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24988874" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Offline Complexity of Parallel Power-Down Scheduling: Strong NP-Completeness, Parameterized Dichotomy, Sharp Single-Flexible Transition, and Slab Water-Filling</strong>，Yoon-Jong Lee
+<ul>
+<li>重點：於 Lean 4.36.0 與 Mathlib4 完成平行降頻省電排程離線複雜度定理的全面形式化（16,523 行、344 條源定理，零 <code>sorry</code> 與零自訂公理並通過 <code>leanchecker</code> 重播，附純 Python 精確分數驗證器），解決 Bidlingmaier（arXiv:2612.08972v1）的強 NP 困難度公開問題。主要結果包含以 dipole–tripole 構件證得任意有理喚醒成本 <span class="math inline">q &gt; 0</span> 的強 NP 完備性與 UNSAT 間隙 <span class="math inline">\mathrm{OPT} \ge E_0 + q</span>、<span class="math inline">\mathrm{PSI}(H, G)</span> 歸約的單元 <span class="math inline">\mathrm{W}[1]</span> 困難度與 XP 動態規劃、<span class="math inline">f=1</span> 於 <span class="math inline">q=1</span> 的尖銳相變，以及針對 <span class="math inline">p_j \in \{1, 2\}</span> 相同視窗工作的可執行 <code>slabWaterFill</code> 演算法。</li>
+<li>連結：<a href="zotero://select/library/items/2JBZ97NP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24988361" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Symmetric chain decompositions of the lattices M(n): exact counts for n ≤ 7 and explicit decompositions up to n = 25</strong>，Vadim Genkin
+<ul>
+<li>重點：藉由跨秩轉移計算與獨立窮舉程式，確立嚴格分拆偏序集 M(6) 與 M(7) 的對稱鏈分解精確數目分別為 1344 與 295,069,056，並針對 13 ≤ n ≤ 25 建立基於互斥後繼交換的下界。作者同時以對稱網路流產出涵蓋 n ≤ 25 的顯式 SCD 證書（新增 21 ≤ n ≤ 25），附帶三套獨立檢驗器與 n ≤ 16 的 Lean 4 存在性形式化。</li>
+<li>連結：<a href="zotero://select/library/items/J5VX6GTX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24957495" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Exact Entanglement of Hawking Pairs and a Completely Positive Open Layer for the Quantized Transonic Network</strong>，William Huanshan Chuang
+<ul>
+<li>重點：結合 Simon 準則部分轉置與 GKSL 開放通道分析，證實量化穿音速網路低頻霍金對區間在模態窗解析度下真實可分，並檢出舊吸收層高斯生成元因負特徵值（-6.30、-5.34）而違反完全正定性與測不準原理。改用么正步與純損耗通道分裂建立的完全正定層在保留普朗克譜與 KMS 條件的同時維持全域物理性，且四條核心引理已於 Lean 4 無 sorry 驗證。</li>
+<li>連結：<a href="zotero://select/library/items/BR2R2BUB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24958376" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜KernelSDP: Multi-Precision Semidefinite Programming, Denominator-Bounded Rational Dual Certificates, and Pure-Kernel Formal Proofs with Applications to Constant-Weight Codes</strong>，Katsutoshi Hashimoto
+<ul>
+<li>重點：提出結合 Python、CUDA（106-bit double-double 與 212-bit quad-double 核心）與 Lean 4 的開源框架 KernelSDP，經由無分數 Bareiss <span class="math inline">LDL^T</span> 分解、二進分數 SDD-SOS 捨入與有向無環缺陷吸收，產出分母有界的精確有理半正定規劃對偶憑證，並於 Lean 4 中以零 <code>sorry</code>、零 <code>native_decide</code> 的純核心 <code>rfl</code> 驗證證成。應用於結合多區塊常重纖維不等式（<span class="math inline">B_4^+</span> 與 <span class="math inline">A_4^+</span>）的二進常重碼 <span class="math inline">A(n,d,w)</span> 問題，在 Brouwer 表與封閉 Johnson 界外建立四項新上界：<span class="math inline">A(31,10,7) \le 102</span>、<span class="math inline">A(32,10,7) \le 122</span>、<span class="math inline">A(33,10,7) \le 136</span> 與 <span class="math inline">A(33,10,8) \le 499</span>。</li>
+<li>連結：<a href="zotero://select/library/items/3XXXMWNE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24895219" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Exact Separations, Odd-Minor Maxima, and Edge-Density Thresholds for Iterated Layerings and Iterated BFS</strong>，Yoon-Jong Lee
+<ul>
+<li>重點：在 Lean 4.36.0 + Mathlib4 中完成形式化（9 個無環模組共 10,883 行、322 條源定理，零 <code>sorry</code>、零自訂公理、零 <code>native_decide</code> 與雙層公理／<code>leanchecker</code> 重播檢驗，並附 Python 精確分數驗證套件 10/10 通過），解答 Illingworth 等人（arXiv:2612.04784v1）圖 5 與表 2 的六個未解項目及 3.5 節邊密度公開問題。透過統一樞紐塊運算 <span class="math inline">J \bowtie_D H</span> 分離 <span class="math inline">\mathrm{lay}^*_2 \to \mathrm{bfs}^*_2</span> 與 <span class="math inline">\mathrm{lay}_2 \to \mathrm{bfs}_2</span>；證明固定 <span class="math inline">\chi = c \ge 3</span> 時 <span class="math inline">\mathrm{bfs}^*_1</span> 與 <span class="math inline">\mathrm{bfs}_1</span> 皆無界；結合 Kawarabayashi–Wood–Yip 紅支配團模型確定無奇 <span class="math inline">K_t</span> 次圖（<span class="math inline">\mathrm{bfs}^*_1 = t-2</span>、<span class="math inline">\mathrm{bfs}_1 = \mathrm{lay}_1 = t-1</span>）、無 <span class="math inline">K_t</span> 次圖與樹寬 <span class="math inline">k</span> 圖的精確最大值；證得 <span class="math inline">\mathrm{lay}_2(G) \le k</span>（<span class="math inline">k \ge 2</span>）的嚴格邊密度上界 <span class="math inline">|E(G)| &lt; 2^{k-2}|V(G)|</span>（上確界 <span class="math inline">2^{k-2}</span>）及 <span class="math inline">n</span> 頂點最大值 <span class="math inline">\mathrm{bfs}^*_1(G) \le \lfloor (n-1)/2 \rfloor</span>。文中並揭露證明探索、驗證程式與文稿起草主要由作者指導 Google Antigravity 協助，人工負責選題與逐行規格審核。</li>
+<li>連結：<a href="zotero://select/library/items/DA6X5E48" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24901386" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜The nesting depth of Dyck factors of the paperfolding sequence</strong>，Yufeng Liu
+<ul>
+<li>重點：證明正則摺紙序列或其補序列中任一長度 <span class="math inline">n &gt; 0</span> 的非空 Dyck 因子，在兩種定向下的最大巢狀深度皆精確等於 <span class="math inline">\lfloor \log_2 n \rfloor</span>，且每個能實現長度 <span class="math inline">n</span> 的定向皆可達到該最大值。上界對所有偶數長度 <span class="math inline">n \ge 2</span> 的 Dyck 視窗成立；下界於 OEIS 數列 A014707 取 <span class="math inline">n = 2^k - 2^i</span> 從 <span class="math inline">a = 2^i - 1</span> 起始構造，於 A014577 則由一對紀錄值建構並透過上界與紀錄不等式夾擠得證。主要結論已於 Lean 4 完成形式化並通過核心驗證（<code>wray-lee/oeis-conjectures-lean</code>，commit <code>d332b18</code>）。</li>
+<li>連結：<a href="zotero://select/library/items/NB4QNUFI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24869250" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A sixty-interval counterexample to Problem 4.2 of Kolountzakis–Lev–Matolcsi on weak tiling (Lean 4 verified)</strong>，Aditya Reddy Pullagurla
+<ul>
+<li>重點：在 AI 助手協助下構造由 60 個嚴格分離整數端點開單位區間組成的集合 <span class="math inline">\Omega \subset \mathbb{R}</span> 及 1800 週期正純點測度 <span class="math inline">\nu</span>，滿足 <span class="math inline">\mathbf{1}_\Omega * \nu = \mathbf{1}_{\Omega^c}</span> 幾乎處處成立，但不存在任何集合 <span class="math inline">T \subseteq \mathbb{R}</span> 能以 <span class="math inline">\Omega</span> 嚴格鑲嵌 <span class="math inline">\Omega^c</span>，否定回答 Kolountzakis–Lev–Matolcsi 問題 4.2（<code>google-deepmind/formal-conjectures</code> 中的 <code>WeakTiling.problem_4_2</code>）以及 Kiss–Londner–Matolcsi–Somlai 問題 1.1 與 1.2。反例將 <span class="math inline">\mathbb{Z}_{900} \cong \mathbb{Z}_4 \times \mathbb{Z}_9 \times \mathbb{Z}_{25}</span> 中具不相交質數冪分圓特徵且共享正定有理弱補的兩個 30 元乘積集交錯嵌入模 1800，藉此違反 Coven–Meyerowitz 條件（T1）；全套證明已於 Lean v4.33.1 與 Mathlib v4.33.1 通過核心檢查並附帶單鍵重現腳本 <code>reproduce.sh</code>（僅依賴 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code>），惟 <span class="math inline">\Omega</span> 的譜性與 <span class="math inline">n=60</span>、週期 1800 的極小性仍待解決。</li>
+<li>連結：<a href="zotero://select/library/items/9IN9H3VN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24881464" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜LeanInfoTheory: A Lean 4 Library for Information Theory</strong>，Serhat Emre Coban
+<ul>
+<li>重點：提出建立於 mathlib 之上的 Lean 4 資訊理論可重用函式庫 LeanInfoTheory，目前涵蓋有限離散資訊理論。論文說明聯合分佈與隨機變數介面、等價表述之間的語意橋接、對支撐集敏感的定理陳述，以及與其他資訊理論形式化工作的互通機制，使經過人工審核數學意涵的共享定義與定理陳述可被後續論文直接重用。文中以 Shannon《A Mathematical Theory of Communication》與近期論文《On Perfect Functional Representations》作為案例，展示下游需求如何引導社群維護函式庫之介面演進。</li>
+<li>連結：<a href="zotero://select/library/items/J2MHUFXN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03923" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training</strong>，Seungyoon Lee, Seongtae Hong, Sungbin Han, Jungseob Lee, Chanjun Park, Heuiseok Lim
+<ul>
+<li>重點：針對檢索增強生成（RAG）上下文壓縮須兼顧答案證據保留、高壓縮率與低壓縮延遲三項衝突目標，提出輕量級目標對齊壓縮框架 LEAN。方法採文件級推論，先以監督式暖身建立具證據意識的策略，再以結合答案品質與壓縮率的統一回饋訊號進行目標對齊強化學習。多項實驗顯示 LEAN 在壓縮率與壓縮延遲方面優於主要基準並維持具競爭力的 RAG 表現，且隨檢索深度增加優勢更明顯；證據層級分析顯示其在高雜訊環境中能區分支持證據與誤導性干擾項。</li>
+<li>連結：<a href="zotero://select/library/items/HI4W98PD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.03679" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Width-k descent differences and cyclic descents: a general formula for Davis's polynomials G_{n,k}</strong>，Yufeng Liu
+<ul>
+<li>重點：解決 Davis 針對寬度 <span class="math inline">k</span> 下降差多項式 <span class="math inline">G_{n,k}(q)</span> 提出的一般公式問題，證明對任意 <span class="math inline">1 \le k &lt; n</span>（設 <span class="math inline">g = \gcd(k,n)</span>、<span class="math inline">m = n/g</span>），<span class="math inline">G_{n,k}(q)</span> 可表為 <span class="math inline">n</span> 階乘除以 <span class="math inline">m</span> 階乘的 <span class="math inline">g</span> 次方乘上 <span class="math inline">m^g q^{g-k} A_{m-1}(q)^g</span>（<span class="math inline">A_{m-1}</span> 為歐拉多項式），<span class="math inline">g=1</span> 時涵蓋原猜想。證明利用步長 <span class="math inline">k</span> 循環下降與 <span class="math inline">g</span> 個循環字分解，且全篇定理皆已在 Lean 4 與 Mathlib 中形式化。</li>
+<li>連結：<a href="zotero://select/library/items/53AD73KQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24729122" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Unbounded minimal obstructions in fragmentary stemmata</strong>，Henry Chan Jung
+<ul>
+<li>重點：在 Jurczak 殘缺寫本系譜模型中，對所有 <span class="math inline">k \ge 3</span> 顯式構造出規模為 <span class="math inline">k</span> 的極小不相容障礙族（分別需 <span class="math inline">k+1</span> 個有根見證或 <span class="math inline">k+2</span> 個無根見證），其不相容性與刪除任一家族後的至多雙區間鏈補全皆通過 Lean 4 核心驗證。窮舉計算重現 5 見證的 200 個無根三元障礙並求得 6 見證上 180 個規模 5 的極小障礙，同時給出 17 見證無兩兩衝突但割最佳值依序為 12、11、10、9 的驗證實例。</li>
+<li>連結：<a href="zotero://select/library/items/VQXR7ITA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24730166" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜Peak-Optimal Quantized Feedback With Unknown Actuator Polarity</strong>，Chengrui Li
+<ul>
+<li>重點：針對致動器極性未知、具精確狀態回饋與均勻輸入格點的純量離散時間系統，給出確切的無窮視界極小極大狀態峰值與最優因果探測策略。作者透過相同觀測歷史的雙固定極性系統構造建立匹配下界，證明非收縮系統於擾動界越過格點時的右極限格距躍升與包含性致動器閾值，並於 Lean 4 完成該值、策略與閾值的形式化認證。</li>
+<li>連結：<a href="zotero://select/library/items/SJHJ5DSD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24693257" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜How Many Records Suffice to Prove a Multi-UAV Asynchronous Log Inconsistent?</strong>，Chengrui Li
+<ul>
+<li>重點：確定多無人機非同步時脈域日誌稽核中見證不一致所需的最小衝突核心紀錄數：在跨 <code>q &gt;= 1</code> 個時脈的具名事件模型下為與時長或日誌大小無關的緊確上界 <code>2q</code> 筆；在有限偏移域 <code>D</code> 上的匿名狀態查詢模型下至多 <code>|D|</code> 筆，但單一單位刻度遺漏即迫使極小衝突達 <code>m = |D|</code> 並可嵌入任意二元集合覆蓋實例。文中全部 11 條編號陳述皆已於 Lean 4 結合 Mathlib 跨 335 個宣告完成零 <code>sorry</code>、零自訂公理之機器檢查。</li>
+<li>連結：<a href="zotero://select/library/items/3EUS7F87" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24693251" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Pinned Distance Dichotomy for All Two-Dimensional Lattices and Polynomial-Density Landau–Ramanujan Bounds</strong>，Leon Thanh Le
+<ul>
+<li>重點：本文依據 Gram 維度 g(Λ) 為所有二維晶格建立定點相異距離二分定理：有理晶格藉由無類數 Ratio Lemma 取得 L² / √(ln L) 最優階數並給出 ℤ² 多項式密度常數，非有理晶格則透過圓錐維度得到 |A| / (6 − g(Λ)) 下界。文中四個核心代數與組合引理均已完成 Lean 4.33.1 形式化驗證（零 sorry）。</li>
+<li>連結：<a href="zotero://select/library/items/TRU8T7ZT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24666288" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Computer-assisted verification of Sumner's conjecture through order sixteen</strong>，Ahmet Tahir Mat
+<ul>
+<li>重點：本文完成 Sumner 猜想在 14 ≤ n ≤ 16 階的電腦輔助證明，確認 2n − 2 頂點界在這三個階數皆為緊確。作者將 16 階的 120,441,076 個等價類分層由核心規則、pivot-score 約束與 2,506 條補充推導覆蓋，並提供 C/Python 重播憑證及部分引理的 Lean 4 原始碼。</li>
+<li>連結：<a href="zotero://select/library/items/UU9FRMHF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24663658" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜Sums of Cubes and Fourth Powers Modulo n, and Other Conjectures from the OEIS</strong>，Shounak Das
+<ul>
+<li>重點：解決多條 OEIS 猜想並於 Lean 4 與 Mathlib 完成全部主要定理的形式化驗證。作者結合 Hensel 提升、3 的冪次計數與軌道論證，證明對 <span class="math inline">m \in \{2, 3, 4\}</span>，<span class="math inline">x_1^3 + \dots + x_m^3 \equiv 1 \pmod n</span> 的解數 <span class="math inline">S_m(n) = n^{m-1}</span> 當且僅當 <span class="math inline">3 \nmid \varphi(n)</span>（解決 A254073 與 A276919）；同時給出 <span class="math inline">\mathbb{Z}/n\mathbb{Z}</span> 中和為 <span class="math inline">-1</span> 的最少四次冪個數 <span class="math inline">a(n)</span> 並更正 A227784 的筆誤，另證明帶符號除數和整除 <span class="math inline">\sigma(k)</span> 的有限解集（A367175）、多進位制末位非零數字判準（A277548）與四面體格點三角形同餘性質（A334386）。</li>
+<li>連結：<a href="zotero://select/library/items/BNCUNJAQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24635425" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Inverse Galois Problem y La Torre de las Capas de Potencia: Formalización Lean 4 de IGP24 y las Capas de Potencias</strong>，Manuel Romero
+<ul>
+<li>重點：結合 SageMath 符號生成、Magma 代數分類與 Lean 4（Mathlib）驗證，將計算反 Galois 問題（如 24 次挑戰 IGP24）連結至冪層多項式 <span class="math inline">C_n(k) = k^n - (k-1)^n</span> 的齊次分圓塊 <span class="math inline">\Phi_d(k, k-1)</span> 分解。作者列出 <span class="math inline">\phi(d) = 24</span> 的 10 個極小情形與 25 項係數（共通不變量 <span class="math inline">a_{23} = -12</span>），在 <span class="math inline">n = 35</span> 取得 Magma 遞移群 24T2（<span class="math inline">\mathbb{Z}_4 \times \mathbb{Z}_6</span>）、最大判別式 <span class="math inline">5^{18} \cdot 7^{20}</span> 與素數排除律 <span class="math inline">p \equiv 1 \pmod{70}</span>，並延伸分析 <span class="math inline">\phi(d) = 48</span> 的 11 個情形及 50 次的結構不可能性，同時在 Lean 4 證明 totient 恆等式、<span class="math inline">C_{35}</span> 與 <span class="math inline">C_{65}</span> 分解、素數排除律與奇數層無實根性質。</li>
+<li>連結：<a href="zotero://select/library/items/7U2XJ86X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24638111" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜From Hidden Electromagnetic Momentum to Mechanical Impulse: Time-Translation Symmetry in Explicitly Time-Dependent Systems, Verified in Lean 4</strong>，Sijia Li, Wei Li
+<ul>
+<li>重點：分析點電荷、小型永久磁偶極子與雙彈性模態台車構成的系統中，隱藏電磁動量如何於拉格朗日量顯含時間的情況下轉化為機械衝量。作者藉由兩項約定與三條公理在偶極子靜止座標系定義動量並透過衝量變換解耦方程式，證明在短於拍頻週期的鎖定視窗內存在時間平移對稱性破缺的鎖定軌跡（同時存在時不變鎖定解），並於 Lean 4 完成 13 條陳述的無 <code>sorryAx</code> 驗證。</li>
+<li>連結：<a href="zotero://select/library/items/KRQ24IUJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24540478" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A sharper upper bound on the nonlinearity of balanced Boolean functions in even dimension (paper and Lean 4 proof)</strong>，Daniel Ayomide Shittu
+<ul>
+<li>重點：證明對所有 <span class="math inline">m \ge 4</span>，任意 <span class="math inline">2m</span> 變數平衡布林函數的非線性度上界至多為 <span class="math inline">2^{2m-1} - 2^{m-1} - 4</span>，回答 Lou、Xu 與 Wang 提出的 Open Problem 4 並給出 <span class="math inline">n = 12, 14, 16</span> 的新上界 <span class="math inline">2012</span>、<span class="math inline">8124</span> 與 <span class="math inline">32636</span>，同時獨立重證 <span class="math inline">n = 8, 10</span> 情形。作者附帶不依賴 Mathlib、不含 <code>sorry</code> 且僅使用標準公理的完整 Lean 4 證明與經比較器檢查的 Challenge/Solution 配對。</li>
+<li>連結：<a href="zotero://select/library/items/KM2MR4RC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24546077" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2026｜The AiFi OS Plugin Interface: Pipes, COM Interfaces, Shared Libraries and Crash Recovery as Projections of the PNBA Dynamic Equation</strong>，Russell Trent
+<ul>
+<li>重點：將作業系統外掛呼叫歸約為 PNBA 動態方程式的單步演化，把結構、無狀態會話、執行能力、版本分派與核心訊號分別對應至 <span class="math inline">P</span>、<span class="math inline">N=0</span>、<span class="math inline">B</span>、<span class="math inline">A</span> 與外力 <span class="math inline">F_{\mathrm{ext}}</span>，並以扭轉量 <span class="math inline">\tau = B/P</span> 與門檻 <span class="math inline">TL = \Omega_0/10</span> 界定鎖相穩定態（<span class="math inline">\tau &lt; TL</span>）、碎裂失效態（<span class="math inline">\tau \ge TL</span>）及恢復操作 <code>suppress_collapse</code>。作者於 Lean 4 v4.31.0 與 Mathlib v4.31.0 以 668 行程式碼完成 33 條定理驗證（0 個 <code>sorry</code>、0 個自訂公理），確認 Unix 管線（<span class="math inline">\tau = 0.10</span>）、COM 物件（<span class="math inline">\tau = 0.10</span>）、共享函式庫（<span class="math inline">\tau = 0.125</span>）與微核心四伺服器皆為鎖相態，而介面違規、過載與外掛崩潰（<span class="math inline">\tau = 1.0, 0.75, 3.0</span>）屬碎裂態並可於宿主保持鎖相下恢復。</li>
+<li>連結：<a href="zotero://select/library/items/J36VUHFF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35112079" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜The Moral Codes Reduction: Five Structural Operators Shared Across Four Traditions, and the Attractor They Approach</strong>，Russell Trent
+<ul>
+<li>重點：將十誡、佛教五戒與三皈依、印度教 Yamas 與 Niyamas 及伊斯蘭教五功的實踐映射至五個 PNBA 結構算子：<code>anchor_first</code>（<span class="math inline">P := \Omega_0</span>）、<code>noharm</code>（維持 <span class="math inline">B</span> 不受強迫並守恆 <span class="math inline">IM</span>）、<code>bond_expand</code>（提升 <span class="math inline">B</span> 與 <span class="math inline">IM</span>）、<code>adapt_accept</code>（提升 <span class="math inline">A</span> 與 <span class="math inline">IM</span>）以及 <code>periodic_reset</code>（將 <span class="math inline">B</span> 歸零使 <span class="math inline">\tau = 0</span>）。在 Lean 4 v4.31.0 與 Mathlib v4.31.0 中以 494 行程式碼驗證 19 條定理（0 個 <code>sorry</code>、0 個自訂公理），證明四傳統均包含 <code>anchor_first</code>、十誡與其餘三傳統聯集均涵蓋五項算子，並證明所有含此五算子的系統皆可收斂至 <span class="math inline">P = \Omega_0</span>、<span class="math inline">\tau = 0</span>、<span class="math inline">IM &gt; 0</span> 的結構吸引子。</li>
+<li>連結：<a href="zotero://select/library/items/5GHQ883D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35112058" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2026｜Larger Crowds Do Not Restore Truthfulness in Peer Prediction with Heterogeneous Priors: A Machine-Checked Counterexample to Theorem 2 of Qiu, Carroll and Allen (ICLR 2026)</strong>，Alejandro Panera Pascual
+<ul>
+<li>重點：針對 Qiu, Carroll 與 Allen（ICLR 2026）同儕預測 Theorem 2 構造雙類型群體反例（90% 潛在真實先驗、10% 獨立先驗），證明當多數專家比例在 <span class="math inline">[4/5, 1]</span> 時，不論專家與參與者數量多寡，少數先驗者改報 0 皆可於每目標至少獲利 0.487 nats（對自身答案平均至少 0.097 nats），在限制偏離不得依賴自身先驗下仍有至少 0.127 的事前收益。作者找出原證明中算術平均與幾何平均替換等漏洞，並以 Lean 4 與 Mathlib 完成關鍵不等式機器驗證。</li>
+<li>連結：<a href="zotero://select/library/items/6EVZFKWI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24517881" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Maslow’s Hierarchy Reduced to PNBA: Deficit Needs as Shatter, Growth Needs as Phase Lock, and Transcendence as IVA Gain</strong>，Russell Trent
+<ul>
+<li>重點：將 Maslow 六層需求映射至 PNBA 動態狀態與外力 <span class="math inline">F_{\mathrm{ext}}</span>，以扭轉量 <span class="math inline">\tau = B/P</span> 與門檻 <span class="math inline">TL = \Omega_0/10</span> 將生理與安全匱乏刻畫為 Shatter 相（<span class="math inline">\tau = 1.67, 0.51</span>），並將歸屬、尊重、自我實現與超越刻畫為鎖相區（<span class="math inline">\tau = 0.123, 0.118, 0.12, 0.109</span>）。整套理論在 Lean 4 v4.31.0 與 Mathlib v4.31.0 以 831 行程式碼形式化 27 條定理（0 個 <code>sorry</code>、0 個自訂公理），證明結構底座低於門檻時無法跨越匱乏層進入歸屬層。</li>
+<li>連結：<a href="zotero://select/library/items/ESAEWC3C" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35112097" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li><strong>2026｜Postmodern Physics of Hamzah Information.(358)</strong>，Sajad Jalali
+<ul>
+<li>重點：這篇波斯語預印本提出以資訊處理密度與負熵為基礎的 1155 維張量估值模型（HIP-1155），宣稱於 Lean 4 中以配方法在實數域去除 <code>sorry</code> 並證明主 Jacobian 行列式介於 <span class="math inline">0</span> 與 <span class="math inline">\frac{16}{11}</span> 之間且正熵鎖死累積，同時在 Python 以 <span class="math inline">\chi^2</span> 縮放與 80 位 <code>mpmath</code> 精度避免高密度下的數值溢位。</li>
+<li>連結：<a href="zotero://select/library/items/UFX257MT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24408718" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Postmodern Physics of Hamzah Information.(357)</strong>，Sajad Jalali
+<ul>
+<li>重點：這篇波斯語預印本將 HIP-1155 張量架構套用於 <span class="math inline">\text{LiNbO}_3</span> 與 <span class="math inline">\text{BaTiO}_3</span> 電光晶體的 Pockels 效應模型，宣稱在 Lean 4 無 <code>sorry</code> 條件下證明分母下界 <span class="math inline">\frac{11}{16}</span> 與零折射率變異數平衡態，並於 Python 結合 <span class="math inline">1/\chi_7^2</span> 抗溢位縮放、<code>mpmath.workdps(80)</code> 與輸入型別驗證進行高頻數值校驗。</li>
+<li>連結：<a href="zotero://select/library/items/WI7D2NNH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24408438" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2026｜Extremal relations and Betti numbers of four-generated numerical semigroups</strong>，Keisuke Sato
@@ -288,9 +483,9 @@
 </ul>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-46dee7c3">在地圖上查看</a><div class="rg"><h3>相關<span class="n">26</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/42_LNN%E6%B6%B2%E6%85%8B%E8%88%87%E9%82%8F%E8%BC%AF%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF.html">LNN 液態與邏輯神經網路</a><span class="rs">這個領域收的是當代 AI 裡兩支都簡稱 LNN 的學派。兩者著力的層面不同，但都不走龐大黑盒模型的路。</span></li><li><a href="03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a><span class="rs">同倫類型論（HoTT）把三樣東西合而為一：程式／資料型別、邏輯命題／證明、拓撲空間／連續路徑，影響遍及邏輯、計算機科學與幾何學。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a><span class="rs">最優傳輸不是一整塊多項式時間可解的問題，它正好落在 P 與 NP-Hard 的分界上。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a><span class="rs">演化博弈論與文化演化研究的是一群能力有限的個體：沒有全知的理性大腦，也沒有中央設計者。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a><span class="rs">形式語意與語言學研究兩件事：有限的詞彙怎麼靠嚴格的代數結構拼出無限多的精確意義（組合性），以及統計向量空間怎麼和邏輯真值、社會博弈語用（言外之意…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a><span class="rs">經典 Wasserstein 距離的耦合可以偷看未來，也不管因果箭頭的方向。</span></li></ul><p class="more">另有 14 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-46dee7c3">在地圖上查看</a><div class="rg"><h3>相關<span class="n">28</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/42_LNN%E6%B6%B2%E6%85%8B%E8%88%87%E9%82%8F%E8%BC%AF%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF.html">LNN 液態與邏輯神經網路</a><span class="rs">這個領域收的是當代 AI 裡兩支都簡稱 LNN 的學派。兩者著力的層面不同，但都不走龐大黑盒模型的路。</span></li><li><a href="03_%E6%95%B8%E5%AD%B8%E7%B5%90%E6%A7%8B%E5%8C%96ML.html">數學結構化機器學習（幾何、層論、最優傳輸流與奇異學習理論）</a><span class="rs">這個領域不把神經網路當成在平坦歐氏空間裡硬擬合曲線的黑盒。它把對稱群、層論黏合（Sheaf）、拓撲不變量、最優傳輸黎曼幾何、無窮維算子與代數幾何…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a><span class="rs">同倫類型論（HoTT）把三樣東西合而為一：程式／資料型別、邏輯命題／證明、拓撲空間／連續路徑，影響遍及邏輯、計算機科學與幾何學。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a><span class="rs">最優傳輸不是一整塊多項式時間可解的問題，它正好落在 P 與 NP-Hard 的分界上。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a><span class="rs">演化博弈論與文化演化研究的是一群能力有限的個體：沒有全知的理性大腦，也沒有中央設計者。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/21_%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%88%87%E8%AA%9E%E8%A8%80%E5%AD%B8.html">形式語意與語言學：範疇語法、形式分佈語意、組合性與理性言語行為</a><span class="rs">形式語意與語言學研究兩件事：有限的詞彙怎麼靠嚴格的代數結構拼出無限多的精確意義（組合性），以及統計向量空間怎麼和邏輯真值、社會博弈語用（言外之意…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a><span class="rs">經典 Wasserstein 距離的耦合可以偷看未來，也不管因果箭頭的方向。</span></li></ul><p class="more">另有 16 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

@@ -227,6 +227,201 @@
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning</strong>，Kaiyuan Tian, Linbo Qiao, Gongqingjian Jiang, Baihui Liu, Yifu Gao, Shanshan Li
+<ul>
+<li>重點：提出僅需前向推論的特定任務微調資料篩選框架 TAIL，以候選樣本作為脈絡學習示範前後的 teacher-forced 對數似然差異衡量詞元級效用，並依回應詞元對示範的注意力權重加權聚合。在維持或超越基線下游效能的同時，TAIL 於代表性設定達成 7.16 倍篩選加速並減少 51.45% 峰值 GPU 記憶體占用。</li>
+<li>連結：<a href="zotero://select/library/items/HMRGJMTJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.11042" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL</strong>，Yujin Jo, Hyunjik Jo, Yireun Kim, Jinsik Lee, Taesup Kim
+<ul>
+<li>重點：揭示 GRPO 動態採樣僅保留對錯混合群組而對持續混合樣本過度更新的隱性課程效應，並提出以探針 VLM 思考詞元中位長度「response demand」預測此持續性。於 Qwen3-VL-2B-Thinking 匹配更新預算實驗中，高需求池多消耗 1.68 至 2.12 倍生成詞元但保留集 pass@1 增益反較低需求池少 2.17 個百分點；所提出的逆接受率控制器可在相近生成成本下減少目標配比偏差 55% 至 62%，並於 Qwen 與 MiMo-VL（2B–7B）複現。</li>
+<li>連結：<a href="zotero://select/library/items/M9BU38Z3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.09666" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches</strong>，Yanxi Xu, Geng‐Ming Jiang
+<ul>
+<li>重點：揭示 Muon 優化器在資料切換後因正規化與有限次 Newton–Schulz 迭代飽和，使幾何衰減的過時動量仍主導更新範數（佔輸入 31% 卻改變更新 94%）並加劇舊資料遺忘。於已知切換邊界單獨清除 Muon 矩陣動量可在 SmolLM2 與 OLMo-2（360M–7B）上降低終點網頁損失 0.125–0.130 且不傷及新資料學習。</li>
+<li>連結：<a href="zotero://select/library/items/QFP3HQ7N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24791767" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery</strong>，Jingyang Lu, Jingwei Zhang, Jialin Yu, Ting Liu, Huang Xia, Ke Huang
+<ul>
+<li>重點：針對漏洞發現代理的基準洩漏、修復後特異度崩潰與高變異進化過擬合，建構無洩漏成對資料集 PairVuln-Multi/Single 並提出階段解耦假設卡與統計閘門 RSI 外迴圈。強制階段一假設將修復後特異度提升 32.36 個百分點至 75.48%，閘門演化進一步帶來 1.83 個百分點的保留驗證準確率增益。</li>
+<li>連結：<a href="zotero://select/library/items/TP2UZH62" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.06134" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜Bayesian variational inference for mixed data mixture models</strong>，Junyang Wang, James Bennett, Victor P. F. Lhoste, Sarah Filippi
+<ul>
+<li>重點：針對混合連續與類別變數的混合模型在點估計缺乏不確定性量化與 MCMC 擴展性受限之間的兩難，本文推導座標上升變分推論演算法（CAVI）並於模擬實驗與 NHANES 風險因子資料集驗證效果。理論上作者證明 CAVI 變分後驗均值局部收斂至真實參數且與最大概似估計量相差 O(1/n)，並確立變分後驗以 n^(-1/2) 速率向真實參數收縮。</li>
+<li>連結：<a href="zotero://select/library/items/TPTCXWJ5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2507.16545" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Agentes de código, productividad percibida y tiempo medido: resultados heterogéneos y límites de la explicación por verificación (2023–2026) / Coding agents, perceived productivity and measured time: heterogeneous results and limits of the verification hypothesis (2023–2026)</strong>，Santiago Pineda Botero
+<ul>
+<li>重點：這份西英雙語工作論文彙整對照程式碼輔助工具試驗中實測工時與主觀生產力感知的分歧證據：Peng et al.（95 人）測得使用 Copilot 的完成者平均時間縮短 55.8%（95% CI: 21% 至 89%），而 METR（16 名開發者、246 項隨機任務）測得允許 AI 時估計實作時間增加 19%，事後感知卻認為節省 20%。作者提出「驗證覆蓋率」待測假說，並指出組織與基準評測應將活動量、正確性與實質價值分離，避免以審查評論替代品質度量。</li>
+<li>連結：<a href="zotero://select/library/items/XRA7MR3J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24787854" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish</strong>，Anne-Marie Lutgen, Felicia Körner, Alistair Plum, Christoph Purschke, Barbara Plank
+<ul>
+<li>重點：針對自然語言處理常將語言變體視為雜訊而壓縮多樣性的問題，本文以盧森堡語的正字法標準與非標準變體為例，比較不同規模編碼器與不同變體混合比例訓練之分詞器及詞級嵌入對齊表現。研究發現以非平行多樣資料訓練能建立更對齊的嵌入空間，且以高變體語料訓練分詞器有助提升穩健性與下游任務表現；作者並提出對變體更穩健的新盧森堡語編碼器 LUNI。</li>
+<li>連結：<a href="zotero://select/library/items/6QCV86VN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04461" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜DeGMatch: Target-Aware Reasoning Data Selection via Deconfounded Gradient Matching</strong>，Changho Lee, Janghoon Han, Rajdeep Mukherjee, Yeda Song, Lening Nick Cui, Xinya Du
+<ul>
+<li>重點：針對長推理軌跡資料挑選中，候選樣本梯度的主導群體結構容易掩蓋細微目標變異的問題，DeGMatch 先以目標相關性閘門初篩，再將梯度依候選群體平均中心化並移除主導主成分方向後進行模型特定梯度重排。跨數學、科學與程式碼基準測試顯示，DeGMatch 在多種選擇預算、模型家族與規模下均優於啟發式、目標感知與推理專用資料選擇基線。</li>
+<li>連結：<a href="zotero://select/library/items/CIIUBKXJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.24963" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Hidden Cartographer: Hidden State Guided Data Selection for Dual Budgeted Instruction Tuning</strong>，Zixuan Qin, Qi Qin, Erbo Li, Ting Wei, Yifan Sun, Zhaoxin Fan
+<ul>
+<li>重點：針對專業領域標註與微調資源雙重受限的指令微調資料挑選問題，Hidden Cartographer 結合漸進式候選擴展（以隱藏狀態代理迭代挑選未標註樣本進行專家標註並重算訓練動力學以更新代理）與精確圖譜修剪（依精確動力學分數篩選緊湊訓練子集）。在醫療、法律與金融領域實驗中，僅需標註原始資料池的 20% 至 30% 並以 10% 至 15% 子集微調，平均準確率即為所有預算基線中最高。</li>
+<li>連結：<a href="zotero://select/library/items/RH5RMGEP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.25215" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜ViCoR: Estimating Visual Necessity via Counterfactual Residuals for Multimodal Medical Data Selection</strong>，Haotian Gan, Yudong Li, Xintian Li, Jiarui Han, Weidong Tang
+<ul>
+<li>重點：針對醫學視覺語言模型受強語言先驗抑制視覺學習而產生的隱藏分層問題，ViCoR 透過影像依賴的反事實優化殘差估計樣本的視覺必要性，經醫學監督相容性校準後建構兼顧多樣性的微調子集。跨兩款骨幹模型、四個外部泛化基準與一個多疾病強健性基準顯示，ViCoR 挑選的 20% 子集平均表現優於全量微調與其他挑選基線，梯度與擾動審計亦確認影像與證據區域依賴度提升。</li>
+<li>連結：<a href="zotero://select/library/items/5XTPUSCC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.25202" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜ICLHerd: Herding-Based Data Selection for LLMs with In-Context Learning as a Proxy</strong>，Yuqiao Wen, Lili Mou
+<ul>
+<li>重點：針對最大餘弦相似度篩選訓練資料易造成模式尋求偏差的問題，ICLHerd 採用 von Mises-Fisher 核牧群框架平衡模式尋求與模式平均，並以上下文學習作為輕量驗證代理搜尋權衡超參數。實驗結果顯示其整體成效優於既有的 LLM 資料選擇演算法。</li>
+<li>連結：<a href="zotero://select/library/items/8NQ37QPU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.27142" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜NADS: Navigator-Guided Data Selection for Mitigating Catastrophic Forgetting in Fine-Tuning</strong>，Jianhao Zhang, Ou Wu, Yi Du
+<ul>
+<li>重點：為在無原始預訓練資料下緩解單階段微調的災難性遺忘，NADS 先以無正則化微調產出導航模型，利用其與預訓練模型的預測散度評估合成樣本的遺忘感知效用，再經高效效用-多樣性選擇建構蒸餾約束集。實驗顯示 NADS 在維持通用能力與提升新任務表現之間取得更佳平衡並減少篩選計算成本。</li>
+<li>連結：<a href="zotero://select/library/items/KIFMIJQQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.25751" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜When Data Selection Pays for Itself: Fixed-Budget Value, Evidence, and What to Test Next</strong>，Yuxiang Luo, Zhengxuan Zhang, Chen Wang, Zhuowen Liang, Xiaotian Lin, Zechao Chen
+<ul>
+<li>重點：針對去重覆蓋、品質多樣性與目標相關性等資料選擇機制在成本發生階段與可重用產物上的差異，本文主張在固定總計算預算與明確重用條件下評估資料選擇的實用價值。作者整理扣除選擇開銷、計算受限比較與訓練中動態更新選擇器的研究脈絡，界定評估時須釐清的增益來源、成本支付位置、可重用物件及模型或資料池變動時的重測條件。</li>
+<li>連結：<a href="zotero://select/library/items/CAETZZIC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.36110" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Beyond Data Schedule: Fast LLM Pretraining on Data Mixtures by Loss-Reweighting</strong>，Jiazheng Li, Huaqing Zhang, Jing Xu, Tianle Cai, Jingzhao Zhang
+<ul>
+<li>重點：針對多階段 LLM 預訓練易遺忘早期知識的問題，作者在固定資料曝光下發現損失重加權可於單一檢查點超越分階段軌跡的最佳知識與推理表現，並依梯度雜訊分析提出 LARE，透過執行期損失統計的正規化反平方根規則自動平衡各領域權重。於 1.5B 模型（240B tokens）涵蓋知識、數學與程式碼的實驗中，LARE 於五項基準平均領先匹配直接混合基線 7.84 個百分點，其中 GSM8K 提升 17.06 pp、MATH 提升 9.00 pp。</li>
+<li>連結：<a href="zotero://select/library/items/KI9A9548" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.32141" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO</strong>，Qie Sima, Wei Xue, Yike Guo
+<ul>
+<li>重點：ProMix 透過 15M 代理模型與凍結參考模型的分佈強健優化（DRO）學習跨領域資料採樣權重，免除了在大規模 VLA 上重複搜尋權重的 192 GPU-hours 成本，僅需 11 GPU-hours 即可遷移至 7B 模型。在 Open-X Embodiment 9,500 條真實軌跡測試中，平均成功率由 68.4% 提升至 76.2%，最差領域提升 17.1 個百分點，並透過對照實驗釐清了參考模型與熵正則化防止過度悲觀及權重崩塌的作用。</li>
+<li>連結：<a href="zotero://select/library/items/82RURP77" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29873" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce</strong>，Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu
+<ul>
+<li>重點：WeMM-Ecom 推出從 0.8B 稠密到 35B-A3B MoE 的電商多模態模型家族，透過兩階段漸進式電商資料預訓練與結合線上蒸餾、強化學習的混合思考後訓練兼顧專用與通用能力。在 28 項電商基準與 64 項通用基準上均超越同級或更大規模基準模型，且已實際部署於每日十億級請求的 WeChat 業務並開源權重與基準細節。</li>
+<li>連結：<a href="zotero://select/library/items/X7UEHSUV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30662" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜AliceAI-Foundation-80B-A3B-Base</strong>，Nikolay Skachkov, Ekaterina Redina, Maksim Konoplev, Evgenii Uskov, Veronika Zýková, Ivan Tsarikov
+<ul>
+<li>重點：發布總參數量 80B、每詞元啟用約 3B 參數的開源 MoE 基礎模型 AliceAI-Foundation-80B-A3B-Base（Apache 2.0 授權），結合 Kimi Delta Attention、全注意力、Attention Residuals 與 Muon 最佳化器，歷經 17.5 兆詞元預訓練、兩階段上下文擴展及推理與智能體專項訓練，並對 MoE 輸出加入輔助損失以穩定學習率下的訓練，同時指出保留訓練損失作為下游代理指標的限制。模型於 IMO-AnswerBench 達 88.7% pass@8、LiveCodeBench v5-v6 達 82.9% pass@8，並於新發布的俄語基準 WikiWebFacts 與 HardMultiQA 分別取得 86.5% 與 67.9%，高於較大的 DeepSeek-V4-Flash-Base 與 Nemotron-3-Super-120B-A12B-Base。</li>
+<li>連結：<a href="zotero://select/library/items/53RWHZ4G" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34529" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training</strong>，Christopher M. Coovrey, Aniruddha Bora
+<ul>
+<li>重點：在固定 20 個訓練週期協議下（控制訓練遍數，未對齊各架構計算成本），以 SemanticKITTI 真實資料與 VoxelScape 合成資料基準評測九種從深度、語意標籤、入射角與材質反射率重建光達（LiDAR）強度的類神經網路架構，並測試四種架構在 0% 至 100% 七種真實資料混合比例下的表現。純真實資料訓練以 UNet-V2 表現最佳（MAE 0.234、MSE 0.140、PSNR 8.64 dB、SSIM 0.647），而在多組 1% 至 10% 真實資料混合設定中 DDPM 誤差更低，頻譜分析亦呈現不同架構在各頻段的重建差異。</li>
+<li>連結：<a href="zotero://select/library/items/87WQQA9W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.34724" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining</strong>，Simin Fan, Martin Jaggi
+<ul>
+<li>重點：針對線上梯度資料選擇須對每份候選文件執行主模型前向與反向傳播、導致評分成本等同訓練本身的問題，提出與主語言模型同步更新的輕量線性輔助模型 DAiSy，直接從凍結的文件嵌入預測資料效用分數並擬合常規訓練步驟產生的精確梯度效用分數。在英文與多語言 LLM 預訓練實驗中，DAiSy 將候選評分簡化為單一線性變換，且帶來的效益改進能持續保留至指令微調階段。</li>
+<li>連結：<a href="zotero://select/library/items/TZ286HR5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.32294" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Beyond Sample Hardness: Adaptive Data Selection through Learning Dynamics</strong>，Hai Gan, Suorong Yang, Guang Li, Baile Xu, Furao Shen
+<ul>
+<li>重點：針對既有資料選擇偏重靜態樣本難度而忽略訓練動態的問題，提出學習動態感知選擇框架 LeDAS，透過指數移動平均追蹤個別樣本損失以萃取當前難度、持續進步與潛在退化三種信號，再結合情境老虎機 Adaptive Metric Fusion 與有界陳舊補償動態調整優先順序。在 ImageNet-1K 與 LLM 監督式微調實驗中，LeDAS 於 50% 選取比例下達到或超越全資料集訓練表現，並對雜訊與受損資料具備抗性。</li>
+<li>連結：<a href="zotero://select/library/items/JF9JAEPR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.27656" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2026｜ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO</strong>，Qie Sima, Wei Xue, Yike Guo
+<ul>
+<li>重點：針對 Vision-Language-Action（VLA）模型直接混合異質機器人模仿資料易飽和、而全規模分布魯棒最佳化（如 Re-Mix）訓練成本過高的問題，提出以 15M 參數代理模型對凍結參考模型最小化最壞情況超額損失，將學得之領域採樣權重免重調遷移至最高 7B 骨幹，並證實參考模型與熵正則化可避免過度悲觀（無參考模型使平均與最壞領域成功率各降 3.8% 與 14.3%）及權重崩塌。於 9500 條 Open-X Embodiment 片段上，ProMix 將平均成功率由均勻混合的 68.4% 升至 76.2%（最壞領域絕對提升 17.1%），搜尋成本僅 11 GPU-hours（相較 7B 全規模搜尋需 192 GPU-hours）。</li>
+<li>連結：<a href="zotero://select/library/items/HGTI6FPQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29873" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce</strong>，Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu
+<ul>
+<li>重點：發布從 0.8B 稠密至 35B MoE（3B 激活參數）五種規格的電商多模態語言模型家族 WeMM-Ecom，採用逐步提高電商資料比例的兩階段繼續預訓練，以及結合在策略蒸餾與強化學習的混合思考後訓練。在涵蓋八個業務場景的 28 項電商基準與 64 項公開通用基準中，WeMM-Ecom-35B-A3B 超越 Qwen3.8-Flash-Next、HY4 與 DeepSeek-V4.1-Flash，各規模模型在通用基準均優於同尺寸 Qwen3.5 模型，目前每日於微信服務十億級請求並已開源權重與程式碼。</li>
+<li>連結：<a href="zotero://select/library/items/JSKMH5IC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30662" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2026｜The Evolution of Financial Time Series Forecasting: From Classical Econometrics to Temporal Foundation Models and Multimodal LLMs</strong>，Kartik Sirohi
+<ul>
+<li>重點：以容量、適應性與結構可解釋性的三難困境整理六十年金融預測方法演進，並提出嵌入計量約束的 EINNs（Econometrically-Informed Neural Networks）。在 Kenneth French 資料庫 1926–2026 年逾 26,000 筆日資料測試中，零報酬樸素預測優於 AR(1)、TinyLSTM 與 RLS（p &lt; 0.01），PatchTST 與 DLinear 在 24 日視野統計無異，且 EINN 共整合正則項的 MSE 改善僅源自預測變異數崩塌趨近於零，並未學得真實均值回歸結構。</li>
+<li>連結：<a href="zotero://select/library/items/NTZDWVBI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.20944/preprints202506.2416.v4" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜From Podcasts to Dialogue: SFT Data Mixtures, Style, and Response Strategies in a 1.7B Chinese Language Model</strong>，Yihong Liu, Jianxiang Zhang
+<ul>
+<li>重點：從相同檢查點（B158）檢驗 1.7B 中文對話模型在三種播客 SFT 資料比例（26.9%、47.8%、68.5%）與長度對齊對照條件下的變化。經 48 次更新後，驗證損失從 2.5749 降至高比例播客組的 2.5228 與對照組的 2.4877，高比例組於自由續寫（3/4）與固定歷史回覆（1/4）出現未引號問號，而兩位讀者評估 144 筆回覆的線性加權 kappa 僅 0.129–0.151。</li>
+<li>連結：<a href="zotero://select/library/items/358CR55U" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24496497" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li><strong>2026｜Robust LLM Data Selection via Content-Invariant Gradient Attribution</strong>，Jia Gu, Liang Pang, Huawei Shen
+<ul>
+<li>重點：針對全域梯度資料歸因對措辭與格式等表層細節敏感的問題，提出 CIGA 框架，先篩選對歸因有貢獻且在語意不變表層擾動下穩定的網路層以濾除格式雜訊，再將梯度訊號與輸入語意表徵動態融合。多項基準測試顯示其能產出更穩定的資料排序、提升下游表現並降低歸因成本。</li>
+<li>連結：<a href="zotero://select/library/items/PUEGITDM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.36755" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Perturbation-Based Data Selection for Medical Question Answering</strong>，Yuexin Wu, Dayou Yu, Vasile Rus
+<ul>
+<li>重點：對醫療問答模型最後一層區塊表徵施加高斯擾動，從預測翻轉頻率與未翻轉邊際收縮建構 RSP 與 RSP-Drop 兩種資料選擇規則，並僅依題目與選項進行篩選。在 MedGemma-4B 五項醫療問答集預算 128 設定下平均 Macro-F1 達 47.55 與 48.28（優於隨機抽樣的 45.11），但表現隨資料集與預算變動，且熵預篩選並非一致有益。</li>
+<li>連結：<a href="zotero://select/library/items/2C6HTKSM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.33440" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2026｜LACS: Distribution-Sensitive Label-Agnostic Confidence Selection for Dynamic Data Pruning</strong>，Heejin Choi
@@ -280,9 +475,9 @@
 </ul>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-08577994">在地圖上查看</a><div class="rg"><h3>相關<span class="n">14</span></h3><ul><li><a href="10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17A_%E9%A0%90%E8%A8%93%E7%B7%B4%E8%B3%87%E6%96%99%E7%AF%A9%E9%81%B8%E3%80%81%E5%8E%BB%E9%87%8D%E8%88%87%E5%8B%95%E6%85%8B%E9%85%8D%E6%AF%94%E6%9C%80%E4%BD%B3%E5%8C%96.html">預訓練資料篩選、去重與動態配比最佳化</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17B_%E5%90%88%E6%88%90%E8%B3%87%E6%96%99%E7%94%9F%E6%88%90%E3%80%81%E6%A8%A1%E5%9E%8B%E5%9D%8D%E7%B8%AE%E8%88%87%E8%87%AA%E8%88%89%E6%93%B4%E5%B1%95%E9%82%8A%E7%95%8C.html">合成資料生成、模型坍縮與自舉擴展邊界</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a><span class="rs">認識邏輯與信念修正是一套形式微積分，刻畫兩件事：誰知道誰知道什麼（高階心智理論 Theory of Mind），以及新證據和舊世界觀衝突時，理性…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li></ul><p class="more">另有 2 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-08577994">在地圖上查看</a><div class="rg"><h3>相關<span class="n">18</span></h3><ul><li><a href="10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17A_%E9%A0%90%E8%A8%93%E7%B7%B4%E8%B3%87%E6%96%99%E7%AF%A9%E9%81%B8%E3%80%81%E5%8E%BB%E9%87%8D%E8%88%87%E5%8B%95%E6%85%8B%E9%85%8D%E6%AF%94%E6%9C%80%E4%BD%B3%E5%8C%96.html">預訓練資料篩選、去重與動態配比最佳化</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17B_%E5%90%88%E6%88%90%E8%B3%87%E6%96%99%E7%94%9F%E6%88%90%E3%80%81%E6%A8%A1%E5%9E%8B%E5%9D%8D%E7%B8%AE%E8%88%87%E8%87%AA%E8%88%89%E6%93%B4%E5%B1%95%E9%82%8A%E7%95%8C.html">合成資料生成、模型坍縮與自舉擴展邊界</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31_%E8%AA%8D%E8%AD%98%E9%82%8F%E8%BC%AF%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識邏輯與信念修正</a><span class="rs">認識邏輯與信念修正是一套形式微積分，刻畫兩件事：誰知道誰知道什麼（高階心智理論 Theory of Mind），以及新證據和舊世界觀衝突時，理性…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44_%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E6%BD%9B%E5%9C%A8%E6%B8%AC%E9%87%8F%E8%88%87%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2.html">心理計量、潛在測量與網絡因果外溢</a><span class="rs">經驗科學無法直接讀取「能力、焦慮、制度效果」等潛在變量，且個體之間存在社會與空間網絡外溢、研究者之間存在資料清洗與模型選擇自由度；本領域建立潛在…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li></ul><p class="more">另有 6 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

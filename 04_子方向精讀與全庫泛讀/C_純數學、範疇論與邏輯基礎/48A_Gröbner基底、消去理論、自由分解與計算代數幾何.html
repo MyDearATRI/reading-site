@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>48A｜Gröbner基底、消去理論、自由分解與計算代數幾何 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-7fd0f403" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="48agröbner基底消去理論自由分解與計算代數幾何">48A｜Gröbner基底、消去理論、自由分解與計算代數幾何</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 166 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a>
+同領域子方向：<a class="wl" href="48B_%E8%83%9E%E8%85%94%E5%B1%A4%E8%AB%96%E3%80%81%E5%B1%A4%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E8%88%87%E5%B1%80%E9%83%A8%E5%88%B0%E5%85%A8%E5%9F%9F%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8A%E5%90%8C%E8%AA%BF%E9%9A%9C%E7%A4%99.html">胞腔層論、層拉普拉斯與局部到全域一致性上同調障礙</a> · <a class="wl" href="48C_%E4%BB%A3%E6%95%B8%E8%B3%87%E6%96%99%E5%BA%ABC-Sets%E3%80%81%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1Operad%E7%B5%84%E5%90%88%E8%88%87%E7%B5%84%E5%90%88%E5%BC%8F%E8%B3%BD%E5%B1%80%E5%AF%A6%E4%BD%9C.html">代數資料庫C-Sets、開放動力系統Operad組合與組合式賽局實作</a>
+跨領域關聯子方向：<a class="wl" href="13C_%E5%87%9D%E8%81%9A%E5%B1%A4%E5%B0%8E%E5%87%BA%E7%AF%84%E7%96%87%E3%80%81%E9%9B%99%E6%9C%89%E7%90%86%E5%B9%BE%E4%BD%95%E8%88%87%E7%A8%9C%E6%9F%B1%E4%B8%8A%E5%90%8C%E8%AA%BF.html">凝聚層導出範疇、雙有理幾何與稜柱上同調</a> · <a class="wl" href="11B_%E9%AB%98%E9%9A%8ETopos%E3%80%81%E7%A9%A9%E5%AE%9A%E7%84%A1%E7%AA%AE%E7%AF%84%E7%96%87%E3%80%81t%E7%B5%90%E6%A7%8B%E8%88%87%E7%84%A1%E7%AA%AEOperad.html">高階Topos、穩定無窮範疇、t結構與無窮Operad</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05A_%E4%BA%92%E5%8B%95%E5%BC%8F%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E%E5%99%A8Lean%E3%80%81Isabelle%E8%88%87Coq%E7%A5%9E%E7%B6%93%E5%B0%8E%E8%88%AA.html">互動式定理證明器Lean、Isabelle與Coq神經導航</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A506_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E3%80%81%E6%9D%8E%E7%BE%A4%E7%AE%97%E5%AD%90%E7%B8%AE%E6%94%BE%E8%88%87%E5%B9%BE%E4%BD%95%E8%A4%87%E9%9B%9C%E5%BA%A6%E7%90%86%E8%AB%96GCT.html">代數幾何、李群算子縮放與幾何複雜度理論 GCT（矩映射、不變量環與積和式分離）</a> · <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a>
+科學庫與課程章節：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S36_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%96%8B%E6%94%BE%E5%8B%95%E5%8A%9B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與開放動力系統</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M54_%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%EF%BC%88Atiyah%E2%80%93Macdonald%EF%BC%89.html">交換代數</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M59_%E6%A6%82%E5%BD%A2%E8%AB%96%EF%BC%88Vakil%EF%BC%89.html">概形論</a> · <a class="wl" href="../../NOTES/01_%E6%95%B8%E5%AD%B8/M-S31_%E5%B9%BE%E4%BD%95%E8%88%87%E4%BB%A3%E6%95%B8%E8%A4%87%E9%9B%9C%E5%BA%A6.html">幾何與代數複雜度</a></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向構成 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a> 的非線性代數計算核心，涵蓋多項式理想錐分解與 Gröbner 基底最壞雙指數次數界、基於合衝簽章的 <code>F5</code> 半正則複雜度分析、牛頓多胞形 Minkowski 和與狀態多胞形、多項式數值同倫延拓、圖二階子式與停車函數合衝分解、對稱 Operad 的置換 Gröbner 基底，以及現代 Transformer 對符號基底約化的神經學習。</p>
+</aside>
+<ul>
+<li>核心問題：給定多變數多項式集合 <span class="math inline">F = \{f_1, \dots, f_m\} \subset K[x_1, \dots, x_n]</span>，單純拿原生成元做多項式長除法，餘式會隨除式排列順序改變而無法唯一判定理想隸屬 <span class="math inline">f \in \langle F \rangle</span>。Buchberger 引入 Gröbner 基底解決了唯一正規形與變數消去問題，但隨即引出三個根本挑戰：一般理想基底次數上限有多高、常見超定系統如何避開冗餘零約化並估計時間複雜度，以及當高維非交換代數結構（如 Operad）或大規模實數系統超出純交換符號演算法負荷時該如何推廣。</li>
+<li>直覺模型：把一組非線性多項式生成元想成山谷裡歪斜交錯的反射鏡，直接投球下去路徑會依碰撞順序而變；求 Gröbner 基底就像把這些鏡子補齊成一組無死角的階梯漏斗，任何多項式滾到底部的殘留標準單項式都唯一確定。如果想知道同一個理想在「所有可能的單項式排序」下會出現多少種不同漏斗，可以把每個排序壓成多面體扇區（狀態多胞形與 Minkowski 和）；而當符號漏斗在十幾個實變數上體積過大時，數值同倫延拓則改從旁邊一組已知解的簡單方程出發，沿連續變形軌道把每一顆解追蹤到位。</li>
+<li>分階段閱讀路線：第一階段先讀 Dubé（1990）的理想錐分解與次數上界以及 Gritzmann 與 Sturmfels（1993）的多胞形 Minkowski 和與泛 Gröbner 基底關聯，建立多項式理想的組合骨架與複雜度直覺。第二階段讀 Faugère, Bardet 與 Salvy（2004）對半正則序列與 <code>F5</code> 正則度的漸近分析，並對照 Li（1997）的多變數多項式數值同倫延拓法。第三階段讀 Postnikov 與 Shapiro（2004）的圖停車函數與單項式理想合衝變形、Ohtani（2011）的圖二階子式雙項式理想分解、Dotsenko 與 Khoroshkin（2010）的 Operad Gröbner 基底，以及 Kera 等人（2024）的 Transformer 逆向資料生成與 Gröbner 基底學習。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;多項式理想組合結構：Dubé (1990) 錐分解與雙指數次數界&quot;] --&gt; B[&quot;多面體幾何與泛基底：Gritzmann-Sturmfels (1993) Minkowski 和複雜度與動態 Gröbner 基底&quot;]
+    A --&gt; C[&quot;矩陣化演算法與數值對偶：Faugère et al. (2004) 半正則序列 F5 正則度 vs. Li (1997) 多面體同倫延拓&quot;]
+    B --&gt; D[&quot;組合交換代數與自由分解：Postnikov-Shapiro (2004) 圖生成樹停車函數合衝與 Ohtani (2011) 二階子式路徑基底&quot;]
+    C --&gt; E[&quot;高階代數與神經符號延伸：Dotsenko-Khoroshkin (2010) 置換 Operad Gröbner 基底與 Kera et al. (2024) Transformer 逆向資料學習&quot;]
+    D --&gt; E
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>S-多項式合衝消去、錐分解次數界與 <code>F5</code> 半正則正則度（Syzygy Criterion, Degree Bounds &amp; <code>F5</code> Complexity）</strong></p>
+<ul>
+<li>直覺理解：在 Buchberger 演算法中，兩個多項式 <span class="math inline">f_i, f_j</span> 首項的最小公倍式若從兩邊消去後產生新的非零餘式（S-多項式約化），就必須補進基底以修復局部合流性。但大量 S-多項式其實源自平凡合衝關係 <span class="math inline">f_j f_i - f_i f_j = 0</span>，白白耗費高斯消去時間。Faugère 的 <code>F5</code> 演算法為每個多項式貼上生成元索引簽章，在組裝 Macaulay 矩陣前直接攔截所有由既有合衝導出的冗餘列。</li>
+<li>機制或核心表達式：固定單項式良序 <span class="math inline">\prec</span>，對 <span class="math inline">f, g \in K[x_1, \dots, x_n]</span> 定義 <span class="math inline">S(f,g) = \frac{\mathrm{lcm}(\mathrm{LM}(f), \mathrm{LM}(g))}{\mathrm{LT}(f)}f - \frac{\mathrm{lcm}(\mathrm{LM}(f), \mathrm{LM}(g))}{\mathrm{LT}(g)}g</span>；Buchberger 判準指出 <span class="math inline">G</span> 為 Gröbner 基底若且唯若對所有 <span class="math inline">g_i, g_j \in G</span> 皆有 <span class="math inline">\overline{S(g_i, g_j)}^G = 0</span>。在最壞複雜度端，Dubé（1990）利用標準錐分解證明若生成元最大總次數為 <span class="math inline">d</span>，簡約 Gröbner 基底元素的次數受限於：
+<div class="math inline">\deg(g) \le 2\left(\frac{d^2}{2} + d\right)^{2^{n-1}}</div>
+而在一般超定半正則齊次系統 <span class="math inline">f_1, \dots, f_m</span>（次數 <span class="math inline">d_1, \dots, d_m</span>，<span class="math inline">m &gt; n</span>）中，Faugère, Bardet 與 Salvy（2004）證明在達到正則度 <span class="math inline">d_{\mathrm{reg}}</span>（即 Hilbert 級數比值 <span class="math inline">\prod_{i=1}^m (1 - z^{d_i}) / (1 - z)^n</span> 首個非正係數之次數）之前不存在非平凡新合衝，<code>F5</code> 在階數 <span class="math inline">\le d_{\mathrm{reg}}</span> 生成的 Macaulay 矩陣皆為滿列秩，總運算複雜度由階數 <span class="math inline">d_{\mathrm{reg}}</span> 矩陣線性代數主導，約為 <span class="math inline">\mathcal{O}\left(\binom{n + d_{\mathrm{reg}} - 1}{d_{\mathrm{reg}}}^\omega\right)</span>（<span class="math inline">\omega</span> 為矩陣乘法指數）。</li>
+<li>能做到什麼，代價是什麼：清楚區分了病態理想（Mayr–Meyer 雙指數下界）與隨機／密碼學典型超定系統（單指數或次指數漸近正則度）的真實計算成本，支撐 <code>Macaulay2</code>、<code>Singular</code> 與 <code>OSCAR</code> 的底層引擎。代價是消去字典序（lex order）的基底規模通常遠大於分次反字典序（grevlex），實務上須先算 grevlex 基底再以 FGLM 或 Gröbner walk 轉換單項式序。</li>
+</ul>
+</li>
+<li>
+<p><strong>牛頓多胞形同倫、組合合衝分解與高階／神經推廣（Polyhedral Homotopy, Combinatorial Syzygies &amp; Operadic / Neural Extensions）</strong></p>
+<ul>
+<li>直覺理解：多項式的稀疏支撐集（哪些單項式係數非零）決定了一個凸牛頓多胞形。把幾個多項式相乘對應它們牛頓多胞形的 Minkowski 和，而稀疏方程組在非零複數環面上的孤立解個數精確等於這些牛頓多胞形的混合體積（Bernstein–Kushnirenko–Khovanskii 定理）。當研究對象從交換多項式換成帶對稱群置換的樹狀複合運算（Operad）時，只要把對稱群作用攤平為保序置換（shuffle operads），就能重新給樹單項式排定全序並執行 Buchberger 約化。</li>
+<li>機制或核心表達式：在數值端，Li（1997）闡述多面體同倫 <span class="math inline">H(\mathbf{x}, t) = \mathbf{0}</span>（<span class="math inline">t: 0 \to 1</span>）透過對牛頓多胞形做隨機提升細分找出混合胞腔（mixed cells），使必須追蹤的同倫路徑數從古典 Bézout 數 <span class="math inline">\prod_{i=1}^n d_i</span> 降至精確混合體積 <span class="math inline">\mathcal{MV}(Q_1, \dots, Q_n)</span>；Gritzmann 與 Sturmfels（1993）則證明在固定維度 <span class="math inline">d</span> 下計算 <span class="math inline">k</span> 個頂點數至多 <span class="math inline">n</span> 之凸多胞形 Minkowski 和具多項式時間演算法，藉此偵測理想隨權重向量變化的所有 Gröbner 基底扇。在組合自由分解端，Postnikov 與 Shapiro（2004）對有限圖 <span class="math inline">G</span> 構造單項式理想 <span class="math inline">M_G</span> 與線性型高次冪理想 <span class="math inline">I_G</span>，證明兩商代數維數皆等於 <span class="math inline">G</span> 的生成樹總數，標準單項式基底一一對應 <span class="math inline">G</span>-停車函數（<span class="math inline">G</span>-parking functions），且其最小自由分解由胞腔複形顯式給出。在機器學習端，Kera 等人（2024）利用簡約 Gröbner 基底 <span class="math inline">G</span> 左乘隨機上三角幺模多項式矩陣 <span class="math inline">U \in \mathrm{GL}_s(K[x])</span> 及置換矩陣 <span class="math inline">P</span>，構造滿足 <span class="math inline">\langle P U G \rangle = \langle G \rangle</span> 的非基底輸入集 <span class="math inline">F = P U G</span>，使 Transformer 直接學習 <span class="math inline">F \mapsto G</span> 的符號映射。</li>
+<li>能做到什麼，代價是什麼：將多面體凸幾何、圖論生成樹與交換代數自由分解緊密扣合，並將 Gröbner 機器推展至無窮維同調 Operad（Dotsenko &amp; Khoroshkin, 2010）與神經序列學習。代價是數值同倫遇到重根奇異解時需做高精確度局部去奇異化（endgame），而神經序列模型輸出的候選基底仍須經 Buchberger S-多項式檢驗器做確定性驗證。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>為何實務上做變數消去時，幾乎不直接用純字典序（lex）跑 Buchberger 演算法，而改採「先算 grevlex 再轉序」</strong>：請從基底次數增長與牛頓狀態多胞形直覺說明原因。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>純字典序為了強行消去前段變數、將最後一個變數壓成單變數消去多項式（其次數可達解個數 Bézout 界 <span class="math inline">\prod d_i</span> 甚至更高），會在中間約化步驟產生高次數與巨量有理數係數膨脹。相對地，分次反字典序（grevlex）優先壓低總次數，在一般座標下對應正則度最低、基底最精簡的扇區（Bayer–Stillman 性質，且契合 Faugère et al., 2004 的半正則正則度界）。對於零維理想，先以 <code>F4</code>/<code>F5</code> 快速算出 grevlex 基底，使商空間 <span class="math inline">K[x]/I</span> 成為已知有限維向量空間，再用純線性代數基底變換（FGLM）或沿狀態多胞形法向扇（Gritzmann &amp; Sturmfels, 1993）跨越牆面走到 lex 扇區，整體複雜度遠低於直接跑 lex 約化。</p>
+</details>
+<ol start="2">
+<li><strong>為何訓練神經網路學 Gröbner 基底時不能「隨機抽幾條多項式 <span class="math inline">F</span>，再呼叫代數系統算出對應基底 <span class="math inline">G</span> 當標籤」</strong>：Kera 等人（2024）指出的正向資料生成陷阱是什麼，逆向構造如何解決它？</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>若在多項式空間中獨立隨機抽樣生成元 <span class="math inline">F = (f_1, \dots, f_s)</span>（特別是非齊次系統），一來當 <span class="math inline">s &gt; n</span> 時極高機率生成單位理想 <span class="math inline">G = \{1\}</span>（退化平凡標籤），二來當解集非空時正向算出的簡約 Gröbner 基底 <span class="math inline">G</span> 常出現項數暴增與有理係數分子分母位數爆炸，導致輸出序列遠超 Transformer 上下文上限或耗盡資料生成時間。反過來先受控抽樣具有乾淨形狀（例如符合目標解結構或單項式梯形）的簡約 Gröbner 基底 <span class="math inline">G</span>，再左乘行列式為非零常數的多項式幺模矩陣產生 <span class="math inline">F = P U G</span>，就能百分之百保證 <span class="math inline">\langle F \rangle = \langle G \rangle</span>、非退化且輸入輸出序列長度與係數規模完全可控。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>非對稱與對稱 Operad 上有限 Gröbner 基底的存在性與可判定性</strong>：Dotsenko 與 Khoroshkin（2010）透過置換 Operad（shuffle operads）成功避開對稱群作用破壞單項式序單調性的障礙，讓二次 Operad 的 Koszul 性可由二次 Gröbner 基底直接判定；然而不同於交換多項式環滿足 Hilbert 基底定理（任何理想皆有有限生成元與有限 Gröbner 基底），自由置換 Operad 中的理想一般不滿足諾特條件，固定呈現的對稱 Operad 在所有容許排序下是否都不存在有限 Gröbner 基底仍是精細的代數難題。</li>
+<li><strong>超定代數系統的 Fröberg 猜想與實數域複雜度落差</strong>：Faugère 等人（2004）對半正則序列複雜度的精確漸近估計建立在一般係數下 Hilbert 級數呈現預期截斷形式的前提上（與交換代數著名的 Fröberg 猜想緊密相關）；當代數方程組來自具高度組合對稱性的圖論（如 Ohtani, 2011 的二階子式理想）或機器學習權重多項式時，系統往往嚴重偏離一般半正則假設，需要專門針對稀疏雙項式或行列式結構設計專屬分解演算法。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>圖二階子式雙項式理想與代數統計條件獨立模型（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a>）</strong>：離散隨機變數的條件獨立關係 <span class="math inline">X \perp Y \mid Z</span> 在聯合機率表上恰好等價於對應機率矩陣的所有二階子式（<span class="math inline">2</span>-minors）為零；Ohtani（2011）以圖路徑構造二階子式理想 Gröbner 基底與準素分解的方法，可直接對應代數統計中構造條件獨立列聯表 MCMC 馬可夫基底（Markov bases）與分析隱變數奇異邊界。</li>
+<li><strong>停車函數、沙堆模型與最小自由分解（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a>）</strong>：Postnikov 與 Shapiro（2004）證明圖單項式商代數的標準單項式即為 <span class="math inline">G</span>-停車函數，而停車函數又與統計物理中的阿貝爾沙堆自組織臨界模型（Abelian sandpile recurrent configurations）雙射對應，將組合交換代數的 Betti 數直接連向離散拉普拉斯算子與複雜網路臨界態。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-the-structure-of-polynomial-ideals-and-gröbner-bases1990">1. The Structure of Polynomial Ideals and Gröbner Bases（1990）</h4>
+<ul>
+<li>作者與出處：Thomas W. Dubé · <em>SIAM Journal on Computing</em></li>
+<li>核心問題：多項式理想 Gröbner 基底的最高次數上界過去仰賴複雜的代數幾何技巧且常數鬆散，能否僅用建設性的組合分解給出不依賴係數體特徵的緊緻上界。</li>
+<li>關鍵做法：引入多項式理想的標準錐分解（cone decomposition）與 Hilbert 函數計數不變量，以純組合歸納推導出 <span class="math inline">n</span> 變數、生成元最高 <span class="math inline">d</span> 次理想的簡約 Gröbner 基底次數上界 <span class="math inline">2(d^2/2 + d)^{2^{n-1}}</span>。</li>
+<li>跨領域啟發：成為理論計算機科學分析代數理想隸屬問題（EXPSPACE 完全性）與證明複雜度下界的標準代數引理。</li>
+<li>連結：<a href="zotero://select/library/items/VR6W65PC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/0219053" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-minkowski-addition-of-polytopes-computational-complexity-and-applications-to-gröbner-bases1993">2. Minkowski Addition of Polytopes: Computational Complexity and Applications to Gröbner Bases（1993）</h4>
+<ul>
+<li>作者與出處：Peter Gritzmann, Bernd Sturmfels · <em>SIAM Journal on Discrete Mathematics</em></li>
+<li>核心問題：計算 <span class="math inline">k</span> 個凸多胞形 Minkowski 和的精確複雜度隨空間維度與表示法（頂點對比超平面）如何變化，又如何決定一個多項式理想跨所有單項式序的 Gröbner 基底個數。</li>
+<li>關鍵做法：證明固定維度下多胞形 Minkowski 和的多項式時間可解性與變動維度下的困難度，並將牛頓多胞形的 Minkowski 和應用於動態 Gröbner 基底偵測與泛 Gröbner 基底（universal Gröbner basis）構造。</li>
+<li>跨領域啟發：開啟多面體幾何與計算交換代數合流（連向熱帶幾何與 <code>Polymake</code>／<code>OSCAR</code> 計算生態）。</li>
+<li>連結：<a href="zotero://select/library/items/ZJVIBFQA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/0406019" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-numerical-solution-of-multivariate-polynomial-systems-by-homotopy-continuation-methods1997">3. Numerical solution of multivariate polynomial systems by homotopy continuation methods（1997）</h4>
+<ul>
+<li>作者與出處：T.Y. Li · <em>Acta Numerica</em></li>
+<li>核心問題：當多項式方程組的變數與次數使符號消去演算法遭遇記憶體與係數爆炸時，如何數值穩定且不遺漏地求出全部孤立複數解。</li>
+<li>關鍵做法：系統闡述古典線性同倫、乘積 Bézout 同倫與突破稀疏瓶頸的多面體（polyhedral）同倫延拓演算法，透過牛頓多胞形混合體積精確匹配稀疏系統根數並給出預測與校正（predictor–corrector）路徑追蹤實作細節。</li>
+<li>跨領域啟發：成為機器人機構運動學、電力潮流均衡與賽局納許均衡數值求解的主力方法。</li>
+<li>連結：<a href="zotero://select/library/items/PWTG926D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0962492900002749" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-on-the-complexity-of-gröbner-basis-computation-of-semi-regular-overdetermined-algebraic-equations2004">4. On the complexity of Gröbner basis computation of semi-regular overdetermined algebraic equations（2004）</h4>
+<ul>
+<li>作者與出處：Jean‐Charles Faugère, Magali Bardet, Bruno Salvy · <em>Academic Venue (INRIA / MEGA)</em></li>
+<li>核心問題：超定多項式方程組在代數攻擊與工程中極為普遍，經典最壞雙指數界遠高於實際計算經驗，如何嚴格刻畫 <code>F5</code> 演算法在一般超定系統上的真實漸近複雜度。</li>
+<li>關鍵做法：將交換代數的正則序列概念推廣為超定「半正則序列」，證明 <code>F5</code> 在正則度以下完全消除平凡合衝零約化，並利用鞍點複分析導出不同方程數與變數數比例下的正則度漸近公式。</li>
+<li>跨領域啟發：直接決定後量子多變數公鑰密碼（MQ 問題）與零知識證明算術雜湊函數的安全參數選取基準。</li>
+<li>連結：<a href="zotero://select/library/items/KQ6PPKIA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://www-polsys.lip6.fr/~jcf/Papers/43BF.pdf" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-gröbner-bases-for-operads2010">5. Gröbner bases for operads（2010）</h4>
+<ul>
+<li>作者與出處：Vladimir Dotsenko, Anton Khoroshkin · <em>Duke Mathematical Journal</em></li>
+<li>核心問題：對稱 Operad 因帶有對稱群置換作用，自由對稱 Operad 上的樹單項式無法直接賦予相容於合成運算的全序，阻礙 Buchberger 演算法推廣。</li>
+<li>關鍵做法：在有標記集合族範疇上引入置換合成（shuffle composition）么半結構，證明忘卻對稱性至置換 Operad 保持底層向量空間與同調性質，進而建立完整的 Operad 鑽石引理、Buchberger 演算法與二次 Koszul 判準。</li>
+<li>跨領域啟發：為 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 與數學物理中的李代數、Poisson 與同倫代數 Operad 提供可上機驗算的同調代數工具。</li>
+<li>連結：<a href="zotero://select/library/items/78CUTPPI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0812.4069" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-transformer-grokking-gröbner-bases2024">6. Transformer Grokking Gröbner Bases（2024）</h4>
+<ul>
+<li>作者與出處：Hiroshi Kera, Yuki Ishihara, Yuta Kambe, Tristan Vaccon, Kazuhiro Yokoyama · <em>NeurIPS 2024 / Computational Commutative Algebra</em></li>
+<li>核心問題：訓練深度序列模型處理非線性符號代數時，如何克服隨機多項式理想資料退化與基底係數爆炸問題，並檢驗 Transformer 能否學會 Buchberger 消去結構。</li>
+<li>關鍵做法：設計從零維或指定形狀簡約 Gröbner 基底出發、乘上幺模上三角多項式變換逆向合成非基底生成集的數學保證演算法，訓練 Transformer 並在訓練後期觀察到準確率躍升的泛化（grokking）行為。</li>
+<li>跨領域啟發：開闢神經符號交換代數新路線，其逆向代數不變量資料合成法可直接借鏡至定理證明與符號積分資料集建構。</li>
+<li>連結：<a href="zotero://select/library/items/KT6MA74K" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2311.12904" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-8-篇">G5｜本子方向全量文獻泛讀清單（共 8 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>以下完整列出本子方向收錄的全部 8 篇文獻（含開放存取 PDF 4 篇），每篇均附真實 Zotero 條目直達連結。泛讀時掃描標題後的一句話重點；想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-奠基經典專著與核心演進7-篇">A. 奠基經典、專著與核心演進（7 篇）</h3>
+<ul>
+<li><strong>2004｜On the complexity of Gröbner basis computation of semi-regular overdetermined algebraic equations</strong>，Jean‐Charles Faugère, Magali Bardet et al.（<em>Academic Venue</em>，234 引）：將正則序列推廣至超定代數方程組提出半正則序列概念，精確分析 <code>F5</code> 演算法行為並導出正則度（degree of regularity）的漸近複雜度估計。 <a href="zotero://select/library/items/KQ6PPKIA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://www-polsys.lip6.fr/~jcf/Papers/43BF.pdf" rel="noopener">官方連結</a></li>
+<li><strong>1997｜Numerical solution of multivariate polynomial systems by homotopy continuation methods</strong>，T.Y. Li（<em>Acta Numerica</em>，233 引）：系統綜述求解多變數多項式系統全部孤立根的同倫延拓數值方法，重點闡明稀疏牛頓多胞形同倫與混合體積根數界以克服傳統消去法的維度瓶頸。 <a href="zotero://select/library/items/PWTG926D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0962492900002749" rel="noopener">官方連結</a></li>
+<li><strong>1993｜Minkowski Addition of Polytopes: Computational Complexity and Applications to Gröbner Bases</strong>，Peter Gritzmann, Bernd Sturmfels（<em>SIAM Journal on Discrete Mathematics</em>，227 引）：分析 <span class="math inline">\mathbb{R}^d</span> 中多個凸多胞形在頂點或超平面表示下計算 Minkowski 和的複雜度，並將固定維度多項式時間演算法應用於牛頓多胞形與 Gröbner 基底偵測。 <a href="zotero://select/library/items/ZJVIBFQA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/0406019" rel="noopener">官方連結</a></li>
+<li><strong>1990｜The Structure of Polynomial Ideals and Gröbner Bases</strong>，Thomas W. Dubé（<em>SIAM Journal on Computing</em>，210 引）：引入多項式理想的標準錐分解結構，僅用組合計數方法證出多項式理想 Gröbner 基底元素總次數的緊緻雙指數上界。 <a href="zotero://select/library/items/VR6W65PC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/0219053" rel="noopener">官方連結</a></li>
+<li><strong>2011｜Graphs and Ideals Generated by Some 2-Minors</strong>，Masahiro Ohtani（<em>Communications in Algebra</em>，201 引）：研究由有限圖邊集對應之 <span class="math inline">2\times n</span> 未定元矩陣二階子式所生成的理想 <span class="math inline">I_G</span>，以圖上路徑集合顯式構造其 Gröbner 基底並求出準素分解。 <a href="zotero://select/library/items/GBZC2VNC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0911.2549" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Trees, parking functions, syzygies, and deformations of monomial ideals</strong>，Alexander Postnikov, Boris Shapiro（<em>Transactions of the American Mathematical Society</em>，196 引）：針對有限圖構造維數皆等於圖生成樹數目的單項式商代數與線性型冪商代數，證明其線性基底對應 <span class="math inline">G</span>-停車函數並由胞腔複形給出最小自由分解合衝。 <a href="zotero://select/library/items/T8CZ6VK4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/math/0301110" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Gröbner bases for operads</strong>，Vladimir Dotsenko, Anton Khoroshkin（<em>Duke Mathematical Journal</em>，190 引）：在集合族範疇上定義置換合成構造置換 Operad（shuffle operads），發展 Operad 版本的 Bergman 鑽石引理與 Buchberger 演算法以有效判定對稱 Operad 的同調性質。 <a href="zotero://select/library/items/78CUTPPI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0812.4069" rel="noopener">官方連結</a></li>
+</ul>
+<h3 id="b-20232026-近期推進與前沿文獻1-篇">B. 2023–2026 近期推進與前沿文獻（1 篇）</h3>
+<ul>
+<li><strong>2024｜Transformer Grokking Gröbner Bases</strong>，Hiroshi Kera, Yuki Ishihara et al.（<em>NeurIPS 2024 / Computational Commutative Algebra</em>）：提出基於幺模變換的逆向資料集生成演算法，在計算交換代數中訓練神經序列模型直接執行多項式理想 Buchberger Gröbner 基底計算並實現精確泛化。 <a href="zotero://select/library/items/KT6MA74K" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2311.12904" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-7fd0f403">在地圖上查看</a><div class="rg"><h3>相關<span class="n">5</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/48_%E8%A8%88%E7%AE%97%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%E3%80%81%E8%83%9E%E8%85%94%E5%B1%A4%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E7%B5%84%E5%90%88%E5%8B%95%E6%85%8B%E7%B3%BB%E7%B5%B1.html">計算交換代數、胞腔層上同調與組合動態系統</a><span class="rs">這個領域將交換代數、層上同調與範疇論轉化為可在電腦上精確執行與組合的代數演算法：以 Gröbner 基底、自由分解與多項式同倫延拓求解非線性代數…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a><span class="rs">從稀疏、含噪的觀測反推無窮維的隱藏物理場，是病態的不適定問題。貝氏逆問題把它改寫成函數空間上對先驗測度的平滑加權更新，測度傳輸則用確定性最優傳輸…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a><span class="rs">經典 Wasserstein 距離的耦合可以偷看未來，也不管因果箭頭的方向。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a><span class="rs">兩個物件「以哪一種方式同構」（見證路徑、路徑之間的變形，乃至無窮階相容性），在數學裡到處出現，傳統集合論卻把它抹平。</span></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

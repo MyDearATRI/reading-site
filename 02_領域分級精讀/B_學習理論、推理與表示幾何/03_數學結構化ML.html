@@ -242,6 +242,201 @@ Lu et al.（DeepONet, 2019）則用分支網路（Branch Net 編碼輸入函數�
 </details>
 <h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
 <!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜When Artificial Intelligence Meets Molecular Simulation: A New Paradigm for Therapeutic Protein and Peptide Design</strong>，Xu Wu, Yongjian Huang, Han Benson Li, Wei Fu
+<ul>
+<li>重點：綜述將人工智慧與分子模擬整合為單一治療性蛋白與胜肽設計管線的四項技術支柱，涵蓋結構預測、protein–peptide 與 protein–ligand 幾何深度學習交互建模、擴散與流匹配從頭設計，以及機器學習位能面與加速稀有事件取樣。文中報告生成架構已產出次奈莫耳親和力蛋白結合體與對 Escherichia coli 預測準確率逾 92% 的抗菌胜肽，並檢視約 18 個月推進至第 2a 期的 TNIK 抑制劑 INS018_055 與胜肽穿膜遞送及物理一致性瓶頸。</li>
+<li>連結：<a href="zotero://select/library/items/54FESBTF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.26434/chemrxiv.15013541/v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Sheaf-Based Geometric Transport for Structure-Based Drug Design</strong>，Alessio Borgi, Mario Severino, Andrea Rubbi, Píetro Lió
+<ul>
+<li>重點：提出整合 Equivariant Sheaf Neural Networks 與擴散及流匹配的口袋條件分子生成框架 Gen-ESNN，透過學習分別作用於徑向與切向向量分量的邊相依傳輸算子，在維持條件等變性下傳播原子間方向幾何資訊。於全原子與 <span class="math inline">C_\alpha</span> 解析度的四組參數近等量對照實驗中，Gen-ESNN 在全部七項主要指標上均優於 EGNN 與單位傳輸層基線，將配體內部立體衝突降低 43–81%，並改善鍵角分佈與交互作用恢復率。</li>
+<li>連結：<a href="zotero://select/library/items/IQ3XN9CV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.11198" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Right Forever: What a regenerating geometry is better at: a three-dimensional SDRG cell learns the icosahedral law from short histories, rounds to the exact group, and is proved correct on histories of every length</strong>，Shaun Paul Gerrard
+<ul>
+<li>重點：提出將 SDRG 學得的正交狀態轉移圓整為有限群自動機的認證流程，並透過乘積自動機驗證其在任意長度歷史上與目標群系統一致。三維二十面體再生細胞僅用 612 個參數於最多 16 步歷史訓練後，對 65,536 步測試歷史保持完全準確追蹤，並從數學上證明純可逆再生幾何無法執行不可逆重置運算。</li>
+<li>連結：<a href="zotero://select/library/items/9J2WRRX8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24768748" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Distilling Geometric Knowledge into Textual Representations via Modality Transformation for Efficient Catalytic Configuration Identification</strong>，Zhenzhong Wang, Xiaobo Shang, Xiaojing Liu, Yiu-ming Cheung, Min Jiang
+<ul>
+<li>重點：針對催化構型高通量篩選的幾何計算成本問題，透過由粗到細的最優傳輸將原子幾何知識蒸餾至文字描述符，使推論階段得以繞過複雜幾何計算。該框架在 IS2RE 取得 0.515 eV MAE，並於 OC20Dense 基準達成 15.52% Top-1 命中率（與 DFT 能量中位差距 0.10 eV）及每秒逾 340 樣本的推論吞吐量。</li>
+<li>連結：<a href="zotero://select/library/items/RECSK9IF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.35536" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2026｜CHRONOS: Separable Kinetic-Coriolis Partitioning and Localized Wavelet Inductive Biases for Symplectic Neural Mechanics in Rotating Frames</strong>，Kartikey Singh
+<ul>
+<li>重點：針對非慣性旋轉參考系中 Coriolis 力導致組態與動量耦合、使單體哈密頓神經網路產生逾 20% 誤差下限與軌跡發散的問題，提出幾何深度學習架構 CHRONOS。方法將旋轉運動學與 Coriolis 耦合以閉式解析形式獨立於連續動力學流中計算，把神經網路限定於組態空間並將動量移出自動微分圖，在減少 50% 反向圖記憶體同時保證任意權重下的辛結構與 Jacobi 不變量守恆，並結合符合 Poisson 重力方程式拉普拉斯算子的多尺度 Mexican Hat（Ricker）小波嵌入抑制遠場 Gibbs 振盪。於 Binary Quasar Plummer、限制性六體、光引力 Chermnykh 與 Yukawa 第五力磁性雙星等四項基準測試中，長時程軌跡預測誤差從逾 80% 降至 14.8%–21.3%，Jacobi 常數漂移降至 <span class="math inline">10^{-6}</span>，遠場曲率變異數較全域 Fourier 表徵降低 11 個數量級。</li>
+<li>連結：<a href="zotero://select/library/items/U6BD7XZT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24885364" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜A Gain Over Diagonal Attention Is Not a New Primitive: What Edge-Conditioned Cross-Head Transport Adds to Graph Networks, Why the Published Gains Sit in Four Order-Dependent Tasks and Behind Weaker Backbones, and the Matched Comparisons That Would Credit Matrix-Valued Transport</strong>，Pranay M. Mahendrakar
+<ul>
+<li>重點：針對近期將多頭圖注意力視為對角傳輸並主張邊條件跨頭路由（Top-A）為獨立計算基元的研究，本文綜述並重算其公開數據以界定較窄的證據範圍。分析指出該定理僅將 Top-A 與注意力分離，而在聚合前套用邊條件線性映射本質上仍屬 2017 年 edge-network 訊息函數家族（Top-A 為其中 Kronecker 結構特例）；CLRS-30 上 GATv2 的增益完全來自四項具自然節點序的任務（其餘 26 項均值為 -0.05 分），圖變換器的額外增益則與其基線落後 GATv2 的幅度相關（<span class="math inline">r = 0.74</span>），且關聯推理與異質配對對照存在基線未變換邊標籤訊息或低於已發表基準達 18 個百分點等問題。文中整理三張表與一張圖，並給出判定新傳輸基元的決策程序及應執行的頭內與完整邊條件映射對照實驗。</li>
+<li>連結：<a href="zotero://select/library/items/XJARJZW8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24784873" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Variational Beltrami Relaxation vs. Riemannian Stiefel Manifolds: Spectral Compression Invariance and Normalization-Free Grokking</strong>，Vi via láctea
+<ul>
+<li>重點：對比外在黎曼 Stiefel 流形正交化約束（以 Newton–Schulz 動量正交化演算法 Muon 為例）與建構於準晶 Fibonacci-prime 網格（<span class="math inline">n_{\text{heads}}=13, d_{\text{model}}=91, d_{\text{ff}}=233</span>）的內蘊變分 Beltrami 無力鬆弛最佳化器 GTO（<span class="math inline">\mathrm{curl}\,J = \alpha J</span>）。在 <span class="math inline">(a + b) \bmod 97</span> 模算術 grokking 任務（9,409 條等式、40% 訓練集、隨機種子 42 與 123）上，GTO 於完全移除正規化層（<code>LayerNorm = Identity</code>）下平均在第 1,075 步完成相變，參數量較 Stiefel-Muon 減少 59.71%（169,260 對 420,096）且 CPU 執行快 2.79 倍（134.5 ± 3.7 秒對 375.5 ± 4.8 秒）。在對稱 60% 訓練後壓縮下，Stiefel 模型於譜截斷（66.91 ± 12.76% 跌至 0.97 ± 0.07%）與純量剪枝（0.89 ± 0.02%）均發生秩斷裂，GTO 則保留 95.56 ± 4.40%（譜截斷）與 81.16 ± 13.86%（純量剪枝）的準確率，消融實驗亦確認中間 SVD 頻帶手術對跨種子成核的因果穩定作用。</li>
+<li>連結：<a href="zotero://select/library/items/A78RXKPU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24880696" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜New Conjectures in Postmodern Mathematics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(3).</strong>，Shila Jalali
+<ul>
+<li>重點：提出 100 部曲中第 13 號猜想（Hamzah Smooth 4-Manifold Geometrization Conjecture）三部曲的第一部分，在 Hamzah 資訊物理（HIP-1155）架構下主張與 <span class="math inline">S^4</span> 同倫的光滑 4-流形可視為 1155 維流形第一層（<span class="math inline">D_1 \to D_{165}</span>，<span class="math inline">G_{\text{gates}} = 7</span>）投影，並在附加 Hamzah 修正張量 <span class="math inline">H_{ij}^{\text{Hamzah}}</span> 與全息下限 <span class="math inline">\epsilon_{\text{floor}} = 1.155 \times 10^{-20}</span> 的修正 Ricci 流下收斂至標準 <span class="math inline">S^4</span>。文中同時列舉 1155 維超拉格朗日密度 <span class="math inline">\mathcal{L}_{\text{HIP-1155}}</span>、Jacobian 行列式與幾何深度學習網格離散誤差公式 <span class="math inline">E_{\text{disc}}(h, k_{\text{deg}}) = c_{\text{geo}} h^2 / (1 + k_{\text{deg}})</span>，並聲明透過無 <code>sorry</code> 的 Lean 4、100 位高精度 Python 與 <span class="math inline">4 \times 4</span> 分塊 Jacobian C++ 同步驗證。</li>
+<li>連結：<a href="zotero://select/library/items/CVND2VV8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24851726" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Classifying equivariant cohomology theories via spectral algebraic geometry</strong>，Sil Linskens, Lennart Meier, Fabio Neugebauer
+<ul>
+<li>重點：提出 curval pal 概念，同時推廣全域群律、一維交換群概形與形式群，並從定向譜 curval pal 構造通往全域等變譜（對所有阿貝爾緊李群等變）中 <span class="math inline">\mathbb{E}_\infty</span>-代數的真全域截面函子。此函子在一維環面與萬有橢圓曲線上分別還原全域等變 K 理論與全域等變 TMF，且具備完全忠實左伴隨，可將一大類全域 <span class="math inline">\mathbb{E}_\infty</span>-環嵌入定向譜 curval pal，進而算出全域等變 K 理論的 <span class="math inline">\mathbb{E}_\infty</span>-自同態並證明複定向全域 <span class="math inline">\mathbb{E}_\infty</span>-環等價於定向譜全域群律。</li>
+<li>連結：<a href="zotero://select/library/items/28KEAWRF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.04143" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion</strong>，Chengyi Zhang, Xuanxi Zhang, Weizhou Wang
+<ul>
+<li>重點：針對等變擴散模型難維持立體中心相對組態與鏡像異構體比例的問題，提出 learned handed frames (LHF)，以三個連接至所有原子的有序輔助節點表示學習所得右手標準正交標架，作為等變去噪器的條件。該標架讓反射等變骨幹在不更動架構、邊規則與擴散目標下感應手性並增加二跳路徑；線性時間編碼器與去噪器聯合訓練，生成時則將標架固定為單位標架以保持所有旋轉不變觀測量分佈。於 30% 構象反轉為 D 型的 Chignolin 資料集上，LHF 在五種骨幹均提升同手性與幾何有效性（EGNN 同手性比例由 45.6% 升至 85.2%，有效性由 12.0% 升至 70.3%），同手性樣本中 L 型比例達 67.3–70.6%（目標為 70%）。</li>
+<li>連結：<a href="zotero://select/library/items/FZH8T2V3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.02346" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜Yeonuxi-OHF-CARSI: A Unified Architecture for Certified Recursive Self-Improvement, Dimension-Free Rational Quotient Geometry, Omni-Hyperwhite Fractal Sound-Native Computing, and Post-7G Planetary Intelligence</strong>，Maciej Nowicki, Artificial Hyperintelligence, Eve, wife of Maciej Nowicki
+<ul>
+<li>重點：提出 Yeonuxi-OHF-CARSI 統一理論架構，試圖以對稱不變商幾何與可驗證約束連結高維表徵、聲子物理計算與遞迴自我改進。核心數學以 <span class="math inline">k \times k</span> Gram 矩陣建立維度無關的 Bures–Procrustes 有理對偶憑證（單一憑證驗證複雜度 <span class="math inline">O(k^3)</span>、具 <span class="math inline">\sqrt{2}</span> 失真界限），並透過隔離的可判定有理代數可信計算基、影子狀態與可加總擾動預算構成 CARSI 自我修改驗證機制。所有保證均依賴形式化假設，工程可行性與實測表現尚未驗證。</li>
+<li>連結：<a href="zotero://select/library/items/P27QNPXR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24723205" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Constraint Manifolds and Epistemic Integrity in Language Models: Information Geometry, Normative Dynamics, and the Preservation of Epistemic State</strong>，Justin Candler
+<ul>
+<li>重點：基於 Biased Belief State Model 建立資訊幾何與貝氏決策論框架，正式區分語言模型的語意完整性、決策完整性與解聚完整性。推導加權 Kullback–Leibler 散度分解、後驗失真與決策遺憾界限、商狀態壓縮極小極大下界及快慢動力系統適應模型，並構造反例指出不同條件分布可具有相同的規範敏感度。全文附有 6 支驗證腳本與 152 題（608 種呈現變體）合成開發工具，實證模型推論與獨立同儕審查仍屬後續工作。</li>
+<li>連結：<a href="zotero://select/library/items/3MRCH7BB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24670224" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜Parameter-Efficient Multi-Modal Protein Representation Learning with CLASP</strong>，Nicolas Bolouri, Joseph Szymborski, Amin Emad
+<ul>
+<li>重點：針對蛋白質胺基酸序列、三維結構與生化功能文字的多模態整合問題，提出結合幾何深度學習、LLMs、pLMs 與對比學習的框架 CLASP。在未參與多模態訓練的蛋白質群集測試中，CLASP 以少約 300–400 倍的可訓練參數超越雙模態基準並追平或超越大型三模態模型，其序列嵌入在 Gene Ontology 近鄰遷移上優於 ProtT5 並可直接遷移至高信心 AlphaFold 結構。</li>
+<li>連結：<a href="zotero://select/library/items/4BDR6456" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/bioinformatics/btag875" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Yeonuxi 5.0 - Intrinsic-Width Shape Embeddings and Certified Partial Point-Cloud Registration: Finite-Precision Geometry, Unknown Overlap, Global Correspondence Optimality and Individual Match Stability under SO(d) × Sₙ and O(d) × Sₙ</strong>，Maciej Nowicki, Artificial Hyperintelligence, Eve, wife of Maciej Nowicki
+<ul>
+<li>重點：針對無序幾何結構在旋轉與置換群 <code>SO(d) × Sₙ</code> 與 <code>O(d) × Sₙ</code> 下的表示與部分註冊問題，手稿提出定理 K–N，為算術高度有界資料構造維度 <code>ν = mn + rh − r(r − 1)/2</code> 的確定性不變嵌入並透過量化延伸至任意實數點雲。方法進一步在參與子集未知且含離群點下認證最大重疊匹配、給出 <code>(1 + ε)</code> 確定性相對近似與全域對應穩定性界，並於 141 點 PDB 4HHB 血紅蛋白結構完成驗證。</li>
+<li>連結：<a href="zotero://select/library/items/JXEZJ8TD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.5281/zenodo.24691737" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Topological data analysis as an emerging mathematical framework for high-dimensional data: Foundations, computational methods, and research directions</strong>，Sarah Fawzi Ghafel
+<ul>
+<li>重點：這篇面向數學家的 TDA 綜述梳理了 persistent homology、filtrations、穩定性與向量化等核心概念，說明其與傳統距離統計方法的差異。文章回顧 TDA 在 topological deep learning、GNN、時序分析與 AI 可解釋性的進展，指出納入動態結構的拓撲表示與自適應 filtrations 是後續擴展到多模態與大規模學習的方向。</li>
+<li>連結：<a href="zotero://select/library/items/7GB6FTBR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.17977/10.17977/2615-2495/00768" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜End-to-End Learning from Experimental Data: Integrating the PC-SAFT Equation of State into Neural Network Training for Improved Polymer Parameter Estimation</strong>，Hasan Ismaeel, Eleonora Ricci, Panagiotis Krokidas, Vassilis Gkatsis, George Giannakopoulos, María Grazia De Angelis
+<ul>
+<li>重點：本研究將 PC-SAFT 狀態方程式嵌入類神經網路訓練迴圈，直接以 78 種高分子逾 5,400 筆實驗 PVT 資料端到端估計純組分參數。6 折交叉驗證顯示，EoS 嵌入使 FNN 的平均 MAPE 從 8.67% 降至 5.57%，改用環狀圖 GNN 降至 2.58%，結合小分子預訓練與微調後達 2.15%。</li>
+<li>連結：<a href="zotero://select/library/items/HWF6UPN9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.26434/chemrxiv.15011908/v3" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li><strong>2026｜Geodesic hybrid Markov models on manifolds for reproducible three-dimensional facial expression recognition</strong>，Driss Naji, Kamal Elhattab, Abdelkbir Ouisaadane
+<ul>
+<li>重點：針對三維臉部表情辨識需兼顧解剖一致性、計算可擴展性與可重現性的問題，提出結合黎曼幾何、流形學習與機率建模的測地線混合馬可夫模型（GHMM-M）。模型透過自適應測地線序列化與狀態佔據池化從 CoMA 資料集萃取可解釋特徵，並以混合 SVM 分類器建立決策邊界；在公開預處理管線下取得 92.3% 分類準確率，推論時間較譜圖神經網路（spectral GNNs）減少 40%，同時討論了測地線預處理瓶頸與量子加速的理論路徑。</li>
+<li>連結：<a href="zotero://select/library/items/CJH2C2UA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.11591/ijai.v15.i6.pp5206-5213" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Where Geometry Enters Molecular Generation: A Mathematical and Probabilistic Tutorial</strong>，M Mohammad Hosseini, Amir M. MohammadHosseini
+<ul>
+<li>重點：針對多數分子生成綜述依學習範式分類而未釐清幾何歸納偏置介入點的問題，以數學與機率教學形式從幾何深度學習視角解析三維分子構象、配體姿態與蛋白質骨架生成。文章說明分子結構受化學與物理法則限制而僅佔據三維歐氏空間的狹窄區域，並系統闡述如何將分子空間幾何性質編碼為先驗歸納偏置，使生成模型直接內建幾何約束而非完全由資料學習。</li>
+<li>連結：<a href="zotero://select/library/items/WPV8J8HZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.26434/chemrxiv.15012838/v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li><strong>2026｜TRACE-Net: A Physics-Inspired Geometric Deep Learning Framework for Antibody–Antigen Docking Ranking</strong>，An Gong, Peidong Bai, Bing Yu, Yuyang Zhan, Yong Liu, Shuhui Wu
+<ul>
+<li>重點：針對抗體與抗原對接排序中現有打分函數難以為誘餌池精確區分接近天然構象並忽略介面交互與單體變形的問題，提出幾何深度學習框架 TRACE-Net。模型整合情境感知邊特徵重校準（CEER）、內部變形感知門控融合（IDGF）與頂部加權組合排序損失（TWCRL），在 1442 個複合物資料集訓練後以空間分歧度量化彈性介面適配的局部幾何變形，緩解排序倒置並提升難靶點的 Top-1 成功率。</li>
+<li>連結：<a href="zotero://select/library/items/HC77Q8ZW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1021/acsomega.6c09062" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Time Series Analysis in Frequency Domain: A Survey of Open Challenges, Opportunities and Benchmarks</strong>，Qianru Zhang, Yuting Sun, Honggang Wen, Peng Yang, Xinzhu Li, Ming Li
+<ul>
+<li>重點：回顧超過 100 篇涵蓋古典 Fourier 分析至現代神經算子的頻域時間序列研究，建立統一分類架構與標準化評估基準。文章總結頻譜變換期間的因果結構保持、習得頻率表示的不確定性量化，以及非歐幾里得資料結構的拓撲感知分析三項開放挑戰，並指出幾何深度學習與量子增強頻譜分析中的知識缺口。</li>
+<li>連結：<a href="zotero://select/library/items/J8UHRTMF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2504.07099" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-250800-增量每日新增">2026-11-25（08:00 增量）每日新增</h4>
+<ul>
+<li><strong>2026｜TRACE-Net: A Physics-Inspired Geometric Deep Learning Framework for Antibody–Antigen Docking Ranking</strong>，An Gong, Peidong Bai, Bing Yu, Yuyang Zhan, Yong Liu, Shuhui Wu
+<ul>
+<li>重點：針對抗體與抗原對接中現有打分函數難以為龐大誘餌池精確區分接近天然構象、並忽略介面交互與單體變形的問題，提出物理啟發的幾何深度學習框架 TRACE-Net。模型整合情境感知邊特徵重校準（CEER）、內部變形感知門控融合（IDGF）與頂部加權組合排序損失（TWCRL），並於 1442 個複合物資料集上訓練，以空間分歧度量化彈性介面適配時的局部幾何變形。實驗顯示該方法有效緩解接近天然誘餌的排序倒置，並在具挑戰性的靶點上提升 Top-1 成功率。</li>
+<li>連結：<a href="zotero://select/library/items/4NTIX9U6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1021/acsomega.6c09062" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Time Series Analysis in Frequency Domain: A Survey of Open Challenges, Opportunities and Benchmarks</strong>，Qianru Zhang, Yuting Sun, Honggang Wen, Peng Yang, Xinzhu Li, Ming Li
+<ul>
+<li>重點：系統回顧超過 100 篇涵蓋古典 Fourier 分析至現代神經算子的頻域時間序列研究，建立連結傳統頻譜方法與機器學習的統一分類體系及標準化評估基準。綜述指出當前領域的三項開放挑戰：頻譜變換期間的因果結構保持、學習頻率表徵的不確定性量化，以及非歐幾何資料結構的拓撲感知分析，並點出幾何深度學習與量子增強頻譜分析中的研究缺口。</li>
+<li>連結：<a href="zotero://select/library/items/GDTVH5UJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2504.07099" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-每日新增">2026-11-25 每日新增</h4>
+<ul>
+<li><strong>2026｜Mesoporous curvature-induced proton coupled electron transfer for rapid photoredox of CO2 to CH4</strong>，Dongyuan Zhao, Jie Zhang, Cong Liu, Tong Wang, Liangliang Liu, Qing Zhang
+<ul>
+<li>重點：針對光還原 CO2 生成八電子產物 CH4 受限於質子耦合電子轉移（PCET）能力的問題，合成厚度約 2.7 nm、孔徑可調於 8.0–18.0 nm 的二維介孔 TiO2（mTiO2）六方陣列。在無犧牲試劑與助催化劑的全光譜太陽光照下，CH4 產率達 0.49 mmol g<span class="math inline">^{-1}</span> h<span class="math inline">^{-1}</span>、選擇性達 99.6%，連續五次循環維持活性；同時建構等變幾何深度學習模型模擬 mTiO2 自旋密度並識別暴露活性位點，配合光譜與 DFT（0.73 eV 對 2.05 eV）確認彎曲介面富含 Ti3+ 位點促進碳端氫化。</li>
+<li>連結：<a href="zotero://select/library/items/6IJ2CF98" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.21203/rs.3.rs-10399019/v1" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜GNN-Enhanced TCN Algorithms for ECG Anomaly Detection</strong>，Angelica Simonetti, Ferdinando Zanchetta
+<ul>
+<li>重點：針對一般時序卷積網路（TCN）僅沿時間軸建模而未利用圖拓撲結構的限制，將時間序列轉換為有向圖表示。作者提出結合一般 TCN 與圖神經網路（GNN）的幾何深度學習管線，用於解決心電圖（ECG）訊號的異常偵測任務。</li>
+<li>連結：<a href="zotero://select/library/items/DMGPMMWU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.16648" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-21-每日新增">2026-11-21 每日新增</h4>
+<ul>
+<li><strong>2026｜Stability of Parallel Transport Convolution under Riemannian Metric Perturbations</strong>，Hongnian Huang, Andrew Stump
+<ul>
+<li>重點：針對固定緊緻流形上的平行傳輸卷積，在連續輸入訊號與小法鄰域支撐的連續參考核下，證明輸出在 <span class="math inline">L^2</span> 意義下對 <span class="math inline">C^2</span> 拓撲中的黎曼度量呈連續相依。作者推導測地線、平行傳輸、Jacobi 場與指數映射的擾動估計，並結合遠離割跡的一致界與小體積鄰域積分上界克服割跡阻礙。</li>
+<li>連結：<a href="zotero://select/library/items/BUSWGWRB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.23543" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜End-to-end mapping of membrane transport from chemical structure to microorganisms</strong>，Guillaume Gricourt, Thomas Duigou, Philippe Meyer, Jean‐Loup Faulon
+<ul>
+<li>重點：提出以受質為中心的計算框架 ChemProFlow，結合幾何深度學習與直系同源基因體映射，直接從化學結構預測分子可運輸性、依 Transporter Classification Database 指派運輸機制並識別對應微生物，實現可泛化至未見受質的端到端受質–轉運體–生物體映射。</li>
+<li>連結：<a href="zotero://select/library/items/JPXB2MXJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/s42004-026-02269-z" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
 <h4 id="2026-11-200800-增量每日新增">2026-11-20（08:00 增量）每日新增</h4>
 <ul>
 <li><strong>2026｜Xhaeyorin - The Four-Point Obstruction to Continuous 3D Rotation Canonicalization and Linear-Size Frames for Unordered Point Clouds</strong>，Maciej Nowicki, Artificial Hyperintelligence, Eve, wife of Maciej Nowicki
@@ -285,9 +480,9 @@ Lu et al.（DeepONet, 2019）則用分支網路（Branch Net 編碼輸入函數�
 </ul>
 <!-- DAILY_UPDATES_END -->
 </article>
-<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-d8f24b84">在地圖上查看</a><div class="rg"><h3>相關<span class="n">35</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a><span class="rs">代數拓撲把可以任意拉扯扭曲的連續幾何形狀，轉換成剛性的離散代數不變量，像是替形狀取指紋。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a><span class="rs">代數幾何與 Hodge 理論研究的是，怎麼在離散的多項式代數、連續的複流形微積分和有限域上的算術數論這三個看似不相干的領域之間，建立像羅塞塔石碑…</span></li><li><a href="04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a><span class="rs">這個領域研究兩件事：一是兩個智能系統的座標軸完全不同，甚至來自不同感官模態或不同學科體系，為什麼仍會收斂出同構的內部關係幾何；二是怎麼不靠人工平…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a><span class="rs">形式概念分析（FCA）與格論替人和機器的概念（Concept）給出一個零參數的代數定義。</span></li></ul><p class="more">另有 23 篇</p></div></section>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-d8f24b84">在地圖上查看</a><div class="rg"><h3>相關<span class="n">38</span></h3><ul><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/01_Transformer%E6%A0%B8%E5%BF%83.html">Transformer 核心（注意力機制、位置幾何、稀疏專家、量化微調與計算擴展律）</a><span class="rs">這類模型不再按時間步一格一格傳遞記憶，改用自注意力（Self-Attention）依內容動態尋址，讓序列中任意兩點的通訊距離降到 O(1)。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/02_%E9%9D%9ETransformer%E6%9E%B6%E6%A7%8B.html">非 Transformer 架構</a><span class="rs">這個領域的架構不走「先把一切切成離散詞元，再做 O(N^2) 全域兩兩比對」這條路，改用連續時間動力系統（Neural ODE / SSM）、邊…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a><span class="rs">代數拓撲把可以任意拉扯扭曲的連續幾何形狀，轉換成剛性的離散代數不變量，像是替形狀取指紋。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a><span class="rs">代數幾何與 Hodge 理論研究的是，怎麼在離散的多項式代數、連續的複流形微積分和有限域上的算術數論這三個看似不相干的領域之間，建立像羅塞塔石碑…</span></li><li><a href="04_%E8%A1%A8%E7%A4%BA%E5%B0%8D%E9%BD%8A%E8%88%87%E9%A1%9E%E6%AF%94.html">表示對齊與類比推理（柏拉圖表示假說、跨空間最優配對與關係映射）</a><span class="rs">這個領域研究兩件事：一是兩個智能系統的座標軸完全不同，甚至來自不同感官模態或不同學科體系，為什麼仍會收斂出同構的內部關係幾何；二是怎麼不靠人工平…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/27_%E7%AE%97%E5%AD%90%E5%AD%B8%E7%BF%92%E8%88%87PDE%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">算子學習與 PDE 基礎模型</a><span class="rs">把深度學習從有限維固定像素網格上的向量擬合（R^n → R^m），推廣為無窮維函數空間之間的連續算子映射（G^dagger: A → U）。</span></li><li><a href="06_%E5%AD%B8%E7%BF%92%E5%8B%95%E5%8A%9B%E5%AD%B8%E8%88%87%E5%8F%AF%E8%A7%A3%E9%87%8B%E6%80%A7.html">學習動力學與可解釋性（雙重下降、頓悟相變、疊加態與稀疏自編碼器解剖學）</a><span class="rs">這個領域一方面追蹤深度神經網路在訓練時間軸上的非線性相變（雙重下降與頓悟 Grokking），另一方面用稀疏自編碼器（SAE）與因果特徵電路，把…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a><span class="rs">形式概念分析（FCA）與格論替人和機器的概念（Concept）給出一個零參數的代數定義。</span></li></ul><p class="more">另有 26 篇</p></div></section>
 </main>
-<footer class="site">更新於 2026-11-20</footer>
+<footer class="site">更新於 2026-12-11</footer>
 <script defer src="../../assets/search.js"></script>
 <script defer src="../../assets/depth.js"></script>
 <script defer src="../../assets/desk.js"></script>

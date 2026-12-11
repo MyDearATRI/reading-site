@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>44｜心理計量、潛在測量與網絡因果外溢（IRT/G-DINA 潛在特質、違反 SUTVA 暴露映射與多宇宙規格曲線） · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-9f758f7f" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 最優傳輸、計算複雜度與演算法資訊</span>
+<article>
+
+<h1 id="44心理計量潛在測量與網絡因果外溢irtg-dina-潛在特質違反-sutva-暴露映射與多宇宙規格曲線">44｜心理計量、潛在測量與網絡因果外溢（IRT/G-DINA 潛在特質、違反 SUTVA 暴露映射與多宇宙規格曲線）</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 D：最優傳輸、計算複雜度與演算法資訊</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 科學庫全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a>
+相關領域：<a class="wl" href="37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> · <a class="wl" href="36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/25_%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%88%87%E7%9F%A5%E8%AD%98%E7%A9%BA%E9%96%93%E6%BC%94%E5%8C%96.html">科學學與知識空間演化：非典型組合、顛覆性指標、認識網路與 AI 科學發現</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A514_%E6%BD%9B%E5%9C%A8%E7%89%B9%E8%B3%AA%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E8%A9%95%E4%BC%B0.html">潛在特質心理計量、網絡因果外溢、社會分層與主觀福祉評估</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>經驗科學無法直接讀取「能力、焦慮、制度效果」等潛在變量，且個體之間存在社會與空間網絡外溢、研究者之間存在資料清洗與模型選擇自由度；本領域建立潛在特質測量模型（IRT / 雙因子 / G-DINA）、違反無干擾假設（SUTVA）的網絡因果推論，以及多宇宙規格曲線聯合檢定，界定從含噪觀測通往穩健因果結論的統計邊界。</p>
+</aside>
+<ul>
+<li>這個領域要解決的問題：
+在教育評量、臨床精神健康、公共政策與人工智慧基準測試中，直接對原始分數跑迴歸會遇到三重系統性失真：
+<ol>
+<li><strong>量尺非線性變形與跨群體不可比（Measurement Distortion）</strong>：把試題或問卷得分直接相加（sum score），隱含假設每題鑑別度相同且刻度在全區間等距。當題庫難度集中在中段時，高分與低分端受天花板與地板效應壓縮，會憑空造出虛假的交互作用（Fraley et al., 2000；Funk &amp; Rogge, 2007）；跨語言或跨階層比較若未檢驗試題差異功能（DIF），則會把語言閾值漂移誤判為真實群體差距。</li>
+<li><strong>違反 SUTVA 的同儕與空間外溢（Network &amp; Spatial Interference）</strong>：古典潛在結果模型假設甲是否接受干預不影響乙的結果（SUTVA）。但在搬遷補助（Sobel, 2006）、校園教學、傳染病疫苗（Hudgens &amp; Halloran, 2008）與社交平台實驗（Athey et al., 2017）中，處理效果會沿網絡擴散，忽略干擾連「平均處理效果」本身都會失去良定義。</li>
+<li><strong>研究者自由度與分岔花園（Forking Paths &amp; Analyst Dispersion）</strong>：面對同一份調查資料與同一條假說，數十組獨立分析師因量表操作化、離群值排除與控制變數選擇不同，會得出正負相反的顯著結論（Schweinsberg et al., 2021）。單一模型的 <span class="math inline">p &lt; 0.05</span> 無法排除挑櫻桃偏誤。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+可以把這三條支線想成在波浪起伏的水面上測量兩艘船的吃水變化：
+<ol>
+<li><strong>心理計量（IRT / Bifactor / G-DINA）是校準刻度不均的量尺</strong>：先把彎曲、間距不等的木尺換成依據費雪資訊函數校準的潛在座標 <span class="math inline">\theta</span>，或拆成二元技能診斷向量 <span class="math inline">\boldsymbol{\alpha}</span>，確保一公分的變化在低端與高端代表同等構念增量。</li>
+<li><strong>網絡暴露映射（Exposure Mapping）是分離船身自重與鄰船尾流</strong>：當一艘船下沉時，二階段群集隨機化與暴露映射分別計算「自己裝貨造成的下沉（直接效果）」與「旁邊船隻經過掀起的波浪（間接外溢效果）」。</li>
+<li><strong>多宇宙與規格曲線（Multiverse / SCA）是把所有合法鏡頭角度攤開</strong>：不允許攝影師只挑一張看起來差距最大的角度發表，而是把所有理論上合理的清洗與建模組合全部算出來排成一條曲線，用置換檢定檢驗整體分佈是否顯著偏離零效應。</li>
+</ol>
+</li>
+<li>與其他領域及科學庫的銜接：
+本領域與 <a class="wl" href="37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a> 共同構成星系 D 的推斷雙核心，向上為 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a>（題庫校準與認知診斷）、<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a>（<code>PISA</code>、<code>WVS</code>、<code>ESS</code> 跨國量表等值與鄰里外溢）及 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>（<code>PROMIS</code>、<code>K10</code>、<code>DSM-5 PID-5</code> 維度化量表）提供測量與識別工具，並在方法論上與 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> 互補（詳見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A514_%E6%BD%9B%E5%9C%A8%E7%89%B9%E8%B3%AA%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E8%A9%95%E4%BC%B0.html">潛在特質心理計量、網絡因果外溢、社會分層與主觀福祉評估</a>）。主力工具鏈涵蓋 R 套件 <code>mirt</code>、<code>ltm</code>、<code>GDINA</code>、<code>lavaan</code>、<code>specr</code>，Python 庫 <code>DoWhy</code>、<code>PyMC</code>、<code>py-irt</code>，以及開放科學平台 <code>OSF</code>（見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a> 第四、五、八節）。</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph PSYCH[&quot;脈絡一：項目反應理論、雙因子與認知診斷（44A）&quot;]
+        IRT00[&quot;Fraley et al. (2000) / Kessler et al. (2002) K6-K10 / Rizopoulos (2006) ltm：IRT 非線性刻度與試題資訊校準&quot;] --&gt; PROMIS[&quot;Cella (2007) / Pilkonis (2011) PROMIS 適性題庫、Reise (2012) 雙因子模型與 Chalmers (2012) mirt 多維估計&quot;]
+        PROMIS --&gt; GDINA[&quot;de la Torre (2011) G-DINA Q 矩陣認知診斷、Blömeke (2015) 能力連續統與 Clark &amp; Watson (2019) 建構效度&quot;]
+    end
+
+    subgraph NET[&quot;脈絡二：違反 SUTVA 之網絡與空間因果推論（44B）&quot;]
+        SOB06[&quot;Sobel (2006) 居住流動干擾批判與 Hudgens &amp; Halloran (2008) 二階段隨機化直接／外溢效應分解&quot;] --&gt; ARON17[&quot;Tchetgen &amp; VanderWeele (2010)、Liu &amp; Hudgens (2014)、Aronow &amp; Samii (2017) 任意網絡暴露映射與 Athey et al. (2017) 精確檢定&quot;]
+        ARON17 --&gt; OBS20[&quot;Leung (2019) 度分佈漸近理論、Forastiere et al. (2020) 觀察性網絡傾向分數與 Reich et al. (2021) 空間因果推論&quot;]
+    end
+
+    subgraph META[&quot;脈絡三：預註冊、多宇宙與規格曲線分析（44C）&quot;]
+        MULTI16[&quot;Steegen et al. (2016) 資料處理多宇宙分析與 Rohrer et al. (2017) 出生序規格曲線檢驗&quot;] --&gt; SCA20[&quot;Simonsohn et al. (2020) 規格曲線聯合置換推論與 Del Giudice &amp; Gangestad (2021) 分析決策等價分類&quot;]
+        SCA20 --&gt; DISP22[&quot;Schweinsberg et al. (2021) 多分析師離散實證、Götz et al. (2021) 微小效應累積論與 Beck &amp; Jackson (2022) 巨量分析&quot;]
+    end
+
+    GDINA --&gt; VALID[&quot;具備跨群體等值、外溢分離與規格穩健性的經驗因果證據&quot;]
+    OBS20 --&gt; VALID
+    DISP22 --&gt; VALID
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>多維項目反應理論、雙因子結構與試題資訊函數（IRT, Bifactor Models &amp; Test Information）</strong></p>
+<ul>
+<li>直覺理解：古典測驗理論給整份問卷算一個信度係數（如 Cronbach's <span class="math inline">\alpha</span>），但實際上同一份量表在測量重度憂鬱患者時可能很準，在測量一般健康人群時卻形同盲猜。項目反應理論（IRT）將受試者潛在特質 <span class="math inline">\theta_i</span> 與題目難度 <span class="math inline">b_j</span>、鑑別度 <span class="math inline">a_j</span> 放在同一條對數勝算軸上，為每個能力區間分別計算局部費雪資訊量；當量表同時包含一個主構念與多個題組次維度時，雙因子模型（Bifactor）則把一般因子與局部群組因子正交拆開。</li>
+<li>機制或核心表達式：在單維二元 2PL/3PL 模型中，受試者 <span class="math inline">i</span> 答對題目 <span class="math inline">j</span> 的機率與局部試題資訊函數 <span class="math inline">I_j(\theta)</span> 為：
+<div class="math inline">P(Y_{ij}=1 \mid \theta_i) = c_j + (1 - c_j)\sigma\bigl(a_j(\theta_i - b_j)\bigr), \qquad I_j(\theta) = \frac{\bigl[P_j'(\theta)\bigr]^2}{P_j(\theta)\bigl(1 - P_j(\theta)\bigr)}</div>
+多等級量表（如 <code>K6/K10</code>、<code>PROMIS</code>、<code>CSI</code>）採用 Samejima 等級反應模型（GRM）建模累積對數勝算 <span class="math inline">\mathrm{logit} P(Y_{ij} \ge k \mid \theta_i) = a_j(\theta_i - b_{jk})</span>（Rizopoulos, 2006 <code>ltm</code>；Chalmers, 2012 <code>mirt</code>）。在雙因子模型（Reise, 2012）中，潛在連續反應寫為 <span class="math inline">y_{ij}^* = \lambda_{j0} g_i + \sum_{s=1}^{S} \lambda_{js} f_{is} + \epsilon_{ij}</span>，其中一般因子 <span class="math inline">g_i</span> 與各特定群組因子 <span class="math inline">f_{is}</span> 彼此正交，藉以計算一般因子解釋變異比例 <span class="math inline">\omega_H</span>。</li>
+<li>能做到什麼，代價是什麼：支援電腦化適性測驗（CAT，如 <code>PROMIS</code> 以 4–8 題達到傳統數十題精確度）與跨語言試題差異功能（DIF）檢驗（Furukawa et al., 2008）；代價是高維潛在積分的邊際最大概似估計（MML-EM / MH-RM）需要較大校準樣本，且違反局部獨立性假設時會高估資訊量。</li>
+</ul>
+</li>
+<li>
+<p><strong>基於 Q 矩陣的廣義認知診斷模型（G-DINA Cognitive Diagnostic Modeling）</strong></p>
+<ul>
+<li>直覺理解：連續的 <span class="math inline">\theta</span> 能給學生排高低名次，卻說不出兩個同分學生各自卡在哪一個概念。認知診斷模型（CDM）引入由領域專家定義的二元題目與屬性關聯矩陣 <span class="math inline">\mathbf{Q} \in \{0,1\}^{J \times K}</span>，把每個受試者映射為離散的技能掌握輪廓 <span class="math inline">\boldsymbol{\alpha}_i \in \{0,1\}^K</span>。de la Torre（2011）提出的 G-DINA 將「缺一不可（非補償 DINA）」與「會一即可（補償 DINO）」統一為同一飽和模型下的參數約束。</li>
+<li>機制或核心表達式：設第 <span class="math inline">j</span> 題需要 <span class="math inline">K_j^* = \sum_{k=1}^K q_{jk}</span> 項屬性，將受試者屬性投影至該題所需子向量 <span class="math inline">\boldsymbol{\alpha}_{lj}^* \in \{0,1\}^{K_j^*}</span>。G-DINA 在恆等連結（identity link）下將答對機率展開為主效應與各階交互作用之和：
+<div class="math inline">P(Y_{ij}=1 \mid \boldsymbol{\alpha}_{lj}^*) = \delta_{j0} + \sum_{k=1}^{K_j^*} \delta_{jk}\alpha_{lk} + \sum_{k' &gt; k} \delta_{jkk'}\alpha_{lk}\alpha_{lk'} + \dots + \delta_{j12\dots K_j^*}\prod_{k=1}^{K_j^*} \alpha_{lk}</div>
+當強制除 <span class="math inline">\delta_{j0}</span>（猜測率）與最高階乘積項 <span class="math inline">\delta_{j12\dots K_j^*}</span> 外所有低階項皆為 <span class="math inline">0</span> 時，即退化為經典合取 DINA 模型；改取對數或對數勝算連結則涵蓋 LCDM 與 A-CDM。</li>
+<li>能做到什麼，代價是什麼：可在單題層級執行 Wald 檢定挑選最簡診斷規則，直接輸出細粒度補救教學處方；代價是潛在類別數隨屬性數 <span class="math inline">K</span> 呈 <span class="math inline">2^K</span> 指數增長，且專家手寫 Q 矩陣若有誤設會系統性扭曲後驗分類。</li>
+</ul>
+</li>
+<li>
+<p><strong>部分干擾二階段隨機化與一般網絡暴露映射（Partial Interference &amp; Network Exposure Mappings）</strong></p>
+<ul>
+<li>直覺理解：當干預會外溢給鄰居或同班同學時，一個人的潛在結果不再只寫成 <span class="math inline">Y_i(1)</span> 與 <span class="math inline">Y_i(0)</span>，而是依賴全體 <span class="math inline">N</span> 個人的指派向量 <span class="math inline">\mathbf{z} \in \{0,1\}^N</span>，共有 <span class="math inline">2^N</span> 種可能結果。要讓因果估計變得可行，有兩條正統路徑：一是把人群切成互不干擾的群集（學校、村莊）做二階段隨機化（Hudgens &amp; Halloran, 2008）；二是在單一連通大網絡上定義「暴露映射」把鄰居指派濃縮為低維有效暴露狀態，再用已知實驗設計機率做逆機率加權（Aronow &amp; Samii, 2017）或計算精確置換 <span class="math inline">p</span> 值（Athey et al., 2017）。</li>
+<li>機制或核心表達式：在部分干擾（群集內干擾、群集間無干擾）的二階段隨機設計中，群集先以不同覆蓋率 <span class="math inline">\psi, \phi</span> 隨機分配處理比例，個體再抽籤；個體平均直接效果與間接外溢效果定義為（Hudgens &amp; Halloran, 2008；Liu &amp; Hudgens, 2014）：
+<div class="math inline">\overline{\mathrm{DE}}(\psi) = \overline{Y}(1; \psi) - \overline{Y}(0; \psi), \qquad \overline{\mathrm{IE}}(\psi, \phi) = \overline{Y}(0; \psi) - \overline{Y}(0; \phi)</div>
+在無群集邊界的任意圖 <span class="math inline">\mathbf{A}</span> 上，Aronow 與 Samii（2017）引入暴露映射 <span class="math inline">f: \Omega \times \Theta \to \Delta</span>，當 <span class="math inline">f(\mathbf{z}, \theta_i) = f(\mathbf{z}', \theta_i) = d_k</span> 時滿足 <span class="math inline">Y_i(\mathbf{z}) = Y_i(\mathbf{z}') \equiv Y_i(d_k)</span>；只要設計誘導的邊際暴露機率 <span class="math inline">\pi_i(d_k) = \mathbb{P}(f(\mathbf{Z}, \theta_i)=d_k) &gt; 0</span>，Horvitz–Thompson 估計量 <span class="math inline">\hat{\mu}(d_k) = \frac{1}{N}\sum_{i=1}^N \frac{\mathbf{1}\{D_i = d_k\}}{\pi_i(d_k)}Y_i</span> 即對 <span class="math inline">\bar{Y}(d_k)</span> 無偏。在觀察性網絡中，Forastiere, Airoldi 與 Mealli（2020）則以個體與鄰域聯合廣義傾向分數實現無混淆條件下的雙重調整。</li>
+<li>能做到什麼，代價是什麼：避免像早期居住流動研究那樣因忽略搬遷造成的社區排擠與外溢而誤讀政策效果（Sobel, 2006），並推廣至生態耦合系統（Ferraro et al., 2018）與空間流行病學（Reich et al., 2021）；代價是高階外溢暴露狀態在稀疏角落的 <span class="math inline">\pi_i(d_k)</span> 極小會導致估計變異數膨脹，且稀疏度漸近常態性要求網絡度分佈不能過度重尾（Leung, 2019）。</li>
+</ul>
+</li>
+<li>
+<p><strong>多宇宙分析、規格曲線聯合推論與分析師離散控制（Multiverse Analysis &amp; Specification Curve Inference）</strong></p>
+<ul>
+<li>直覺理解：從原始問卷與追蹤檔案到最終迴歸係數，中間要經過數十個沒有唯一標準答案的分岔路口（哪幾題合成依變數、離群值切在 2.5 還是 3 個標準差、放哪些共變數）。多宇宙分析（Steegen et al., 2016）與規格曲線分析（Rohrer et al., 2017；Simonsohn et al., 2020）要求把所有理論可辯護的組合一次跑完，檢驗結論究竟是橫跨規格皆成立的真實訊號，還是少數特定切法才冒出來的脆弱產物。</li>
+<li>機制或核心表達式：設理論合理且統計有效的非冗餘規格集合為 <span class="math inline">\mathcal{S} = \{s_1,\dots,s_M\}</span>，每種規格得出點估計 <span class="math inline">\hat{\beta}_m</span>。Simonsohn et al.（2020）構造聯合檢定統計量，例如曲線中位數效應 <span class="math inline">\mathrm{med}_{m \in \mathcal{S}}(\hat{\beta}_m)</span> 或預期方向顯著規格比例 <span class="math inline">\frac{1}{M}\sum_{m=1}^M \mathbf{1}\{p_m &lt; \alpha, \mathrm{sgn}(\hat{\beta}_m)=\mathrm{sgn}_0\}</span>。由於全部規格共享同一批受試者，<span class="math inline">\{\hat{\beta}_m\}</span> 高度相關，不可當作獨立檢定相乘；必須在強制虛無假設成立的重抽樣或標籤洗牌資料集 <span class="math inline">\mathbf{D}^{*(b)}</span> 上重跑全部 <span class="math inline">M</span> 個規格，由經驗分佈計算精確聯合 <span class="math inline">p</span> 值。</li>
+<li>能做到什麼，代價是什麼：直接揭露觀察性爭議議題（如出生序對窄域性格特質的零效應 Rohrer et al., 2017，以及青少年社群媒體使用對女孩心理健康隨規格定義而變的效應幅度 Twenge et al., 2022）對操作化的敏感度；代價是 Del Giudice 與 Gangestad（2021）指出的「原則性對比任意性混淆」風險：若把理論上錯誤（如控制碰撞變數或納入低效度量表）的規格大量塞進分母，反而會稀釋真實效應。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>多宇宙規格池的「原則性等價」判準爭議</strong>：Del Giudice 與 Gangestad（2021）及 Twenge et al.（2022）指出，規格曲線的結論高度敏感於哪些變數與子群體被視為「同等合理（principled equivalence）」。若將無關指標（例如一般螢幕觀看與主動社群互動混為一談）全部等權重平均，會把具實質臨床意義的子群體效應沖淡為貼近零的中位數；反之若事後縮小規格池，又回到研究者自由度問題。</li>
+<li><strong>微小真實效應的累積科學與高檢定力縱貫設計門檻</strong>：Götz, Gosling 與 Rentfrow（2021）論證複雜心理與社會行為由眾多微小原因共同決定，要求單一研究呈現大效果量的發表文化反而篩選出小樣本高估雜訊；然而要在同時存在測量誤差、網絡相關與經驗抽樣（ESM，Kirtley et al., 2021）多層分岔的條件下穩定識別微小效應，對開放資料共享（Hardwicke et al., 2021）與跨世代巨量分析（Beck &amp; Jackson, 2022）提出了極高的基礎設施門檻。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>項目反應理論與適性題庫（<code>PROMIS</code> / <code>mirt</code>）→ 大型語言模型基準瘦身與污染診斷</strong>：當前 AI 評測動輒在數萬道品質參差的選擇題上算簡單平均分（見 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a>）。直接引入 2PL/3PL IRT 與雙因子模型，能自動剃除鑑別度 <span class="math inline">a_j \le 0</span> 的壞題與高猜測率題目，挑出 5% 高資訊量核心子集重建同等精度的模型能力排序，並用 DIF 檢定抓出特定模型家族因資料洩漏而異常答對的題目。</li>
+<li><strong>網絡暴露映射與精確隨機化檢定 → 多智能體協作與線上平台 A/B 測試</strong>：在雙邊市場、開源協作網路或 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 的實驗中，使用者透過共享資源池或推薦佇列彼此干擾；直接套用 Aronow &amp; Samii（2017）的暴露映射與 Athey et al.（2017）基於人工焦點單位（focal units）的精確 <span class="math inline">p</span> 值演算法，即可消除單純個體隨機化帶來的跨組污染偏誤。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-48-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 48 篇）</h3>
+<p>本領域全部 48 篇文獻已按問題結構拆分為 3 個可獨立學習的子方向筆記，每篇均含 15 分鐘精讀骨架、自測題與 100% 綁定 Zotero 的全量泛讀清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44A_%E9%A0%85%E7%9B%AE%E5%8F%8D%E6%87%89%E7%90%86%E8%AB%96IRT%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A8%BA%E6%96%B7%E6%A8%A1%E5%9E%8BCDM%E8%88%87%E8%B7%A8%E7%BE%A4%E9%AB%94%E6%B8%AC%E9%87%8F%E7%AD%89%E5%80%BC.html">項目反應理論IRT、認知診斷模型CDM與跨群體測量等值</a></td>
+<td style="text-align:center">18（OA 2）</td>
+<td style="text-align:center">經典 18 / 近期 0</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44B_%E7%B6%B2%E7%B5%A1%E5%B9%B2%E6%93%BE%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E3%80%81%E5%90%8C%E5%84%95%E5%A4%96%E6%BA%A2%E6%9A%B4%E9%9C%B2%E6%98%A0%E5%B0%84%E8%88%87%E7%BE%A4%E9%9B%86%E9%9A%A8%E6%A9%9F%E5%AF%A6%E9%A9%97.html">網絡干擾因果推論、同儕外溢暴露映射與群集隨機實驗</a></td>
+<td style="text-align:center">15（OA 4）</td>
+<td style="text-align:center">經典 15 / 近期 0</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44C_%E9%A0%90%E8%A8%BB%E5%86%8A%E3%80%81%E5%A4%9A%E5%AE%87%E5%AE%99%E8%A6%8F%E6%A0%BC%E6%9B%B2%E7%B7%9A%E5%88%86%E6%9E%90%E8%88%87%E5%BE%8C%E8%A8%AD%E7%A7%91%E5%AD%B8%E5%8F%AF%E9%87%8D%E7%8F%BE%E9%A9%97%E8%AD%89.html">預註冊、多宇宙規格曲線分析與後設科學可重現驗證</a></td>
+<td style="text-align:center">15（OA 4）</td>
+<td style="text-align:center">經典 15 / 近期 0</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A514_%E6%BD%9B%E5%9C%A8%E7%89%B9%E8%B3%AA%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E8%A9%95%E4%BC%B0.html">潛在特質心理計量、網絡因果外溢、社會分層與主觀福祉評估</a></li>
+<li>科學庫與資料集全景：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/02_%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%A7%91%E5%AD%B8%E5%BA%AB%E3%80%81%E8%B3%87%E6%96%99%E9%9B%86%E8%88%87%E7%A0%94%E7%A9%B6%E7%A4%BE%E7%BE%A4%E5%85%A8%E6%99%AF%E7%B4%A2%E5%BC%95.html">跨領域科學庫、資料集與研究社群全景索引（50 核心資源 × 同類生態擴充）</a></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2000</td>
+<td><strong>An item response theory analysis of self-report measures of adult attachment.</strong>，Robert Chris Fraley, Niels G. Waller, Kelly A. Brennan</td>
+<td>示範傳統總分平均如何因刻度資訊分佈不均扭曲穩定性推論，奠定人格與社會測量轉向 IRT 分析的典範。</td>
+<td><code>G1/G2 測量必讀</code></td>
+<td><a href="zotero://select/library/items/C7WIVRPA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/0022-3514.78.2.350" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2008</td>
+<td><strong>Toward Causal Inference With Interference</strong>，Michael G. Hudgens, M. Elizabeth Halloran</td>
+<td>在違反 SUTVA 的部分干擾下，以二階段群集隨機化嚴格定義直接、間接外溢、總體與整體四類因果效應及無偏估計量。</td>
+<td><code>G1/G2 干擾因果必讀</code></td>
+<td><a href="zotero://select/library/items/QVNM7CS3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1198/016214508000000292" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2011</td>
+<td><strong>The Generalized DINA Model Framework</strong>，Jimmy de la Torre</td>
+<td>建立基於 Q 矩陣的廣義認知診斷模型 G-DINA，將多種補償與非補償離散技能診斷模型統一於單一可檢定框架。</td>
+<td><code>G2 認知診斷必讀</code></td>
+<td><a href="zotero://select/library/items/KUFJPCWF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11336-011-9207-7" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2012</td>
+<td><strong>The Rediscovery of Bifactor Measurement Models</strong>，Steven P. Reise</td>
+<td>系統闡明雙因子模型如何分離一般總構念與局部題組次維度，解決多維量表能否計算單一總分的結構爭議。</td>
+<td><code>G2 雙因子必讀</code></td>
+<td><a href="zotero://select/library/items/CKVGCPZH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/00273171.2012.715555" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2012</td>
+<td><strong>mirt: A Multidimensional Item Response Theory Package for the R Environment</strong>，Robert Philip Chalmers</td>
+<td>建立涵蓋全資訊最大概似、EM 與高維 MH-RM 演算法的多維 IRT 與試題差異功能開源計算標準套件 <code>mirt</code>。</td>
+<td><code>G2 工具與演算法</code></td>
+<td><a href="zotero://select/library/items/QEC9ZHQK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.18637/jss.v048.i06" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2016</td>
+<td><strong>Increasing Transparency Through a Multiverse Analysis</strong>，Sara Steegen, Francis Tuerlinckx, Andrew Gelman, Wolf Vanpaemel</td>
+<td>提出跨越全部合理資料清洗路徑的多宇宙分析，將隱藏的研究者資料前處理自由度轉化為顯式穩健性圖譜。</td>
+<td><code>G1/G2 後設科學必讀</code></td>
+<td><a href="zotero://select/library/items/SSCVBVPB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/1745691616658637" rel="noopener">DOI</a></td>
+</tr>
+<tr>
+<td>2017</td>
+<td><strong>Estimating Average Causal Effects Under Arbitrary Interference: Design-Based Approach</strong>，Peter M. Aronow, Cyrus Samii</td>
+<td>提出暴露映射與廣義 Horvitz–Thompson 逆機率加權估計，解決無群集邊界一般社會網絡上的干擾因果推論。</td>
+<td><code>G1/G2 網絡外溢必讀</code></td>
+<td><a href="zotero://select/library/items/DV4T8ATG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1305.6156" rel="noopener">原文</a></td>
+</tr>
+<tr>
+<td>2020</td>
+<td><strong>Specification curve analysis</strong>，Uri Simonsohn, Joseph P. Simmons, Leif D. Nelson</td>
+<td>為所有理論有效且非冗餘的模型規格集合建立聯合置換推論檢定，提供觀察性研究防挑櫻桃的正式統計判準。</td>
+<td><code>G1/G2 規格曲線必讀</code></td>
+<td><a href="zotero://select/library/items/X85G8ABD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/s41562-020-0912-z" rel="noopener">DOI</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作（8 篇國際公共衛生量表校準、建構效度準則與網絡實驗推論經典）</summary>
+<p></p>
+<ul>
+<li><strong>2002｜Short screening scales to monitor population prevalences and trends in non-specific psychological distress</strong>，Ronald C. Kessler et al.（以項目反應理論在極端高風險尾端最大化資訊量，建構全球流行病學調查廣泛採用的 K10 與 K6 心理困擾簡短篩檢量表，11698 引）｜<a href="zotero://select/library/items/3W6J995B" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0033291702006074" rel="noopener">DOI</a></li>
+<li><strong>2011｜The Insomnia Severity Index: Psychometric Indicators to Detect Insomnia Cases and Evaluate Treatment Response</strong>，Charles M. Morin et al.（在社區與臨床樣本中建立失眠嚴重度指標 ISI 的心理計量效度、篩檢切點與最小臨床重要變化量，5225 引）｜<a href="zotero://select/library/items/HVHJI6S4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/sleep/34.5.601" rel="noopener">DOI</a></li>
+<li><strong>2007｜The Patient-Reported Outcomes Measurement Information System (PROMIS): Progress of an NIH Roadmap Cooperative Group During its First Two Years</strong>，David F Cella et al.（建立基於 IRT 校準與電腦化適性測驗的跨疾病患者自評結果標準題庫架構 <code>PROMIS</code>，3318 引）｜<a href="zotero://select/library/items/IXHK77ZN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1097/01.mlr.0000258615.42478.55" rel="noopener">DOI</a></li>
+<li><strong>2015｜Beyond Dichotomies: Competence Viewed as a Continuum</strong>，Sigrid Blömeke, Jan‐Eric Gustafsson, Richard J. Shavelson（消解潛在認知特質與真實情境表現的二元對立，將高等教育能力評量重構為連續中介過程，2063 引）｜<a href="zotero://select/library/items/3CU24SHH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1027/2151-2604/a000194" rel="noopener">DOI</a></li>
+<li><strong>2019｜Constructing validity: New developments in creating objective measuring instruments.</strong>，Lee Anna Clark, David Watson（總結四分之一世紀量表編製與構念效度驗證規範，涵蓋因子結構、題目資訊分佈與跨文化等值準則，1978 引）｜<a href="zotero://select/library/items/MN42J4UJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/pas0000626" rel="noopener">DOI</a></li>
+<li><strong>2021｜Small Effects: The Indispensable Foundation for a Cumulative Psychological Science</strong>，Friedrich Martin Götz, Samuel D. Gosling, Peter Jason Rentfrow（借鏡多基因遺傳學論證複雜行為皆由微小效應疊加而成，批判要求大效果量導致的高估偏誤與不可重現問題，659 引）｜<a href="zotero://select/library/items/BB6FKQHG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/1745691620984483" rel="noopener">DOI</a></li>
+<li><strong>2006｜What Do Randomized Studies of Housing Mobility Demonstrate? Causal Inference in the Face of Interference</strong>，Michael E. Sobel（以 Moving to Opportunity 隨機搬遷實驗為例，證明違反無干擾假設時標準意向處理估計量會失去因果解釋效力，625 引）｜<a href="zotero://select/library/items/HW9TUMF9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1198/016214506000000636" rel="noopener">DOI</a></li>
+<li><strong>2020｜Identification and Estimation of Treatment and Interference Effects in Observational Studies on Networks</strong>，Laura Forastiere, Edoardo M. Airoldi, Fabrizia Mealli（在非隨機觀察性社會網絡上定義鄰域暴露映射與聯合廣義傾向分數，分離個體直接效果與同儕外溢效果，300 引）｜<a href="zotero://select/library/items/PEEV2XA6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1609.06245" rel="noopener">原文</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<h4 id="2026-12-09-每日新增">2026-12-09 每日新增</h4>
+<ul>
+<li><strong>2026｜PSYCHOMETRIC FAIRNESS OF NECO MATHEMATICS ESSAY QUESTIONS: EVIDENCE FROM DIF DETECTION, TYPE AND MAGNITUDE IN IMO STATE</strong>，K.A. Agunwa, Ngozi Nwabugo Agu, O.C. Ugorji, Nneka Chinyere Ezeugo
+<ul>
+<li>重點：針對奈及利亞 Imo State 310 所中學 10,194 名高三數學科學生母體多階段抽樣所得 728 名樣本，在項目反應理論下使用廣義部分計分模型（GPCM）於 0.05 顯著水準檢定 2024 年 NECO 數學申論題的差別試題功能（DIF）。結果發現部分試題依性別表現出顯著 DIF，作者建議施測機構於正式考試前常態執行 DIF 檢測以剔除偏誤試題。</li>
+<li>連結：<a href="zotero://select/library/items/PG6BWXHJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://ijptse.org/index.php/ijptse/article/view/65" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Development and preliminary validation of a cognitive screening scale for high-altitude native populations in Tibetan pastoral communities</strong>，Guisheng Hao, Yue Wang, Zhengzhong Bai, Guoen Jin, Feng Tang, Shiping Li
+<ul>
+<li>重點：為低正規教育的高海拔牧區住民開發無需讀寫的認知功能篩檢量表 HACAS，於青藏高原牧區開發樣本 <span class="math inline">n=241</span>（97.5% 幾乎無正規教育）以 CDR 為效標結合 CTT 與 IRT 將 73 題精簡為 25 題（22 題認知題加 3 題功能題）。22 題認知分數的 Cronbach <span class="math inline">\alpha=0.830</span>、McDonald <span class="math inline">\omega_t=0.85</span>、重測 <span class="math inline">\mathrm{ICC}=0.970</span>，開發集 AUC 為 0.995（切點 19.5 時敏感度 100.0%、特異度 93.8%），外部驗證集（<span class="math inline">n=148</span>）AUC 為 0.946（預設切點特異度降至 60.8%）。</li>
+<li>連結：<a href="zotero://select/library/items/DJDGQGAQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1186/s40359-026-06095-9" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-08-每日新增">2026-12-08 每日新增</h4>
+<ul>
+<li><strong>2026｜Testing Whether Reported Treatment Effects Are Robust to Item-Level Heterogeneity</strong>，Peter Francis Halpin, Joshua B. Gilbert
+<ul>
+<li>重點：運用項目反應理論區分潛在構念影響、測驗聚合層級處置效應與單題特定效應，指出在項目異質性存在時前兩者並不一致。作者提出一套診斷檢驗來評估非加權平均分作為潛在特質代理指標的適切性，並透過個案與小型統合分析發現聚合平均往往高估潛在影響，且在研究者自編評量中尤為顯著。</li>
+<li>連結：<a href="zotero://select/library/items/SGMNPZP3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/19345747.2026.2758596" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Marginal information functions for item response theory models with sequential dependence of responses</strong>，Daisuke Shimada, Kensuke Okada
+<ul>
+<li>重點：提出納入一階序列依賴的 SD(1)-IRT 框架與 AR(1)-GRM 模型，並透過對前置作答歷史邊際化定義出邊際項目資訊函數（mIIF）與邊際測驗資訊函數（mTIF）。模擬與 TIMSS 2023 態度量表實證均顯示 AR(1)-GRM 預測表現優於傳統 GRM，且忽略序列依賴會使傳統 GRM 呈現較高的資訊函數估計而高估測量精度。</li>
+<li>連結：<a href="zotero://select/library/items/DRFDTCG8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.31234/h9mcg" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-07-每日新增">2026-12-07 每日新增</h4>
+<ul>
+<li><strong>2027｜Formulation and Analytical Properties of the Hybrid Two-Parameter Logistic Item Response Theory Model.</strong>，Ummar Sallil, Aljo Pingal, Daisy Polestico
+<ul>
+<li>重點：本文提出結合受試者準備度與試題反應時間作為外生共變數的混合 2PL 項目反應理論模型，將共變數以加性指數項納入反應函數分母。作者從解析層面證明該模型的機率上下界、對能力與難度的單調性、共變數敏感度、極限行為、退化還原至古典 2PL 模型的條件與邊際遞減效應，並指明該工作不含實證或模擬估計精度測試。</li>
+<li>連結：<a href="zotero://select/library/items/8N3W2865" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.69793/ijmcs/01.2027/spp" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Item facility distribution in a CEFR B2 reading comprehension test: evaluating difficulty calibration for ESL undergraduates</strong>，Norazha Paiman
+<ul>
+<li>重點：作者以古典測驗理論分析 1,427 名馬來西亞 ESL 大學生的 40 題 CEFR B2 閱讀測驗資料，發現明顯天花板效應（<span class="math inline">42.5\%</span> 試題通過率達 <span class="math inline">0.90</span> 以上，平均得分 <span class="math inline">31.08/40</span>，偏態 <span class="math inline">-1.62</span>）及通過率對鑑別度的壓縮效應（均值 <span class="math inline">r_{pb}=0.34</span>，相關 <span class="math inline">r=0.66</span>）。對 460 人子樣本的選項分析顯示 <span class="math inline">76\%</span> 誘答選項不具功能且存在兩題負鑑別試題，凸顯理論難度標定須結合實證試測與後續 IRT 校準。</li>
+<li>連結：<a href="zotero://select/library/items/I6582T5U" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1108/jarhe-12-2025-1168" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-06-每日新增">2026-12-06 每日新增</h4>
+<ul>
+<li><strong>2026｜Interpreting Learning Under Competing Models: Joint and Stepwise Approaches for Dynamic Cognitive Diagnosis</strong>，Yawen Ma, Sahoko Ishida, Kate Cain, Gabriel Wallin
+<ul>
+<li>重點：針對未知 Q-矩陣下的動態認知診斷模型，本文比較將 Q-矩陣與學習過程聯合估計和先定 Q-矩陣再分步估計的差異，並結合題目文本嵌入分析二至三年級閱讀遊戲資料。兩者雖對多數學生邁向精通兩項技能一致，但在三年級部分精熟人數估計上出現分歧；模擬研究顯示當試題技能結構不確定且題庫跨年級變動時，聯合分析較分步分析更為可靠。</li>
+<li>連結：<a href="zotero://select/library/items/8U3B65X3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.06804" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Multidimensional Item Response Theory under General Latent Distributions</strong>，Chengyu Cui, Taoyi Chen, Chun Wang, Gongjun Xu
+<ul>
+<li>重點：針對傳統多維試題反應理論（MIRT）假設高斯潛在分佈在偏態、重尾或多峰情境下造成估計偏差的問題，本文提出資料驅動的流式 MIRT 框架，以可逆變換表示非高斯潛在分佈，並引入依賴觀測作答與雜訊的條件流逼近後驗，實現試題參數、潛在分佈與後驗逼近的聯合學習。模擬與人格測驗資料分析驗證該方法在非常態分佈下的還原精度改善。</li>
+<li>連結：<a href="zotero://select/library/items/ZHZSRB77" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.30471" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-03-每日新增">2026-12-03 每日新增</h4>
+<ul>
+<li><strong>2026｜Inverse Suitability: Identifying Condition Difficulty and Rider Skill from Behavioural Outcomes via Continuous-Item Response Theory</strong>，Fabio Carucci
+<ul>
+<li>重點：針對戶外運動適宜性評分曲線混淆環境條件內在難度與參與者技能的問題，本文提出連續試題 IRT 模型 Inverse Suitability，從行為結果 <span class="math inline">(r,x,s,y)</span> 以 <span class="math inline">P(y=1)=\sigma(a(\theta_r-\delta(x,s)))</span> 分離估計潛在技能 <span class="math inline">\theta_r</span> 與以物理專家曲線為先驗的難度函數 <span class="math inline">\delta(x,s)</span>。參數採 Gauss–Hermite 求積邊際最大似然估計，於參與者與條件關聯圖連通時具可辨識性；在 80 名參與者乘 30 次結果的合成驗證中，模型以 <span class="math inline">r=0.96</span> 還原潛在技能、將難度極小值定位於真實值 3 個單位內，並較專家曲線基線將留出 Brier Skill Score 提升 +0.33。</li>
+<li>連結：<a href="zotero://select/library/items/A5W2JKQH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.01961" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Refining Effect-Size Measures and Classification for Differential Item Functioning: Toward Unified Guidelines Across Methods</strong>，Michaela Cichrová, Adéla Hladká, Patrícia Martinková
+<ul>
+<li>重點：針對多試題測量中不同試題功能差異（DIF）檢定除了統計顯著性外尚需實務效果量指標的問題，本文檢視 Mantel–Haenszel 檢定、SIBTEST 與基於模型方法的二元試題 DIF 效果量及分類閾值，並改進基於面積的效果量指標。模擬研究發現部分常用效果量存在分類不一致、系統性低估潛在 DIF 幅度及高度依賴設計因素等問題；作者據此提出部分指標的使用限制、跨方法一致的修訂閾值與面積指標新閾值，並附兩組實測範例與 R 實作。</li>
+<li>連結：<a href="zotero://select/library/items/2X4KR8KP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.21531" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-02-每日新增">2026-12-02 每日新增</h4>
+<ul>
+<li><strong>2026｜A Spatial Hierarchical Item Response Theory for Soccer Shot Outcomes</strong>，Sayan Das, Debashis Mondal
+<ul>
+<li>重點：針對足球射門中機會生成與射門後過程交織的問題，作者提出避開封阻、命中目標與轉化進球的三階段條件機率分解，並以含獨立空間隨機場的階層空間試題反應模型刻畫射手、攻防球隊與防守組織的群組效應。應用於 11 季英超聯賽射門資料，框架能逐階段分離估計球員、球隊、陣型、主客場、賽況、射門條件與空間位置對進球機率的貢獻。</li>
+<li>連結：<a href="zotero://select/library/items/VBPS25FI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.00732" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Laplace-PSN-IRT: Uncertainty Quantification for Neural Item Response Theory Models of LLM Benchmarks</strong>，Juan Francisco, Mandujano Reyes
+<ul>
+<li>重點：針對 PSN-IRT 等神經試題反應模型在 LLM 基準評測中僅輸出點估計的限制，作者提出免重訓的事後最後一層拉普拉斯近似（Laplace-PSN-IRT），提供可信區間、模型機率比較與後驗期望 Fisher 資訊選題。在 12 個模型的 LLM 排行榜實驗中，結果顯示多數成對模型差距在統計上無法區分，後驗期望 Fisher 資訊在全能力區間更穩定並於多數小試題子集設定更準確還原完整基準排序，且以隨機難度搭配固定鑑別度於留出覆蓋率檢驗中具良好校準。</li>
+<li>連結：<a href="zotero://select/library/items/FQBZECQJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2607.25257" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-12-01-每日新增">2026-12-01 每日新增</h4>
+<ul>
+<li><strong>2026｜How Common Are Estimated Latent-Distribution Departures From Normality? Evidence From 504 Item-Response Data Sets</strong>，JoonHo Lee
+<ul>
+<li>重點：本文分析 Item Response Warehouse 中來自 273 項研究的 504 個試題反應資料集，比較常態潛在假設與彈性估計分佈的校準差異。結果發現過半數資料集在特質尺度某處累積機率差異達至少 10 個百分點（最大差異中位數約 11 點、約三分之一達 15 點、近五分之一達 20 點），呈現偏態、重尾、平坦與多峰等形態，作者建議應陳述分佈假設、檢驗彈性替代模型並分別報告敏感度。</li>
+<li>連結：<a href="zotero://select/library/items/HK56FPA5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.06817" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜How Reliable Are Psychological Measurements? The Distribution of Marginal Reliability Across 889 Item-Response Datasets</strong>，JoonHo Lee
+<ul>
+<li>重點：本文以一致規則直接估計 Item Response Warehouse 涵蓋認知測驗、臨床篩檢、人格量表與態度量表等 889 個資料集的邊際信度。結果顯示即便採寬鬆定義仍有 30% 資料集低於 0.80 門檻，採嚴格定義更升至 52%，且資料集間變異僅約 1% 來自估計雜訊，作者建議報告時應載明信度定義、不確定性與寬嚴雙重係數。</li>
+<li>連結：<a href="zotero://select/library/items/9CAXRG3X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.06806" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-30-每日新增">2026-11-30 每日新增</h4>
+<ul>
+<li><strong>2026｜Development and psychometric characteristics of LIMB-QOL Body Image and Weight Satisfaction</strong>，Callie E. Tyner, Aaron Jacob Boulton, Jerry Slotkin, Pamela A. Kisala, Jill Marie Cancio, Walter Lee Childers
+<ul>
+<li>重點：本研究基於北美 9 中心 603 名重大肢體創傷患者資料，利用試題反應理論（IRT）開發並驗證 LIMB-QOL Body Image（29 題電腦適性題庫）與 Weight Satisfaction（10 題固定量表）。兩項工具皆具備良好 1 至 2 週再測信度（<span class="math inline">\mathrm{ICC} \ge 0.84</span>）、強聚斂效度（<span class="math inline">r \ge |0.74|</span>）及區辨上下肢複合傷者的已知群組效度（<span class="math inline">p = 0.04</span>）。</li>
+<li>連結：<a href="zotero://select/library/items/B93UHQS9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11136-026-04441-3" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2026｜Are you anxious, depressed, worried, sad or unhappy? Psychometric evaluation of EQ-5D-5 L and EQ-5D-Y-5 L mental health dimensions in adult patients with anxiety and/or depression</strong>，Richard Huan Xu, Chenxi Yang, Yuanshuo Xu, Fanni Rencz
+<ul>
+<li>重點：本研究針對 898 名焦慮與憂鬱症成人患者評估 EQ-5D-5 L 與 EQ-5D-Y-5 L 心理健康複合維度（A/D 與 W/S/U）及其拆分後子維度的心理計量特性。雙因素 CFA 與 IRT 分析證實成人與青少年版本具良好效度與高度收斂性，而將複合維度拆分為單一情緒子維度雖略增資訊量，卻伴隨較低的題項區辨力與有限的整體效度增益。</li>
+<li>連結：<a href="zotero://select/library/items/NSSP4U6X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11136-026-04452-0" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-29-每日新增">2026-11-29 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Development and Psychometric Evaluation of the Digital Native Identity Scale among Upper Secondary School Students in Tehran</strong>，Mozhgan Moghareh Aabed, Azita Amirfakhraei, Saeid Kiani</p>
+<ul>
+<li>重點：採用探索性序列混合方法為德黑蘭高中生建構數位原住民認同量表，經 24 位專家訪談訂定 6 維度 21 題後，於 402 名學生（女 206 名、男 196 名）施測並進行驗證性因素分析與試題反應理論（IRT）等級反應模型評估。六因子模型適配指標達 <span class="math inline">\mathrm{CFI}=0.942</span>、<span class="math inline">\mathrm{TLI}=0.935</span>、<span class="math inline">\mathrm{RMSEA}=0.054</span>（總量表 <span class="math inline">\alpha=0.91</span>、<span class="math inline">\omega=0.93</span>），17/21 題適配等級反應模型（鑑別度 1.56–2.12），性別差異試題功能（DIF）僅 1 題具輕微差異且多維度 IRT 顯著優於單維度模型。</li>
+<li>連結：<a href="zotero://select/library/items/GUAEQTGX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://journals.kmanpub.com/index.php/jayps/article/view/5849" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜Intelligent educational question–answer systems for consultation and assessment: methods, challenges, and prospects</strong>，Rakhila Turebayeva, Rozamgul Niyazova, Alimbubi Aktayeva, Denis Pleskachev, Zhanyl Sarsenbayeva, Musatai Esmaganbet</p>
+<ul>
+<li>重點：針對低資源多語種開放式作答評量常將心理計量與 NLP 語意分析分離的問題，開發結合三參數 IRT 適性測驗與語言嵌入餘弦相似度語意評估的可解釋混合框架，並建置含逾 12,000 筆問答對的哈薩克語資料集 KazQAD。在 350 名大學生評比中，混合框架與專家評分相關達 <span class="math inline">r=0.91</span>、能力估計平均標準誤為 0.08，並將平均測驗時間從固定形式 CBT 的 42 分鐘降至 23 分鐘（降幅 45.2%），文中同時標明尚未與當代 Transformer 評分器直接對比。</li>
+<li>連結：<a href="zotero://select/library/items/Z2W4XU9D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.11591/eei.v15i6.11787" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-26-每日新增">2026-11-26 每日新增</h4>
+<ul>
+<li>
+<p><strong>2026｜Differential Item Functioning: Methodological Advances in Detection, Identification, and Interpretation</strong>，Gabriel Wallin, Qi Huang</p>
+<ul>
+<li>重點：依「群體為可觀測或潛在」與「共同尺度由預設限制固定或由資料估計」建立四類框架，綜述差別試題功能（DIF）的偵測、識別與解釋方法。文中涵蓋觀察群體的 IRT、交織性模型與未知錨點下的正則化與稀疏識別，以及潛在群體的混合模型聯合估計，並歸納廣泛 DIF 下的無錨點識別與選取後推論等開放問題。</li>
+<li>連結：<a href="zotero://select/library/items/3CQWIIBZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.31696" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li>
+<p><strong>2026｜A Representation-Learning Item Response Model for Identifying Behaviorally Important Actions in PIAAC Process Data</strong>，Junyeong Park, Daeun Hwangbo, Seyoung Park, Ick Hoon Jin, Minjeong Jeon</p>
+<ul>
+<li>重點：提出表示學習試題反應建模（IRT）框架，先將日誌動作序列與時間資訊轉換為納入標籤階層與序列時間脈絡的受測者專屬動作表示，再置入擴展 IRT 模型並以 spike-and-slab 先驗識別與作答正確率相關的動作題項組合。於 OECD PIAAC 解題過程資料的應用中，模型在控制能力與題項差異下識別出稀疏關鍵動作子集並揭示不同題項關鍵行為資訊的時間位置差異。</li>
+<li>連結：<a href="zotero://select/library/items/7QFIIVED" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.16423" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<h4 id="2026-11-25-初始入庫代表近作">2026-11-25 初始入庫代表近作</h4>
+<ul>
+<li><strong>2022｜Specification curve analysis shows that social media use is linked to poor mental health, especially among girls</strong>，Jean M. Twenge, Jonathan Haidt, Jimmy Lozano et al.
+<ul>
+<li>重點：重新檢視青少年科技使用與心理健康的規格曲線分析，指出將電視等被動螢幕混入分母並忽略性別分層會掩蓋真實關聯；當聚焦社群媒體使用頻率並按性別拆解規格曲線時，高頻使用與少女心理健康惡化呈現穩定關聯。</li>
+<li>連結：<a href="zotero://select/library/items/VBPNT675" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.actpsy.2022.103512" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2022｜A mega-analysis of personality prediction: Robustness and boundary conditions.</strong>，Emorie D Beck, Joshua James Jackson
+<ul>
+<li>重點：針對過往性格特質預測生活結果研究缺乏統一共變數控制與抽樣穩健性檢驗的缺口，跨多個大型縱貫樣本執行系統化巨量分析，界定五大性格預測前瞻生活結果的穩健範圍與邊界條件。</li>
+<li>連結：<a href="zotero://select/library/items/VDEGJXF9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/pspp0000386" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2021｜A Review of Spatial Causal Inference Methods for Environmental and Epidemiological Applications</strong>，Brian J. Reich, Shu Yang, Yawen Guan et al.
+<ul>
+<li>重點：系統綜述環境科學與流行病學中的空間因果推論方法，剖析空間自相關未觀測混淆與跨地點處理外溢（spatial interference）兩大難題及其貝葉斯與設計基礎解法。</li>
+<li>連結：<a href="zotero://select/library/items/BMZRNPCV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2007.02714" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+<li><strong>2021｜Same data, different conclusions: Radical dispersion in empirical results when independent analysts operationalize and test the same hypothesis</strong>，Martin Schweinsberg, Michael Feldman, Nicola Staub et al.
+<ul>
+<li>重點：組織多組獨立分析師使用同一份群體會議語料檢驗性別與學術地位對發言量的影響，在同時開放變數操作化與統計模型選擇下，實證記錄結論從顯著正向跨越到顯著負向的劇烈離散現象。</li>
+<li>連結：<a href="zotero://select/library/items/ZVFDWBHW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.obhdp.2021.02.003" rel="noopener">官方連結</a></li>
+</ul>
+</li>
+</ul>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-9f758f7f">在地圖上查看</a><div class="rg"><h3>相關<span class="n">19</span></h3><ul><li><a href="37_%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E8%88%87%E5%8F%8D%E4%BA%8B%E5%AF%A6%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8.html">因果推論與反事實最優傳輸</a><span class="rs">經典 Wasserstein 距離的耦合可以偷看未來，也不管因果箭頭的方向。</span></li><li><a href="36_%E8%B2%9D%E6%B0%8F%E9%80%86%E5%95%8F%E9%A1%8C%E8%88%87%E6%B8%AC%E5%BA%A6%E5%82%B3%E8%BC%B8.html">貝氏逆問題與測度傳輸</a><span class="rs">從稀疏、含噪的觀測反推無窮維的隱藏物理場，是病態的不適定問題。貝氏逆問題把它改寫成函數空間上對先驗測度的平滑加權更新，測度傳輸則用確定性最優傳輸…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/43_%E5%AD%B8%E7%BF%92%E7%A7%91%E5%AD%B8%E3%80%81%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E8%88%87%E6%95%99%E8%82%B2%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98.html">學習科學、智慧教學與教育資料探勘</a><span class="rs">這個領域研究人類概念重組與技能習得的認知機制，並將其工程化為具備步驟級診斷的智慧教學系統（Intelligent Tutoring System…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a><span class="rs">這個領域用動力系統、網絡矩陣代數與微觀計量資料回答三個相連的社會科學核心問題：溫和的個體偏好如何經局部互動生成宏觀隔離與集體行動相變，社會網絡的…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a><span class="rs">這個領域將人類心智的功能運作與失調現象建立為可擬合、可預測的計算模型：從計算精神病學利用強化學習與貝氏主動推論拆解臨床決策異常，到 ACT-R…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/25_%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%88%87%E7%9F%A5%E8%AD%98%E7%A9%BA%E9%96%93%E6%BC%94%E5%8C%96.html">科學學與知識空間演化：非典型組合、顛覆性指標、認識網路與 AI 科學發現</a><span class="rs">科學學（Science of Science）與元知識（Metaknowledge）把科學本身當作可以量化的複雜演化系統來研究。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/38_%E5%BD%A2%E5%BC%8F%E6%A6%82%E5%BF%B5%E5%88%86%E6%9E%90%E8%88%87%E6%A0%BC%E8%AB%96.html">形式概念分析與格論</a><span class="rs">形式概念分析（FCA）與格論替人和機器的概念（Concept）給出一個零參數的代數定義。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a><span class="rs">如果把模型架構比成引擎，預訓練資料配比就是決定基礎模型能力邊界的數位 DNA，基準評測則是儀表板，少了它就只能在古德哈特定律的迷霧裡盲飛。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44A_%E9%A0%85%E7%9B%AE%E5%8F%8D%E6%87%89%E7%90%86%E8%AB%96IRT%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A8%BA%E6%96%B7%E6%A8%A1%E5%9E%8BCDM%E8%88%87%E8%B7%A8%E7%BE%A4%E9%AB%94%E6%B8%AC%E9%87%8F%E7%AD%89%E5%80%BC.html">項目反應理論IRT、認知診斷模型CDM與跨群體測量等值</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/44B_%E7%B6%B2%E7%B5%A1%E5%B9%B2%E6%93%BE%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96%E3%80%81%E5%90%8C%E5%84%95%E5%A4%96%E6%BA%A2%E6%9A%B4%E9%9C%B2%E6%98%A0%E5%B0%84%E8%88%87%E7%BE%A4%E9%9B%86%E9%9A%A8%E6%A9%9F%E5%AF%A6%E9%A9%97.html">網絡干擾因果推論、同儕外溢暴露映射與群集隨機實驗</a></li></ul><p class="more">另有 7 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>
