@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>51B｜恆定強化學習與有內部變數的人工代理 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-5b93cae6" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 腦認知、生命形態、哲學與社會演化</span>
+<article>
+
+<h1 id="51b恆定強化學習與有內部變數的人工代理">51B｜恆定強化學習與有內部變數的人工代理</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a>
+同領域子方向：<a class="wl" href="51A_%E5%85%A7%E6%84%9F%E5%8F%97%E6%8E%A8%E8%AB%96%E3%80%81%E7%95%B0%E7%A9%A9%E6%85%8B%E8%88%87%E6%84%9F%E5%8F%97%E7%9A%84%E7%A5%9E%E7%B6%93%E5%9F%BA%E7%A4%8E.html">內感受推論、異穩態與感受的神經基礎</a> · <a class="wl" href="51C_%E6%95%88%E5%83%B9%E3%80%81%E5%96%9A%E9%86%92%E8%88%87%E6%83%85%E7%B7%92%E5%9C%A8%E6%B1%BA%E7%AD%96%E4%B8%AD%E7%9A%84%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD.html">效價、喚醒與情緒在決策中的計算功能</a>
+跨領域關聯子方向：<a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> · <a class="wl" href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a> · <a class="wl" href="23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a> · <a class="wl" href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A511_%E4%BA%92%E8%A3%9C%E8%A8%98%E6%86%B6%E7%B3%BB%E7%B5%B1%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96%E3%80%81%E7%94%9F%E7%89%A9%E9%9B%BB%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E4%BA%BA%E5%B7%A5%E6%84%8F%E8%AD%98%E5%88%A4%E6%BA%96.html">互補記憶系統、主動推論、生物電形態發生與人工意識判準</a>
+問題清單：<span class="wl-missing">全域問題清單 › 51 內感受、恆定調節與情感的身體基礎</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>這批文獻處理同一件事：代理的獎賞能不能由它自己的內部狀態算出來。可以分三組讀。第一組是計算神經科學的恆定強化學習（homeostatic reinforcement learning, HRL）。Keramati 與 Gutkin（2014）把初級獎賞定義成滿足生理需求的結果，Hulme et al.（2019）做理論回顧，Juechems 與 Summerfield（2019）從 RL 的獎賞函數由誰設計問起，Duriez et al.（2023）拿齧齒類的鈉食慾資料來檢驗，Weber et al.（2025）討論食物獎賞的內感受來源。第二組把恆定目標放進人工代理：Yoshida（2017）、Yoshida et al.（2024）、Dulberg et al.（2023），加上 Cañamero（2019）談用具身機器人當情緒研究的模型。第三組談人工代理要滿足什麼條件才算 agent：Froese 與 Ziemke（2008）的 enactive AI，以及 Kiverstein et al.（2022）對 Free Energy Principle 的討論。Bechara et al.（1997）是人類賭博作業的實驗，沒有人工代理，在這裡是身體訊號與決策關係的實證背景。另有 6 篇庫內沒有摘要，只列在 G5。</p>
+</aside>
+<ul>
+<li>核心問題：標準 RL 的獎賞函數由設計者從外部給定。Juechems 與 Summerfield（2019）問生物系統的這個函數從哪裡來，估值又為什麼隨情境改變。這個子方向有三個問題。第一，沒有生物身體的代理，獎賞能不能定義成把一組內部變數維持在範圍內。第二，用恆定目標學出來的行為，和用外部獎賞學出來的差在哪裡。第三，人工代理要有什麼樣的身體和脆弱性，才談得上有利害關係。前兩題有形式理論和模擬結果可讀。第三題在有摘要的論文裡由 Froese 與 Ziemke（2008）和 Kiverstein et al.（2022）討論，他們用的詞是 constitutive autonomy、adaptivity 和 sensorimotor autonomy。</li>
+<li>直覺模型：把代理的內部狀態想成生理變數空間裡的一個點，設定點（setpoint）是另一個點。drive function 把目前的狀態對應到一個 drive 值，一個結果讓 drive 降低多少，它的獎賞就是多少（Hulme et al., 2019）。同一口鹽水值多少，因此取決於身體當時缺不缺鈉：在 Duriez et al.（2023）的模型裡，鈉引起的多巴胺訊號隨飽足下降，隨剝奪上升。Keramati 與 Gutkin（2014）另外指出，時間折扣會促使動物在生理變數空間裡沿最短路徑走向設定點。</li>
+<li>分階段閱讀路線：第一階段讀 Juechems 與 Summerfield（2019）、Keramati 與 Gutkin（2014）、Hulme et al.（2019），把 drive function 和「drive 減少量等於獎賞」這個定義弄清楚。第二階段讀 Yoshida（2017）、Yoshida et al.（2024）、Dulberg et al.（2023），看恆定目標怎麼變成能訓練的人工代理。第三階段讀 Froese 與 Ziemke（2008）和 Kiverstein et al.（2022），看 enactive 這一邊對人工代理提的要求。Duriez et al.（2023）和 Weber et al.（2025）可以接在第一階段後面，兩篇都回到動物的資料。Cañamero（2019）和 Bechara et al.（1997）放在最後。庫內沒有摘要的 6 篇（Bechara 與 Damásio 2004、Di Paolo 2005、Konidaris 與 Barto 2006、Keramati 與 Gutkin 2011、Seth 2014、Man 與 Damásio 2019）要直接讀原文。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    P[&quot;把內部變數維持在範圍內當作學習目標&quot;] --&gt; A[&quot;價值從哪裡來 Juechems 和 Summerfield (2019)&quot;]
+    A --&gt; B[&quot;恆定強化學習 HRL Keramati 和 Gutkin (2014) 以 drive 減少量為獎賞&quot;]
+    B --&gt; C[&quot;理論回顧與 HRL 的挑戰 Hulme 等 (2019)&quot;]
+    B --&gt; D[&quot;鈉食慾與多巴胺的動物資料 Duriez 等 (2023)&quot;]
+    D --&gt; E[&quot;獎賞的內感受來源 Weber 等 (2025)&quot;]
+    P --&gt; F[&quot;存活機率目標 Yoshida (2017)&quot;]
+    B --&gt; G[&quot;深度 HRL 與基準環境 Yoshida 等 (2024)&quot;]
+    F --&gt; G
+    P --&gt; H[&quot;每個需求一個子代理 Dulberg 等 (2023)&quot;]
+    P --&gt; I[&quot;enactive AI 的兩項系統要求 Froese 和 Ziemke (2008)&quot;]
+    I --&gt; J[&quot;FEP 能否形式化自主性與適應性 Kiverstein 等 (2022)&quot;]
+    C --&gt; J
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>drive function 與 drive 減少量當獎賞（homeostatic reinforcement learning）</strong></p>
+<ul>
+<li>直覺理解：獎賞由代理的內部狀態算出來。代理離它該維持的狀態有多遠，用一個叫 drive 的量表示。一個結果把 drive 降下來，就是有獎賞的結果。Keramati 與 Gutkin（2014）的出發點是把初級獎賞定義成滿足生理需求的結果。</li>
+<li>機制或核心表達式：Hulme et al.（2019）的說法是，drive function <span class="math inline">D</span> 把恆定狀態 <span class="math inline">H_t</span> 對應到動機上的 drive，drive 的減少量在操作上定義為獎賞值：
+<div class="math inline">r_t = D(H_t) - D(H_{t+1})</div>
+在 HRL 的標準設定裡，<span class="math inline">D(H_t)</span> 量的是 <span class="math inline">H_t</span> 離設定點 <span class="math inline">H^*</span> 多遠。距離函數的具體形式這批 abstract 沒有給。Keramati 與 Gutkin（2014）在這個框架裡以數學證明，尋求獎賞等價於維持生理穩定，並由此定義行為的 physiological rationality。他們也給時間折扣一個形式基礎：折扣促使動物在生理變數空間中沿最短路徑走向設定點。</li>
+<li>能做到什麼，代價是什麼：依 Hulme et al.（2019），對 drive function 加上簡單的限制，就能得到預測性控制的規範性說明，也能解釋飽足、風險趨避和相互競爭的恆定需求之間的交互作用。HRL 代理還能學會避開危險狀態而不需要親身經歷。Duriez et al.（2023）用同一類模型重現了齧齒類尋鈉行為和多巴胺訊號的狀態依賴與味覺依賴。Yoshida et al.（2024）比較文獻裡幾種恆定獎賞的定義，發現用 drive function 差值的那一種結果最好。代價方面，Hulme et al. 在 abstract 末尾說 HRL 有幾項挑戰，並說存活限制和 active inference 模型可能繞過它們，挑戰的內容 abstract 沒有列。Yoshida et al.（2024）指出先前的研究規模有限，原因是代理必須處理身體內部動態與外部環境耦合之後的觀測。</li>
+</ul>
+</li>
+<li>
+<p><strong>每個需求一個子代理（modular agents）</strong></p>
+<ul>
+<li>直覺理解：代理同時有好幾個互相衝突的需求時，有兩種設計。一種是 monolithic：用單一的總合指標衡量成敗，整合地滿足所有需求。另一種是 modular：把代理做成一組子代理，每個子代理專管一個需求。Dulberg et al.（2023）比較這兩種。</li>
+<li>機制或核心表達式：作者用深度強化學習的形式，研究一個多目標任務：持續維持一組生理變數的恆定。他們在多種環境中做模擬，比較 modular 代理和標準的 monolithic 代理。子代理的輸出怎麼合成一個動作，abstract 沒有說明。</li>
+<li>能做到什麼，代價是什麼：模擬顯示 modular 代理有三項特性。它們的探索是內生、自己浮現的，不靠外加的探索機制。它們對非穩態環境的變化穩健。衝突目標的數量增加時，它們維持恆定的能力能平順地跟著擴展（scaled gracefully）。作者的輔助分析認為，後兩項來自內生探索和模組化架構帶來的表徵效率。abstract 沒有報告 modular 設計的代價。這些結果都來自模擬。作者把它連到人為什麼長期被描述成由 &quot;multiple selves&quot; 組成，這是作者的推測。</li>
+</ul>
+</li>
+<li>
+<p><strong>constitutive autonomy 與 adaptivity（enactive AI 的兩項系統要求）</strong></p>
+<ul>
+<li>直覺理解：Froese 與 Ziemke（2008）認為，具身與情境式 AI 已經能造出在變動的真實環境裡穩健而有彈性的代理，但拿它來增進對 intentional agency 的科學理解是否足夠，已有人提出疑慮。他們主張從 enactive 認知科學的生物學基礎出發，AI 需要認真對待自主行動與 sense-making 的有機體根源。</li>
+<li>機制或核心表達式：作者指出兩項必要的系統要求，constitutive autonomy 和 adaptivity，並由此提出 enactive AI 的兩條設計原則。兩者的定義 abstract 沒有展開。Kiverstein et al.（2022）討論的是相關的 sensorimotor autonomy：穩定、自我維持的感覺運動互動模式，能為價值、規範和目標提供基礎。他們考慮 Free Energy Principle（FEP）能不能提供形式工具來建模這種自主性。這一組論文的 abstract 裡沒有公式。</li>
+<li>能做到什麼，代價是什麼：Froese 與 Ziemke 認為這條路有希望克服目前具身 AI 的限制，特別是能給出更完整的自然具身認知模型，同時承認發展這種 enactive AI 對現有的方法論是相當大的挑戰。Kiverstein et al. 承認 enactive 認知科學與 FEP 的關係目前沒有共識，近年有幾篇論文主張兩者根本不相容。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>獎賞與生理穩定的等價</strong>：Keramati 與 Gutkin（2014）說他們證明了尋求獎賞等價於維持生理穩定。請只用 <span class="math inline">r_t = D(H_t) - D(H_{t+1})</span> 這個定義，說明這個等價在不折扣的情況下為什麼看得出來，再說明加上折扣之後會多出什麼。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>把 <span class="math inline">t = 0</span> 到 <span class="math inline">T-1</span> 的獎賞加起來，中間各項互相抵消，<span class="math inline">\sum_{t=0}^{T-1} r_t = D(H_0) - D(H_T)</span>。起點 <span class="math inline">H_0</span> 固定時，累積獎賞越大就是終點的 drive 越小，所以最大化獎賞和把內部狀態帶回設定點是同一件事。加上折扣因子 <span class="math inline">\gamma &lt; 1</span> 之後，同樣大小的 drive 減少量越早拿到越值錢，代理會偏好更快回到設定點的路徑。這對應 abstract 說的：折扣促使動物在生理變數空間裡沿最短路徑走向設定點。這裡只是從定義直接看得出來的一步，論文自己的證明和它需要的條件要讀原文，abstract 沒有寫。</p>
+</details>
+<ol start="2">
+<li><strong>homeostat 為什麼放不大</strong>：Yoshida（2017）說 Ashby 的 homeostat 是通用的學習機器，卻沒辦法擴展。請說明原因，以及作者改了什麼之後就能用強化學習來解。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>依 abstract，homeostat 的目的是在一般環境下穩定代理的 essential variables，但原始的 homeostat 用隨機的方式搜尋參數，所以放不大。Yoshida 從序列決策理論和機率理論的角度，把 homeostat 的目標重新定義成最大化多步的存活機率。目標寫成這樣之後就是一個最佳化問題，可以用強化學習演算法處理，配上特殊的代理架構和由理論推導出來的內在獎賞函數。實驗上，代理靠單一的內在獎賞學會吃食物、避開毒物和穩定 essential variables，環境包含有視覺刺激的版本。內在獎賞的具體形式 abstract 沒有寫。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>模擬裡的內部變數算不算身體</strong>：HRL 這一邊在模擬環境裡定義一組內部變數，再從它們算出獎賞。Yoshida（2017）的代理靠這種獎賞學會吃食物、避開毒物，Yoshida et al.（2024）的代理會依內部生理狀態改變行為。Froese 與 Ziemke（2008）提的是另一種要求：他們認為目前的具身 AI 對理解 intentional agency 可能不夠，並把 constitutive autonomy 和 adaptivity 列為必要條件。Kiverstein et al.（2022）把人工代理難以做出隨情境變化的相關性敏感度叫做 &quot;problem of meaning&quot;，主張以生命與心智連續為前提來設計代理可以繞過它，並為 FEP 能形式化自主性與適應性辯護。他們提到的批評有兩條。一條說生物系統有依賴歷史路徑的學習，最小化自由能的系統沒有。另一條說這種系統滿足不了感覺運動 agency 的一項條件 &quot;interactional asymmetry&quot;。作者的結論是現在判定兩個框架不相容還太早。HRL 代理是否滿足 enactive 的兩項要求，這批 abstract 沒有直接討論（相關脈絡見 <a class="wl" href="23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a> 和 <a class="wl" href="40A_%E5%9C%96%E9%9D%88%E5%8F%8D%E6%87%89%E6%93%B4%E6%95%A3%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E3%80%81%E8%87%AA%E5%89%B5%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E8%87%AA%E7%B5%84%E7%B9%94.html">圖靈反應擴散形態發生、自創生與多尺度自組織</a>）。Man 與 Damásio（2019）的標題也屬於這個題目，庫內無摘要。</li>
+<li><strong>多個需求要合成一個量還是分開學</strong>：Hulme et al.（2019）說，對單一的 drive function 加上簡單限制，就能解釋相互競爭的恆定需求之間的交互作用。Juechems 與 Summerfield（2019）整理的理論是在多個價值維度上縮小到目標的距離。Yoshida et al.（2024）用 drive function 差值這一個獎賞訓練出整合的行為。Dulberg et al.（2023）的模擬結果指向另一邊：每個需求各有一個子代理的 modular 設計，在探索、非穩態環境和需求數量增加這三點上，都比用單一總合指標的 monolithic 代理好。Dulberg et al. 和 Yoshida et al. 的環境與基準不同，abstract 裡沒有互相比較。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>獎賞函數的來源（<a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>）</strong>：Juechems 與 Summerfield（2019）指出，RL 當作動物行為模型時，外部獎賞函數怎麼來是未解的問題。HRL 的回答是讓獎賞由內部狀態算出。Yoshida et al.（2024）用深度 RL 把它放大，再用卷積網路接上視覺，訓練出來的代理有根植於存活環境的視覺顯著性。動物這一邊有兩篇談獎賞訊號出在哪一步。Duriez et al.（2023）提出動物用口腔感覺訊號預測攝入物對體內的影響。Weber et al.（2025）主張維持食物強化的關鍵訊號是在消化過程中於體內、閾下產生的，並據此提出修訂的 RL 框架。Hulme et al.（2019）另外提到 HRL 可以用在臨床領域（<a class="wl" href="47A_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E8%88%87%E8%B2%9D%E6%B0%8F%E6%B1%BA%E7%AD%96%E8%A1%A8%E5%9E%8B%E6%8B%86%E8%A7%A3.html">計算精神病學、強化學習與貝氏決策表型拆解</a>）。</li>
+<li><strong>active inference 與 HRL 的關係（<a class="wl" href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a>）</strong>：兩篇論文從不同方向走到 active inference。Hulme et al.（2019）在回顧 HRL 的挑戰之後，說存活限制和 active inference 模型可能繞過這些問題。Kiverstein et al.（2022）從 enactive 的立場出發，結論是以 FEP 為基礎的 active inference 模型讓研究者能用形式語言思考怎麼在人工代理裡做出自主性與適應性。他們也認為兩邊互相需要：FEP 需要 enactive 認知科學對 problem of meaning 的解法，enactive 認知科學需要 FEP 來形式化它認為構成 agency 的性質。</li>
+<li><strong>用機器人當情緒研究的模型（<a class="wl" href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a>，另見 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/53_%E7%99%BC%E5%B1%95%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%88%87%E6%84%9F%E8%A6%BA%E9%81%8B%E5%8B%95%E6%8E%A5%E5%9C%B0.html">發展型機器人與感覺運動接地</a>）</strong>：Cañamero（2019）以自己的研究為例，分析情緒不同面向的具身機器人模型，把它們對照到心理學與神經科學的理論。她區分幾種用途：當假設性模型，或當特定情緒現象、一般情緒原則和特定情緒「維度」的操作性模型。人這一邊可以對照 Bechara et al.（1997）：正常受試者在說得出哪個策略有利之前，面對高風險選項時已經出現預期性的膚電反應。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-where-does-value-come-from2019">1. Where Does Value Come From?（2019）</h4>
+<ul>
+<li>作者與出處：Keno Juechems, Christopher Summerfield · <em>Trends in Cognitive Sciences</em></li>
+<li>核心問題：RL 的計算框架幫助人理解生物腦，也造出成功的人工代理。作者指出它當作自然環境中動物行為的模型時還有未解的問題：生物系統的外部獎賞函數是怎麼設計出來的，估值對情境的敏感性又怎麼解釋。</li>
+<li>關鍵做法：這是一篇觀點文章。作者整理新舊理論，這些理論主張動物追蹤目前的與想要的內部狀態，並在多個價值維度上縮小到目標的距離。作者認為這個框架能解釋心理學、行為生態學和經濟學裡的典型現象，以及價值導向決策的腦造影研究的新發現。</li>
+<li>跨領域啟發：這篇把問題講得最直接，適合先讀。它問的獎賞函數來源，在人工代理那邊對應到獎賞設計（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>）。「多個價值維度」的說法可以和 Dulberg et al.（2023）每個需求一個子代理的設計對照。</li>
+<li>連結：<a href="zotero://select/library/items/A7C5CENS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.tics.2019.07.012" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-homeostatic-reinforcement-learning-for-integrating-reward-collection-and-physiological-stability2014">2. Homeostatic reinforcement learning for integrating reward collection and physiological stability（2014）</h4>
+<ul>
+<li>作者與出處：Mehdi Keramati, Boris S Gutkin · <em>eLife</em></li>
+<li>核心問題：調節內部恆定並抵抗擾動需要適應性的行為策略。恆定過程與聯結學習過程怎麼互動，背後的計算原理還沒有定義。</li>
+<li>關鍵做法：把初級獎賞定義成滿足生理需求的結果，據此建立規範性理論，說明內部狀態如何調節動機行為的學習。作者在框架內以數學證明尋求獎賞等價於維持生理穩定，並由此定義行為的 physiological rationality。他們給時間折扣一個形式基礎：折扣促使動物在生理變數空間中沿最短路徑走向設定點。理論還說明動物如何學會預先行動，避開將來的恆定挑戰，並對下視丘與腦內獎賞系統的互動提出一個計算上的角色。</li>
+<li>跨領域啟發：Yoshida et al.（2024）稱 homeostatic RL 是計算神經科學提出來解釋動物行為的框架，並把它用到人工代理上（<a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a>）。同作者 2011 年的 NeurIPS 論文庫內無摘要。</li>
+<li>連結：<a href="zotero://select/library/items/HK8QHAJ7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.7554/elife.04811" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-neurocomputational-theories-of-homeostatic-control2019">3. Neurocomputational Theories of Homeostatic Control（2019）</h4>
+<ul>
+<li>作者與出處：Oliver J. Hulme, Tobias Morville, Boris S Gutkin · <em>Physics of Life Reviews</em></li>
+<li>核心問題：恆定是所有活的代理都要解的問題：預測性地把內部狀態調節在與存活相容的範圍內。這可以靠自律調節的層級在生理上做到，也必須靠反應式與主動式的行為控制做到。各家理論怎麼處理生理與行為兩種恆定的最佳化。</li>
+<li>關鍵做法：回顧文章。先講 optimal control 取向，建立基本概念並討論它的長處與限制，再集中在當代的神經計算取向，主要是 HRL。HRL 的前提是獎賞最佳化直接與恆定控制耦合，中心構念是 drive function：從恆定狀態對應到動機上的 drive，drive 的減少量在操作上定義為獎賞值。作者說明對 drive function 加上簡單限制，就能得到預測性控制的規範性說明，並解釋飽足、風險趨避和競爭需求之間的交互作用。他們也示範 HRL 代理能學會避開危險狀態而不必經歷它們，以及 HRL 在臨床領域的應用。最後列出 HRL 的幾項挑戰，並說存活限制和 active inference 模型可能繞過這些問題。</li>
+<li>跨領域啟發：這篇把 HRL 接到 optimal control 和 active inference 兩邊（<a class="wl" href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a>）。文中提到的存活限制，可以和 Yoshida（2017）以存活機率當目標的寫法一起讀。</li>
+<li>連結：<a href="zotero://select/library/items/RISIHV7V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.plrev.2019.07.005" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-homeostatic-agent-for-general-environment2017">4. Homeostatic Agent for General Environment（2017）</h4>
+<ul>
+<li>作者與出處：Naoto Yoshida · <em>Journal of Artificial General Intelligence</em></li>
+<li>核心問題：動態穩定（恆定）是生物代理的基本面向。Ashby 的 homeostat 是在一般環境下穩定代理 essential variables 的通用學習機器，但它用隨機方式搜尋參數，沒辦法擴展。</li>
+<li>關鍵做法：從序列決策理論和機率理論的角度，把 homeostat 的目標重新定義成最大化多步的存活機率。作者說明這個最佳化問題可以用強化學習演算法處理，配上特殊的代理架構和理論推導出的內在獎賞函數。實驗顯示代理會自己學會在給定環境中存活，包括有視覺刺激的環境：靠單一的內在獎賞學會吃食物、避開毒物和穩定 essential variables。</li>
+<li>跨領域啟發：這篇從早期 AI 的 homeostat 出發，和 Keramati 與 Gutkin 從生理需求出發的 HRL 是兩條不同的來路，走到的都是由內部變數算出獎賞（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/C66W9I74" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1515/jagi-2017-0001" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-emergence-of-integrated-behaviors-through-direct-optimization-for-homeostasis2024">5. Emergence of integrated behaviors through direct optimization for homeostasis（2024）</h4>
+<ul>
+<li>作者與出處：Naoto Yoshida, Tatsuya Daikoku, Yukie Nagai, Yasuo Kuniyoshi · <em>Neural Networks</em></li>
+<li>核心問題：homeostatic RL 依身體內部動態的需求來組織自主具身代理的行為，身體又與外部環境耦合，因此可以當作機器人這類真實世界代理持續學習存活行為的基礎。但代理必須處理這種耦合動態的觀測，先前的研究規模都有限。</li>
+<li>關鍵做法：用深度 RL 實現放大後的 homeostatic RL。文獻裡有幾種恆定獎賞的定義，作者比較後發現用 drive function 差值的定義結果最好。他們建立兩個恆定的基準環境並做行為分析，訓練好的代理在兩個環境中都依內部生理狀態改變行為。最後用深度卷積網路把方法擴展到視覺輸入。對訓練好的代理的分析顯示，它有根植於存活環境的視覺顯著性，以及由多模態輸入形成的內部表徵。</li>
+<li>跨領域啟發：比較出來結果最好的獎賞定義，就是 Hulme et al.（2019）描述的 drive 減少量。作者把機器人列為應用對象（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/53_%E7%99%BC%E5%B1%95%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%88%87%E6%84%9F%E8%A6%BA%E9%81%8B%E5%8B%95%E6%8E%A5%E5%9C%B0.html">發展型機器人與感覺運動接地</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/BWI5KW7T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.neunet.2024.106379" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-having-multiple-selves-helps-learning-agents-explore-and-adapt-in-complex-changing-worlds2023">6. Having multiple selves helps learning agents explore and adapt in complex changing worlds（2023）</h4>
+<ul>
+<li>作者與出處：Zack Dulberg, Rachit Dubey, Isabel M. Berwian, Jonathan D. Cohen · <em>Proceedings of the National Academy of Sciences</em></li>
+<li>核心問題：在變動的環境裡滿足多個互相衝突的需求，是任何適應性代理的基本難題。</li>
+<li>關鍵做法：把代理設計成一組子代理，每個專管一個需求。作者用深度強化學習研究持續維持一組生理變數恆定的多目標任務，在多種環境中比較 modular 代理和標準的 monolithic 代理（用單一總合指標整合地滿足所有需求）。模擬顯示 modular 代理的探索是內生浮現的，對非穩態環境的變化穩健，需求數量增加時維持恆定的能力能平順地跟著擴展。輔助分析認為後兩項來自內生探索和模組化架構的表徵效率。</li>
+<li>跨領域啟發：作者認為，代理適應複雜多變環境的規範性原則，也許能解釋人為什麼長期被描述成由 &quot;multiple selves&quot; 組成。探索不靠外加機制這一點，可以和 RL 裡另外設計探索獎勵的做法對照（<a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/AFEZH7EA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2204.06608" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-enactive-artificial-intelligence-investigating-the-systemic-organization-of-life-and-mind2008">7. Enactive artificial intelligence: Investigating the systemic organization of life and mind（2008）</h4>
+<ul>
+<li>作者與出處：Tom Froese, Tom Ziemke · <em>Artificial Intelligence</em></li>
+<li>核心問題：具身與情境式 AI 在造出穩健、有彈性的人工代理這個實務目標上，已經是傳統計算主義取向之外可行的選擇。但它是否足以增進對 intentional agency 的科學理解，近來有人提出疑慮。作者說這個限制從工程角度看也許無關緊要，對想建立自然認知準確模型的 AI 研究者則很相關。</li>
+<li>關鍵做法：主張 enactive 認知科學的生物學基礎能提供概念工具，把目前具身 AI 的不足診斷得更清楚。從 enactive 的觀點，AI 需要認真對待自主行動與 sense-making 的有機體根源。作者指出兩項必要的系統要求，constitutive autonomy 和 adaptivity，由此提出 enactive AI 的兩條設計原則，並討論它們的實務意涵和例子。作者承認發展這種 AI 對現有方法論是相當大的挑戰。</li>
+<li>跨領域啟發：這篇是問題清單第三題在庫內最直接的文獻。Di Paolo（2005）的標題含 autopoiesis、adaptivity 和 agency，庫內無摘要，可以接著讀原文（<a class="wl" href="40A_%E5%9C%96%E9%9D%88%E5%8F%8D%E6%87%89%E6%93%B4%E6%95%A3%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E3%80%81%E8%87%AA%E5%89%B5%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E8%87%AA%E7%B5%84%E7%B9%94.html">圖靈反應擴散形態發生、自創生與多尺度自組織</a>、<a class="wl" href="23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/HRJXGK35" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.artint.2008.12.001" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-the-problem-of-meaning-the-free-energy-principle-and-artificial-agency2022">8. The Problem of Meaning: The Free Energy Principle and Artificial Agency（2022）</h4>
+<ul>
+<li>作者與出處：Julian D Kiverstein, Michael D. Kirchhoff, Tom Froese · <em>Frontiers in Neurorobotics</em></li>
+<li>核心問題：生物代理的行動能表現出對隨情境而變的相關性的敏感度，這種能力至今很難在人工代理上做出來。作者把這個問題叫做 &quot;problem of meaning&quot;。</li>
+<li>關鍵做法：作者認為，如果以生命與心智連續為前提來設計代理，這個問題可以繞過。他們聚焦在 enactive 認知科學的提案：設計具有 sensorimotor autonomy 的人工代理，也就是有穩定、自我維持的感覺運動互動模式，能為價值、規範和目標提供基礎。接著檢視 FEP 能不能提供形式工具來建模這種自主性。有批評主張兩個框架根本不相容，理由包括最小化自由能的系統缺少生物系統那種依賴歷史路徑的學習，以及它滿足不了 &quot;interactional asymmetry&quot; 這項條件。作者主張現在下不相容的結論還太早，兩個框架各有對方需要的東西。</li>
+<li>跨領域啟發：作者的結論是，以 FEP 為基礎的 active inference 模型讓研究者能用形式語言思考自主性與適應性的工程問題（<a class="wl" href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a>）。Froese 同時是第 7 張卡的作者，兩篇可以連著讀，看 2008 年提的兩項要求在 2022 年怎麼接上形式模型。</li>
+<li>連結：<a href="zotero://select/library/items/FANQCD9D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3389/fnbot.2022.844773" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-18-篇">G5｜本子方向全量文獻泛讀清單（共 18 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 18 篇文獻依年份排列（開放存取 PDF 8 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。其中 6 篇庫內沒有摘要。</p>
+</aside>
+<ul>
+<li><strong>1997｜Deciding Advantageously Before Knowing the Advantageous Strategy</strong>，Antoine Bechara et al.（<em>Science</em>）：正常受試者與前額葉損傷且有決策缺陷的病人做賭博作業，同步量行為、膚電反應和口頭自述；正常人在說得出哪個策略有利之前就開始做有利的選擇並出現 anticipatory SCR，病人知道正確策略後仍做不利的選擇，也始終沒有 anticipatory SCR。<a href="zotero://select/library/items/8754NT6H" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1126/science.275.5304.1293" rel="noopener">官方連結</a></li>
+<li><strong>2004｜The somatic marker hypothesis: A neural theory of economic decision</strong>，Antoine Bechara, António R. Damásio（<em>Games and Economic Behavior</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/E7AKK5IZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.geb.2004.06.010" rel="noopener">官方連結</a></li>
+<li><strong>2005｜Autopoiesis, Adaptivity, Teleology, Agency</strong>，Ezequiel Alejandro Di Paolo（<em>Phenomenology and the Cognitive Sciences</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/UT9QVQDJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11097-005-9002-y" rel="noopener">官方連結</a></li>
+<li><strong>2006｜An Adaptive Robot Motivational System</strong>，George Konidaris, Andrew G. Barto（<em>Lecture notes in computer science</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/D4TFIN52" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/11840541_29" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Enactive artificial intelligence: Investigating the systemic organization of life and mind</strong>，Tom Froese, Tom Ziemke（<em>Artificial Intelligence</em>）：主張目前的具身 AI 對理解 intentional agency 可能不夠，從 enactive 認知科學提出 constitutive autonomy 與 adaptivity 兩項必要的系統要求，以及對應的兩條 enactive AI 設計原則。<a href="zotero://select/library/items/HRJXGK35" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.artint.2008.12.001" rel="noopener">官方連結</a></li>
+<li><strong>2011｜A Reinforcement Learning Theory for Homeostatic Regulation</strong>，Mehdi Keramati, B. Gutkin（<em>Neural Information Processing Systems</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/QTZ67R3I" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://www.semanticscholar.org/paper/ea210f761a19395d4b70f53dec2b6f446db22ebe" rel="noopener">官方連結</a></li>
+<li><strong>2014｜Homeostatic reinforcement learning for integrating reward collection and physiological stability</strong>，Mehdi Keramati, Boris S Gutkin（<em>eLife</em>）：把初級獎賞定義成滿足生理需求的結果，建立規範性理論並證明尋求獎賞等價於維持生理穩定，另說明折扣促使動物在生理變數空間中沿最短路徑走向設定點。<a href="zotero://select/library/items/HK8QHAJ7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.7554/elife.04811" rel="noopener">官方連結</a></li>
+<li><strong>2014｜The cybernetic Bayesian brain: from interoceptive inference to sensorimotor contingencies</strong>，Anil K. Seth（出處待補）：庫內無摘要，見原文。<a href="zotero://select/library/items/S9UI8V6W" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.15502/9783958570108" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Homeostatic Agent for General Environment</strong>，Naoto Yoshida（<em>Journal of Artificial General Intelligence</em>）：把 Ashby 的 homeostat 的目標重新定義成最大化多步存活機率，用強化學習配上特殊架構和理論推導的內在獎賞來解，代理學會吃食物、避開毒物和穩定 essential variables。<a href="zotero://select/library/items/C66W9I74" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1515/jagi-2017-0001" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Embodied Robot Models for Interdisciplinary Emotion Research</strong>，Lola D. Cañamero（<em>IEEE Transactions on Affective Computing</em>）：以作者自己的研究為例，分析情緒不同面向的具身機器人模型並對照心理學與神經科學理論，說明它們可當假設性模型，也可當特定情緒現象、一般情緒原則和特定情緒「維度」的操作性模型。<a href="zotero://select/library/items/28QSQVIP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/taffc.2019.2908162" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Homeostasis and soft robotics in the design of feeling machines</strong>，Kingson Man, António R. Damásio（<em>Nature Machine Intelligence</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/5PEN7GKU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/s42256-019-0103-7" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Neurocomputational Theories of Homeostatic Control</strong>，Oliver J. Hulme et al.（<em>Physics of Life Reviews</em>）：回顧恆定控制的理論，從 optimal control 講到 HRL 的 drive function 與「drive 減少量等於獎賞」，說明它如何解釋預測性控制、飽足、風險趨避和競爭需求，並列出 HRL 的挑戰以及存活限制與 active inference 這兩個可能的出路。<a href="zotero://select/library/items/RISIHV7V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.plrev.2019.07.005" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Where Does Value Come From?</strong>，Keno Juechems, Christopher Summerfield（<em>Trends in Cognitive Sciences</em>）：觀點文章，問生物系統的外部獎賞函數如何設計、估值的情境敏感性如何解釋，並整理「動物追蹤目前與想要的內部狀態、在多個價值維度上縮小到目標的距離」這一類理論。<a href="zotero://select/library/items/A7C5CENS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.tics.2019.07.012" rel="noopener">官方連結</a></li>
+<li><strong>2022｜The Problem of Meaning: The Free Energy Principle and Artificial Agency</strong>，Julian D Kiverstein et al.（<em>Frontiers in Neurorobotics</em>）：把人工代理難以做出情境相關性敏感度稱為 &quot;problem of meaning&quot;，檢視 FEP 能否形式化 enactive 認知科學所說的 sensorimotor autonomy，主張現在判定兩個框架不相容還太早。<a href="zotero://select/library/items/FANQCD9D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3389/fnbot.2022.844773" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Having multiple selves helps learning agents explore and adapt in complex changing worlds</strong>，Zack Dulberg et al.（<em>Proceedings of the National Academy of Sciences</em>）：在維持多個生理變數恆定的深度 RL 任務上，比較每個需求一個子代理的 modular 代理和單一總合指標的 monolithic 代理，前者的探索是內生的，對非穩態環境穩健，需求增加時維持恆定的能力能平順地跟著擴展。<a href="zotero://select/library/items/AFEZH7EA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2204.06608" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Homeostatic Reinforcement Theory Accounts for Sodium Appetitive State- and Taste-Dependent Dopamine Responding</strong>，Alexia Duriez et al.（<em>Nutrients</em>）：把 HRRL 代理擬合到齧齒類的尋鈉行為，重現行為和多巴胺訊號對鈉狀態與味覺的依賴（訊號隨飽足下降、隨剝奪上升），代理對鈉鹽與含鋰鹽的偏好相等，和齧齒類的行為與神經生理觀察一致。<a href="zotero://select/library/items/98MRUG6P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.3390/nu15041015" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Emergence of integrated behaviors through direct optimization for homeostasis</strong>，Naoto Yoshida et al.（<em>Neural Networks</em>）：用深度 RL 放大 homeostatic RL，發現以 drive function 差值定義的獎賞結果最好，建立兩個恆定基準環境，並用卷積網路擴展到視覺輸入。<a href="zotero://select/library/items/BWI5KW7T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.neunet.2024.106379" rel="noopener">官方連結</a></li>
+<li><strong>2025｜The interoceptive origin of reinforcement learning</strong>，Lilian A. E. Weber et al.（<em>Trends in Cognitive Sciences</em>）：主張維持食物強化的關鍵訊號是在消化過程中於體內、閾下產生的，初級獎賞應理解成依狀態評估一個動作對維生生理過程的影響，並據此提出修訂的 RL 框架。<a href="zotero://select/library/items/HBSEAQP3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.tics.2025.05.008" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-5b93cae6">在地圖上查看</a><div class="rg"><h3>相關<span class="n">13</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a><span class="rs">這個領域研究大腦怎麼感知、預測並調節身體內部的生理狀態，這個調節過程和感受、情緒是什麼關係，以及同樣的結構能不能放進人工代理。</span></li><li><a href="51A_%E5%85%A7%E6%84%9F%E5%8F%97%E6%8E%A8%E8%AB%96%E3%80%81%E7%95%B0%E7%A9%A9%E6%85%8B%E8%88%87%E6%84%9F%E5%8F%97%E7%9A%84%E7%A5%9E%E7%B6%93%E5%9F%BA%E7%A4%8E.html">內感受推論、異穩態與感受的神經基礎</a></li><li><a href="23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a></li><li><a href="40A_%E5%9C%96%E9%9D%88%E5%8F%8D%E6%87%89%E6%93%B4%E6%95%A3%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E3%80%81%E8%87%AA%E5%89%B5%E7%94%9F%E8%88%87%E5%A4%9A%E5%B0%BA%E5%BA%A6%E8%87%AA%E7%B5%84%E7%B9%94.html">圖靈反應擴散形態發生、自創生與多尺度自組織</a></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="47A_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E8%88%87%E8%B2%9D%E6%B0%8F%E6%B1%BA%E7%AD%96%E8%A1%A8%E5%9E%8B%E6%8B%86%E8%A7%A3.html">計算精神病學、強化學習與貝氏決策表型拆解</a></li><li><a href="07B_%E8%87%AA%E7%94%B1%E8%83%BD%E5%8E%9F%E7%90%86%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96Active%20Inference%E8%88%87%E9%9A%8E%E5%B1%A4%E9%A0%90%E6%B8%AC%E7%B7%A8%E7%A2%BC.html">自由能原理、主動推論Active Inference與階層預測編碼</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a><span class="rs">發展式學習研究的是：一個能力受限的具身智能體，處在沒有固定題庫、沒有外部獎勵、世界又持續變動的開放環境裡，怎麼靠預測誤差最小化和內在好奇心驅動自…</span></li><li><a href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/08_%E6%83%85%E6%84%9F%E8%85%A6%E8%AA%8D%E7%9F%A5.html">情感腦認知：互補學習系統、評價理論、貝氏認知與 NeuroAI</a><span class="rs">情感腦認知（Affective &amp; Cognitive Neuroscience / NeuroAI）研究人類大腦怎麼在樣本極少、風險又高的社交…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/53_%E7%99%BC%E5%B1%95%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%88%87%E6%84%9F%E8%A6%BA%E9%81%8B%E5%8B%95%E6%8E%A5%E5%9C%B0.html">發展型機器人與感覺運動接地</a><span class="rs">這個領域問身體、動作和成長的先後在知覺、意義與控制裡各分擔了什麼，並把答案放到機器人上檢驗。</span></li></ul><p class="more">另有 1 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

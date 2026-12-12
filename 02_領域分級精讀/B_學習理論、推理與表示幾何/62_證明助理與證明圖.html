@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>62｜證明助理與證明圖 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-cf8d9866" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 學習理論、推理與表示幾何</span>
+<article>
+
+<h1 id="62證明助理與證明圖">62｜證明助理與證明圖</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 B：學習理論、推理與表示幾何</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 問題清單：<span class="wl-missing">全域問題清單 › 62 證明助理與證明圖</span>
+相關領域：<a class="wl" href="05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> · <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a> · <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>這個領域研究證明助理（Agda、Rocq、Lean、Isabelle 這類系統）本身，以及建在它上面的函式庫。它由三塊組成：各系統的核心理論承認哪些等式、證明怎麼跨系統和跨表示搬移；函式庫的定理依賴圖怎麼用來選前提、訓練模型和安排自動形式化；證過的程式怎麼提取、編譯成能跑的程式碼，大型函式庫怎麼維護。</p>
+</aside>
+<ul>
+<li>這個領域要解決什麼問題？
+<ol>
+<li>核心理論與搬移。Agda、Rocq（這批論文發表時名為 Coq，以下照論文寫 Coq）、Lean、Isabelle 的核心在宇宙、歸納型別、證明無關性和商型別上各有取捨。庫內沒有一篇 abstract 把四個系統並排比較，讀得到的是各自的片段：Coq 核心的規格 PCUIC、在 Coq 和 Agda 都有實作的 definitional proof irrelevance、Cubical Agda 讓 univalence 能計算的做法。核心不同，證明就不能直接搬。Thiré（2018）的說法是這些系統實作的不是同一個邏輯。</li>
+<li>依賴圖怎麼用。函式庫很大（Flyspeck 有 14185 條定理，LeanDojo 的基準有 98,734 條），hammer 用的 ATP 能處理的是數百條公理的量級（Blanchette et al., 2014）。所以要先替每個待證的節點選前提，再決定節點的處理順序，把它們一個個填成機器檢查過的證明。公式、證明狀態和函式庫本身也被表示成圖，給圖神經網路和檢索使用（Wang et al., 2017；Graph2Tac；LeanExplore）。</li>
+<li>從證明到可執行碼，以及函式庫的維護。Forster et al.（2024）指出，靠提取得到的可執行檔要信任提取過程、Coq 的 kernel 和編譯提取碼的編譯器。這批論文替鏈上的各段補定理：CompCert 證 C 到組語的語意保持，Œuf 做 Gallina 子集到組語的驗證編譯器，Verified Extraction 驗證到 OCaml 的提取管線，CakeML 在 HOL4 裡做到 x86-64 機器碼。維護的問題是階層怎麼設計才改得動（Hierarchy Builder），以及上游改了之後哪些證明要重查（ICoq）。</li>
+<li>宣稱證完時的狀態。整個專案編譯通過、證明裡還留著 <code>sorry</code> 這類佔位、依賴未證的公理，是三種不同的狀態。M2F 把前兩種拆成兩個階段，Aria 把編譯成功率和最終準確率分開報告。庫內沒有一篇 abstract 討論公理依賴怎麼檢查。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+把一個形式化函式庫想成一張有向無環圖。節點是定義和定理，邊是「這條用到那條」，每個節點都要通過核心這個小型檢查器。三個子方向各問這張圖的一件事。62A 問檢查器：它只靠計算就承認哪些等式（definitional equality，也叫 conversion），換一個檢查器，同一張圖還過不過。62B 問新節點怎麼長出來：前提選擇是在猜新節點的入邊，排程是照依賴順序把節點填成檢查過的證明。62C 問圖的上下游：圖裡的函數往下怎麼變成機器碼，上游節點改了之後下游哪些要重查。</li>
+<li>其他領域的研究者為什麼要關心它？它和哪些領域相接？
+<ul>
+<li>對 <a class="wl" href="05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>：神經定理證明和自動形式化用的環境、資料和基準都在這裡。miniF2F、ProofNet、PutnamBench 是基準，LeanDojo 提供資料抽取和與證明環境互動的介面。APOLLO 和 M2F 把 Lean 的編譯回饋留在生成迴路裡。</li>
+<li>對 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a>：cubical 型別論的理論結果（CCHM、canonicity、normalization）在這裡變成可以用的系統。Cubical Agda 是實作，Angiuli et al.（2020）在裡面形式化 representation independence。Tabareau et al.（2018）則在把 univalence 當公理的 Coq 上，用 univalent parametricity 做 transport。</li>
+<li>對 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a>：證明庫的維護用的是軟體工程的做法。ICoq 做 regression proof selection，設計上要放進持續整合服務。LeanExplore 經 MCP 接到 LLM。Lean 4 用 Lean 自己重寫，parser、elaborator、tactics 和 code generator 都能由使用者擴充。</li>
+<li>對 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a>：Perceus 把引用計數形式化在一個 linear resource calculus 裡並證明健全。它的 reuse analysis 保證執行期的就地更新，作者由此提出 functional but in-place 的寫法，Lean 4 的 abstract 也說自己以這個典範為基礎。資源敏感的演算怎麼落到實際的編譯器，可以從這兩篇接過去。</li>
+<li>對 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a>：形式驗證給的保證有明確的邊界。seL4 的證明從抽象規格做到 C 實作，並明說假設編譯器、組語和硬體正確。Erbsen et al.（2019）帶機器檢查證明的橢圓曲線算術實作被納入 BoringSSL。要把模型生成的證明或程式碼當成安全論據，上面第 4 點的幾種狀態得先分清楚。</li>
+<li>對 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a>：大型數學形式化靠這裡的函式庫和工具。mathlib 把自己定位成統一的數學函式庫，Scholze（2021）的 Liquid Tensor Experiment 是一份形式化挑戰，Riehl 與 Shulman（2017）替 synthetic <span class="math inline">(\infty,1)</span>-categories 提出一套型別論。Ju et al.（2026）報告自動解出一個交換代數的未解問題，並在 Lean 4 中驗證。</li>
+</ul>
+</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph GA[&quot;支線一：核心理論、cubical 型別論與搬移 (62A)&quot;]
+        A1[&quot;各系統的核心：Calculus of Constructions (1988)、Agda (2009)、Lean (2015)、Lean 4 (2021)&quot;] --&gt; A2[&quot;conversion 的擴充：observational equality (2007, 2022)、definitional proof irrelevance (2019)&quot;]
+        A1 --&gt; A3[&quot;cubical 型別論：CCHM (2016)、canonicity (2016)、Cubical Agda (2019)、normalization (2021)&quot;]
+        A2 --&gt; A4[&quot;搬移與核心驗證：Dedukti、univalent parametricity (2018)、Trocq (2023)、MetaCoq 型別檢查器 (2019, 2025)、Lean4Lean (2024)&quot;]
+        A3 --&gt; A4
+    end
+
+    subgraph GB[&quot;支線二：依賴圖、前提選擇與機器學習 (62B)&quot;]
+        B1[&quot;hammer 管線與依賴資料：Blanchette 等 (2014)、Flyspeck (2014)、Coq 的 hammer (2018)&quot;] --&gt; B2[&quot;圖表示與 tactic 層的學習：Wang 等 (2017)、CoqGym (2019)、Paliwal 等 (2020)、Graph2Tac (2024)&quot;]
+        B1 --&gt; B3[&quot;檢索接上語言模型：Thor (2022)、LeanDojo (2023)、Magnushammer (2024)&quot;]
+        B2 --&gt; B4[&quot;依賴圖驅動的分解與專案級形式化：APOLLO (2025)、Aria (2026)、M2F (2026)&quot;]
+        B3 --&gt; B4
+    end
+
+    subgraph GC[&quot;支線三：提取、驗證編譯與函式庫維護 (62C)&quot;]
+        C1[&quot;驗證編譯與系統驗證：CompCert (2006, 2009)、seL4 (2009)、CakeML (2014)&quot;] --&gt; C2[&quot;提取與信任基底：Letouzey (2003, 2008)、Œuf (2017)、Verified Extraction (2024)&quot;]
+        C3[&quot;結構階層與變更維護：mathlib (2019)、Hierarchy Builder (2020)、ICoq (2017)&quot;] --&gt; C4[&quot;規模化的函式庫：CSLib (2026)、AutoformBot 與 Atlas (2026)&quot;]
+    end
+
+    A4 --&gt; U[&quot;共同問題：一份宣稱證完的結果，實際被機器檢查到哪一層，還信任了哪些沒被檢查的部分&quot;]
+    B4 --&gt; U
+    C2 --&gt; U
+    C4 --&gt; U
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>Conversion 與核心的等式（definitional equality、UIP、univalence）</strong></p>
+<ul>
+<li>直覺理解：conversion 是系統只靠計算就能判定的相等。Gilbert et al.（2019）說它是證明兩個物件相同最簡單的工具，靠它成立的等式越多，建在型別論上的語言越好用。各家核心的差別大多可以看成這條線畫在哪裡。一個方向是把 proof irrelevance 和 UIP 放進 conversion（Pujet 與 Tabareau 的 TTobs）。另一個方向是讓 univalence 成為帶計算內容的定理（cubical 型別論）。</li>
+<li>機制或核心表達式：definitional proof irrelevance 的陳述是，對命題 <span class="math inline">P</span> 和 <span class="math inline">p, q : P</span>，<span class="math inline">p \equiv q</span> 由 conversion 直接成立。Gilbert et al. 指出直接加進去有兩種後果：type checking 變得不可判定，或是實現了 UIP 這類與 univalence 不相容的公理。他們給出保持可判定、又與 univalence 相容的做法。univalence 的標準陳述是，對宇宙 <span class="math inline">\mathcal{U}</span> 裡的型別 <span class="math inline">A, B</span>，
+<div class="math inline">(A =_{\mathcal{U}} B) \simeq (A \simeq B)</div>
+Cohen et al.（2016）的 cubical 型別論直接操作 <span class="math inline">n</span> 維方塊，等式用 path 表示。在 path 的標準寫法下，function extensionality 的證明只是交換兩個參數：<span class="math inline">\mathrm{funext}\ p = \lambda i.\ \lambda x.\ p\,x\,i</span>。metatheory 由兩篇補上：Huber（2016）證 canonicity，Sterling 與 Angiuli（2021）證 normalization，並推得 judgmental equality 可判定。</li>
+<li>能做到什麼，代價是什麼：Cubical Agda 原生支援 univalence 和 higher inductive types，function extensionality、propositional extensionality 和商型別都能直接定義並帶計算內容。TTobs 的 identity relation 滿足前兩項，也能擴充商型別，reduction 是 normalizing 的，conversion 與 type checking 可判定。代價是兩條路不能同時走：依 Gilbert et al.，UIP 與 univalence 不相容。cubical 這邊的理論不只一個版本（Angiuli et al. 的 Cartesian 版本沒有 connections 和 reversal），normalization 到 2021 年才證出。核心本身能信到哪裡也有邊界。Sozeau et al.（2025）在 Coq 裡證明型別檢查器對 PCUIC 規格 sound 且 complete，範圍不含 module system、template polymorphism 和 η-conversion。規格本身的 soundness 受 Gödel 第二不完備定理限制，無法在 Coq 裡證完，作者把這稱為從 trusted code base 轉到 trusted theory base。</li>
+</ul>
+</li>
+<li>
+<p><strong>定理依賴圖、前提選擇與排程（dependency graph, premise selection）</strong></p>
+<ul>
+<li>直覺理解：一條定理的證明用到哪些先前的定理，這份紀錄就是依賴圖的邊。Kaliszyk 與 Urban（2014）從 HOL Light 和 ATP 找到的證明匯出這份資料，拿來訓練前提選擇。評測也沿著圖走：模擬 Flyspeck 從公理發展到最後一條定理，每次只准用排在前面的定理與證明。後來的系統把同一張圖用在別處。M2F 用它排一本教科書的形式化順序，Aria 把單一敘述遞迴拆成概念的依賴圖。</li>
+<li>機制或核心表達式：前提選擇的標準寫法是學一個相關性分數 <span class="math inline">s_\theta(c, p)</span>，對待證敘述 <span class="math inline">c</span> 取分數最高的 <span class="math inline">k</span> 條：
+<div class="math inline">\mathrm{Prem}_k(c) = \{\, p \in \mathcal{L}_{&lt;c} : s_\theta(c, p) \text{ 排在前 } k \text{ 名} \,\}</div>
+其中 <span class="math inline">\mathcal{L}_{&lt;c}</span> 是函式庫裡排在 <span class="math inline">c</span> 之前的定理。<span class="math inline">s_\theta</span> 換過幾種做法：DeepMath（2016）用神經序列模型，Wang et al.（2017）把高階邏輯公式表示成對變數改名不變的圖再嵌成向量，Magnushammer（2024）用 transformer 的對比式訓練，LeanDojo（2023）的檢索器用程式分析找出可存取的前提和 hard negative。排程是依賴圖 <span class="math inline">G = (V, E)</span> 的一個拓撲序：邊 <span class="math inline">u \to v</span> 表示 <span class="math inline">v</span> 用到 <span class="math inline">u</span>，處理 <span class="math inline">v</span> 之前 <span class="math inline">u</span> 都已處理。M2F 分兩個階段走這張圖。第一階段把文件切成原子區塊，依推斷的依賴排序，修補宣告骨架直到專案編譯通過，證明可以留佔位。第二階段在簽名固定下把洞補上。兩個階段都只在工具鏈的回饋確認有改善時才提交編輯。</li>
+<li>能做到什麼，代價是什麼：Flyspeck 的 14185 條定理有 39% 能在 14 核工作站上 30 秒內按鍵式證出，Coq 標準函式庫是 40.8%（Czajka 與 Kaliszyk, 2018）。Magnushammer 在 PISA 上成功率 59.5%，Sledgehammer 是 38.3%。M2F 約三週內把 479 頁的教科書轉成 153,853 行的 Lean 函式庫。同一張圖也用在維護上：ICoq 追蹤定義、命題和證明之間的細粒度依賴，兩個版本之間只重查受影響的證明，比從頭檢查最多快 10 倍。代價有幾處。Czajka 與 Kaliszyk 說他們到無類型一階邏輯的翻譯只是「sufficiently」sound and complete。Aria 在 ProofNet 上編譯成功率 91.6%、最終準確率 68.5%，編譯通過的敘述有一部分沒被判為正確。推斷出的依賴有誤時怎麼發現，以及證明是否依賴未證的公理，這些 abstract 都沒有處理。</li>
+</ul>
+</li>
+<li>
+<p><strong>信任基底與語意保持（trusted computing base, semantic preservation）</strong></p>
+<ul>
+<li>直覺理解：把一份驗證過的軟體看成一條鏈。最上面是規格和證明，往下是證明助理裡的函數式程式、提取出的程式、編譯器、組語、硬體。每一節要嘛有定理蓋住，要嘛留在信任基底（TCB）裡，只能相信它沒錯。讀這類論文時先看定理說了什麼，再看哪些東西被假設為正確。</li>
+<li>機制或核心表達式：驗證編譯器的定理把來源程式和生成碼的行為連起來。CompCertTSO（2013）的 abstract 寫得最完整：對行為良好且編譯成功的來源程式，生成的組語的任何可觀察行為在來源語意中也是可能的，
+<div class="math inline">\mathrm{compile}(S) = \mathrm{OK}(C) \;\wedge\; S\ \text{行為良好} \;\Longrightarrow\; \mathrm{Beh}(C) \subseteq \mathrm{Beh}(S)</div>
+Tristan 與 Leroy（2008）走另一條路：轉換本身不證，每次轉換完由驗證器事後檢查語意有沒有被改動，再把驗證器證對，這叫 translation validation。提取這一節有兩種處理。Œuf（2017）做一個從 Gallina 子集到組語的驗證編譯器。Forster et al.（2024）保留提取到 OCaml 的路線，把管線在 Coq 裡實作並驗證。OCaml 沒有形式規格，目標語意取自 Malfunction 專案。</li>
+<li>能做到什麼，代價是什麼：定理成立時，在原始碼上證得的安全性質對可執行碼也成立（Leroy, 2009）。CakeML 的編譯器能自舉，得到編譯器自身的已驗證機器碼實作。效率方面，Erbsen et al.（2019）用簡單的 partial evaluation 把簡短的高階密碼算術程式轉成已知最快的 C 程式。代價有三種。第一是假設，seL4 假設編譯器、組語和硬體正確。第二是適用範圍，Forster et al. 證明一階資料型別的提取程式可以和未驗證程式碼安全互通，高階程式即使是簡單的互通也可能出錯甚至 segfault；Œuf 只支援 Gallina 的一個子集。第三是人力，Pilsner（2015）的組合式驗證用了超過 55,000 行 Coq。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>等式往 UIP 還是往 univalence 擴充</strong>：Gilbert et al.（2019）明說 UIP 與 univalence 不相容。Cohen et al.（2016）和 Vezzosi et al.（2019）選 univalence 與 higher inductive types。Pujet 與 Tabareau（2022）的 TTobs 選 definitional UIP，Kaposi et al.（2019）的 quotient inductive-inductive types 也在有 UIP 的設定下工作。兩邊都報告拿到 function extensionality、propositional extensionality 和商型別，也各有 canonicity 與可判定性的結果。中間有折衷的做法：Gilbert et al. 的 proof irrelevance 設計成與 univalence 相容，Trocq（Cohen et al., 2023）能避開 univalence 公理時就避開。庫內的 abstract 沒有在同一組任務上比較兩條路。</li>
+<li><strong>專門訓練的證明模型，還是通用模型加代理框架</strong>：DeepSeek-Prover-V2（2025）和 Kimina-Prover Preview（2025）替形式證明專門訓練模型，前者報告 MiniF2F-test 通過率 88.9%，後者在 miniF2F 以 pass@8192 達 80.7%。Delta Prover（Zhou et al., 2025）不做微調，讓通用 LLM 做反思式分解和迭代修補，作者報告 miniF2F-test 成功率 95.9%，並稱超過需要專門訓練模型的方法。APOLLO（2025）不限定模型，取樣預算低於一百。各篇的取樣預算差很多，這些數字不能直接互比。競賽題的成功率能不能預測函式庫級的能力也沒有答案：PutnamBench（2024）上受測的證明器只解出少數幾題，M2F 的作者認為自動形式化仍侷限在孤立的定理和短片段。</li>
+<li><strong>一份已驗證的結果該交代到哪一層</strong>：每一層都有論文指出沒被檢查的部分。核心這一層，Sozeau et al.（2025）說 Coq 平均每年被發現一個 critical bug，他們驗證了型別檢查器，範圍外仍留著 module system、template polymorphism 和 η-conversion。Lean4Lean（Carneiro, 2024）目前得到的是核心部分的正確性證明。提取這一層，Forster et al.（2024）發現高階程式的互通不安全。系統這一層，seL4 明說假設編譯器、組語和硬體正確，CakeML 的作者則強調端到端驗證的每一塊都要能實際組合起來。模型生成這一層，M2F 和 Aria 分開了編譯通過、留有佔位和語意正確幾種狀態，公理依賴沒有 abstract 處理。函式庫變大後是同一類問題：van Doorn et al.（2020）替 mathlib 做檢查工具來降低審查負擔，Rammal et al.（2026）用數千個 LLM agent 產出超過 45,000 個 Lean 4 宣告，abstract 沒有談這個函式庫之後怎麼維護。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>不受信任的生成加上可信的檢查，用到 <a class="wl" href="05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 和 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a></strong>：Tristan 與 Leroy（2008）把最佳化當成不必證明的黑盒，只證事後檢查的驗證器。Œuf 把 lambda lifting 放在不受信任的階段，同樣靠事後驗證。APOLLO 讓 LLM 生成證明，再用 Lean 找出錯處、隔離失敗的子引理。AutoformBot 由 LLM agent 翻譯教科書，形式驗證工具負責檢查。這幾篇都把正確性的責任放在檢查那一端，生成端不需要被信任。</li>
+<li><strong>把回歸測試和建置系統的做法用在證明上，接到 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a></strong>：ICoq 只重查受變更影響的證明。Ringer et al.（2017）從規格與證明的變更歷史搜尋 patch，套到其他需要類似修改的地方。Hierarchy Builder 用 factory、builder 和 abbreviation 描述函式庫的介面，介面後面放保持向後相容的程式碼。M2F 處理跨檔案依賴、import 和整個專案的端到端編譯，對象換成數學文件。</li>
+<li><strong>沿著等價或對應搬運結構，用到 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> 和 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a></strong>：Tabareau et al.（2018）把一個型別上的定義和定理轉到等價的型別上。Angiuli et al.（2020）處理不同構的表示：用 higher inductive types 把兩個實作型別同時對一個 correspondence 取商，再由 univalence 得到等式。跨系統時，Gauthier 與 Kaliszyk（2018）在六個邏輯基礎不同的函式庫之間自動找相配的概念，找到數百個同構的概念和數千個高度相似的概念。</li>
+<li><strong>把函式庫裡的位置當成相關性的訊號，用到 <a class="wl" href="05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 的檢索</strong>：Graph2Tac 的出發點是兩個形式概念在函式庫中位置相近，是它們彼此相關的強預測因子，作者用線上學習利用這個性質。LeanExplore 的排序混合語意嵌入、BM25+ 和反映宣告互連程度的 PageRank 分數。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。庫內有 13 篇沒有摘要（62A 的 8 篇、62C 的 5 篇，多是各系統的原始文獻，例如 The calculus of constructions 和 Extraction in Coq: An Overview），下面的表和清單沒有收，條目在子方向筆記的全量清單裡。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-123-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 123 篇）</h3>
+<p>本領域的 123 篇文獻分成 3 個子方向筆記，每篇都有精讀骨架、自測題和綁定 Zotero 的全量清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62A_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E6%A0%B8%E5%BF%83%E7%90%86%E8%AB%96%E6%AF%94%E8%BC%83%E3%80%81cubical%E5%9E%8B%E5%88%A5%E8%AB%96%E8%88%87%E8%AD%89%E6%98%8E%E8%B7%A8%E7%B3%BB%E7%B5%B1%E6%90%AC%E7%A7%BB.html">證明助理核心理論比較、cubical型別論與證明跨系統搬移</a></td>
+<td style="text-align:center">36（OA 24）</td>
+<td style="text-align:center">經典 28 / 近期 7</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62B_%E5%AE%9A%E7%90%86%E4%BE%9D%E8%B3%B4%E5%9C%96%E3%80%81%E5%89%8D%E6%8F%90%E9%81%B8%E6%93%87%E8%88%87%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E8%AD%89%E6%98%8E.html">定理依賴圖、前提選擇與機器學習輔助證明</a></td>
+<td style="text-align:center">47（OA 46）</td>
+<td style="text-align:center">經典 20 / 近期 27</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62C_%E7%A8%8B%E5%BC%8F%E6%8F%90%E5%8F%96%E3%80%81%E9%A9%97%E8%AD%89%E7%B7%A8%E8%AD%AF%E8%88%87%E5%A4%A7%E5%9E%8B%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%87%BD%E5%BC%8F%E5%BA%AB%E7%9A%84%E7%B6%AD%E8%AD%B7.html">程式提取、驗證編譯與大型形式化函式庫的維護</a></td>
+<td style="text-align:center">40（OA 19）</td>
+<td style="text-align:center">經典 36 / 近期 4</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A504_%E7%A5%9E%E7%B6%93%E7%AC%A6%E8%99%9F%E5%AF%A6%E5%80%BC%E9%82%8F%E8%BC%AF%E3%80%81%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">神經符號實值邏輯、自動形式化與信念修正</a></li>
+<li>問題清單：<span class="wl-missing">全域問題清單 › 62 證明助理與證明圖</span></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2009</td>
+<td><strong>Formal verification of a realistic compiler</strong>，Xavier Leroy</td>
+<td>CompCert：用 Coq 同時寫出從 Clight 到 PowerPC 組語的編譯器，並證明語意保持。</td>
+<td><code>G2 驗證編譯</code></td>
+<td><a href="zotero://select/library/items/TE3G3J98" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1538788.1538814" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2014</td>
+<td><strong>Learning-Assisted Automated Reasoning with Flyspeck</strong>，Cezary Kaliszyk, Josef Urban</td>
+<td>從證明匯出依賴資料來訓練前提選擇，並沿依賴順序做 bootstrapping 評測，14185 條定理有 39% 可按鍵式證出。</td>
+<td><code>G1–G2 依賴圖起點</code></td>
+<td><a href="zotero://select/library/items/NQQQEXSA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1211.7012" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2016</td>
+<td><strong>Cubical Type Theory: a constructive interpretation of the univalence axiom</strong>，Cyril Cohen et al.</td>
+<td>在可以直接操作 <span class="math inline">n</span> 維方塊的型別論裡，function extensionality 和 univalence 都是可證的定理。</td>
+<td><code>G2 cubical 理論</code></td>
+<td><a href="zotero://select/library/items/Q7KDXWAN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1611.02108" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2018</td>
+<td><strong>Sharing a Library between Proof Assistants: Reaching out to the HOL Family</strong>，François Thiré</td>
+<td>經由編碼在 Dedukti 裡的 STTforall，把含 Fermat's little theorem 的算術函式庫匯出到 OpenTheory、Coq 和 Matita。</td>
+<td><code>G1–G2 跨系統搬移</code></td>
+<td><a href="zotero://select/library/items/HI5ZRQRB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1807.01873" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2019</td>
+<td><strong>Definitional proof-irrelevance without K</strong>，Gaëtan Gilbert et al.</td>
+<td>說明 proof irrelevance 直接放進 conversion 的兩種代價，並給出保持 type checking 可判定、與 univalence 相容的做法。</td>
+<td><code>G2 等式與核心</code></td>
+<td><a href="zotero://select/library/items/AUDVPFQS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3290316" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2019</td>
+<td><strong>Cubical agda: a dependently typed programming language with univalence and higher inductive types</strong>，Andrea Vezzosi, Anders Mörtberg, Andreas M. Abel</td>
+<td>用 cubical primitives 擴充 Agda，univalence、higher inductive types 和商型別都帶計算內容。</td>
+<td><code>G2 系統實作</code></td>
+<td><a href="zotero://select/library/items/8JK4UIQK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3341691" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2019</td>
+<td><strong>The Lean mathematical library</strong>，The mathlib Community</td>
+<td>mathlib 的架構、設計決策和分散式的社群組織。</td>
+<td><code>G1 函式庫</code></td>
+<td><a href="zotero://select/library/items/8QI3N8F3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1910.09336" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2023</td>
+<td><strong>LeanDojo: Theorem Proving with Retrieval-Augmented Language Models</strong>，Kaiyu Yang et al.</td>
+<td>開源的 Lean 工具組和 98,734 條定理的基準，檢索器用程式分析找出可存取的前提。</td>
+<td><code>G2 檢索與前提</code></td>
+<td><a href="zotero://select/library/items/ER6NJHU5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2306.15626" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2024</td>
+<td><strong>Verified Extraction from Coq to OCaml</strong>，Yannick Forster, Matthieu Sozeau, Nicolas Tabareau</td>
+<td>在 Coq 裡驗證提取管線，並指出高階程式和未驗證程式碼互通時可能出錯甚至 segfault。</td>
+<td><code>G2 提取與信任基底</code></td>
+<td><a href="zotero://select/library/items/ZBAG2MH7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3656379" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2026</td>
+<td><strong>M2F: Automated Formalization of Mathematical Literature at Scale</strong>，Zichen Wang et al.</td>
+<td>依推斷的依賴排序，先讓宣告編譯通過（證明留佔位）再補洞，把 479 頁教科書轉成 153,853 行的 Lean 函式庫。</td>
+<td><code>G2–G3 專案級形式化</code></td>
+<td><a href="zotero://select/library/items/E2ETRBU6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2602.17016" rel="noopener">官方連結</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作</summary>
+<p></p>
+<ul>
+<li><strong>2013｜Homotopy Type Theory: Univalent Foundations of Mathematics</strong>，The Univalent Foundations Program（<em>Institute for Advanced Study</em>，2500 引）：即 HoTT Book，開放存取。庫內摘要只有授權說明，內容見原書。 <a href="zotero://select/library/items/7Q5RC6RT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://homotopytypetheory.org/book/" rel="noopener">官方連結</a></li>
+<li><strong>2009｜seL4: formal verification of an OS kernel</strong>，Gerwin Klein et al.（<em>ACM SIGOPS Symposium on Operating Systems Principles (SOSP)</em>，2350 引）：seL4 微核心從抽象規格到 C 實作的機器檢查驗證，假設編譯器、組語和硬體正確。 <a href="zotero://select/library/items/2PNVWU3X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1629575.1629596" rel="noopener">官方連結</a></li>
+<li><strong>2021｜The Lean 4 Theorem Prover and Programming Language</strong>，Leonardo de Moura, Sebastian Ullrich（<em>Lecture notes in computer science</em>，1722 引）：用 Lean 自己重寫的 Lean，使用者可以擴充 parser、elaborator、tactics 和 code generator，typeclass resolution 改用 tabled resolution。 <a href="zotero://select/library/items/5HP69USM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/978-3-030-79876-5_37" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Formal certification of a compiler back-end or: programming a compiler with a proof assistant</strong>，Xavier Leroy（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>，791 引）：用 Coq 同時撰寫並驗證從 Cminor（類 C 的命令式語言）到 PowerPC 組語的編譯器，證的性質是語意保持。 <a href="zotero://select/library/items/KFJSCWPC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1111037.1111042" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Iris from the ground up: A modular foundation for higher-order concurrent separation logic</strong>，Ralf Jung et al.（<em>Journal of Functional Programming</em>，600 引）：Iris 是在 Coq 中實作的高階並行 separation logic 框架，本文從基本原理說明 Iris 3.1 的設計與語意基礎。 <a href="zotero://select/library/items/BMRZT4H3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0956796818000151" rel="noopener">官方連結</a></li>
+<li><strong>2022｜MiniF2F: a cross-system benchmark for formal Olympiad-level mathematics</strong>，Kunhao Zheng, Jesse Michael Han, Stanislas Polu（<em>International Conference on Learning Representations</em>，529 引）：488 題取自 AIME、AMC、IMO 和課程的形式敘述，目標系統是 Metamath、Lean、Isabelle（部分）和 HOL Light（部分）。 <a href="zotero://select/library/items/RKHMM8IR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2109.00110" rel="noopener">官方連結</a></li>
+<li><strong>2014｜CakeML: a verified implementation of ML</strong>，Ramana Kumar et al.（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>，462 引）：在 HOL4 中開發並驗證的 ML 實作，x86-64 機器碼的 REPL 只印出語意允許的結果，編譯器能自舉。 <a href="zotero://select/library/items/M52UJEHN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2535838.2535841" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Baldur: Whole-Proof Generation and Repair with Large Language Models</strong>，Emily First et al.（<em>ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)</em>，390 引）：用 LLM 一次生成整個證明，再拿失敗的嘗試和錯誤訊息當上下文做修補；在 6,336 條 Isabelle/HOL 定理上和 Thor 合起來全自動證出 65.7%。 <a href="zotero://select/library/items/X555VNR4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2303.04910" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Verdi: a framework for implementing and formally verifying distributed systems</strong>，James R. Wilcox et al.（<em>ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)</em>，379 引）：在 Coq 中實作並驗證分散式系統的框架，可以先在理想化的故障模型下驗證，再把正確性保證轉移到較真實的故障模型。 <a href="zotero://select/library/items/5QRRG87D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2737924.2737958" rel="noopener">官方連結</a></li>
+<li><strong>2023｜ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics</strong>，Zhangir Azerbayev et al.（<em>arXiv</em>，358 引）：371 個例子的基準，每例含 Lean 3 形式定理敘述、自然語言敘述和自然語言證明，題目主要取自大學純數學教科書。 <a href="zotero://select/library/items/QI46HJKA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2302.12433" rel="noopener">官方連結</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<p>（尚無每日新增）</p>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-cf8d9866">在地圖上查看</a><div class="rg"><h3>相關<span class="n">16</span></h3><ul><li><a href="05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a><span class="rs">同倫類型論（HoTT）把三樣東西合而為一：程式／資料型別、邏輯命題／證明、拓撲空間／連續路徑，影響遍及邏輯、計算機科學與幾何學。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/39_%E7%B7%9A%E6%80%A7%E9%82%8F%E8%BC%AF%E8%88%87%E5%8D%9A%E5%BC%88%E8%AA%9E%E6%84%8F%E5%AD%B8.html">線性邏輯與博弈語意學</a><span class="rs">線性邏輯與博弈語意學把數理邏輯改寫成一套講資源、講互動的理論。Jean-Yves Girard 重新分析古典蘊含 A → B，把假設從可以免費無…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a><span class="rs">這個領域收的是把數學不同分支接起來的三類工作：Langlands 綱領（自守表示和 Galois 型參數的對應，有數論、幾何、範疇三個版本）、數…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62A_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E6%A0%B8%E5%BF%83%E7%90%86%E8%AB%96%E6%AF%94%E8%BC%83%E3%80%81cubical%E5%9E%8B%E5%88%A5%E8%AB%96%E8%88%87%E8%AD%89%E6%98%8E%E8%B7%A8%E7%B3%BB%E7%B5%B1%E6%90%AC%E7%A7%BB.html">證明助理核心理論比較、cubical型別論與證明跨系統搬移</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62B_%E5%AE%9A%E7%90%86%E4%BE%9D%E8%B3%B4%E5%9C%96%E3%80%81%E5%89%8D%E6%8F%90%E9%81%B8%E6%93%87%E8%88%87%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E8%AD%89%E6%98%8E.html">定理依賴圖、前提選擇與機器學習輔助證明</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62C_%E7%A8%8B%E5%BC%8F%E6%8F%90%E5%8F%96%E3%80%81%E9%A9%97%E8%AD%89%E7%B7%A8%E8%AD%AF%E8%88%87%E5%A4%A7%E5%9E%8B%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%87%BD%E5%BC%8F%E5%BA%AB%E7%9A%84%E7%B6%AD%E8%AD%B7.html">程式提取、驗證編譯與大型形式化函式庫的維護</a></li><li><a href="../G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a><span class="rs">這個領域把形上學、認識論和心靈哲學的主張寫成可以逐條檢查的形式，再用證明和計算去檢查。</span></li><li><a href="../G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E7%B6%93%E6%BF%9F%E5%AD%B8.html">形式化計算經濟學</a><span class="rs">這個領域用計算的眼光看經濟學：規則怎麼設計參與者才會說實話，均衡算不算得出來，參與者換成演算法之後市場怎麼變，定理能不能交給機器檢查。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55B_%E6%95%B8%E5%AD%B8%E5%9F%BA%E7%A4%8E%E6%AF%94%E8%BC%83%E3%80%81%E5%85%AC%E7%90%86%E5%BC%B7%E5%BA%A6%E8%88%87%E9%80%86%E6%95%B8%E5%AD%B8.html">數學基礎比較、公理強度與逆數學</a></li></ul><p class="more">另有 4 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

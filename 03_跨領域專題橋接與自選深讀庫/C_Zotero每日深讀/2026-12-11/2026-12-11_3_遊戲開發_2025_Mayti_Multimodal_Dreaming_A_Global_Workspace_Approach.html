@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>Multimodal Dreaming: A Global Workspace Approach to World Model-Based Reinforcement Learning · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/desk.css">
+<link rel="stylesheet" href="../../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-b59f0ec9" data-root="../../../">
+<header class="bar"><a class="brand" href="../../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../../index.html">今天</a><a href="../../../library.html">書庫</a><a href="../../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">跨領域專題橋接與自選深讀庫 · Zotero每日深讀 · 2026-12-11</span>
+<article>
+
+<h1 id="multimodal-dreaming-a-global-workspace-approach-to-world-model-based-reinforcement-learning">Multimodal Dreaming: A Global Workspace Approach to World Model-Based Reinforcement Learning</h1>
+<aside class="callout" data-kind="info"><p class="callout-title">文獻資料</p>
+<p></p>
+<ul>
+<li>作者：Léopold Maytié, Roland Bertin Johannet, Rufin VanRullen（2025，<em>arXiv</em>）</li>
+<li>所屬領域：<a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a></li>
+<li>對應學習線：遊戲開發線 <a class="wl" href="../../../NOTES/07_%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC/GD38_AI%20%E8%88%87%E5%B0%8B%E8%B7%AF.html">GD38 AI 與尋路</a>；理論計算機線 <a class="wl" href="../../../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/T-S3J_%E6%9C%89%E7%95%8C%E6%9C%80%E5%84%AA%E6%80%A7%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E4%BA%92%E5%8B%95%E6%99%BA%E8%83%BD%E9%AB%94.html">T-S3J 通用遊戲互動智能體</a></li>
+<li>原文：<a href="zotero://select/library/items/429QSDT6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2502.21142" rel="noopener">官方連結</a></li>
+</ul>
+</aside>
+<h2 id="1-核心命題三句話">1. 核心命題（三句話）</h2>
+<ul>
+<li>要解決的問題（Why）：世界模型讓 RL 智能體能在「想像」裡訓練，但常見做法直接在像素或物理屬性上建模，訓練慢，多模態時更麻煩。作者想知道，把認知科學的 Global Workspace Theory（GWT）做成的多模態潛在表示拿來當世界模型的狀態空間，會不會比較好。</li>
+<li>做法（How）：先用預訓練、凍結的 VAE 把影像和屬性向量各自壓成潛在向量，再訓練一個 Global Workspace（GW）把兩者加權融合成單一表示 z。之後照 DreamerV3 的架構，用 GRU 世界模型在 z 空間裡預測下一步 z、獎勵和終止訊號，Actor-Critic 只在世界模型生成的「夢」裡學。這個系統叫 GW-Dreamer。</li>
+<li>結論與適用邊界（What &amp; Limit）：在 Simple Shapes 和 Robodesk 兩個環境裡，GW-Dreamer 達到回報門檻所需的環境步數比其他 Dreamer 變體少約 10 倍和 4 倍；拿掉其中一種模態時，GW 類模型的表現維持在門檻以上，其他模型明顯下降。環境比 DreamerV3 測過的 Minecraft 簡單得多，而且單一任務時把 GW 預訓練的計算量算進去，總 FLOPs 比原版 Dreamer 高。</li>
+</ul>
+<h2 id="2-關鍵機制與直覺">2. 關鍵機制與直覺</h2>
+<p>GW 的訓練目標有兩部分。對比損失（跟 CLIP 同型）讓影像和屬性在融合前的表示 z_v、z_attr 對齊；廣播損失要求從融合後的 z 能把兩種單模態潛在向量都解碼回來，不管融合權重怎麼取。廣播損失由四項組成：</p>
+<ul>
+<li>demi-cycle：只放一種模態進去，解回同一種；</li>
+<li>cycle：模態 x 翻到 y 再翻回 x；</li>
+<li>translation：只放 x 進去，解出 y；</li>
+<li>fusion：兩種模態以任意權重 α_x + α_y = 1 混合，還要能解回各自。</li>
+</ul>
+<p>融合本身很簡單：z = tanh(α_v · e_v(u_v) + α_attr · e_attr(u_attr))。訓練時權重會變，所以同一個 GW 可以切換成三種用法：只傳屬性就是屬性到影像的翻譯，只傳影像就是單模態重建，各一半就是融合。論文的圖 2 用一個顏色和大小都跟屬性不符的影像示範，融合模式解出來的圖顏色和大小介於兩者之間。</p>
+<p>世界模型和 Actor-Critic 訓練時一律用 α_v = α_attr = 0.5，看不到別的權重。模態消融測試時才把權重改成 (1, 0) 或 (0, 1)。GW 類模型撐得住，原因只能是 GW 已經被訓練成「不管怎麼混，z 都落在同一個可解碼的空間」，下游模組才不會察覺輸入少了一半。</p>
+<h2 id="3-推導或實驗證據以及可能的盲點">3. 推導或實驗證據，以及可能的盲點</h2>
+<p>實驗設計：</p>
+<ul>
+<li>環境：Simple Shapes（32×32 影像或 8 維屬性，把形狀移到中央並朝上，6 個離散動作）；Robodesk（MuJoCo 機械手臂，64×64 影像加 76 維本體感覺與物件狀態，主任務是按綠色按鈕）。</li>
+<li>比較對象：PPO、VAE-PPO、CLIP-like-PPO、GW-PPO、Dreamer、VAE-Dreamer、CLIP-like-Dreamer，以及 GW 與世界模型一起訓練的 GW-Dreamer-end-to-end。CLIP-like 跟 GW 架構相同，只是去掉廣播損失，所以它是隔離「廣播目標」效果的對照組。</li>
+<li>門檻：Simple Shapes 取所有模型最高平滑回報的 75%，Robodesk 取 70%，作者說是目視確認任務開始被解出的水準。</li>
+</ul>
+<p>主要數字：Simple Shapes 中 GW-Dreamer 約 2 萬步達標，Dreamer、VAE-Dreamer、GW-PPO 約 20 萬步，PPO 約 30 萬、VAE-PPO 約 40 萬；Robodesk 中 GW-Dreamer 約 20 萬步，end-to-end 版約 15 萬步，PPO 類都沒解出。CLIP-like 的兩個版本在兩個環境都沒達標。模態消融時，PPO 在 Simple Shapes 主要依賴屬性，Dreamer 與 VAE-Dreamer 在 Robodesk 主要依賴影像。</p>
+<p>可能的盲點：</p>
+<ul>
+<li>門檻是相對於「圖中最好的模型」定義的，又是目視確認，換一組比較對象門檻就會變。</li>
+<li>GW 與 VAE 的預訓練資料在 Robodesk 有一半來自一個 1 億參數 Dreamer 專家策略，這等於先有一個會解題的智能體。作者在討論裡把這列為限制。</li>
+<li>表 I 顯示單一任務時 GW-Dreamer 的總 FLOPs（含 VAE 與 GW 預訓練）高於 Dreamer 12M。作者的論點是預訓練可以攤到多個任務上，並在第 IV-C 節用 6 個任務和 4 個額外任務測試。</li>
+<li>名稱用了「Global Workspace」，但文中的實作是加權和加 tanh 再加多種重建損失，GWT 裡模組競爭進入工作空間的部分，在這裡由人手設定的 α 取代。</li>
+</ul>
+<h2 id="4-我的跨領域聯想與筆記">4. 我的跨領域聯想與筆記</h2>
+<ul>
+<li>與 <a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a> 的連結：這篇把 Baars 的 GWT 當成工程設計原則，而不是意識理論的檢驗。L5 庫的 <a class="wl" href="../../B_L5%E6%97%97%E8%89%A6%E8%AB%96%E6%96%87%E7%B2%BE%E8%AE%80%E5%BA%AB/L5_25_2016_Lake_Building_Machines_That_Learn_and_Think.html">Building Machines That Learn and Think Like People</a> 也主張世界模型與組合性，可以對照兩者對「認知啟發」的用法。</li>
+<li>與通用遊戲智能體的連結：在 <span class="wl-missing">GGA 競賽專題</span> 的設定裡，遊戲畫面和遊戲內部狀態常常同時可得，這篇的模態消融結果提示：一個在兩種輸入上都訓練過的智能體，不一定真的兩種都會用。</li>
+<li>與 <a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a> 的連結：Dreamer 系列在潛在空間做想像式訓練，這篇的貢獻是換掉潛在空間本身。讀 GD38 時可以把「NPC 行為由規劃器決定」和「策略在世界模型的想像裡學出來」兩種做法放在一起比較。</li>
+<li>與學習線的連結：GD38 的 A* 需要一個已知的狀態轉移圖，世界模型是在學這張圖，這篇剛好展示學出來的狀態空間選得好不好，會讓樣本效率差到一個數量級。</li>
+</ul>
+<h2 id="5-自己推的三題">5. 自己推的三題</h2>
+<aside class="callout" data-kind="tip"><p class="callout-title">怎麼用</p>
+<p>三題由淺到深。先自己推，推不動再回原文第 II 節與第 IV 節對照。答案寫在下面的折疊區。</p>
+</aside>
+<h3 id="題-1simple-shapes-的獎勵與最短路徑">題 1｜Simple Shapes 的獎勵與最短路徑</h3>
+<p>照第 III-A 節：每步獎勵是負的「形狀中心到畫面中心的像素距離」減去 10 乘以「朝向與正上方的最小夾角（弧度）」，動作是上下左右移一格或轉 π/32。假設形狀從 (x, y) 出發，朝向角 θ。用 GD38 的 A* 思路寫出一個可採納（admissible）的啟發函數，估計到達目標所需的最少步數；再說明為什麼在這個環境裡，「最少步數」和「最大累積獎勵」選出的路徑可能不同。</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+<h3 id="題-2為什麼-clip-like-撐不住模態消融">題 2｜為什麼 CLIP-like 撐不住模態消融</h3>
+<p>CLIP-like 模型和 GW 架構完全相同，只少了廣播損失。根據方程 (1) 的四個子損失，推論哪一項（或哪幾項）最直接讓「α = (1, 0) 時的 z」與「α = (0.5, 0.5) 時的 z」落在下游模組能共用的區域。再設計一個只需改損失權重 β 的消融實驗，用來檢驗你的推論。</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+<h3 id="題-3攤提預訓練成本">題 3｜攤提預訓練成本</h3>
+<p>用表 I 的數字：GW-Dreamer 的 VAE 預訓練約 1.055 × 10¹⁸ FLOPs、GW 預訓練約 2.544 × 10¹⁶，單一任務 RL 約 5.410 × 10¹⁵；Dreamer 12M 單一任務約 2.443 × 10¹⁶。假設每多一個任務，兩者的 RL 成本都跟單一任務一樣，算出 GW-Dreamer 要累積多少個任務，總 FLOPs 才會低於 Dreamer 12M。再對照表中 6 個任務與 4 個額外任務的實際數字，說明「每個任務成本相同」這個假設偏離了多少，以及 VAE 的成本為什麼主導了你的答案。</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../../assets/search.js"></script>
+<script defer src="../../../assets/depth.js"></script>
+<script defer src="../../../assets/desk.js"></script>
+<script defer src="../../../assets/embed.js"></script>
+<script defer src="../../../assets/rdg-core.js"></script>
+<script defer src="../../../assets/status.js"></script>
+</body>
+</html>

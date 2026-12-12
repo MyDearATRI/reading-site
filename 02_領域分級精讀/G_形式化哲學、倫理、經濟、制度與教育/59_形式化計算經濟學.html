@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>59｜形式化計算經濟學 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-a177ca67" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 形式化哲學、倫理、經濟、制度與教育</span>
+<article>
+
+<h1 id="59形式化計算經濟學">59｜形式化計算經濟學</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 G：形式化哲學、倫理、經濟、制度與教育</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 問題清單：<span class="wl-missing">全域問題清單 › 59 形式化計算經濟學</span>
+相關領域：<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> · <a class="wl" href="58_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%80%AB%E7%90%86%E5%AD%B8.html">形式化計算倫理學</a> · <a class="wl" href="61_%E6%96%B0%E6%99%82%E4%BB%A3%E6%95%99%E8%82%B2.html">新時代教育</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>這個領域用計算的眼光看經濟學：規則怎麼設計參與者才會說實話，均衡算不算得出來，參與者換成演算法之後市場怎麼變，定理能不能交給機器檢查。它由三塊組成：機制設計、拍賣和不用金錢的配對市場；均衡的計算複雜度、賽局裡的學習動態、有限理性和代理人基模型；LLM 經濟代理、演算法合謀、AI 的勞動經濟學和經濟學定理的形式化。</p>
+</aside>
+<ul>
+<li>這個領域要解決什麼問題？
+<ol>
+<li>誘因。參與者握有私人資訊，會照自己的利益決定要不要照實說。有金錢可以轉移時，工具是付款規則，代表是 Groves（1973）的報酬規則和 Myerson（1981）的最優拍賣。不能用金錢時（配對、腎臟交換、學校分發），工具換成 deferred acceptance 這類只看偏好排序的演算法，或是放棄最優、只求近似。Roth（1982）證明沒有配對程序能總是產生穩定結果，又讓所有人有誘因如實揭露偏好。</li>
+<li>計算與學習。Nash 均衡一定存在，但 Daskalakis et al.（2009）和 Chen et al.（2009）證明找它是 PPAD-complete。參與者改用無悔學習時，有保證的多半是時間平均：Hart 與 Mas-Colell（2000）的程序讓對局的經驗分佈收斂到 correlated equilibria 的集合。逐輪的策略可以一直循環（Mertikopoulos et al., 2018），也可以遠離均衡（Bailey 與 Piliouras, 2018）。</li>
+<li>有限理性與異質個體。prospect theory、EWA、cognitive hierarchy 和 sparse max 各自改掉完全理性的一部分。EWA 和 cognitive hierarchy 帶著可以用實驗資料估計的參數，sparse max 保留受限最佳化的形式，可以直接代回消費者需求與競爭均衡。異質個體的模擬這邊，Arthur et al.（1997）的人工股市長出泡沫、崩盤和 GARCH 行為，Poledna et al.（2022）用國民帳戶、投入產出表和普查資料建出含數百萬代理的模型做樣本外預測，Dyer et al.（2023, 2024）處理這類模型的參數推論。</li>
+<li>AI 進入經濟之後。Q-learning 定價演算法在重複價格競爭裡學到高於競爭水準的價格（Calvano et al., 2020），LLM 定價代理也會（Fish et al., 2024）。勞動這邊，Acemoğlu 與 Restrepo（2019）的任務模型把自動化拆成取代勞動的 displacement effect 和新任務帶來的 reinstatement effect。形式化這邊，Geist 與 Endriss（2011）用 SAT solver 搜尋社會選擇的不可能定理，Caminati et al.（2015）在 Isabelle 裡驗證 combinatorial Vickrey auction。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+把一個市場想成三層。最上面是定規則的人，他決定拍賣怎麼付款、學校怎麼分發，但看不到參與者真正的偏好。中間是參與者，他們照規則調整自己的做法，有人精打細算，有人只照經驗法則。最下面是大家互動之後出現的價格、配對和分配。機制設計從上往下問：規則怎麼定，中間那層說實話才划算。均衡計算和學習動態從中間往下問：參與者算不算得出均衡，算不出來時他們的試誤會把市場帶到哪裡。第三塊把中間那層的人換成演算法和 LLM，再看最下面那層怎麼變。波士頓的學校分發是上面兩層互動的實例：Abdulkadiroğlu et al.（2006）記錄舊制下有些家長會留意各校名額來填志願，有些不會。波士頓學校委員會在 2005 年 7 月投票決定改用 deferred acceptance，它是 strategy-proof 的。</li>
+<li>其他領域的研究者為什麼要關心它？它和哪些領域相接？
+<ul>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>：設計者定規則、參與者回應的兩層結構，在 AI Economist（Zheng et al., 2022）裡寫成兩層深度 RL，social planner 和代理人共同適應。GovSim（Piatti et al., 2024）讓一群 LLM 代理管理共有資源，除最強的模型外都達不到可持續的均衡。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a>：賽局裡的學習動態用的是動力系統的語言。Galla 與 Farmer（2013）在隨機生成的二人賽局上得到唯一不動點、多重不動點和混沌三個 regime，Mertikopoulos et al.（2018）證明 zero-sum game 裡的 regularized learning 是 Poincaré recurrent。演化賽局問的同樣是動態停在哪、穩不穩定。</li>
+<li>對 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a>：均衡的計算落在 PPAD 和 PLS 兩個複雜度類。依 Daskalakis et al.（2009）的 abstract，PPAD 當初提出的主要動機就是替 Nash 均衡問題分類。Chen et al.（2009）另外推出 Arrow-Debreu 市場均衡是 PPAD-hard。</li>
+<li>對 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a>：這裡的配對多半只有偏好排序，求的是穩定。Hatfield 與 Milgrom（2005）的 matching with contracts 把大學入學問題、Kelso-Crawford 勞動市場配對模型和 ascending package auctions 放進同一個模型，Budish（2011）在沒有真錢的課程分配裡求近似的競爭均衡。這兩篇是從序數偏好的配對讀到有價格的配對均衡的入口。</li>
+<li>對 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a>：社會選擇的公理和拍賣的性質可以寫成邏輯公式，所以 SAT solver 和 Isabelle 這類證明系統都用得上。Lange et al.（2013）以重現 Vickrey 1961 年關於 second-price auction 的定理為題，比較了四套定理證明系統。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> 和 <a class="wl" href="61_%E6%96%B0%E6%99%82%E4%BB%A3%E6%95%99%E8%82%B2.html">新時代教育</a>：任務模型談的是分配。Autor, Levy 與 Murnane（2003）把任務變動換算成教育需求，Acemoğlu（2024）預測資本與勞動所得的差距擴大。學校分發本身是教育行政的問題，Abdulkadiroğlu 與 Sönmez（2003）把它寫成機制設計問題。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> 和 <a class="wl" href="58_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%80%AB%E7%90%86%E5%AD%B8.html">形式化計算倫理學</a>：市場設計直接進入政策，例子有頻譜拍賣（Milgrom, 2000）、腎臟交換（Roth et al., 2003）和演算法定價的管制（Calvano et al. 在 Science 的短文說法律難以阻止非競爭價格）。公平準則也寫進了機制：Abdulkadiroğlu et al.（2006）用公平替 strategy-proof 機制辯護，Park et al.（2024）的獎勵聚合用功利主義和 Leximin 兩種規則。</li>
+</ul>
+</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph GA[&quot;支線一：機制設計、拍賣與不用金錢的配對市場 (59A)&quot;]
+        A1[&quot;付款規則與最優拍賣：Vickrey (1961)、Groves (1973)、Myerson (1981)&quot;] --&gt; A3[&quot;演算法機制設計與誠實性質的檢驗：Archer 和 Tardos (2001)、Procaccia 和 Tennenholtz (2013)、Ashlagi 和 Gonczarowski (2018)&quot;]
+        A2[&quot;不用金錢的配對：Gale 和 Shapley (1962)、Roth (1982)、腎臟交換與學校分發 (2003–2006)&quot;] --&gt; A3
+        A3 --&gt; A4[&quot;學習出來的機制與 LLM 場景：Dütting 等 (2021)、GemNet (2024)、LLM 微調定價 (2025)&quot;]
+    end
+
+    subgraph GB[&quot;支線二：均衡計算、學習動態、有限理性與代理人基模型 (59B)&quot;]
+        B1[&quot;均衡的計算複雜度：純 Nash 的 PLS 完全性 (2004)、Nash 的 PPAD 完全性 (2009)&quot;] --&gt; B2[&quot;無悔學習：時間平均收斂 (2000, 2021)，逐輪軌跡循環或遠離均衡 (2018, 2024)&quot;]
+        B3[&quot;有限理性模型：prospect theory (1979)、EWA (1999)、cognitive hierarchy (2004)、sparse max (2014)&quot;] --&gt; B4[&quot;異質代理與 ABM：Santa Fe 人工股市 (1997)、HANK (2018)、樣本外預測與校準 (2022–2024)&quot;]
+    end
+
+    subgraph GC[&quot;支線三：LLM 經濟代理、演算法合謀、AI 勞動經濟與定理形式化 (59C)&quot;]
+        C1[&quot;學習演算法定價與合謀：Calvano 等 (2020)、Klein (2021)、Assad 等 (2023)&quot;] --&gt; C2[&quot;LLM 當經濟代理：homo silicus (2023)、LLM 定價合謀 (2024)、regret 檢驗 (2025)&quot;]
+        C3[&quot;AI 勞動經濟：任務模型 (2003, 2016, 2019)、生成式 AI 實驗 (2023–2025)、總體推估 (2024)&quot;]
+        C4[&quot;定理的機器檢查：SAT 搜尋不可能定理 (2011, 2016)、Isabelle 驗證 Vickrey 拍賣 (2013, 2015)&quot;]
+    end
+
+    A4 --&gt; U[&quot;共同問題：參與者會策略行動、算力有限、一部分已經是演算法時，規則和預測還靠不靠得住&quot;]
+    B2 --&gt; U
+    B4 --&gt; U
+    C2 --&gt; U
+    C3 --&gt; U
+    C4 --&gt; U
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>誘因相容與機制設計（Incentive Compatibility &amp; Mechanism Design）</strong></p>
+<ul>
+<li>直覺理解：Hassidim et al.（2016）的說法是，沒有任何參與者有誘因謊報真實偏好的機制叫 strategy-proof。有金錢時，常見的做法是讓一個人的回報只決定結果，他要付多少由別人的回報決定。Groves（1973）在組織的情境下處理這件事：總部要子單位經理如實傳遞資訊，他給出一組做得到的報酬規則，並把它解釋成總部對所分配資源收的價格。沒有金錢時，代表是 deferred acceptance。它的標準流程是一方依志願序申請，另一方暫時留下目前最喜歡的申請者，被拒的人再往下一個志願申請。Roth（2008）指出這個演算法由 Gale 與 Shapley（1962）提出，用在多個勞動市場 clearinghouse 和波士頓、紐約市的學校選擇。</li>
+<li>機制或核心表達式：dominant-strategy incentive compatibility（DSIC）的標準定義是，對每個參與者 <span class="math inline">i</span>、每個真實類型 <span class="math inline">\theta_i</span>、每個謊報 <span class="math inline">\theta_i'</span> 和其他人的任何回報 <span class="math inline">\theta_{-i}</span>，
+<div class="math inline">u_i\big(f(\theta_i, \theta_{-i}), \theta_i\big) \ge u_i\big(f(\theta_i', \theta_{-i}), \theta_i\big)</div>
+VCG 機制在 quasilinear 效用下的教科書寫法是選 <span class="math inline">a^* \in \arg\max_a \sum_j v_j(a)</span>，並向參與者 <span class="math inline">i</span> 收
+<div class="math inline">p_i = \max_{a} \sum_{j \ne i} v_j(a) - \sum_{j \ne i} v_j(a^*)</div>
+也就是 <span class="math inline">i</span> 的存在讓其他人少掉的總價值。Myerson（1979）把條件放寬成貝氏版本，證明誘因相容機制可實現的期望效用配置集合是緊緻且凸的，並且包含其他所有機制的均衡配置。配對這邊，Roth（1982）有兩個主要結果：沒有配對程序能總是穩定又讓所有人說實話，但存在總是穩定、並讓兩群中某一群的全體成員有誘因說實話的程序。</li>
+<li>能做到什麼，代價是什麼：參與者不必猜別人會怎麼做，設計者也拿得到真實資訊。代價出在幾處。實務上用的機制不一定誠實：Edelman et al.（2007）指出關鍵字廣告的 GSP 拍賣看起來像 VCG，但一般沒有優勢策略均衡，說實話也不是均衡。計算上，Archer 與 Tardos（2001）處理的幾個組合最佳化問題 VCG 不適用。不能收錢時要在目標上讓步，Procaccia 與 Tennenholtz（2013）在設施選址的個案裡給出不用付款的 strategyproof 機制近似比的緊上下界。把機制參數化成神經網路去學時，誘因保證也會打折：Golowich et al.（2018）的通用程序學到的是 almost strategy-proof 的機制，GemNet（Wang et al., 2024）在訓練後用混合整數線性規劃調整 menu，作者稱由此達到 exact strategy-proof，而先前通用的多出價者方法只有近似 strategy-proof。</li>
+</ul>
+</li>
+<li>
+<p><strong>均衡的計算複雜度與無悔學習（Equilibrium Complexity &amp; No-Regret Learning）</strong></p>
+<ul>
+<li>直覺理解：Nash 在 1951 年證明每個賽局都有均衡，證明靠 Brouwer 不動點定理，是非構造的。Daskalakis et al.（2009）的 abstract 把留下的問題寫成兩個：有沒有多項式時間的演算法，以及對 Brouwer 的依賴是不是本質的。另一條路是每個玩家不去解均衡，只求事後不後悔。regret 衡量的是，如果當初一直用某個固定策略，累計報酬會比實際多多少。</li>
+<li>機制或核心表達式：混合策略組合 <span class="math inline">x^*</span> 是 Nash 均衡，如果每個玩家 <span class="math inline">i</span> 都沒有單方面偏離的誘因，
+<div class="math inline">u_i(x_i^*, x_{-i}^*) \ge u_i(x_i, x_{-i}^*) \quad \text{對所有 } x_i</div>
+Daskalakis et al.（2009）從 Brouwer 問題歸約，證明三人賽局找 Nash 均衡是 PPAD-complete，Chen et al.（2009）證明二人賽局的版本同樣是。玩家 <span class="math inline">i</span> 的 external regret 的標準定義是
+<div class="math inline">\mathrm{Reg}_i(T) = \max_{a \in A_i} \sum_{t=1}^{T} u_i(a, a_{-i}^t) - \sum_{t=1}^{T} u_i(a_i^t, a_{-i}^t)</div>
+<span class="math inline">\mathrm{Reg}_i(T) = o(T)</span> 就叫無悔。Hart 與 Mas-Colell（2000）的程序讓玩家以正比於 regret 的機率離開目前的策略，並證明對局的經驗分佈以機率一收斂到 correlated equilibria 的集合。Daskalakis et al.（2021）證明多人 general-sum game 中所有玩家都用 Optimistic Hedge 時，每人 <span class="math inline">T</span> 輪後的 regret 是 <span class="math inline">\mathrm{poly}(\log T)</span>，推論是以 <span class="math inline">\tilde{O}(1/T)</span> 的速率收斂到 coarse correlated equilibrium。</li>
+<li>能做到什麼，代價是什麼：分散的、只用自己資訊的程序就能讓時間平均走到 correlated 或 coarse correlated equilibrium。Roughgarden（2015）再補上效率面：凡是用 smoothness 論證導出的 price of anarchy 上界，會自動延伸到 mixed Nash、correlated equilibria，以及無悔學習者產生的任何結果序列的平均目標值。代價有兩處。PPAD-complete 是分類結果，Chen et al.（2009）的後續結論都帶條件，例如除非 PPAD 裡每個問題都能在多項式時間內解，Bimatrix 沒有 FPTAS。逐輪的行為也沒有同樣的保證。Bailey 與 Piliouras（2018）證明 MWU 在有內部均衡的 zero-sum game 中，策略遠離均衡、走向邊界。Cai et al.（2024）證明，對 OMWU 這一類不快速遺忘過去的演算法和任意小的 <span class="math inline">\delta &gt; 0</span>，都存在 <span class="math inline">2 \times 2</span> 矩陣賽局，使演算法跑了 <span class="math inline">1/\delta</span> 輪後 duality gap 仍是常數。</li>
+</ul>
+</li>
+<li>
+<p><strong>學習型定價代理與演算法合謀（Algorithmic Collusion）</strong></p>
+<ul>
+<li>直覺理解：每家廠商把定價交給一個靠試誤學習的演算法，同一批對手反覆競爭。Calvano et al.（2020）發現，Q-learning 演算法在不互相通訊的情況下，一致學到高於競爭水準（supracompetitive）的價格。高價靠一種合謀策略維持：偏離之後有一段有限期的懲罰，接著逐步回到合作。</li>
+<li>機制或核心表達式：Q-learning 的標準更新式是
+<div class="math inline">Q(s,a) \leftarrow (1-\alpha)\,Q(s,a) + \alpha\left[\pi + \delta \max_{a'} Q(s',a')\right]</div>
+用在定價時，<span class="math inline">a</span> 是選的價格，<span class="math inline">\pi</span> 是當期利潤，<span class="math inline">\alpha</span> 是學習率，<span class="math inline">\delta</span> 是折現因子。Klein（2021）把設定換成 sequential pricing：離散價格集合有限時，演算法收斂到合謀均衡；價格集合變大時，越來越常收斂到 supra-competitive 的不對稱循環。Fish et al.（2024）把學習者換成 LLM：寡占設定下，LLM 定價代理很快且自主地達到 supracompetitive 的價格與利潤，prompt 裡看似無害的措辭會明顯影響程度，結果也延伸到拍賣設定。</li>
+<li>能做到什麼，代價是什麼：Calvano et al. 的結果對成本或需求的不對稱、廠商數目的改變和多種不確定性都穩健。Assad et al.（2023）提供實際市場的證據：德國零售汽油市場裡，採用定價軟體使非獨占加油站的利潤率上升，雙占和三占市場只有在所有站都採用時才上升。限制有兩處。價格上升不一定來自合謀策略：Brown 與 MacKay（2023）的模型裡，廠商的定價頻率可以不同，演算法是對手價格的函數，簡單的定價演算法在競爭性的 Markov perfect 均衡裡就能提高價格水準。法律這邊，Klein 指出演算法可能在沒有構成反托拉斯違法所需的那種協調時學會合謀，Fish et al. 認為 LLM 定價代理給未來的管制帶來特有的挑戰。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>strategy-proof 的機制在真人身上夠不夠</strong>：applicant-proposing 的 deferred acceptance 對申請者 strategy-proof，Hassidim et al.（2016）說這是許多學區選它的主要理由之一。同一篇在以色列心理學研究所的入學流程裡，提出申請者謊報偏好的直接田野證據。回應有幾種。Ashlagi 與 Gonczarowski（2018）改用較強的 obviously strategy-proof 來衡量，證明實現穩定配對的機制對市場任一邊都達不到，只有另一邊偏好 acyclical 時例外。Fack et al.（2019）估計偏好時不再假設學生如實排序，改用較弱的穩定性假設。Akbarpour 與 Li（2020）把拍賣人會不會守規則也算進來：在只有得標者付款的最優拍賣裡，first-price 是唯一 credible 的靜態機制，ascending auction 是唯一 credible 的 strategy-proof 機制。設計時該以哪一種誠實性質為目標，這幾篇沒有共同的答案。</li>
+<li><strong>預測對象該是均衡還是動態</strong>：Papadimitriou 與 Piliouras（2019）主張把賽局動態放到中心，提出解概念 Markov-Conley Chain。Galla 與 Farmer（2013）認為，至少對某些學習演算法，複雜的策略互動有很大的參數區會產生本質上不可預測的行為。Bailey 與 Piliouras（2018）的結論帶條件：均衡要在 zero-sum 這個基準類別有預測力，實務中的代理就得偏離 MWU 這類動態。另一邊沒有放棄均衡。Roughgarden（2015）顯示效率界不需要玩家真的走到 Nash，Camerer et al.（2004）用 cognitive hierarchy 解釋均衡理論何時預測得準。總體經濟模型這邊，分歧在異質代理要不要保留均衡。Fagiolo 與 Roventini（2017）批評以 DSGE 為基礎的政策分析，主張把經濟看成異質代理在遠離均衡處互動的複雜演化系統。Kaplan et al.（2018）和 Achdou et al.（2021）則在均衡架構內放進異質性。ABM 的驗證仍是問題，Larooij 與 Törnberg（2025）認為 LLM 代理的黑箱結構、文化偏誤與隨機輸出可能讓驗證更難。</li>
+<li><strong>生成式 AI 縮小還是擴大不平等，總體效果有多大</strong>：個體層級的實驗多半顯示差距縮小。Noy 與 Zhang（2023）的寫作實驗裡，工作者之間的不平等下降。Brynjolfsson et al.（2025）發現資歷淺、技能低的客服人員進步最多。Acemoğlu（2024）的結論不同：理論上，AI 即使提高低技能工作者在某些任務上的生產力，也可能擴大不平等；實證上沒有證據顯示 AI 會降低勞動所得不平等，並預測資本與勞動所得的差距擴大。總體幅度也有分歧。Acemoğlu 估計十年內 TFP 增加不超過 0.66%。Erdil 與 Besiroglu（2023）認為在 AI 能廣泛替代人類勞動的前提下，爆發式成長看來可能，但目前不宜有高度信心。Korinek 與 Suh（2024）的情境裡，工資可能一直上升，也可能在完全自動化時崩跌，取決於自動化與資本累積的賽跑。這幾篇的時間尺度和對 AI 能力的假設不同，結論不能直接對比。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>把付款規則用到模型訓練裡的偏好聚合，接 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 和 <a class="wl" href="58_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%80%AB%E7%90%86%E5%AD%B8.html">形式化計算倫理學</a></strong>：Sun et al.（2025）處理多方出資微調同一個 LLM 的情況，證明只用最大化社會福利的訓練規則時，如實回報在多數情況下不是最佳策略，再擴充 VCG 付款讓它達到 DSIC。Park et al.（2024）處理 RLHF 標註者可能用不實回饋操弄聚合結果的情況。Duetting et al.（2023）設計逐 token 運作的拍賣，讓各 LLM 代理人以單維出價影響生成。</li>
+<li><strong>先證明小定義域的矛盾會延伸，再交給 SAT solver，接 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a></strong>：Geist 與 Endriss（2011）先證明一類原則只要在某個固定的小定義域上互相矛盾，矛盾就延伸到一般情況，剩下的有限檢查寫成命題邏輯交給 SAT solver。Brandt 與 Geist（2016）另外說明如何從 minimal unsatisfiable cores 抽出人可讀的證明。Caminati et al.（2015）走證明助理的路，從規格直接產生經驗證的可執行程式碼。</li>
+<li><strong>用 regret 當多代理系統的度量，接 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 和 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a></strong>：Park et al.（2025）用 regret 衡量 LLM 代理在線上學習與重複賽局中的表現，找到 GPT-4 不是 no-regret 的情形，並提出不需要最佳動作標籤的訓練損失 regret-loss。Roughgarden（2015）的 extension theorem 說明，用 smoothness 論證導出的 price of anarchy 上界，適用於無悔學習者產生的任何結果序列的平均目標值。</li>
+<li><strong>模擬模型的 likelihood-free 校準，接 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a> 和 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a></strong>：模擬模型一般沒有 tractable 的 likelihood 函數。Dyer et al.（2024）檢驗 neural posterior estimation 和 neural density ratio estimation 兩類省模擬次數的黑箱近似貝氏推論，abstract 明說對象是經濟與社會科學的模擬模型。Dyer et al.（2023）的做法是把離散的市場 ABM 做成可微分，再用梯度校準。Poledna et al.（2022）用的檢驗是拿樣本外預測和 VAR、DSGE 基準比。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-144-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 144 篇）</h3>
+<p>本領域的 144 篇文獻分成 3 個子方向筆記，每篇都有精讀骨架、自測題和綁定 Zotero 的全量清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59A_%E6%A9%9F%E5%88%B6%E8%A8%AD%E8%A8%88%E3%80%81%E6%8B%8D%E8%B3%A3%E8%88%87%E4%B8%8D%E7%94%A8%E9%87%91%E9%8C%A2%E7%9A%84%E9%85%8D%E5%B0%8D%E5%B8%82%E5%A0%B4.html">機制設計、拍賣與不用金錢的配對市場</a></td>
+<td style="text-align:center">48（OA 19）</td>
+<td style="text-align:center">經典 42 / 近期 6</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59B_%E5%9D%87%E8%A1%A1%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E3%80%81%E5%AD%B8%E7%BF%92%E5%8B%95%E6%85%8B%E3%80%81%E6%9C%89%E9%99%90%E7%90%86%E6%80%A7%E8%88%87%E4%BB%A3%E7%90%86%E4%BA%BA%E5%9F%BA%E6%A8%A1%E5%9E%8B.html">均衡計算複雜度、學習動態、有限理性與代理人基模型</a></td>
+<td style="text-align:center">50（OA 25）</td>
+<td style="text-align:center">經典 39 / 近期 11</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59C_LLM%E7%B6%93%E6%BF%9F%E4%BB%A3%E7%90%86%E3%80%81%E6%BC%94%E7%AE%97%E6%B3%95%E5%90%88%E8%AC%80%E3%80%81AI%E5%8B%9E%E5%8B%95%E7%B6%93%E6%BF%9F%E8%88%87%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%9A%E7%90%86%E7%9A%84%E5%BD%A2%E5%BC%8F%E5%8C%96.html">LLM經濟代理、演算法合謀、AI勞動經濟與經濟學定理的形式化</a></td>
+<td style="text-align:center">46（OA 27）</td>
+<td style="text-align:center">經典 24 / 近期 22</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A512_%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E3%80%81%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%AA%9E%E7%94%A8%E8%88%87%E7%A7%91%E5%AD%B8%E7%9F%A5%E8%AD%98%E6%B2%BB%E7%90%86.html">多智能體演化博弈、形式語意語用與科學知識治理</a></li>
+<li>問題清單：<span class="wl-missing">全域問題清單 › 59 形式化計算經濟學</span></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1973</td>
+<td><strong>Incentives in Teams</strong>，Theodore Groves</td>
+<td>總部要子單位經理如實傳遞資訊，本文給出一組做得到的報酬規則，並把它解釋成總部對所分配資源收的價格。</td>
+<td><code>G1–G2 誘因相容起點</code></td>
+<td><a href="zotero://select/library/items/3X8NXIRE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/1914085" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1981</td>
+<td><strong>Optimal Auction Design</strong>，Roger B. Myerson</td>
+<td>賣方不完全知道各買方願意付多少時，對一大類拍賣設計問題導出最優拍賣。</td>
+<td><code>G2 最優拍賣</code></td>
+<td><a href="zotero://select/library/items/T8S77R2F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1287/moor.6.1.58" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1982</td>
+<td><strong>The Economics of Matching: Stability and Incentives</strong>，Alvin E. Roth</td>
+<td>證明穩定和所有人誠實不能兼得，但存在總是穩定、並讓其中一群人說實話的配對程序。</td>
+<td><code>G1–G2 不用金錢的配對</code></td>
+<td><a href="zotero://select/library/items/RXNHPE8R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1287/moor.7.4.617" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1997</td>
+<td><strong>Asset Pricing Under Endogenous Expectations in an Artificial Stock Market</strong>，W. Brian Arthur et al.</td>
+<td>Santa Fe 人工股市：探索新預期模型的速率低時市場落到 rational-expectations equilibrium，速率高時出現技術交易、泡沫與崩盤。</td>
+<td><code>G1 代理人基模型</code></td>
+<td><a href="zotero://select/library/items/2DKVC7QT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2139/ssrn.2252" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1999</td>
+<td><strong>Experience-weighted Attraction Learning in Normal Form Games</strong>，Colin F. Camerer, Teck‐Hua Ho</td>
+<td>EWA 把 reinforcement learning 和 weighted fictitious play 收為特例，並用三組實驗資料檢定。</td>
+<td><code>G2 有限理性與學習</code></td>
+<td><a href="zotero://select/library/items/QHVIXME7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/1468-0262.00054" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2000</td>
+<td><strong>A Simple Adaptive Procedure Leading to Correlated Equilibrium</strong>，Sergiu Hart, Andreu Mas‐Colell</td>
+<td>玩家以正比於 regret 的機率換策略，對局的經驗分佈以機率一收斂到 correlated equilibria 的集合。</td>
+<td><code>G2 無悔學習</code></td>
+<td><a href="zotero://select/library/items/2UNXSTUT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/1468-0262.00153" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2009</td>
+<td><strong>The Complexity of Computing a Nash Equilibrium</strong>，Constantinos Daskalakis, Paul W. Goldberg, Christos H. Papadimitriou</td>
+<td>從 Brouwer 問題歸約，證明三人賽局找 Nash 均衡是 PPAD-complete。</td>
+<td><code>G2 均衡複雜度</code></td>
+<td><a href="zotero://select/library/items/TT62KA8Q" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1137/070699652" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2011</td>
+<td><strong>Automated Search for Impossibility Theorems in Social Choice Theory: Ranking Sets of Objects</strong>，Christian Geist, Ulle Endriss</td>
+<td>先證明小定義域上的不可能性會延伸到一般情況，再用 SAT solver 從 20 個偏好延伸原則搜出 84 個不可能定理。</td>
+<td><code>G2–G3 定理形式化</code></td>
+<td><a href="zotero://select/library/items/QQVSEAEW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1401.3866" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2019</td>
+<td><strong>Automation and New Tasks: How Technology Displaces and Reinstates Labor</strong>，Daron Acemoğlu, Pascual Restrepo</td>
+<td>任務模型：自動化經由 displacement effect 降低勞動份額，新任務經由 reinstatement effect 提高勞動份額與勞動需求。</td>
+<td><code>G1–G2 AI 勞動經濟</code></td>
+<td><a href="zotero://select/library/items/7WK2V23E" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1257/jep.33.2.3" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2020</td>
+<td><strong>Artificial Intelligence, Algorithmic Pricing, and Collusion</strong>，Emilio Calvano et al.</td>
+<td>Q-learning 定價演算法不經通訊就學到 supracompetitive 價格，靠有限期懲罰後逐步回到合作的策略維持。</td>
+<td><code>G2 演算法合謀</code></td>
+<td><a href="zotero://select/library/items/GEB8FZ5U" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1257/aer.20190623" rel="noopener">官方連結</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作</summary>
+<p></p>
+<ul>
+<li><strong>1979｜Prospect Theory: An Analysis of Decision under Risk</strong>，Daniel J. Kahneman, Amos Tversky（<em>Econometrica</em>，70805 引）：批評 expected utility theory 作為風險下決策的描述模型，提出 prospect theory。價值定義在得失上，機率換成 decision weights，價值函數在損失段比獲利段陡。 <a href="zotero://select/library/items/K284KEZE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/1914185" rel="noopener">官方連結</a></li>
+<li><strong>2016｜The future of employment: How susceptible are jobs to computerisation?</strong>，Carl Benedikt Frey, Michael A. Osborne（<em>Technological Forecasting and Social Change</em>，11925 引）：用 Gaussian process classifier 估計 702 個細分職業被電腦化的機率，再分析受影響的工作數量，以及機率與工資、教育程度的關係。 <a href="zotero://select/library/items/F3I7FRFK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.techfore.2016.08.019" rel="noopener">官方連結</a></li>
+<li><strong>2003｜The Skill Content of Recent Technological Change: An Empirical Exploration</strong>，David Autor, Frank S. Levy, Richard J. Murnane（<em>The Quarterly Journal of Economics</em>，9958 引）：主張電腦資本替代可照明確規則完成的認知與手動任務，並與非例行的問題解決和複雜溝通任務互補。模型可解釋 1970 到 1998 年偏向大學勞動的相對需求移動的 60%。 <a href="zotero://select/library/items/UFC6IPZX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1162/003355303322552801" rel="noopener">官方連結</a></li>
+<li><strong>1961｜COUNTERSPECULATION, AUCTIONS, AND COMPETITIVE SEALED TENDERS</strong>，William S. Vickrey（<em>The Journal of Finance</em>，9138 引）：庫內無摘要，見原文。 <a href="zotero://select/library/items/UTS7W66K" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/j.1540-6261.1961.tb02789.x" rel="noopener">官方連結</a></li>
+<li><strong>1962｜College Admissions and the Stability of Marriage</strong>，David Gale, Lloyd S. Shapley（<em>American Mathematical Monthly</em>，7908 引）：庫內無摘要，見原文。 <a href="zotero://select/library/items/A6ZCENTW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/00029890.1962.11989827" rel="noopener">官方連結</a></li>
+<li><strong>2003｜Maps of Bounded Rationality: Psychology for Behavioral Economics</strong>，Daniel J. Kahneman（<em>American Economic Review</em>，7184 引）：回顧與 Amos Tversky 合作的研究。以理性代理模型為起點與虛無假設，描繪人的信念和選擇與最適信念和選擇之間的系統性偏誤。 <a href="zotero://select/library/items/EBNHFITD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1257/000282803322655392" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Why Are There Still So Many Jobs? The History and Future of Workplace Automation</strong>，David Autor（<em>The Journal of Economic Perspectives</em>，6470 引）：說明自動化為什麼沒有消滅多數工作：它替代勞動，也與勞動互補、提高產出並帶動勞動需求。另討論勞動市場的 polarization。 <a href="zotero://select/library/items/895ZTMBG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1257/jep.29.3.3" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Robots and Jobs: Evidence from US Labor Markets</strong>，Daron Acemoğlu, Pascual Restrepo（<em>Journal of Political Economy</em>，5735 引）：用各通勤區對工業機器人暴露度的差異估計影響。每千名工人多一台機器人，就業人口比下降 0.2 個百分點，工資下降 0.42%。 <a href="zotero://select/library/items/Z39H2F98" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1086/705716" rel="noopener">官方連結</a></li>
+<li><strong>2016｜The Race Between Machine and Man: Implications of Technology for Growth, Factor Shares and Employment</strong>，Daron Acemoğlu, Pascual Restrepo（<em>American Economic Review</em>，4598 引）：任務可以被自動化，也可以創造勞動有比較利益的新任務。資本的長期租金相對工資夠低時所有任務都被自動化，否則存在兩類創新並進的穩定平衡成長路徑。 <a href="zotero://select/library/items/7R6SSGB5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1257/aer.20160696" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Experimental evidence on the productivity effects of generative artificial intelligence</strong>，Shakked Noy, Whitney Zhang（<em>Science</em>，4292 引）：預先註冊的線上實驗，453 名大學學歷的專業人士做寫作任務，隨機一半可用 ChatGPT。平均用時減少 40%，產出品質提高 18%，工作者之間的不平等下降。 <a href="zotero://select/library/items/XJNKWCPF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1126/science.adh2586" rel="noopener">官方連結</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<p>（尚無每日新增）</p>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-a177ca67">在地圖上查看</a><div class="rg"><h3>相關<span class="n">17</span></h3><ul><li><a href="58_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%80%AB%E7%90%86%E5%AD%B8.html">形式化計算倫理學</a><span class="rs">這個領域把倫理問題寫成可以證明、計算或用實驗檢驗的形式。它由三塊組成：多人或多個道德理論的價值怎麼聚合、道德不確定時怎麼決策；機器怎麼從人的行為…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/32_%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E8%AB%96%E8%88%87%E6%96%87%E5%8C%96%E6%BC%94%E5%8C%96.html">演化博弈論與文化演化：複製子動力學、合作湧現、訊號賽局與累積文化演化</a><span class="rs">演化博弈論與文化演化研究的是一群能力有限的個體：沒有全知的理性大腦，也沒有中央設計者。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a><span class="rs">最優傳輸不是一整塊多項式時間可解的問題，它正好落在 P 與 NP-Hard 的分界上。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/OT_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87%E8%B7%A8%E5%9F%9F%E5%B9%B3%E7%A7%BB.html">最優傳輸與跨域平移</a><span class="rs">最優傳輸把比較兩個機率分佈、甚至對齊兩個沒有共同座標的異構概念空間，都轉成同一個問題：找出總變形與搬運代價最小的幾何耦合路徑。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/46_%E6%95%B8%E7%90%86%E7%A4%BE%E6%9C%83%E5%AD%B8%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89.html">數理社會學、社會分層與主觀福祉</a><span class="rs">這個領域用動力系統、網絡矩陣代數與微觀計量資料回答三個相連的社會科學核心問題：溫和的個體偏好如何經局部互動生成宏觀隔離與集體行動相變，社會網絡的…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a><span class="rs">這個領域研究證明助理（Agda、Rocq、Lean、Isabelle 這類系統）本身，以及建在它上面的函式庫。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="61_%E6%96%B0%E6%99%82%E4%BB%A3%E6%95%99%E8%82%B2.html">新時代教育</a><span class="rs">這個領域研究生成式 AI 能代寫作業、代答考卷之後，教育怎麼調整。它由三塊組成：課程、評量和教師角色的改動，用 AI 學習時學習者自己學到多少，…</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59A_%E6%A9%9F%E5%88%B6%E8%A8%AD%E8%A8%88%E3%80%81%E6%8B%8D%E8%B3%A3%E8%88%87%E4%B8%8D%E7%94%A8%E9%87%91%E9%8C%A2%E7%9A%84%E9%85%8D%E5%B0%8D%E5%B8%82%E5%A0%B4.html">機制設計、拍賣與不用金錢的配對市場</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59B_%E5%9D%87%E8%A1%A1%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E3%80%81%E5%AD%B8%E7%BF%92%E5%8B%95%E6%85%8B%E3%80%81%E6%9C%89%E9%99%90%E7%90%86%E6%80%A7%E8%88%87%E4%BB%A3%E7%90%86%E4%BA%BA%E5%9F%BA%E6%A8%A1%E5%9E%8B.html">均衡計算複雜度、學習動態、有限理性與代理人基模型</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/59C_LLM%E7%B6%93%E6%BF%9F%E4%BB%A3%E7%90%86%E3%80%81%E6%BC%94%E7%AE%97%E6%B3%95%E5%90%88%E8%AC%80%E3%80%81AI%E5%8B%9E%E5%8B%95%E7%B6%93%E6%BF%9F%E8%88%87%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%9A%E7%90%86%E7%9A%84%E5%BD%A2%E5%BC%8F%E5%8C%96.html">LLM經濟代理、演算法合謀、AI勞動經濟與經濟學定理的形式化</a></li></ul><p class="more">另有 5 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>49C｜互動世界模型、上下文內強化學習與理論式規則歸納 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-46b9c394" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 基礎架構與系統工程</span>
+<article>
+
+<h1 id="49c互動世界模型上下文內強化學習與理論式規則歸納">49C｜互動世界模型、上下文內強化學習與理論式規則歸納</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a>
+同領域子方向：<a class="wl" href="49A_%E9%80%9A%E7%94%A8%E9%9B%BB%E7%8E%A9%E6%99%BA%E8%83%BDGVGAI%E3%80%81%E7%A8%8B%E5%BA%8F%E5%8C%96%E5%9F%BA%E6%BA%96%E8%88%87%E9%81%8A%E6%88%B2%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">通用電玩智能GVGAI、程序化基準與遊戲基礎模型</a> · <a class="wl" href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a>
+跨領域關聯子方向：<a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> · <a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a> · <a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A512_%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E3%80%81%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%AA%9E%E7%94%A8%E8%88%87%E7%A7%91%E5%AD%B8%E7%9F%A5%E8%AD%98%E6%B2%BB%E7%90%86.html">多智能體演化博弈、形式語意語用與科學知識治理</a>
+問題清單：<span class="wl-missing">全域問題清單 › 49 通用遊戲智能、即時元推理與互動世界模型</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>本子方向收的是 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a> 裡處理代理如何掌握環境運作方式的三條線。第一條是以動作為條件的世界模型：從 SimPLe、C-SWM、DreamerV3、DIAMOND，到 Genie、MineWorld、Dreamer 4、Solaris 這些可以即時操作的影片世界模型，連同它們的長時記憶、規則一致性、服務系統和基準。第二條是上下文內強化學習（in-context reinforcement learning）：權重不更新，靠互動歷史在推論時適應新任務。第三條是理論式規則歸納：EMPA 把遊戲歸納成機率關係式程式，PlaySmith 從遊戲畫面自建程式碼世界模型。</p>
+</aside>
+<ul>
+<li>核心問題：代理要在沒見過的遊戲裡行動，得先掌握環境怎麼回應動作。這批論文給了三種做法。一是學一個能逐格預測後果的生成模型，在模型裡練策略，或直接讓人接上去操作。二是把學習過程放進固定權重模型的上下文，靠互動歷史適應。三是從幾分鐘的互動歸納出明確的規則程式，再用它規劃。三種做法各有難處：影片世界模型在長時間互動下會失去空間記憶和規則一致性，上下文內學習的過程不穩定，規則歸納要先把玩家動作造成的運動和環境自發的物理分開。</li>
+<li>直覺模型：把世界模型想成從錄影學出來的遊戲引擎，輸入目前的畫面和按下的鍵，輸出下一格畫面。代理可以在這個引擎裡試玩來練策略，人也可以接上鍵鼠直接玩。上下文內強化學習像一個不重新受訓的玩家，只翻前幾局的紀錄（觀測、動作、回報）就調整打法。理論式規則歸納像玩家玩了幾分鐘後寫下一份規則書，記有哪些物件、碰撞後發生什麼、怎樣算贏，之後照規則書往前推演。</li>
+<li>分階段閱讀路線：第一階段讀 SimPLe（2019）和 C-SWM（2019），再看 DreamerV3（2025）和 DIAMOND（2024），掌握世界模型在 Atari 和 Minecraft 上的基本做法。第二階段讀 Genie（2024）、MineWorld（2025）和 Dreamer 4（2025），接著看長時記憶與多玩家（Memory Forcing、Solaris、ActionParty）、規則一致性（FANE）、長時基準（WBench-Long）和服務系統（Reflex、TeleServe）。第三階段讀上下文內強化學習：RL^2（2016）、Decision Transformer（2021）、Algorithm Distillation（2023）和 Moeini 等人的綜述（2025），再看 Monea 等人（2024）和 VIMC（2026）。第四階段讀 EMPA（2021）和 PlaySmith（2026）。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    R[&quot;代理如何掌握環境對動作的回應&quot;] --&gt; A[&quot;像素世界模型 SimPLe 與 C-SWM (2019)&quot;]
+    R --&gt; G[&quot;序列模型做決策 Duan 等人 (2016) Decision Transformer (2021) Algorithm Distillation (2023)&quot;]
+    R --&gt; I[&quot;理論式規則歸納 EMPA (2021)&quot;]
+    A --&gt; B[&quot;通用代理與擴散世界模型 DreamerV3 與 DIAMOND&quot;]
+    B --&gt; C[&quot;可即時操作的影片世界模型 Genie MineWorld Dreamer 4&quot;]
+    C --&gt; D[&quot;長時記憶與多玩家 Memory Forcing Solaris ActionParty&quot;]
+    C --&gt; E[&quot;規則與狀態保真 FANE 與文字狀態基準&quot;]
+    D --&gt; F[&quot;長時評測與即時服務 WBench-Long Reflex TeleServe&quot;]
+    G --&gt; H[&quot;上下文內強化學習的延伸 LLM 的 in-context bandit 與 VIMC (2026)&quot;]
+    I --&gt; J[&quot;程式碼世界模型 PlaySmith (2026)&quot;]
+    E --&gt; J
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>以動作為條件的世界模型與想像中訓練（action-conditioned world model, imagination training）</strong></p>
+<ul>
+<li>直覺理解：模型看過去的畫面和動作，預測下一格畫面。預測夠準時，策略可以在模型產生的軌跡上做強化學習，少用真實環境的互動，Dreamer 4 稱之為在想像中學行為。同一個模型接上即時的使用者輸入，就成了可以玩的生成式遊戲。</li>
+<li>機制或核心表達式：標準寫法是學一個條件分布 <span class="math inline">p_\theta(o_{t+1} \mid o_{\le t}, a_{\le t})</span>，再從它自回歸取樣。這批論文的差別在 <span class="math inline">p_\theta</span> 的形式。SimPLe 用影片預測模型。C-SWM 不重建像素，把狀態嵌入組織成一組物件表示，物件間的關係用圖神經網路建模，以對比式目標訓練。DreamerV3 用循環狀態空間模型。DIAMOND 用以動作為條件的擴散模型，不經離散 token 化。MineWorld 把畫面和動作各自轉成離散 token 後交錯排列，用 next token prediction 訓練自回歸 Transformer。Genie 的訓練影片沒有動作標籤，動作由無監督的 latent action model 從影片學出。</li>
+<li>能做到什麼，代價是什麼：SimPLe 在 100k 次互動（約兩小時實時遊玩）的條件下，多數 Atari 遊戲勝過當時最好的 model-free 演算法。Dreamer 4 只用離線資料、不與環境互動就在 Minecraft 拿到鑽石，作者稱這是第一個做到的代理。代價出現在長時間互動：WBench-Long 量到的最強模型，間隔 2 分鐘內的重訪通過率是 82.52%，超過 10 分鐘只剩 19.39%。FANE 指出，把動作控制注入影片骨幹的遊戲世界模型仍難以和底層遊戲規則保持一致。要即時服務多位使用者，還得另外處理 session 啟動時間、播放卡頓和動作到畫面的延遲（Reflex、TeleServe）。</li>
+</ul>
+</li>
+<li>
+<p><strong>上下文內強化學習（in-context reinforcement learning）</strong></p>
+<ul>
+<li>直覺理解：一般的 RL 代理靠反向傳播更新參數來改進策略。Moeini 等人的綜述界定的上下文內強化學習，是代理不更新任何參數，只以自己的動作觀測歷史這類額外上下文為條件，就能解新任務。</li>
+<li>機制或核心表達式：策略寫成 <span class="math inline">\pi_\theta(a_t \mid h_t)</span>，<span class="math inline">h_t</span> 是跨多個回合的互動歷史（觀測、動作、回報），測試時 <span class="math inline">\theta</span> 不變。RL^2 把整個 RL 演算法放進循環網路的隱狀態動態，隱狀態跨多回合試驗延續。Algorithm Distillation 把 RL 演算法的多回合改進歷史蒸餾進長上下文的因果 Transformer，策略改進在推論時出現。Decision Transformer 處理的是離線 RL：以 return-to-go token、過去的狀態和動作為條件做因果序列建模，不用 Bellman bootstrapping。VIMC 不做領域專屬的預訓練，把已完成回合的 Monte Carlo 回報當標籤，放進先進先出的緩衝區，交給通用的預訓練回歸器當上下文。</li>
+<li>能做到什麼，代價是什麼：新任務不必再訓練。Monea 等人在 500M 到 70B 參數的 LLM 上觀察到模型能從外部回報線上學習（contextual bandit 版本），同時記錄了這個過程不穩定，以及模型在隱式推理自己的錯誤上有侷限。VIMC 的分析顯示，重複的視覺觀測會填滿先進先出的緩衝區，擠掉少見但有資訊的樣本，所以 VIMC-Pro 改成依視覺相似度把經驗分組，按各組的預測偏差分配上下文名額。PCDT 指出 Decision Transformer 的回報條件在非結構化、次優的資料集上效率不足。</li>
+</ul>
+</li>
+<li>
+<p><strong>理論式規則歸納與程式碼世界模型（theory-based modeling, code world model）</strong></p>
+<ul>
+<li>直覺理解：把遊戲的運作方式表示成一份明確、可執行的描述，用少量互動推出這份描述，再用它往前推演來選動作。</li>
+<li>機制或核心表達式：EMPA（Exploration, Modeling, and Planning Agent）歸納的是機率關係式的遊戲程式，內容包括 sprite、碰撞規則和勝負條件。PlaySmith 從遊戲畫面建三個模組。Observer 偵測遊戲物件並跨幀維持身分。action-conditioned displacement（ACD）把動作和物件位移連起來，據此建出有狀態的 Predictor，區分動作造成的運動和環境自發的物理。controller 用 Predictor 評估多步的候選動作序列，再執行選中的動作。FANE 的規則狀態由神經網路承擔：凍結預訓練影片骨幹，只訓練一個輕量的神經狀態引擎和輕量的適配模組，引擎提供規則，影片骨幹提供地圖幾何。</li>
+<li>能做到什麼，代價是什麼：EMPA 在 90 個 Atari/VGDL 遊戲上，以人類尺度的幾分鐘遊玩量歸納出遊戲程式。PlaySmith 在八款 2D 瀏覽器遊戲上的分數和同骨幹的 VLM 直接遊玩相當，評估回合不消耗 VLM token，平均每步延遲從 4.526 秒降到 0.293 秒。代價在適用範圍：FANE 的作者認為，靠人或 LLM 代理寫確定性邏輯的顯式規則狀態方法，泛化性和彈性受限。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>視覺品質以外的評測維度</strong>：一個世界模型的畫面品質很高，仍可能不適合當遊戲模擬器。請用這批論文的評測設計，列出至少三種只看視覺品質量不到的失敗。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>MineWorld 在視覺品質之外另提了衡量動作跟隨能力的指標。FANE 的 DoomState 由引擎模擬給出影片和遊戲狀態的精確真值，用來量規則遵守和狀態準確度。Text State Fidelity 的基準用成對的動作分支，區分該保持不變的識別文字和動作後該改變的數值顯示。WBench-Long 量相同指令下的旋轉誤差和重訪成功率，並用 gated revisit verification 排除靜止或崩壞的推演。這幾種量法都把生成結果對回動作應有的後果。</p>
+</details>
+<ol start="2">
+<li><strong>上下文裡的學習訊號來源</strong>：RL^2、Algorithm Distillation 和 VIMC 在測試時都不更新權重。比較三者的上下文裝了什麼，以及模型利用上下文的能力從哪裡來。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>RL^2 的上下文是循環網路的隱狀態，它跨多回合試驗延續，整個 RL 演算法就放在隱狀態的動態裡。Algorithm Distillation 的訓練資料是 RL 演算法的多回合改進歷史，蒸餾進長上下文的因果 Transformer 後，策略改進在推論時於上下文內出現。VIMC 不靠領域專屬預訓練，也不靠重複的價值更新或訓練好的教師來標註歷史互動：它拿已完成回合的 Monte Carlo 回報當標籤，隨互動累積放進緩衝區，條件化一個通用的預訓練回歸器。VIMC 另外指出上下文容量的問題：先進先出會讓重複畫面擠掉少見的有用樣本。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>規則與狀態的位置：影片模型隱式學習或顯式結構</strong>：Dreamer 4 的作者稱其世界模型能準確預測 Minecraft 的物件互動和遊戲機制。ABot-World-0.5 報告互動資料從 150K 增到 1.2M 樣本後，物理可靠度提高一倍以上，但多主體反應和長期記憶在 5B 模型上停滯，到 30B 的模型才改善。另一批工作加上顯式結構：FANE 的神經狀態引擎、ActionParty 的 subject state tokens、Memory Forcing 的顯式 3D 快取，以及 EMPA 和 PlaySmith 的程式。FANE 同時指出，靠人或 LLM 寫邏輯的顯式做法泛化性受限。放大資料和模型能把哪些規則學穩，哪些需要顯式狀態，這批論文沒有一致的答案。</li>
+<li><strong>小時級互動下的控制與空間記憶</strong>：WBench-Long 評了 17 個開放權重模型，近半數在幾分鐘內就到原生生成長度的上限。能連續生成一小時的 9 個模型裡，6 個在相同指令下的旋轉誤差顯著上升。重訪成功率在所有架構上都隨兩次造訪的間隔下降。Memory Forcing 描述了其中一個取捨：只有時間記憶時缺少長期空間一致性，加入空間記憶後，模型若過度依賴不足的空間上下文，新場景的生成品質可能變差。服務端有對應的取捨：預先生成影片可以撐住播放緩衝，但使用者一改控制，還沒播放的影格就作廢（Reflex、TeleServe）。WBench-Long 的結論是持續控制和空間記憶在小時級互動上仍未解決。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>世界模型評測與動態基準（<a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a>）</strong>：WBench-Long 先用受控失敗測試和人類研究驗證指標，再拿指標評模型。DoomState 的影片和狀態真值來自引擎模擬，Text State Fidelity 用成對的動作分支和分階段的對照來分離辨識、狀態更新和算繪。這些設計可以對照 17C 的基準構造問題。</li>
+<li><strong>機率關係式程式與機率心智程式（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a>）</strong>：EMPA 以人類尺度的幾分鐘遊玩量歸納機率關係式的遊戲程式，再配合探索和規劃。SimPLe 的動機是人能很快學會遊戲怎麼運作，C-SWM 從人類認知以物件、關係和階層理解世界出發。這條線可對照 47B 的機率心智程式。</li>
+<li><strong>互動式生成的服務系統（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a>）</strong>：Reflex 和 TeleServe 處理的是帶持久狀態的串流工作負載。Reflex 用同儕 GPU 的 RDMA 平行傳輸權重來啟動新 worker，控制改變時在階段邊界暫停並就地回滾 KV。TeleServe 用 slack budget 限制每個 session 預先生成的長度，並把去噪和快取寫入分開。兩者的排程目標除了吞吐量和播放連續性，還包括動作到畫面的延遲。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-model-based-reinforcement-learning-for-atari2019">1. Model-Based Reinforcement Learning for Atari（2019）</h4>
+<ul>
+<li>作者與出處：Łukasz Kaiser, Mohammad Babaeizadeh, Piotr Miłoś et al. · <em>arXiv</em></li>
+<li>核心問題：Model-free RL 能從影像學會 Atari，但需要的互動量遠多於人類。影片預測模型能不能讓代理用較少的互動解 Atari 遊戲。</li>
+<li>關鍵做法：提出 Simulated Policy Learning（SimPLe），一個以影片預測模型為基礎的完整 model-based 深度 RL 演算法。作者比較了數種模型架構，其中一個新架構在他們的設定下結果最好。評估設在 100k 次互動的低資料條件，相當於兩小時實時遊玩。多數遊戲勝過當時最好的 model-free 演算法，部分遊戲的差距超過一個數量級。</li>
+<li>跨領域啟發：DIAMOND 也在 Atari 100k 的條件下報告成績，兩篇可以連著讀。樣本效率的討論可對照 <a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a>。</li>
+<li>連結：<a href="zotero://select/library/items/EQS6GUI5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1903.00374" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-contrastive-learning-of-structured-world-models2019">2. Contrastive Learning of Structured World Models（2019）</h4>
+<ul>
+<li>作者與出處：Thomas Kipf, Elise van der Pol, Max Welling · <em>arXiv</em></li>
+<li>核心問題：怎麼從原始感官資料學到以物件和關係組成的結構化世界模型。</li>
+<li>關鍵做法：C-SWM 用對比式方法學表示。每個狀態嵌入被組織成一組物件表示及其關係，關係由圖神經網路建模，物件在訓練過程中從像素觀測被發現，不需直接監督。評估環境包括多個可被代理獨立操作的互動物件、簡單的 Atari 遊戲和多物件物理模擬。在高度結構化的環境裡，C-SWM 勝過以像素重建為基礎的典型模型，並學到可解釋的物件表示。</li>
+<li>跨領域啟發：同一批文獻裡，ActionParty 的 subject state tokens 和 PlaySmith 的 Observer 也維持逐物件的狀態。作者的出發點是人類認知中的物件、關係和階層，可對照 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a>。</li>
+<li>連結：<a href="zotero://select/library/items/4SEQEG6R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1911.12247" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-training-agents-inside-of-scalable-world-models2025">3. Training Agents Inside of Scalable World Models（2025）</h4>
+<ul>
+<li>作者與出處：Danijar Hafner, Wilson Yan, Timothy Lillicrap · <em>arXiv</em></li>
+<li>核心問題：世界模型可以從影片學到通用知識，並模擬經驗來訓練行為，但先前的世界模型無法準確預測複雜環境裡的物件互動。</li>
+<li>關鍵做法：Dreamer 4 在一個快速且準確的世界模型內做強化學習。世界模型用 shortcut forcing 目標和高效的 Transformer 架構，在單張 GPU 上做到即時互動推論。動作條件只需少量資料就能學會，所以大部分知識可以取自多樣的無標註影片。作者提出只用離線資料在 Minecraft 取得鑽石的挑戰，這需要從原始像素選出超過 20,000 個鍵鼠動作的序列。作者稱 Dreamer 4 是第一個純靠離線資料、不與環境互動就拿到鑽石的代理。</li>
+<li>跨領域啟發：作者把離線設定連到機器人這類應用，因為在真實環境互動學習可能不安全且慢。可對照 <a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> 的離線 RL 和 <a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a>。</li>
+<li>連結：<a href="zotero://select/library/items/9JDX56WF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2509.24527" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-mineworld-a-real-time-and-open-source-interactive-world-model-on-minecraft2025">4. MineWorld: a Real-Time and Open-Source Interactive World Model on Minecraft（2025）</h4>
+<ul>
+<li>作者與出處：Junliang Guo, Ye Yang, Tianyu He, Haoyu Wu, Yushu Jiang, Tim Pearce, Jiang Bian · <em>arXiv</em></li>
+<li>核心問題：怎麼做出能和玩家即時互動的 Minecraft 世界模型，以及怎麼評估它是否照動作生成畫面。</li>
+<li>關鍵做法：畫面用影像 tokenizer、動作用動作 tokenizer 轉成離散 token id，兩種 id 交錯串接後輸入一個視覺動作自回歸 Transformer，以 next token prediction 訓練。推論時用新的平行解碼演算法，同時預測每格畫面裡空間上冗餘的 token，不同規模的模型每秒可生成 4 到 7 格。評估上提出新指標，除了視覺品質也量動作跟隨能力。結果勝過當時開源的擴散式世界模型，程式碼和模型已釋出。</li>
+<li>跨領域啟發：動作跟隨在這裡單獨成為一項指標。同一批文獻裡的 FANE 和 WBench-Long 也各自量規則遵守和相同指令下的旋轉誤差，評測設計可對照 <a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a>。</li>
+<li>連結：<a href="zotero://select/library/items/G3I4K5PB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2504.08388" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-wbench-long-benchmarking-interactive-world-models-from-minute-to-hour2026">5. WBench-Long: Benchmarking Interactive World Models from Minute to Hour（2026）</h4>
+<ul>
+<li>作者與出處：Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen, Xuezhi Cao, Henghui Ding · <em>arXiv</em></li>
+<li>核心問題：互動世界模型要在長時間互動中遵守導航指令並保住空間記憶，但既有基準很少評估超過幾分鐘的互動。</li>
+<li>關鍵做法：基準有 840 個第一人稱導航 session，涵蓋 120 個環境，長度從一分鐘到一小時。評估用共用的等時長反向動作腳本、限制位姿估計累積漂移的局部運動估計，以及排除靜止或崩壞推演的 gated revisit verification，指標另以受控失敗測試和人類研究驗證。評了 17 個開放權重模型，找到短 session 基準看不到的三種失敗。近半數模型幾分鐘內就到原生生成上限，重啟後很少能回到先前的地點。能連續生成一小時的 9 個模型中，6 個在相同指令下旋轉誤差顯著上升，光流確認其中 3 個失去了轉向方向。重訪成功率在所有架構上都隨間隔下降，最強模型 2 分鐘內通過 82.52%，超過 10 分鐘只有 19.39%。</li>
+<li>跨領域啟發：先驗證指標再評模型的順序，可對照 <a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a>。空間記憶的取捨可接著讀 Memory Forcing。</li>
+<li>連結：<a href="zotero://select/library/items/R7VTN7J8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05396" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-fane-function-aligned-neural-engine-for-rule-consistent-video-game-simulation2026">6. FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation（2026）</h4>
+<ul>
+<li>作者與出處：Ziyuan Zhao, Yuxuan Wu, Gus Xia · <em>arXiv</em></li>
+<li>核心問題：遊戲世界模型把動作控制注入影片骨幹後可以玩，但難以和底層遊戲規則保持一致。既有做法顯式建模規則狀態，卻依賴人或 LLM 代理寫的確定性邏輯，或需要全參數聯合微調，泛化性和彈性受限。</li>
+<li>關鍵做法：FANE 是階層式架構，把神經狀態引擎和預訓練影片骨幹對齊，引擎提供影片缺的規則，影片提供引擎缺的地圖幾何。骨幹凍結，只訓練一個輕量的神經狀態引擎和輕量的適配模組。作者同時釋出 DoomState 基準，影片和遊戲狀態都有引擎模擬給出的精確真值。實驗顯示，和其他控制架構相比，FANE 在訓練過和沒見過的地圖上都維持較好的規則遵守、狀態準確度和視覺品質。</li>
+<li>跨領域啟發：規則交給可學的狀態引擎，外觀留給生成模型。這種分工可以和 PlaySmith 把動態寫成程式碼的做法對照。</li>
+<li>連結：<a href="zotero://select/library/items/J7TWAW3G" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.37049" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-llms-are-in-context-bandit-reinforcement-learners2024">7. LLMs Are In-Context Bandit Reinforcement Learners（2024）</h4>
+<ul>
+<li>作者與出處：Giovanni Monea, Antoine Bosselut, Kianté Brantley, Yoav Artzi · <em>arXiv</em></li>
+<li>核心問題：LLM 的 in-context learning 是監督式的，靠在上下文加入標註範例。模型能不能改從外部回報，在上下文內線上學習。</li>
+<li>關鍵做法：研究 contextual bandit 版本的上下文內強化學習，在有難度的分類任務上測試 500M 到 70B 參數的模型。研究內容包括找出並處理這個過程的不穩定、用語意標籤和抽象標籤都展示了學習，以及隨模型規模變化的趨勢。作者的結論是 LLM 有這種能力，但在隱式推理自己的錯誤上有根本侷限。</li>
+<li>跨領域啟發：Algorithm Distillation 專門訓練一個 Transformer 來做上下文內的策略改進，這篇測的是一般 LLM 已有的能力，兩者可以對照。Moeini 等人的綜述（2025）提供這條線的整體定義。</li>
+<li>連結：<a href="zotero://select/library/items/RK68A9NI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2410.05362" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-from-watching-to-playing-auto-playing-video-games-with-a-self-constructed-code-world-model2026">8. From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model（2026）</h4>
+<ul>
+<li>作者與出處：Yao Tong, Jiaxin Qi, Yan Cui, Yuhua Zheng, Jianqiang Huang · <em>arXiv</em></li>
+<li>核心問題：VLM 代理每個決策步都呼叫一次 VLM，時間和 token 成本太高。把 VLM 的遊戲知識編譯成可重用的程式碼可以攤平成本，但原始遊戲畫面把環境自發的物理和玩家動作混在一起，看不清編譯所需的轉移動態。</li>
+<li>關鍵做法：PlaySmith 是一個 agent harness，從遊戲畫面建三個模組。Observer 偵測遊戲物件並跨幀追蹤，維持固定身分。action-conditioned displacement（ACD）把動作和物件運動連起來，引導建出有狀態的 Predictor，區分動作造成的運動和自發物理。controller 用 Predictor 往前評估多步的候選動作序列，再執行選中的動作。在八款 2D 瀏覽器遊戲上，分數和同骨幹的 VLM 直接遊玩相當，評估回合不消耗 VLM token，平均每步延遲從 4.526 秒降到 0.293 秒。</li>
+<li>跨領域啟發：和 EMPA 一樣用明確的模型做前瞻規劃，這裡的模型是自建的程式碼。harness 的設計可對照 <a class="wl" href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a>，每步延遲的考量可對照 <a class="wl" href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a>。</li>
+<li>連結：<a href="zotero://select/library/items/SUD564ZE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.35702" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-25-篇">G5｜本子方向全量文獻泛讀清單（共 25 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄 25 篇文獻，開放存取 PDF 25 篇，每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<h3 id="a-經典5-篇">A. 經典（5 篇）</h3>
+<ul>
+<li><strong>2016｜RL^2: Fast Reinforcement Learning via Slow Reinforcement Learning</strong>，Yan Duan et al.（<em>arXiv / ICLR 2017</em>）：把整個強化學習演算法放進循環網路跨多回合試驗的隱狀態動態，在沒見過的 MDP 上不經梯度更新就能探索和適應。<a href="zotero://select/library/items/NK4HICMX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1611.02779" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Contrastive Learning of Structured World Models</strong>，Thomas Kipf et al.（<em>arXiv</em>）：C-SWM 以對比式訓練學物件分解的狀態表示，物件關係用圖神經網路建模，在高度結構化的環境勝過像素重建式模型。<a href="zotero://select/library/items/4SEQEG6R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1911.12247" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Model-Based Reinforcement Learning for Atari</strong>，Łukasz Kaiser et al.（<em>arXiv</em>）：SimPLe 以影片預測模型做 model-based RL，在 100k 次互動的條件下多數 Atari 遊戲勝過 model-free 演算法。<a href="zotero://select/library/items/EQS6GUI5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1903.00374" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Decision Transformer: Reinforcement Learning via Sequence Modeling</strong>，Lili Chen et al.（<em>NeurIPS 2021</em>）：把離線強化學習寫成以 return-to-go token、過去狀態和動作為條件的因果序列建模，避開 Bellman bootstrapping 的不穩定。<a href="zotero://select/library/items/XXU4XVZ3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2106.01345" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Human-Level Reinforcement Learning through Theory-Based Modeling, Exploration, and Planning</strong>，Pedro A. Tsividis et al.（<em>arXiv (MIT BCS / CBMM)</em>）：EMPA 在 90 個 Atari/VGDL 遊戲上，以人類尺度的幾分鐘遊玩量歸納出含 sprite、碰撞規則和勝負條件的機率關係式遊戲程式。<a href="zotero://select/library/items/4VEDQ7XI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2107.12544" rel="noopener">官方連結</a></li>
+</ul>
+<h3 id="b-近期20-篇">B. 近期（20 篇）</h3>
+<ul>
+<li><strong>2023｜In-context Reinforcement Learning with Algorithm Distillation</strong>，Michael Laskin et al.（<em>ICLR 2023</em>）：把多回合的強化學習改進歷史蒸餾進長上下文的因果 Transformer，策略改進在推論時於上下文內出現，不更新權重。<a href="zotero://select/library/items/IP7ERZ6Z" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2210.14215" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Diffusion for World Modeling: Visual Details Matter in Atari</strong>，Eloi Alonso et al.（<em>NeurIPS 2024</em>）：DIAMOND 是以動作為條件的 EDM 擴散世界模型，不經離散 token 化，保住 Atari 畫面裡細小但關鍵的 sprite，在 Atari 100k 的平均人類正規化分數為 1.46。<a href="zotero://select/library/items/X3VGT8Z4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2405.12399" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Genie: Generative Interactive Environments</strong>，Jake Bruce et al.（<em>ICML 2024</em>）：以時空影片 tokenization、無監督的 latent action model 和可控的動態模型，從無標註的網路平台遊戲影片訓練出 11B 參數的生成式互動環境。<a href="zotero://select/library/items/A3NPMHPC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2402.15391" rel="noopener">官方連結</a></li>
+<li><strong>2024｜LLMs Are In-Context Bandit Reinforcement Learners</strong>，Giovanni Monea et al.（<em>arXiv</em>）：研究 contextual bandit 版本的上下文內強化學習，顯示 500M 到 70B 參數的 LLM 能從外部回報線上學習，也記錄了過程的不穩定和模型隱式推理錯誤的侷限。<a href="zotero://select/library/items/RK68A9NI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2410.05362" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Predictive Coding for Decision Transformer</strong>，Tung M. Luu et al.（<em>arXiv</em>）：PCDT 以 predictive coding 做廣義的未來條件，處理回報條件在非結構化次優資料上效率不足的問題，在 AntMaze 和 FrankaKitchen 的八個離線目標條件資料集上與既有的 value-based 和 Transformer 方法相當或更好，並在實體機器人的目標抵達任務上評估。<a href="zotero://select/library/items/EC6MWMPV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2410.03408" rel="noopener">官方連結</a></li>
+<li><strong>2025｜A Survey of In-Context Reinforcement Learning</strong>，Amir Moeini et al.（<em>arXiv</em>）：綜述上下文內強化學習，即代理不更新參數，只以動作觀測歷史這類額外上下文為條件就解新任務的行為。<a href="zotero://select/library/items/7FF6NVCJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2502.07978" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Mastering diverse control tasks through world models</strong>，Danijar Hafner et al.（<em>Nature</em>）：DreamerV3 是通用的循環狀態空間世界模型，用 symlog 預測、categorical KL balancing 和回報百分位正規化，以固定超參數處理 150 多個任務，包括從零開始在 Minecraft 取得鑽石。<a href="zotero://select/library/items/TBX9BFK2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2301.04104" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Memory Forcing: Spatio-Temporal Memory for Consistent Scene Generation on Minecraft</strong>，Junchao Huang et al.（<em>arXiv</em>）：幾何索引的空間記憶配上 Hybrid Training 和 Chained Forward Training，讓 Minecraft 的自回歸影片擴散模型在探索新場景時靠時間記憶，重訪時用空間記憶維持一致。<a href="zotero://select/library/items/QV7EZ66P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2510.03198" rel="noopener">官方連結</a></li>
+<li><strong>2025｜MineWorld: a Real-Time and Open-Source Interactive World Model on Minecraft</strong>，Junliang Guo et al.（<em>arXiv</em>）：把畫面和動作的離散 token 交錯輸入自回歸 Transformer，以平行解碼做到每秒 4 到 7 格，並提出衡量動作跟隨能力的指標。<a href="zotero://select/library/items/G3I4K5PB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2504.08388" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Training Agents Inside of Scalable World Models</strong>，Danijar Hafner et al.（<em>arXiv</em>）：Dreamer 4 在可即時推論的世界模型內做強化學習，作者稱它是第一個只靠離線資料在 Minecraft 取得鑽石的代理。<a href="zotero://select/library/items/9JDX56WF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2509.24527" rel="noopener">官方連結</a></li>
+<li><strong>2026｜ABot-World-0.5: Reliable Physical Intelligence via Scaling</strong>，Fan Jiang et al.（<em>arXiv</em>）：以 Iris-5B（動作條件影片）和 Halo-30B（原生影音生成）研究物理可靠度如何隨互動資料和模型容量增長，資料從 150K 增到 1.2M 樣本時兩個模型的物理可靠度都提高一倍以上。<a href="zotero://select/library/items/KS64KKBV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05986" rel="noopener">官方連結</a></li>
+<li><strong>2026｜ActionParty: Multi-Subject Action Binding in Generative Video Games</strong>，Alexander Pondaven et al.（<em>arXiv</em>）：用 subject state tokens 持續記錄場景中每個主體的狀態，處理影片擴散模型難以把動作對到對應主體的問題，作者稱這是第一個能在 Melting Pot 的 46 個環境同時控制最多七名玩家的影片世界模型。<a href="zotero://select/library/items/89BDIKJ6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2604.02330" rel="noopener">官方連結</a></li>
+<li><strong>2026｜FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation</strong>，Ziyuan Zhao et al.（<em>arXiv</em>）：凍結影片骨幹，訓練輕量的神經狀態引擎來提供遊戲規則，並釋出帶精確狀態真值的 DoomState 基準。<a href="zotero://select/library/items/J7TWAW3G" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.37049" rel="noopener">官方連結</a></li>
+<li><strong>2026｜From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model</strong>，Yao Tong et al.（<em>arXiv</em>）：PlaySmith 從遊戲畫面自建由 Observer、Predictor 和 controller 組成的程式碼世界模型，在八款 2D 瀏覽器遊戲上分數與同骨幹 VLM 直接遊玩相當，平均每步延遲從 4.526 秒降到 0.293 秒。<a href="zotero://select/library/items/SUD564ZE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.35702" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Reflex: Serving Interactive World Models in Real Time</strong>，Xiaoxiao Jiang et al.（<em>arXiv</em>）：互動世界模型的服務系統，結合彈性的 worker 啟動、控制改變時的 KV 就地回滾和階段級的 GPU 借用排程，在 32 張 H800 的叢集上把首個 chunk 的時間最多降 44.0%，動作回應時間最多降 65.3%。<a href="zotero://select/library/items/7KIMMH6R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05223" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Solaris: Building a Multiplayer Video World Model in Minecraft</strong>，Georgy Savva et al.（<em>arXiv</em>）：多人影片世界模型，模擬一致的多視角觀測，作者建了多人資料蒐集系統並收集 1,264 萬格多人影格，訓練的最後階段用省記憶體的 Checkpointed Self Forcing。<a href="zotero://select/library/items/TDQNDFFQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2602.22208" rel="noopener">官方連結</a></li>
+<li><strong>2026｜TeleServe: Serving Interactive Action-Conditioned World Models for Fast Visual Responses</strong>，Wenbin Li et al.（<em>arXiv</em>）：針對自回歸擴散 Transformer 世界模型的串流服務系統，用 slack budget 限制預先生成的長度，並把去噪和快取寫入分開，在五個工作負載上把 p95 的動作到畫面延遲改善 1.20 到 1.40 倍。<a href="zotero://select/library/items/CF8NRB26" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.08979" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Text State Fidelity in Interactive World Models: A Controlled Benchmark and Diagnostic Study</strong>，Honglei Xin（<em>Research Square</em>）：建立含 1,080 個獨立場景的接觸驅動基準，把互動環境中視覺文字的保真拆成辨識、狀態更新和算繪三個階段，用成對的動作分支區分該保持的識別文字和該改變的數值顯示。<a href="zotero://select/library/items/PXVD4F3P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.21203/rs.3.rs-11752135/v1" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors</strong>，Heng-Zhuang Li et al.（<em>arXiv</em>）：VIMC 以已完成回合的 Monte Carlo 回報當標籤，條件化通用的預訓練回歸器來做視覺任務的上下文內強化學習，VIMC-Pro 再依視覺相似度分組來挑選上下文。<a href="zotero://select/library/items/VFSJKJB4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.01153" rel="noopener">官方連結</a></li>
+<li><strong>2026｜WBench-Long: Benchmarking Interactive World Models from Minute to Hour</strong>，Kaining Ying et al.（<em>arXiv</em>）：840 個長度一分鐘到一小時的第一人稱導航 session，評 17 個開放權重模型，最強模型的重訪通過率從 2 分鐘內的 82.52% 掉到 10 分鐘以上的 19.39%。<a href="zotero://select/library/items/R7VTN7J8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2612.05396" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-46b9c394">在地圖上查看</a><div class="rg"><h3>相關<span class="n">11</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a><span class="rs">這個領域研究一個代理怎麼只看螢幕像素和短指令，用鍵盤滑鼠去玩沒見過的即時遊戲。</span></li><li><a href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a><span class="rs">如果把模型架構比成引擎，預訓練資料配比就是決定基礎模型能力邊界的數位 DNA，基準評測則是儀表板，少了它就只能在古德哈特定律的迷霧裡盲飛。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07_%E7%99%BC%E5%B1%95%E5%BC%8F%E5%AD%B8%E7%BF%92.html">發展式學習：持續學習、主動推論、內在動機與開放式演化</a><span class="rs">發展式學習研究的是：一個能力受限的具身智能體，處在沒有固定題庫、沒有外部獎勵、世界又持續變動的開放環境裡，怎麼靠預測誤差最小化和內在好奇心驅動自…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li><li><a href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a></li><li><a href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a></li><li><a href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a></li><li><a href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>57C｜計算的實作條件與物理計算 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-470aebd7" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 形式化哲學、倫理、經濟、制度與教育</span>
+<article>
+
+<h1 id="57c計算的實作條件與物理計算">57C｜計算的實作條件與物理計算</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a>
+同領域子方向：<a class="wl" href="57A_%E8%A8%88%E7%AE%97%E5%BD%A2%E4%B8%8A%E5%AD%B8%E3%80%81%E5%BD%A2%E5%BC%8F%E6%9C%AC%E9%AB%94%E8%AB%96%E8%88%87%E5%88%86%E9%AB%94%E8%AB%96%E3%80%81%E5%A5%A0%E5%9F%BA.html">計算形上學、形式本體論與分體論、奠基</a> · <a class="wl" href="57B_%E5%BD%A2%E5%BC%8F%E8%AA%8D%E8%AD%98%E8%AB%96%E3%80%81%E6%B1%BA%E7%AD%96%E7%90%86%E8%AB%96%E3%80%81%E6%9C%89%E9%99%90%E7%90%86%E6%80%A7%E8%A6%8F%E7%AF%84%E8%88%87%E6%AD%B8%E7%B4%8D.html">形式認識論、決策理論、有限理性規範與歸納</a>
+跨領域關聯子方向：<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a> · <a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29B_Solomonoff%E9%80%9A%E7%94%A8%E6%AD%B8%E7%B4%8D%E3%80%81AIXI%E8%88%87%E8%BF%91%E4%BC%BC%E9%A0%90%E6%B8%AC%E9%95%B7%E5%B0%BE%E9%A2%A8%E9%9A%AA.html">Solomonoff通用歸納、AIXI與近似預測長尾風險</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A504_%E7%A5%9E%E7%B6%93%E7%AC%A6%E8%99%9F%E5%AF%A6%E5%80%BC%E9%82%8F%E8%BC%AF%E3%80%81%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">神經符號實值邏輯、自動形式化與信念修正</a>
+問題清單：<span class="wl-missing">全域問題清單 › 57 形式化計算哲學</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>這批文獻大多圍繞抽象計算（自動機、程式、函數）和具體物理系統之間的關係，可以分四組讀。第一組是問題的來源：Turing（1950）用 imitation game 取代「Can machines think?」，Searle（1980）主張實作程式本身不足以產生意向性，Putnam 的結論（依 Bishop 2002 的轉述）是每個開放系統都實作每個有限狀態自動機。第二組從正面界定「實作」：Chalmers（2011）的因果結構說，Piccinini（2007、2015）和 Miłkowski（2013）的機制說，Horsman et al.（2014）和 Horsman（2015）的 abstraction/representation 框架。第三組談物理可計算性的範圍：Deutsch（1985）的 Church–Turing principle 與通用量子電腦，Piccinini（2011）區分的 Bold 與 Modest 兩種 Physical Church–Turing thesis。第四組把這些工具用到意識理論上，有 Maguire et al.（2014）和 Doerig et al.（2019）兩篇。28 篇裡有 12 篇庫內沒有摘要，是 1994 到 2018 年間刊在 <em>Minds and Machines</em>、<em>Synthese</em>、<em>Philosophical Studies</em> 等期刊的論文。這裡只列它們的標題和作者，論點要讀原文。</p>
+</aside>
+<ul>
+<li>核心問題：一個物理系統在什麼條件下算是實作了某個計算。這個問題有兩頭。條件訂得太寬，會得出每個系統都實作每個計算，「這個系統在做計算」就不再區分任何東西，所以界定要能擋住這個結論。條件訂好之後，還要看它能推出什麼：有對的計算結構是否足以有心靈（Chalmers 2011 說足夠，Searle 1980 說不夠），以及物理系統能算出的函數有沒有超出 Turing machine 的範圍。</li>
+<li>直覺模型：Horsman et al.（2014）拿實驗科學使用數學模型的方式來對照。科學裡是用抽象模型描述物理系統，物理計算則是用一個物理系統去預測抽象演化的結果。在他們的框架裡，裝置和程式之間靠表徵關係連接（Horsman 2015），判斷計算有沒有發生時還要有作者稱為 computational entity 的角色。Chalmers（2011）給的是另一種說法：系統的因果結構對應計算的形式結構時，系統就實作了那個計算。</li>
+<li>分階段閱讀路線：第一階段讀 Turing（1950）、Searle（1980）和 Bishop（2002），弄清楚問題從哪裡來，以及 Putnam 的結論在說什麼。Searle（1990）的庫內摘要只有開頭。同一階段可以翻原文的有 Chalmers（1994、1996）、Chrisley（1994）、Copeland（1996）和 Scheutz（1999），這幾篇庫內沒有摘要，依標題和年代歸在這裡。第二階段讀正面的界定：Chalmers（2011）、Piccinini（2007、2015）、Miłkowski（2013），再讀 Piccinini 與 Scarantino（2010）和 Maley（2010）這兩篇談資訊處理與表徵類型的論文。Piccinini（2004、2006）、Shagrir（2006、2018）、Godfrey‐Smith（2008）和 Fresco（2010）沒有摘要，依標題歸在這一階段。第三階段讀物理面：Deutsch（1985）、Piccinini（2011）、Horsman et al.（2014）和 Horsman（2015），Copeland（2002）的 Hypercomputation 沒有摘要。最後讀 Maguire et al.（2014）和 Doerig et al.（2019），看計算理論的結果怎麼被拿來評估意識理論。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;問題的來源 Turing (1950) 的 imitation game 與 Searle (1980) 對 strong AI 的反駁&quot;] --&gt; B[&quot;瑣碎性論證 Putnam 的結論是每個開放系統都實作每個 FSA 見 Bishop (2002) 與 Searle (1990)&quot;]
+    B --&gt; C[&quot;1994 到 1999 年的討論 Chalmers 與 Chrisley 與 Copeland 與 Scheutz 庫內無摘要&quot;]
+    B --&gt; D[&quot;因果結構說 Chalmers (2011) 系統的因果結構對應計算的形式結構&quot;]
+    B --&gt; E[&quot;機制說 Piccinini (2007) 與 Piccinini (2015) 與 Miłkowski (2013)&quot;]
+    B --&gt; F[&quot;表徵關係說 Horsman 等 (2014) 與 Horsman (2015) 的 abstraction representation 框架&quot;]
+    E --&gt; G[&quot;計算與資訊處理和表徵類型 Piccinini 和 Scarantino (2010) 與 Maley (2010)&quot;]
+    H[&quot;Church Turing principle Deutsch (1985) 與通用量子電腦&quot;] --&gt; I[&quot;Bold 與 Modest 兩種 Physical CT Piccinini (2011) 的 usability constraint&quot;]
+    E --&gt; I
+    D --&gt; J[&quot;意識理論上的延伸 Bishop (2002) 與 Maguire 等 (2014) 與 Doerig 等 (2019)&quot;]
+    I --&gt; J
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>瑣碎性論證與因果結構條件（triviality argument, causal structure）</strong></p>
+<ul>
+<li>直覺理解：如果「實作」的門檻低到任何系統都過得了，說大腦實作某個計算就沒有內容。Bishop（2002）轉述的 Putnam 結論正是這樣：每個開放系統都實作每個有限狀態自動機（FSA），所以大腦的心理狀態不可能是電腦的功能狀態。這批文獻裡的正面界定多半在回應這類結論。</li>
+<li>機制或核心表達式：文獻裡通常把實作寫成物理狀態到形式狀態的對應。設計算的轉移函數是 <span class="math inline">\delta</span>，輸入序列是 <span class="math inline">i_t</span>，對應 <span class="math inline">f</span> 把系統在時刻 <span class="math inline">t</span> 的物理狀態 <span class="math inline">p_t</span> 送到形式狀態。最寬鬆的要求只看實際發生的那一段演化：
+<div class="math inline">f(p_{t+1}) = \delta\big(f(p_t),\, i_t\big) \quad \text{對時間窗內的每個 } t</div>
+這是這個概念的標準寫法，這批 abstract 沒有給公式。Bishop 自己立的是較弱的結果：在有限時間窗內，每個開放系統都實作 FSA <span class="math inline">Q</span> 在輸入 <span class="math inline">I</span> 上執行程式 <span class="math inline">P</span> 的 trace。Chalmers（2011）加的條件是系統的因果結構要對應（mirror）計算的形式結構。Bishop 的標題是 Counterfactuals cannot count，abstract 沒有展開反事實條件的內容，要看原文。</li>
+<li>能做到什麼，代價是什麼：Chalmers 用這個分析支持兩個論題。computational sufficiency 說對的計算結構足以有心靈，computational explanation 說計算提供解釋認知過程的一般框架。他的理由是計算可以刻畫因果組織的一般模式，而心靈是根植於這種模式的 organizational invariant。反對的一方有兩篇有摘要：Searle（1980）主張實作程式本身從來不是意向性的充分條件；Bishop 主張，如果他的弱結果成立，感受和視覺經驗這類 phenomenal states 永遠不能用功能的方式理解或解釋。</li>
+</ul>
+</li>
+<li>
+<p><strong>機制說（mechanistic account）</strong></p>
+<ul>
+<li>直覺理解：判斷一個系統是不是在計算，先看它是不是一個機制，再看這個機制的功能是什麼。定義裡有兩個限制：系統得是機制，按規則處理某種載體（vehicle）得是它的功能之一。</li>
+<li>機制或核心表達式：Piccinini（2007）的定義是，計算機制的功能是依一條通則，從 input strings 和可能有的 internal states 產生 output strings，這條規則適用於所有相關的 strings。Piccinini（2015）把定義推廣到 strings 以外：物理系統是計算系統，當且僅當它是一個機制，其功能之一是按照定義在載體上的規則操作載體，而且操作只依據載體不同部分之間的差異。書中列了六項界定應滿足的要求：objectivity、explanation、the right things compute、the wrong things don't compute、miscomputation is explained、taxonomy。</li>
+<li>能做到什麼，代價是什麼：2007 年的版本可以用來個別化計算機制和它們算的函數，並依計算能力分類。2015 年的書說明了 digital 與 analog、serial 與 parallel、神經網路計算、program-controlled computation 等種類，主張計算不蘊含表徵，也不蘊含資訊處理，但資訊處理蘊含計算。書中拒絕 pancomputationalism（每個物理系統都是計算系統），說它為真的部分是瑣碎的，不瑣碎的部分為假。代價可以從 Miłkowski（2013）看到：他用機制的方式理解計算，得出對物理過程的純計算解釋永遠不會完整，computationalism 要搭配解釋多元論（explanatory pluralism）才站得住。這套界定也依賴機制文獻對「機制」和「功能」的說明，Piccinini（2007）自己說這是該文獻的一個應用。</li>
+</ul>
+</li>
+<li>
+<p><strong>Abstraction/representation 框架與交換圖</strong></p>
+<ul>
+<li>直覺理解：物理裝置在物理域裡演化，程式在邏輯域裡演化，兩邊靠表徵關係對起來。Horsman（2015）說這個關係是非邏輯的（non-logical）。</li>
+<li>機制或核心表達式：Horsman（2015）給出表徵關係和裝置理論在什麼條件下產生邏輯域與物理域之間的交換圖，以及計算發生的條件。用一般的記號寫，<span class="math inline">\mathcal{R}</span> 把物理狀態 <span class="math inline">p</span> 表徵成抽象對象，裝置的物理演化是 <span class="math inline">H</span>，抽象演化是 <span class="math inline">C</span>，圖交換指的是
+<div class="math inline">\mathcal{R}\big(H(p)\big) = C\big(\mathcal{R}(p)\big)</div>
+記號是這裡為了說明取的，條件的具體內容 abstract 沒有列。Horsman et al.（2014）的中心結論是：物理計算是用物理系統去預測抽象演化的結果。</li>
+<li>能做到什麼，代價是什麼：2014 年的論文說這個表述能精確描述實驗、技術、計算與模擬，並用多種非標準計算情境說明計算的條件。框架也涵蓋沒有明顯人類使用者的情況，靠的是 computational entity 這個概念。2015 年的論文把框架接到既有的形式方法上，指出它和 refinement theory 關係密切，並用它形式地區分 heterotic computing 與 hybrid computing，例子是透過網際網路運作的 social machine。限制方面，定義依賴表徵關係和 computational entity 這兩個概念，而 2015 年的 abstract 把非標準物理電腦的形式處理列為日後的用途。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>Bold 與 Modest 的分工</strong>：有人提出一個物理過程，聲稱它的演化不能被 Turing machine 計算。依 Piccinini（2011），這個主張針對的是哪一種 Physical Church–Turing thesis，要成為 Modest 版本的反例還得補上什麼。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>Bold Physical CT 說任何物理過程（物理系統做得到的任何事）都可由 Turing machine 計算。Modest Physical CT 只說物理系統能計算的函數都可由 Turing machine 計算。一個不能被 Turing machine 計算的物理過程直接衝著 Bold 版本，但 Piccinini 認為 Bold 版本和當初支持 CT 的知識論考量無關，不適合當作 Mathematical CT 的物理對應。要動到 Modest 版本，這個過程得滿足 usability constraint：有限的觀察者能用它取得某個函數想要的值。Piccinini（2015）的說法是，hypercomputer 要在物理上可建造且可靠才算真的反例。兩處的結論相同：目前提出的反例還沒有顯示滿足這些條件。</p>
+</details>
+<ol start="2">
+<li><strong>兩種擋住「一切皆計算」的方式</strong>：Horsman et al.（2014）和 Piccinini（2015）都不接受每個物理事件都是計算。請說明兩邊各自靠什麼條件擋住這個結論。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>Horsman et al. 把物理計算定義成一種使用方式：用物理系統去預測抽象演化的結果。照這個定義，計算要有表徵關係連接物理裝置和抽象程式，還要有 computational entity，abstract 說它在界定計算何時發生上有關鍵角色。Piccinini 的條件放在系統本身的組成上：系統得是機制，而且按規則操作載體得是它的功能之一。他對 pancomputationalism 的判語是，為真的部分瑣碎，不瑣碎的部分為假。兩邊的差別在限制加在哪裡：一邊加在物理系統與抽象對象的關係上，一邊加在機制和功能上。Piccinini 明說計算不蘊含表徵，Horsman 的框架則以表徵關係為中心，兩個 abstract 裡的 representation 是否同義沒有交代。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>擋住瑣碎性之後，實作條件裡要不要有表徵</strong>：三種正面界定加的限制不同。Chalmers（2011）要求系統的因果結構對應計算的形式結構。Piccinini（2015）要求系統是機制，且按規則操作載體是它的功能之一，並明說計算不蘊含表徵，也不蘊含資訊處理。Horsman（2015）把表徵關係放在定義的中心，裝置和程式由它連接。Miłkowski（2013）也用機制的方式理解計算，但把口號倒過來，主張沒有計算就沒有表徵，同時說表徵超出純計算的考量。Piccinini 與 Scarantino（2010）則指出認知科學裡對 computation 和 information processing 的用法不一致，兩者常被當成同一件事。庫內另有三篇標題直接對著這個問題：Piccinini（2006）的 Computation without Representation、Fresco（2010）的 Explaining Computation Without Semantics: Keeping it Simple、Shagrir（2018）的 In defense of the semantic view of computation。三篇都沒有摘要，立場要讀原文。</li>
+<li><strong>Physical Church–Turing thesis 該怎麼表述，反例要滿足什麼</strong>：Deutsch（1985）把 Church–Turing hypothesis 背後的物理主張寫成一條原則，對象是每個可有限實現的物理系統。他指出古典物理和通用 Turing machine 不滿足這條原則的強形式，因為前者連續、後者離散，而量子理論和通用量子電腦與它相容。Piccinini（2011）區分 Bold 與 Modest 兩種表述，認為 Modest 才是 Mathematical CT 的物理對應。兩篇的出發點不同：Deutsch 的原則談模擬任意物理系統，Modest 版本只談物理系統能算出的函數。Deutsch 同時說通用量子電腦不能計算 non-recursive functions，所以就函數類而言，他描述的機器沒有超出 Modest 版本允許的範圍。超計算（hypercomputation）是另一個方向的挑戰，Piccinini（2011、2015）認為現有的反例還沒有顯示滿足 usability constraint，也沒有顯示可建造且可靠。Maguire et al.（2014）證明完全的無損整合需要不可計算函數，並主張若統一的意識存在，它不能用計算建模。這個主張和 Modest Physical CT 的關係，這批 abstract 沒有討論。庫內的 Copeland（2002）Hypercomputation 沒有摘要。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>因果結構與意識理論（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a>）</strong>：Chalmers（2011）主張心靈是 organizational invariant，根植於因果組織的模式，並以此支持 computational sufficiency。Searle（1980）也談因果，結論相反：能產生意向性的機制必須有等同於大腦的因果能力，光實作程式不夠。Doerig et al.（2019）處理的是另一類理論。IIT 和 Recurrent Processing Theory 把因果結構等同於意識，依這些理論，前饋系統永遠沒有意識，回饋系統總是有。作者用計算理論的定理論證這類理論要嘛為假，要嘛落在科學的範圍之外。Chalmers 說的是計算可以刻畫的組織模式，Doerig et al. 批評的對象是 IIT 和 RPT，對讀時要留意兩邊「因果結構」一詞涵蓋的範圍。</li>
+<li><strong>物理可計算性與量子計算（<a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a>）</strong>：Deutsch（1985）把可計算性的問題改寫成物理原則，再問哪一種物理理論和哪一類機器滿足它。他描述的通用量子電腦有 quantum parallelism，某些機率性任務做得比它的任何古典限制版本快。他還主張，這些性質的直觀解釋讓 Everett 以外的量子理論詮釋都很難維持，並說 quantum complexity theory 能給物理系統的「complexity」或「knowledge」一個在物理上更合理的定義。Horsman et al.（2014）走的方向相反：量子電腦和生物電腦這類非標準裝置讓計算的物理基礎受到注意，他們由此回頭問什麼算計算。</li>
+<li><strong>不可計算性與演算法資訊論（<a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29B_Solomonoff%E9%80%9A%E7%94%A8%E6%AD%B8%E7%B4%8D%E3%80%81AIXI%E8%88%87%E8%BF%91%E4%BC%BC%E9%A0%90%E6%B8%AC%E9%95%B7%E5%B0%BE%E9%A2%A8%E9%9A%AA.html">Solomonoff通用歸納、AIXI與近似預測長尾風險</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a>）</strong>：Maguire et al.（2014）回顧 Tononi（2008）把意識當成整合資訊的理論，認為先前的形式化（例如 Griffith 2014）依賴資訊損失，而有損的整合會持續破壞既有記憶。他們改用演算法資訊論把意識形式化成無損的整合過程，並證明完全的無損整合需要不可計算函數。Piccinini（2015）對 hypercomputer 的定義是能給出 Turing 不可計算函數之值的系統。兩篇放在一起，可以看到同一個不可計算性概念被用在兩種主張上：一種是對某個理論對象的數學刻畫，一種是對物理裝置能力的要求，後者還得過可建造與可靠這一關。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-minds-brains-and-programs1980">1. Minds, brains, and programs（1980）</h4>
+<ul>
+<li>作者與出處：John Rogers Searle · <em>Behavioral and Brain Sciences</em></li>
+<li>核心問題：實作（instantiate）一個電腦程式，本身是否足以產生意向性（intentionality）。</li>
+<li>關鍵做法：全文從兩個命題出發。第一，人和動物的意向性是大腦因果特性的產物，作者把它當成經驗事實。第二，實作程式本身從來不是意向性的充分條件，這是主要論證要建立的。論證的形式是說明一個人可以實作該程式，卻仍然沒有相關的意向性。由這兩點推出三個後果：大腦如何產生意向性，不能用它實作了某個程式來解釋；能產生意向性的機制必須有等同於大腦的因果能力；strong AI 光靠設計程式做不到，得複製大腦的因果能力。</li>
+<li>跨領域啟發：Searle 的結論落在因果能力上。Chalmers（2011）的回應也從因果入手，主張計算可以刻畫因果組織的一般模式，兩篇適合對讀（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a>）。Miłkowski（2013）辯護計算解釋時，點名回應的反對者是 Searle 和 Putnam。</li>
+<li>連結：<a href="zotero://select/library/items/KE8H5N4R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0140525x00005756" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-counterfactuals-cannot-count-a-rejoinder-to-david-chalmers2002">2. Counterfactuals cannot count: A rejoinder to David Chalmers（2002）</h4>
+<ul>
+<li>作者與出處：Mark Bishop · <em>Consciousness and Cognition</em></li>
+<li>核心問題：Putnam 的計算概念推出每個開放系統都實作每個 FSA，Chalmers 等人批評過這個推論。作者要看一個較弱的版本是否仍然成立，以及它有什麼後果。</li>
+<li>關鍵做法：作者說開頭的論證不算原創，是對 Putnam（1988）計算概念的反思（另見 Searle 1990）。他不去辯護 Putnam 的完整結論，改立較弱的結果：在有限時間窗內，每個開放系統都實作 FSA <span class="math inline">Q</span> 在輸入 <span class="math inline">I</span> 上執行程式 <span class="math inline">P</span> 的 trace。作者說，如果這成立，後果是感受和視覺經驗這類 phenomenal states 永遠不能用功能的方式理解或解釋。</li>
+<li>跨領域啟發：abstract 列了 Chalmers（1994；1996a, b）和 <em>Minds and Machines</em> 1994 年 4:4 的專刊 What is Computation?，可以當這場討論的書目入口。庫內的 Chalmers（1994）和 Chrisley（1994）出處都是 1994 年的 <em>Minds and Machines</em>。這篇把實作條件的技術爭論直接接到意識能否用功能解釋的問題上（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/JA9F96VU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/s1053-8100(02)00023-5" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-a-computational-foundation-for-the-study-of-cognition2011">3. A Computational Foundation for the Study of Cognition（2011）</h4>
+<ul>
+<li>作者與出處：David J. Chalmers · <em>Journal of Cognitive Science</em></li>
+<li>核心問題：計算在認知科學基礎裡的角色有爭議。物理系統實作一個計算是什麼意思，計算是否足以產生思想，計算在認知理論裡扮演什麼角色，connectionism 與符號計算這些不同的計算理論之間是什麼關係。</li>
+<li>關鍵做法：先分析實作，也就是抽象計算和具體物理系統之間的連結。分析的基礎是：系統的因果結構對應計算的形式結構時，系統就實作了該計算。再用這個分析支持 computational sufficiency 和 computational explanation 兩個論題，理由是計算可以刻畫因果組織的一般模式，而心靈是根植於這種模式的 organizational invariant。文中回應了 Searle 等人對 computationalism 的挑戰，最後主張一種 minimal computationalism，作者說它和範圍很廣的各種經驗研究取向相容。</li>
+<li>跨領域啟發：這篇把「實作」的分析和心靈哲學的兩個論題綁在同一個框架裡，所以實作條件怎麼訂會直接影響功能主義的命運（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a>）。abstract 也把 connectionism 與符號計算的關係列為框架要處理的問題。</li>
+<li>連結：<a href="zotero://select/library/items/9UTKKKUJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.17791/jcs.2011.12.4.325" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-physical-computation-a-mechanistic-account2015">4. Physical Computation: A Mechanistic Account（2015）</h4>
+<ul>
+<li>作者與出處：Gualtiero Piccinini · <em>Oxford University Press eBooks</em></li>
+<li>核心問題：具體的、物理的計算要怎麼界定，才能讓該算的系統算、不該算的不算，並且能解釋算錯（miscomputation）。</li>
+<li>關鍵做法：提出並辯護機制說。物理系統是計算系統，當且僅當它是一個機制，其功能之一是按照定義在載體上的規則操作載體，而且操作只依據載體不同部分之間的差異。書中列出六項要求（objectivity、explanation、the right things compute、the wrong things don't compute、miscomputation is explained、taxonomy），論證機制說比其他界定更能滿足。書中還說明了 digital 與 analog、serial 與 parallel、神經網路計算等種類，主張計算不蘊含表徵或資訊處理，拒絕 pancomputationalism，並辯護 Modest 版本的 Physical Church–Turing thesis。</li>
+<li>跨領域啟發：書裡的幾個主張在同一位作者先前的論文裡出現過：計算機制的定義（2007）、計算與資訊處理的區分（2010，與 Scarantino 合著）、Bold 與 Modest 的區分（2011）。神經網路計算被列為一種要說明的計算，可以接到認知科學裡 connectionism 與 computational neuroscience 的討論（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/QEQFUHDJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/acprof:oso/9780199658855.001.0001" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-when-does-a-physical-system-compute2014">5. When does a physical system compute?（2014）</h4>
+<ul>
+<li>作者與出處：Dominic C. Horsman, Susan Stepney, Rob C. Wagner, Viv M. Kendon · <em>Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences</em></li>
+<li>核心問題：量子電腦、生物電腦這類非標準計算系統出現之後，怎麼判斷一個物理系統是不是在當電腦用，學界沒有共識，甚至有人主張每個物理事件都是計算。</li>
+<li>關鍵做法：提出一個形式框架來判定物理系統是否在執行計算。作者說明抽象的計算層怎麼和物理的裝置層互動，並拿實驗科學使用數學模型的方式來對照。中心結論是：物理計算是用物理系統去預測抽象演化的結果。文中給出計算的條件，用多種非標準計算情境說明。框架也涵蓋沒有明顯人類使用者的情況，為此引入 computational entity 的概念，說明它在界定計算何時發生上的角色。</li>
+<li>跨領域啟發：後續的 Horsman（2015）指出這個框架和 refinement theory 關係密切，並談到它對理論電腦科學中意義與指稱問題的含意，可以接到形式方法（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>）。和量子計算裝置有關的部分可對照 <a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a>。</li>
+<li>連結：<a href="zotero://select/library/items/496A8PU6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1309.7979" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-quantum-theory-the-churchturing-principle-and-the-universal-quantum-computer1985">6. Quantum theory, the Church–Turing principle and the universal quantum computer（1985）</h4>
+<ul>
+<li>作者與出處：David Deutsch · <em>Proceedings of the Royal Society of London A Mathematical and Physical Sciences</em></li>
+<li>核心問題：Church–Turing hypothesis 背後有一個沒有明說的物理主張。把它明寫出來之後，哪一種物理理論和哪一類計算機器滿足它。</li>
+<li>關鍵做法：把這個主張寫成物理原則：每個可有限實現的物理系統，都能被一台以有限手段運作的通用模型計算機完全模擬。古典物理和通用 Turing machine 不滿足這條原則的強形式，因為前者連續、後者離散。作者描述一類模型計算機，是 Turing machine 類的量子推廣，並說明量子理論和通用量子電腦與這條原則相容。這類機器的性質不包括計算 non-recursive functions，但包括 quantum parallelism：某些機率性任務，通用量子電腦做得比它的任何古典限制版本快。</li>
+<li>跨領域啟發：作者主張這些性質的直觀解釋讓 Everett 以外的量子理論詮釋都很難維持，並說 quantum complexity theory 能給物理系統的「complexity」或「knowledge」一個在物理上更合理的定義（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a>）。和 Piccinini（2011）對讀時要注意，這條原則談的是模擬物理系統，Modest Physical CT 談的是物理系統能算的函數。</li>
+<li>連結：<a href="zotero://select/library/items/VK2IZSBF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1098/rspa.1985.0070" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-the-physical-churchturing-thesis-modest-or-bold2011">7. The Physical Church–Turing Thesis: Modest or Bold?（2011）</h4>
+<ul>
+<li>作者與出處：Gualtiero Piccinini · <em>The British Journal for the Philosophy of Science</em></li>
+<li>核心問題：Church–Turing thesis 的物理版本有不同寫法，哪一種才對應原本支持 CT 的論證。</li>
+<li>關鍵做法：先分開 Mathematical CT（原始論證支持的論題）和 Physical CT。再把 Physical CT 分成 Bold 和 Modest。Bold 說任何物理過程都可由 Turing machine 計算，Modest 說物理系統能計算的函數都可由 Turing machine 計算。作者認為 Bold 版本和支持 CT 的知識論考量無關，Modest 才是 Mathematical CT 的物理對應。他用 usability constraint 說明物理可計算性：一個過程要和 Physical CT 相關，必須能被有限的觀察者用來取得函數想要的值。現有的反例還沒有顯示滿足這個限制。</li>
+<li>跨領域啟發：abstract 附的目錄顯示文中討論了對實數值量不受限制的訴諸，以及 relativistic hypercomputers，可以對照 <a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a> 對計算物理極限的整理。usability constraint 把觀察者放進可計算性的定義，和 Horsman et al.（2014）用 computational entity 界定計算何時發生的做法可以對照。</li>
+<li>連結：<a href="zotero://select/library/items/DU28K2ZS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/bjps/axr016" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-the-unfolding-argument-why-iit-and-other-causal-structure-theories-cannot-explain-consciousness2019">8. The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness（2019）</h4>
+<ul>
+<li>作者與出處：Adrien Doerig, Aaron Schurger, Kathryn P. Hess, Michael H. Herzog · <em>Consciousness and Cognition</em></li>
+<li>核心問題：意識理論有兩類。一類用大腦功能來解釋意識，例如在 global workspace 中取用資訊、把高階表徵用在低階表徵上、predictive coding，這些功能可以由多種大腦連接型態實現。另一類把因果結構等同於意識，例如 Information Integration Theory（IIT）和 Recurrent Processing Theory（RPT）。作者問後一類站不站得住。</li>
+<li>關鍵做法：依 IIT 和 RPT 這類理論，前饋系統永遠沒有意識，回饋系統總是有。作者用計算理論的定理論證，因果結構理論要嘛為假，要嘛落在科學的範圍之外。abstract 沒有說用的是哪些定理。</li>
+<li>跨領域啟發：這篇和 Maguire et al.（2014）都拿計算理論的結果來評估 IIT 一系的理論，切入點不同：一篇談功能相同而因果結構不同的系統，一篇談無損整合的可計算性（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a>）。abstract 提到同一種功能可以由多種大腦連接型態實現，這和實作條件的討論關心的是同一種關係：一個抽象描述對應到哪些物理結構（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/8CHZ7H82" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.concog.2019.04.002" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-28-篇">G5｜本子方向全量文獻泛讀清單（共 28 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 28 篇文獻依年份排列（開放存取 PDF 4 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<ul>
+<li><strong>1950｜I.: COMPUTING MACHINERY AND INTELLIGENCE</strong>，Alan Mathison Turing（<em>Mind</em>）：認為靠「machine」和「think」的日常用法來定義會把問題變成民意調查，改用三人進行的 imitation game 取代「Can machines think?」；庫內摘要只有開頭一段可讀。<a href="zotero://select/library/items/NIBQTBMB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/mind/lix.236.433" rel="noopener">官方連結</a></li>
+<li><strong>1980｜Minds, brains, and programs</strong>，John Rogers Searle（<em>Behavioral and Brain Sciences</em>）：主張實作程式本身從來不是意向性的充分條件，能產生意向性的機制必須有等同於大腦的因果能力，strong AI 光靠設計程式做不到。<a href="zotero://select/library/items/KE8H5N4R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0140525x00005756" rel="noopener">官方連結</a></li>
+<li><strong>1985｜Quantum theory, the Church–Turing principle and the universal quantum computer</strong>，David Deutsch（<em>Proceedings of the Royal Society of London A Mathematical and Physical Sciences</em>）：把 Church–Turing hypothesis 背後的物理主張寫成原則，描述 Turing machine 的量子推廣，說明通用量子電腦與該原則相容，不能計算 non-recursive functions 但有 quantum parallelism。<a href="zotero://select/library/items/VK2IZSBF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1098/rspa.1985.0070" rel="noopener">官方連結</a></li>
+<li><strong>1990｜Is the Brain a Digital Computer?</strong>，John Rogers Searle（<em>Proceedings and Addresses of the American Philosophical Association</em>）：從 Church-Turing thesis 和 Turing's theorem 兩個數理邏輯結果談起；庫內摘要只有開頭，其餘見原文。<a href="zotero://select/library/items/ZMGM3Z2R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/3130074" rel="noopener">官方連結</a></li>
+<li><strong>1994｜On implementing a computation</strong>，David J. Chalmers（<em>Minds and Machines</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/D8R56RSH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/bf00974166" rel="noopener">官方連結</a></li>
+<li><strong>1994｜Why everything doesn't realize every computation</strong>，Ron Chrisley（<em>Minds and Machines</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/UB4VUJVN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/bf00974167" rel="noopener">官方連結</a></li>
+<li><strong>1996｜Does a rock implement every finite-state automaton?</strong>，David J. Chalmers（<em>Synthese</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/33JD87MS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/bf00413692" rel="noopener">官方連結</a></li>
+<li><strong>1996｜What is computation?</strong>，B. Jack Copeland（<em>Synthese</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/GJZ2TUW9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/bf00413693" rel="noopener">官方連結</a></li>
+<li><strong>1999｜When Physical Systems Realize Functions...</strong>，Matthias J. Scheutz（<em>Minds and Machines</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/UDRK23TC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/a:1008364332419" rel="noopener">官方連結</a></li>
+<li><strong>2002｜Counterfactuals cannot count: A rejoinder to David Chalmers</strong>，Mark Bishop（<em>Consciousness and Cognition</em>）：不辯護 Putnam「每個開放系統都實作每個 FSA」的完整結論，改立較弱的結果：有限時間窗內每個開放系統都實作 FSA 在給定程式與輸入下的 trace，並由此主張 phenomenal states 不能用功能解釋。<a href="zotero://select/library/items/JA9F96VU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/s1053-8100(02)00023-5" rel="noopener">官方連結</a></li>
+<li><strong>2002｜Hypercomputation</strong>，B. Jack Copeland（<em>Minds and Machines</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/3VPTUG8T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1023/a:1021105915386" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Functionalism, computationalism, and mental states</strong>，Gualtiero Piccinini（<em>Studies in History and Philosophy of Science Part A</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/TNUCDRTT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.shpsa.2004.02.003" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Computation without Representation</strong>，Gualtiero Piccinini（<em>Philosophical Studies</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/7KDDZW2F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11098-005-5385-4" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Why we view the brain as a computer</strong>，Oron Shagrir（<em>Synthese</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/KJBP9GW6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11229-006-9099-8" rel="noopener">官方連結</a></li>
+<li><strong>2007｜Computing Mechanisms</strong>，Gualtiero Piccinini（<em>Philosophy of Science</em>）：把計算機制界定為功能是依通則從 input strings 和可能有的 internal states 產生 output strings 的機制，把計算解釋併入機制解釋，並可依計算能力為計算機制分類。<a href="zotero://select/library/items/BGFH9JIS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1086/522851" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Triviality arguments against functionalism</strong>，Peter Godfrey‐Smith（<em>Philosophical Studies</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/PIS5CWVS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11098-008-9231-3" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Analog and digital, continuous and discrete</strong>，Corey J. Maley（<em>Philosophical Studies</em>）：認為把 digital 等同 discrete、analog 等同 continuous 的通行看法不足以說明認知科學對表徵的用法，辯護並擴充 David Lewis 的說法，提出把四者分開的分類。<a href="zotero://select/library/items/C9IN4XDS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11098-010-9562-8" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Explaining Computation Without Semantics: Keeping it Simple</strong>，Nir Fresco（<em>Minds and Machines</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/NI79QXU6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11023-010-9199-6" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Information processing, computation, and cognition</strong>，Gualtiero Piccinini, Andrea Scarantino（<em>Journal of Biological Physics</em>）：給出對理論中立的 computation 與 information processing 說明，指出兩者不是同一件事，並分析它們和 classicism、connectionism、computational neuroscience 的關係。<a href="zotero://select/library/items/5PJ27IEE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s10867-010-9195-3" rel="noopener">官方連結</a></li>
+<li><strong>2011｜A Computational Foundation for the Study of Cognition</strong>，David J. Chalmers（<em>Journal of Cognitive Science</em>）：以「系統的因果結構對應計算的形式結構」分析實作，據此支持 computational sufficiency 與 computational explanation 兩個論題，並回應 Searle 等人的挑戰。<a href="zotero://select/library/items/9UTKKKUJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.17791/jcs.2011.12.4.325" rel="noopener">官方連結</a></li>
+<li><strong>2011｜The Physical Church–Turing Thesis: Modest or Bold?</strong>，Gualtiero Piccinini（<em>The British Journal for the Philosophy of Science</em>）：區分 Bold 與 Modest 兩種 Physical CT，辯護 Modest 版本，並以 usability constraint 說明物理可計算性，認為現有反例尚未顯示滿足該限制。<a href="zotero://select/library/items/DU28K2ZS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/bjps/axr016" rel="noopener">官方連結</a></li>
+<li><strong>2013｜Explaining the Computational Mind</strong>，Marcin Miłkowski（<em>The MIT Press eBooks</em>）：以機制的科學哲學辯護對認知的計算解釋，回應 Searle 與 Putnam 的反對，主張純計算解釋不會完整、computationalism 需搭配解釋多元論，並提出沒有計算就沒有表徵。<a href="zotero://select/library/items/N82P6W2G" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.7551/mitpress/9339.001.0001" rel="noopener">官方連結</a></li>
+<li><strong>2014｜Is Consciousness Computable? Quantifying Integrated Information Using Algorithmic Information Theory</strong>，Phil Maguire et al.（<em>arXiv</em>）：回顧 Tononi 的整合資訊理論，用演算法資訊論把意識形式化成無損的整合過程，證明完全的無損整合需要不可計算函數，並主張若統一的意識存在則不能用計算建模。<a href="zotero://select/library/items/ZWI86CDN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1405.0126" rel="noopener">官方連結</a></li>
+<li><strong>2014｜When does a physical system compute?</strong>，Dominic C. Horsman et al.（<em>Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences</em>）：提出判定物理系統是否在計算的形式框架，中心結論是物理計算即用物理系統預測抽象演化的結果，並引入 computational entity 的概念。<a href="zotero://select/library/items/496A8PU6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1309.7979" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Abstraction/Representation Theory for heterotic physical computing</strong>，Dominic C. Horsman（<em>Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences</em>）：給出物理裝置與抽象計算互動的框架，說明表徵關係與裝置理論何時產生邏輯域與物理域之間的交換圖，指出它和 refinement theory 的關係，並形式地區分 heterotic 與 hybrid computing。<a href="zotero://select/library/items/KH9WBBQ8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1510.01391" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Physical Computation: A Mechanistic Account</strong>，Gualtiero Piccinini（<em>Oxford University Press eBooks</em>）：提出並辯護物理計算的機制說，列出六項界定應滿足的要求，主張計算不蘊含表徵或資訊處理，拒絕 pancomputationalism，並辯護 Modest 版本的 Physical Church–Turing thesis。<a href="zotero://select/library/items/QEQFUHDJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/acprof:oso/9780199658855.001.0001" rel="noopener">官方連結</a></li>
+<li><strong>2018｜In defense of the semantic view of computation</strong>，Oron Shagrir（<em>Synthese</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/SBNPN3E2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11229-018-01921-z" rel="noopener">官方連結</a></li>
+<li><strong>2019｜The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness</strong>，Adrien Doerig et al.（<em>Consciousness and Cognition</em>）：針對 IIT 與 Recurrent Processing Theory 這類把因果結構等同於意識的理論，用計算理論的定理論證它們要嘛為假，要嘛落在科學的範圍之外。<a href="zotero://select/library/items/8CHZ7H82" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.concog.2019.04.002" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-470aebd7">在地圖上查看</a><div class="rg"><h3>相關<span class="n">8</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a><span class="rs">這個領域把形上學、認識論和心靈哲學的主張寫成可以逐條檢查的形式，再用證明和計算去檢查。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23C_%E4%BA%BA%E5%B7%A5%E4%B8%BB%E9%AB%94%E6%80%A7Agency%E3%80%81%E8%A8%88%E7%AE%97%E5%8A%9F%E8%83%BD%E4%B8%BB%E7%BE%A9%E8%88%87%E5%BF%83%E6%99%BA%E7%8F%BE%E8%B1%A1%E5%AD%B8.html">人工主體性Agency、計算功能主義與心智現象學</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a><span class="rs">心靈與語言哲學問的是人工智慧在本體論與認識論上的邊界：只操作統計符號、只做下一個詞預測的計算機，能不能有真正的語意指涉（意向性）、主觀體驗（意識…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a><span class="rs">這個領域收的是把量子理論、重力和物質的對稱結構放進同一個框架的嘗試，以及這些嘗試留下的可檢驗後果。108 篇文獻分三塊。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29B_Solomonoff%E9%80%9A%E7%94%A8%E6%AD%B8%E7%B4%8D%E3%80%81AIXI%E8%88%87%E8%BF%91%E4%BC%BC%E9%A0%90%E6%B8%AC%E9%95%B7%E5%B0%BE%E9%A2%A8%E9%9A%AA.html">Solomonoff通用歸納、AIXI與近似預測長尾風險</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

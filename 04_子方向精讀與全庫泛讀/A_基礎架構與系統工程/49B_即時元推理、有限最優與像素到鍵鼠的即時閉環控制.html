@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>49B｜即時元推理、有限最優與像素到鍵鼠的即時閉環控制 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-4b4f82ef" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 基礎架構與系統工程</span>
+<article>
+
+<h1 id="49b即時元推理有限最優與像素到鍵鼠的即時閉環控制">49B｜即時元推理、有限最優與像素到鍵鼠的即時閉環控制</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a>
+同領域子方向：<a class="wl" href="49A_%E9%80%9A%E7%94%A8%E9%9B%BB%E7%8E%A9%E6%99%BA%E8%83%BDGVGAI%E3%80%81%E7%A8%8B%E5%BA%8F%E5%8C%96%E5%9F%BA%E6%BA%96%E8%88%87%E9%81%8A%E6%88%B2%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">通用電玩智能GVGAI、程序化基準與遊戲基礎模型</a> · <a class="wl" href="49C_%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A7%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E8%88%87%E7%90%86%E8%AB%96%E5%BC%8F%E8%A6%8F%E5%89%87%E6%AD%B8%E7%B4%8D.html">互動世界模型、上下文內強化學習與理論式規則歸納</a>
+跨領域關聯子方向：<a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> · <a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05C_%E9%81%8E%E7%A8%8B%E7%8D%8E%E5%8B%B5%E6%A8%A1%E5%9E%8BPRM%E3%80%81%E6%80%9D%E7%B6%AD%E9%8F%88%E8%88%87%E6%B8%AC%E8%A9%A6%E6%99%82%E6%93%B4%E5%B1%95%E6%90%9C%E5%B0%8B.html">過程獎勵模型PRM、思維鏈與測試時擴展搜尋</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A512_%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E3%80%81%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%AA%9E%E7%94%A8%E8%88%87%E7%A7%91%E5%AD%B8%E7%9F%A5%E8%AD%98%E6%B2%BB%E7%90%86.html">多智能體演化博弈、形式語意語用與科學知識治理</a>
+問題清單：<span class="wl-missing">全域問題清單 › 49 通用遊戲智能、即時元推理與互動世界模型</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>代理思考要花時間，環境在這段時間裡照常變化。這批文獻都從這個前提出發，可以分三層讀。第一層是 1988 到 1995 年的決策理論基礎：anytime algorithm、flexible computation、value of computation 和 bounded optimality。第二層是把時間成本放進搜尋與規劃的演算法：design-to-time 排程、HSVI、Bugsy、MDP 上的 metareasoning。第三層是控制迴路的即時化：Real-Time MDP、ACT 與 Diffusion Policy 的動作分塊、Physical Atari 實體平台，以及即時遊戲的 agent harness（AutoPILOT）。另有幾篇由關鍵字檢索帶進來，主題是向量搜尋的提前終止、農業建議、平面幾何多模態推理、衛星排程和多機任務分配。</p>
+</aside>
+<ul>
+<li>核心問題：傳統的決策模型假設代理可以停下來想，想多久都不扣分。實際上多算一步就多付一段時間成本，也可能錯過期限。這裡有三個問題。第一，一步計算值不值得做，用什麼判準。第二，機器架構和任務環境固定時，最好的程式怎麼定義。第三，策略推論有延遲時，MDP 和動作表示要怎麼改，代理的動作頻率才不會被模型的推論速度綁住。</li>
+<li>直覺模型：Lin et al.（2015）舉的例子是自主無人機。它在規劃的時候仍受重力作用，要嘛付出代價抵抗重力留在原地，要嘛接受這段時間裡狀態的改變。元推理是在「多規劃一會兒能把策略改善多少」和「這段時間要付多少代價」之間取捨。動作分塊是另一種回應：一次推論輸出後面 <span class="math inline">k</span> 步的動作，把推論延遲攤到多步上。</li>
+<li>分階段閱讀路線：第一階段讀 Horvitz（1988）、Dean 與 Boddy（1988）、Russell 與 Wefald（1991）、Russell 與 Subramanian（1995），把 value of computation 和 bounded optimality 的定義弄清楚。第二階段讀 Garvey 與 Lesser（1993）、Smith 與 Simmons（2004）、Burns et al.（2013）、Lin et al.（2015），看時間成本怎麼進入排程、搜尋與 MDP 規劃。第三階段讀 Ramstedt 與 Pal（2019）、ACT（Zhao et al., 2023）、Diffusion Policy（Chi et al., 2023）、Physical Atari（Javed et al., 2026）和 AutoPILOT（Zhao et al., 2026），看控制迴路怎麼處理推論延遲。Oulasvirta et al.（2022）和 De Sabbata et al.（2024）可以放在最後，分別把有限最優用到人機互動和 LLM 的推理成本上。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;決策理論基礎 Horvitz (1988) 的 flexible computation 與 Dean 和 Boddy (1988) 的 anytime algorithm&quot;] --&gt; B[&quot;計算的價值與有限最優 Russell 和 Wefald (1991) 與 Russell 和 Subramanian (1995)&quot;]
+    B --&gt; C[&quot;時間有成本的搜尋與規劃 design to time (1993) HSVI (2004) Bugsy (2013) MDP 元推理 (2015)&quot;]
+    B --&gt; D[&quot;人與 LLM 的有限理性 Oulasvirta 等 (2022) 與 De Sabbata 等 (2024)&quot;]
+    C --&gt; E[&quot;即時 MDP Ramstedt 和 Pal (2019) 環境與策略推論同時進行&quot;]
+    E --&gt; F[&quot;動作分塊 ACT (2023) 與 Diffusion Policy (2023)&quot;]
+    E --&gt; G[&quot;實體平台 Physical Atari (2026)&quot;]
+    F --&gt; H[&quot;即時遊戲 harness AutoPILOT (2026) 的巨集與閉環控制器&quot;]
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>計算的價值與 anytime 效能曲線（value of computation, performance profile）</strong></p>
+<ul>
+<li>直覺理解：把「再算一步」當成一個動作來評估。這一步預期能讓最後的決策好多少，扣掉這段時間現實世界過去所造成的損失，淨值為正才做。anytime algorithm 是可以這樣評估的對象：隨時可以中斷，解的品質隨投入的計算量單調上升。Dean 與 Boddy（1988）把這條品質對計算量的曲線叫做 performance profile。</li>
+<li>機制或核心表達式：Horvitz（1988）把一次計算的總價值（comprehensive value）拆成物件層效用和隨時間變化的思考成本。Russell 與 Wefald（1991）把內部思考步驟當成元層動作。在時間成本可分離的標準寫法下，計算 <span class="math inline">c</span> 的價值是
+<div class="math inline">\mathrm{VOC}(c) = \mathbb{E}\left[U(\alpha_c)\right] - U(\alpha) - \mathrm{TC}(c)</div>
+其中 <span class="math inline">\alpha</span> 是目前認為最好的動作，<span class="math inline">\alpha_c</span> 是做完 <span class="math inline">c</span> 之後認為最好的動作，<span class="math inline">\mathrm{TC}(c)</span> 是這段時間的機會成本。<span class="math inline">\mathrm{VOC}(c) &gt; 0</span> 才值得算。Burns et al.（2013）處理的是這個式子在最短路徑搜尋裡的一個具體版本：效用是搜尋時間與解成本的線性組合，<span class="math inline">U = -(w_f \cdot \text{解成本} + w_t \cdot \text{搜尋時間})</span>。解成本代表計畫的 makespan 且兩個權重相等時，最大化 <span class="math inline">U</span> 就是最小化從目標抵達到目標達成的總時間。</li>
+<li>能做到什麼，代價是什麼：代理有了判準，可以自己決定何時停止思考、開始行動。代價是估計 VOC 本身也要計算。Lin et al.（2015）證明在一般情況下，MDP 的元推理最多比不計思考成本的原規劃問題難多項式倍，但最佳的一般元推理仍不實用，他們因此改做依賴 BRTDP 特性的近似程序。Burns et al.（2013）指出 anytime 演算法搭配終止策略的做法需要大量訓練資料來算終止策略。</li>
+</ul>
+</li>
+<li>
+<p><strong>有限最優（bounded optimality）</strong></p>
+<ul>
+<li>直覺理解：完全理性要求代理每次都選出最佳動作。Russell 與 Subramanian（1995）認為這提出了根本無法滿足的要求。有限最優把最佳化的對象從動作換成程式：機器架構和任務環境給定之後，在這台機器跑得動的所有程式裡，找實際表現最好的那一個。</li>
+<li>機制或核心表達式：代理是有限最優的，如果它的程式是架構與任務環境所構成的受限最佳化問題的解。該文的標準寫法是
+<div class="math inline">l_{\mathrm{opt}} = \arg\max_{l \in \mathcal{L}_M} V\big(\mathrm{Agent}(l, M), \mathbf{E}, U\big)</div>
+其中 <span class="math inline">\mathcal{L}_M</span> 是機器 <span class="math inline">M</span> 上可執行的程式集合，<span class="math inline">\mathbf{E}</span> 是環境類別，<span class="math inline">U</span> 是效用函數，<span class="math inline">V</span> 是代理在這類環境中得到的期望價值。作者另外定義較弱的 asymptotic bounded optimality（ABO），它推廣了古典複雜度理論中的最優概念。universal ABO 程式是不論加上什麼即時限制都保持 ABO 的程式，可以當作更複雜系統的構件。</li>
+<li>能做到什麼，代價是什麼：作者對一類簡單的機器架構，在一大類即時環境中實際構造出有限最優的代理，並用自動郵件分揀設施的簡單模型說明。abstract 給的構造範圍限於這類簡單架構，一般架構只有較弱的 ABO 可談。Oulasvirta et al.（2022）把同一個想法用在人身上：指向、視覺搜尋、Fitts's law 動作控制和介面適應，都建模成在知覺、生物力學與認知限制下有限最優的強化學習。</li>
+</ul>
+</li>
+<li>
+<p><strong>Real-Time MDP 與動作分塊（RTMDP, action chunking）</strong></p>
+<ul>
+<li>直覺理解：標準 MDP 是回合制的。代理觀察、選動作，環境才前進一步，中間的推論時間當成零。即時環境裡，策略還在推論，狀態已經在變。這批論文有兩種回應。一種改形式模型，把延遲寫進去。另一種改動作的表示，讓一次推論管好幾步。</li>
+<li>機制或核心表達式：Ramstedt 與 Pal（2019）的 RTMDP 讓環境狀態與策略推論同時演進，並把前一個動作併入狀態，<span class="math inline">x_t = (s_t, a_{t-1})</span>，策略寫成 <span class="math inline">\pi(a_t \mid s_t, a_{t-1})</span>。這樣在一步推論延遲下仍保有 Markov 性質下的最優性。ACT（Zhao et al., 2023）每次前向傳播預測未來 <span class="math inline">k</span> 步的動作序列 <span class="math inline">(a_t, \dots, a_{t+k-1})</span>，並用 temporal ensembling 合併重疊的預測。Diffusion Policy（Chi et al., 2023）把閉環的視覺運動策略表示成條件去噪擴散過程，輸出的是 receding horizon 的動作分塊。AutoPILOT（Zhao et al., 2026）把同樣的想法放到 harness 層：模型每次呼叫可以送出一個基本動作、啟動一段開環巨集，或寫一個閉環控制器。控制器直接從畫面繼續玩，不再呼叫模型，直到它交還控制權。</li>
+<li>能做到什麼，代價是什麼：ACT 的動作分塊攤掉策略延遲，並壓低高頻控制下逐步累積的誤差。Diffusion Policy 能表示多模態的連續軌跡，不會把幾個模態平均掉。AutoPILOT 在相同預算下，即時成功率是 68.6%，對照的 VISTA 是 38.3%。代價方面，RTMDP 的保證在 abstract 裡只針對一步推論延遲。開環的動作序列在執行期間不看新的觀察，AutoPILOT 因此另外提供從畫面讀取狀態的閉環控制器這個選項。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>Bugsy 與終止策略</strong>：Burns et al.（2013）說 Bugsy 不需要另外的終止策略。請說明 anytime 演算法為什麼需要終止策略，Bugsy 又是怎麼省掉它的，以及論文的實驗結果在什麼條件下支持哪一種做法。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>anytime 演算法會不斷給出更好的解，但它本身不知道使用者對時間和解成本的偏好，所以需要一個外部的監控程序決定何時停。依 abstract，這個終止策略要用大量訓練資料算出來。Bugsy 把「搜尋時間與解成本的線性效用」直接放進搜尋的決策裡，搜尋過程自己就在最佳化這個效用，不必另設停止規則。實驗結果分兩種情況：有代表性的訓練實例時，離線參數調校的方法表現最好；沒有時 Bugsy 是首選，因為它表現好而且不需要離線訓練。</p>
+</details>
+<ol start="2">
+<li><strong>把前一個動作併入狀態</strong>：Ramstedt 與 Pal（2019）的 RTMDP 在一步推論延遲下，把狀態擴充成 <span class="math inline">(s_t, a_{t-1})</span>。請說明為什麼只看 <span class="math inline">s_t</span> 不夠，加上 <span class="math inline">a_{t-1}</span> 之後為什麼又夠了。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>環境與策略推論同時進行時，代理在觀察到 <span class="math inline">s_t</span> 之後才開始算 <span class="math inline">a_t</span>，而這一步期間實際作用在環境上的是上一輪算好的 <span class="math inline">a_{t-1}</span>。下一個狀態因此取決於 <span class="math inline">s_t</span> 和 <span class="math inline">a_{t-1}</span>。如果策略只看 <span class="math inline">s_t</span>，它不知道正在生效的動作是什麼，同一個 <span class="math inline">s_t</span> 會對應不同的後續分佈，過程對代理而言就不是 Markov 的。把 <span class="math inline">a_{t-1}</span> 放進狀態後，<span class="math inline">(s_t, a_{t-1})</span> 足以決定下一步的轉移，Markov 性質恢復，在擴充狀態上談最優策略才有意義。延遲超過一步時，要併入的動作也要相應增加，這一點 abstract 沒有展開。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>元層控制該放在哪裡</strong>：這批論文裡至少有四種放法。第一種是 anytime 演算法外加監控與終止策略，需要訓練資料。第二種是把時間效用直接嵌進搜尋（Bugsy）。第三種是 design-to-time：任務有多種解法、各自在品質與時間上取捨不同時，由排程器依可用時間挑選，Garvey 與 Lesser（1993）特別把它和 anytime 做法對比。第四種是把判準訓練進模型：De Sabbata et al.（2024）用含 VOC 的獎勵函數加 Expert Iteration，讓 LLM 只在必要時才用中間推理步驟。Burns et al.（2013）的結論取決於有沒有代表性的訓練實例，Lin et al.（2015）則指出最佳的一般元推理不實用。這些 abstract 沒有給出跨設定的統一比較。</li>
+<li><strong>即時落差出在哪一層</strong>：AutoPILOT 的作者認為，多模態基礎模型在遊戲會等它時玩得好、遊戲不等時常失敗，這個落差有很大一部分出在 harness。Ramstedt 與 Pal（2019）把問題放在 MDP 的回合制假設。ACT 和 Diffusion Policy 處理的是動作表示。Physical Atari（Javed et al., 2026）的結果指向另一處：學習與部署之間很小的分佈偏移就會明顯降低策略表現，作者因此強調在裝置上適應。這幾條線在這批論文裡沒有互相比較。評測上也有同樣的問題：在 GameWorld 上，VISTA 從時鐘暫停的 84.1% 掉到即時的 42.9%，AutoPILOT 在即時下維持 80.0%，所以暫停時鐘測到的成功率不一定能預測即時表現（評測設計可對照 <a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a>）。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>測試時計算的分配（<a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05C_%E9%81%8E%E7%A8%8B%E7%8D%8E%E5%8B%B5%E6%A8%A1%E5%9E%8BPRM%E3%80%81%E6%80%9D%E7%B6%AD%E9%8F%88%E8%88%87%E6%B8%AC%E8%A9%A6%E6%99%82%E6%93%B4%E5%B1%95%E6%90%9C%E5%B0%8B.html">過程獎勵模型PRM、思維鏈與測試時擴展搜尋</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>）</strong>：Russell 與 Wefald（1991）把每個內部思考步驟當成有成本的元層動作。De Sabbata et al.（2024）把同一個結構搬到 LLM：獎勵函數納入 Value of Computation，懲罰不必要的推理，再用 Expert Iteration 訓練。相對於 few-shot chain-of-thought 和 STaR，三個模型生成的 token 少 20–37%，任務表現維持。</li>
+<li><strong>動作分塊從機器人操作到遊戲 harness（<a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>）</strong>：ACT 和 Diffusion Policy 在機器人操作上讓一次推論輸出一段動作。AutoPILOT 在瀏覽器遊戲上做的是同一件事的 harness 版本：一次模型呼叫可以換來一段巨集或一個持續運作的控制器。兩邊要解的都是推論頻率低於控制頻率。訓練端的對照是 <a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a>：GAE（Schulman et al., 2015）在模擬中學 3D 運動，RTMDP 和 Physical Atari 則把回合制、零延遲的假設拿掉。</li>
+<li><strong>人機互動的有限最優模型（<a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>）</strong>：Russell 與 Subramanian（1995）的定義裡，限制來自機器架構。Oulasvirta et al.（2022）把限制換成人的知覺、生物力學與認知，把指向、視覺搜尋和介面適應解釋成在這些限制下有限最優的強化學習。同一個最佳化式子，一邊用來設計代理，一邊用來解釋人的行為。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-reasoning-about-beliefs-and-actions-under-computational-resource-constraints1988">1. Reasoning About Beliefs and Actions Under Computational Resource Constraints（1988）</h4>
+<ul>
+<li>作者與出處：Eric J. Horvitz · <em>International Journal of Approximate Reasoning / UAI</em></li>
+<li>核心問題：有即時期限時，推理系統該在一個問題上花多少計算。</li>
+<li>關鍵做法：提出 flexible computation 與 expected value of computation。把一次計算的總價值（comprehensive value）拆成物件層效用和隨時間變化的思考成本兩部分。</li>
+<li>跨領域啟發：可以和同年 Dean 與 Boddy 的 anytime algorithm 對照讀，後者描述解的品質隨計算量單調改善、期限懲罰延遲。「任務效用減去思考成本」這個拆法，在 De Sabbata et al.（2024）訓練 LLM 的獎勵函數裡以懲罰不必要推理的形式再次出現。</li>
+<li>連結：<a href="zotero://select/library/items/6DHB69NM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1304.2759" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-principles-of-metareasoning1991">2. Principles of metareasoning（1991）</h4>
+<ul>
+<li>作者與出處：Stuart Russell, Eric H. Wefald · <em>Artificial Intelligence</em></li>
+<li>核心問題：代理怎麼決定下一步要算什麼，以及要不要繼續算。</li>
+<li>關鍵做法：以決策理論定義 value of computation（VOC），把內部思考步驟當成元層動作。一步計算值得做的條件，是它預期帶來的決策品質提升超過這段現實時間的機會成本。abstract 同時把這個框架和 bounded optimality 放在一起陳述。</li>
+<li>跨領域啟發：元層動作這個看法不限於搜尋。Lin et al.（2015）把它寫成 MDP 上的元推理問題，De Sabbata et al.（2024）把它用在 LLM 的中間推理步驟（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/5JQJN4S9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/0004-3702(91)90015-C" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-provably-bounded-optimal-agents1995">3. Provably Bounded-Optimal Agents（1995）</h4>
+<ul>
+<li>作者與出處：Stuart Russell, Devika Subramanian · <em>Journal of Artificial Intelligence Research</em></li>
+<li>核心問題：AI 的理論基礎一直以完全理性為目標。作者認為它提出了無法滿足的要求，造成理論與實務之間的落差，需要換一個做得到的性質。</li>
+<li>關鍵做法：定義 bounded optimality：代理的程式是其架構與任務環境所構成的受限最佳化問題的解。作者對一類簡單的機器架構，在一大類即時環境中構造出有此性質的代理，並用自動郵件分揀設施的簡單模型說明。另外定義較弱的 asymptotic bounded optimality（ABO），它推廣了古典複雜度理論的最優概念。再構造 universal ABO 程式，也就是不論加上什麼即時限制都是 ABO 的程式，可當作更複雜系統的構件。</li>
+<li>跨領域啟發：abstract 結尾把 bounded optimality 連到哲學、經濟學和賽局理論中類似的趨勢。Oulasvirta et al.（2022）把它用在人機互動的行為建模（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/5DXEIQUG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/cs/9505103" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-heuristic-search-when-time-matters2013">4. Heuristic Search When Time Matters（2013）</h4>
+<ul>
+<li>作者與出處：Ethan Burns, Wheeler Ruml, M. B. Do · <em>Journal of Artificial Intelligence Research</em></li>
+<li>核心問題：最短路徑搜尋在許多應用裡來不及找到可證明的最佳解，只能在搜尋時間與解成本之間取得符合使用者偏好的平衡。</li>
+<li>關鍵做法：考慮搜尋時間與解成本線性加權的效用函數。提出 Bugsy，把效用函數直接放進搜尋，不需要另外的終止策略。另提一個離線參數調校的方法，和一個以平台類電玩為基礎、在時間壓力下規劃的新基準領域。作者稱這是把 anytime monitoring 用於啟發式搜尋的第一個實證研究。結果是：有代表性的訓練實例時，參數調校表現最好；沒有時選 Bugsy，它表現好且不需離線訓練。</li>
+<li>跨領域啟發：基準領域取自平台類電玩，是這批經典文獻裡直接用遊戲測時間壓力的一篇（評測面見 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a>）。作者把這項工作定位成 metareasoning for search 傳統的延伸：把輕量的時間推理嵌進搜尋演算法本身。</li>
+<li>連結：<a href="zotero://select/library/items/33H7NEGR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1613/jair.4047" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-metareasoning-for-planning-under-uncertainty2015">5. Metareasoning for Planning Under Uncertainty（2015）</h4>
+<ul>
+<li>作者與出處：Christopher H. Lin, Andrey Kolobov, Ece Semiha Kamar, Eric Horvitz · <em>arXiv</em></li>
+<li>核心問題：傳統的不確定性下線上規劃模型假設代理可以停下來規劃而不付出時間代價。多數真實情境裡規劃時間有成本。</li>
+<li>關鍵做法：對 MDP 形式化並分析元推理問題，涵蓋先前研究過的幾個特例。證明一般情況下，元推理最多比用任何不計思考成本的演算法解 MDP 難多項式倍。最佳的一般元推理仍不實用，作者因此提出依賴 BRTDP 規劃演算法特性的近似元推理程序，並在多種問題上測試。</li>
+<li>跨領域啟發：無人機的例子把「思考期間狀態會變」說得很具體，和 Ramstedt 與 Pal（2019）的 RTMDP 處理的是同一個現象，一邊從規劃成本切入，一邊從策略推論延遲切入（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/PHSSDX4T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1505.00399" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-real-time-reinforcement-learning2019">6. Real-Time Reinforcement Learning（2019）</h4>
+<ul>
+<li>作者與出處：Simon Ramstedt, Christopher Pal · <em>NeurIPS 2019</em></li>
+<li>核心問題：標準 MDP 假設回合制、零延遲，環境會等代理選完動作。即時環境不成立。</li>
+<li>關鍵做法：提出 Real-Time MDP（RTMDP）框架，環境狀態與策略推論同時演進。把前一個動作併入狀態，在一步推論延遲下保有 Markov 性質下的最優性。</li>
+<li>跨領域啟發：這是從形式模型層處理延遲。ACT 和 AutoPILOT 則從動作表示和 harness 層處理，三者可以放在一起比較（<a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/IAI2AGIF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1911.04448" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-learning-fine-grained-bimanual-manipulation-with-low-cost-hardware2023">7. Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware（2023）</h4>
+<ul>
+<li>作者與出處：Tony Z. Zhao, Vikash Kumar, Sergey Levine, Chelsea Finn · <em>Robotics: Science and Systems (RSS 2023)</em></li>
+<li>核心問題：高頻控制下，策略推論有延遲，逐步預測的誤差也會累積。</li>
+<li>關鍵做法：提出 Action Chunking with Transformers（ACT）與 temporal ensembling。每次前向傳播預測未來 <span class="math inline">k</span> 步的動作序列，用來攤掉策略延遲，並壓低累積的高頻控制誤差。</li>
+<li>跨領域啟發：同年的 Diffusion Policy 也輸出動作分塊，生成方式換成條件去噪擴散。兩篇都歸在 <a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a> 的脈絡下讀。</li>
+<li>連結：<a href="zotero://select/library/items/8PM4PQZX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2304.13705" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-autopilot-a-visual-agent-harness-for-real-time-gameplay2026">8. AutoPILOT: A Visual Agent Harness for Real-Time Gameplay（2026）</h4>
+<ul>
+<li>作者與出處：Mark Zhao, Pengcheng Wang, Rui Yang, Jiarui Yao, Xirui Jiang, Yuxi Chen, Bingxuan Li, Hanyang Chen, Ke Yang, Manling Li, Tong Zhang, Huan Zhang · <em>arXiv</em></li>
+<li>核心問題：多模態基礎模型在遊戲會等它時玩得好，遊戲持續進行時常失敗。作者發現這個落差有很大一部分出在 harness，也就是決定模型看到什麼、記得什麼、輸出如何隨時間變成動作的那一層。既有的 harness（如 VISTA）改進了前兩項，但每次模型呼叫最多變成一個動作，代理的動作頻率等於模型的思考頻率。</li>
+<li>關鍵做法：AutoPILOT 改的是第三項。每次模型呼叫可以送出基本動作、啟動開環巨集，或寫一個閉環控制器，控制器從畫面持續操作，不再呼叫模型，直到交還控制權。評測用新建的 AFK-Bench：120 個瀏覽器遊戲，依它們對「不動作」的反應分組，可即時玩也可暫停時鐘玩。以 GPT-6.1 Sol 在相同預算下，AutoPILOT 的即時成功率是 68.6%，VISTA 是 38.3%。在 GameWorld 上 AutoPILOT 即時維持 80.0%，VISTA 從 84.1% 掉到 42.9%。增益在閉源與開源模型上都成立，達到 VISTA 最終成功率所需的 API 成本是它的五分之一。</li>
+<li>跨領域啟發：巨集與控制器是動作分塊在 LLM agent harness 上的對應物。AFK-Bench 同時提供即時與暫停兩種模式，可以把「模型會不會玩」和「來不來得及玩」分開量（<a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/ZF68FGXA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.28202" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-21-篇">G5｜本子方向全量文獻泛讀清單（共 21 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 21 篇文獻依年份排列（開放存取 PDF 17 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<ul>
+<li><strong>1988｜An Analysis of Time-Dependent Planning</strong>，Thomas Dean et al.（<em>AAAI 1988</em>）：提出 anytime algorithm 與 performance profile，描述解的品質如何隨計算量單調改善，以及環境的期限如何懲罰延遲。<a href="zotero://select/library/items/JAFS4VGV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://aaai.org/papers/00049-aaai88-009-an-analysis-of-time-dependent-planning/" rel="noopener">官方連結</a></li>
+<li><strong>1988｜Reasoning About Beliefs and Actions Under Computational Resource Constraints</strong>，Eric J. Horvitz（<em>International Journal of Approximate Reasoning / UAI</em>）：提出即時期限下的 flexible computation 與 expected value of computation，把總價值拆成物件層效用和隨時間變化的思考成本。<a href="zotero://select/library/items/6DHB69NM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1304.2759" rel="noopener">官方連結</a></li>
+<li><strong>1991｜Principles of metareasoning</strong>，Stuart Russell et al.（<em>Artificial Intelligence</em>）：以決策理論定義 value of computation，把內部思考步驟當成元層動作，其預期的決策品質提升須超過經過時間的機會成本。<a href="zotero://select/library/items/5JQJN4S9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/0004-3702(91)90015-C" rel="noopener">官方連結</a></li>
+<li><strong>1993｜Design-to-time real-time scheduling</strong>，Alan Garvey et al.（<em>IEEE Transactions on Systems Man and Cybernetics</em>）：任務有多種解法、各自在可用時間內對解品質取捨不同時，用 design-to-time 排程挑選；文中與 anytime 做法對比，給出啟發式排程演算法和黑板架構實作，並以 Distributed Vehicle Monitoring Testbed 的例題與模擬實驗說明。<a href="zotero://select/library/items/XNIC4HID" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/21.257749" rel="noopener">官方連結</a></li>
+<li><strong>1995｜Provably Bounded-Optimal Agents</strong>，Stuart Russell et al.（<em>Journal of Artificial Intelligence Research</em>）：以 bounded optimality 取代完全理性，對一類簡單機器架構構造有限最優的代理，並定義 asymptotic bounded optimality 與 universal ABO 程式。<a href="zotero://select/library/items/5DXEIQUG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/cs/9505103" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Heuristic search value iteration for POMDPs</strong>，Trey Smith et al.（<em>Uncertainty in Artificial Intelligence</em>）：HSVI 是 anytime 的 POMDP 規劃演算法，回傳策略和它相對最佳策略的 regret 的可證界，做法是結合 attention-focusing 搜尋啟發式與 piecewise linear convex 的價值函數表示；在部分基準問題上比其他 POMDP 值迭代演算法快 100 倍以上。<a href="zotero://select/library/items/7SM5PAC4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="http://longhorizon.org/trey/papers/smith04_hsvi.pdf" rel="noopener">官方連結</a></li>
+<li><strong>2013｜Heuristic Search When Time Matters</strong>，Ethan Burns et al.（<em>Journal of Artificial Intelligence Research</em>）：針對搜尋時間與解成本線性加權的效用，提出把效用直接放進搜尋的 Bugsy，並和離線參數調校、anytime monitoring 比較，基準領域取自平台類電玩。<a href="zotero://select/library/items/33H7NEGR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1613/jair.4047" rel="noopener">官方連結</a></li>
+<li><strong>2015｜High-Dimensional Continuous Control Using Generalized Advantage Estimation</strong>，John Schulman et al.（<em>arXiv</em>）：用指數加權的優勢函數估計量（類似 TD(lambda)）降低策略梯度的變異數並接受一些偏差，策略與價值函數都用 trust region 最佳化，在 3D 模擬的雙足與四足機器人上學會跑步和從躺姿站起。<a href="zotero://select/library/items/K98SZ6NB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1506.02438" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Metareasoning for Planning Under Uncertainty</strong>，Christopher H. Lin et al.（<em>arXiv</em>）：把規劃時間有成本的 MDP 元推理問題形式化，證明一般情況最多比原規劃問題難多項式倍，並提出依賴 BRTDP 特性的近似元推理程序。<a href="zotero://select/library/items/PHSSDX4T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1505.00399" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Real-Time Reinforcement Learning</strong>，Simon Ramstedt et al.（<em>NeurIPS 2019</em>）：以 Real-Time MDP 取代回合制、零延遲的 MDP 假設，環境與策略推論同時演進，並把前一個動作併入狀態以處理一步推論延遲。<a href="zotero://select/library/items/IAI2AGIF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1911.04448" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Communication-Aware Multi-Agent Metareasoning for Decentralized Task Allocation</strong>，Estefany Carrillo et al.（<em>IEEE Access</em>）：多機團隊依觀測到的通訊品質切換任務分配演算法，切換策略用 reactive synthesis 從 Linear Temporal Logic 規格生成，在搜救、火災監控和船艦保護三類模擬情境中測試。<a href="zotero://select/library/items/CAQN38W7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/access.2021.3096229" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Computational Rationality as a Theory of Interaction</strong>，Antti Oulasvirta et al.（<em>ACM CHI 2022</em>）：把人機互動（指向、視覺搜尋、Fitts's law 動作控制、介面適應）建模成在知覺、生物力學與認知限制下有限最優的強化學習。<a href="zotero://select/library/items/VU6WKM4G" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3491102.3517739" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Diffusion Policy: Visuomotor Policy Learning via Action Diffusion</strong>，Cheng Chi et al.（<em>Robotics: Science and Systems (RSS 2023) / IJRR</em>）：把閉環視覺運動策略表示成條件去噪擴散過程，輸出 receding horizon 的動作分塊，能表示多模態的連續軌跡而不把模態平均掉。<a href="zotero://select/library/items/VW8XGMNX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2303.04137" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware</strong>，Tony Z. Zhao et al.（<em>Robotics: Science and Systems (RSS 2023)</em>）：提出 ACT 與 temporal ensembling，每次前向傳播預測未來 k 步動作，攤掉策略延遲並壓低累積的高頻控制誤差。<a href="zotero://select/library/items/8PM4PQZX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2304.13705" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Rational Metareasoning for Large Language Models</strong>，C. Nicolò De Sabbata et al.（<em>arXiv</em>）：用納入 Value of Computation、懲罰不必要推理的獎勵函數搭配 Expert Iteration 訓練 LLM，只在必要時使用中間推理步驟，三個模型生成的 token 少 20–37%，任務表現維持。<a href="zotero://select/library/items/VBJNM5QG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2410.05563" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Agri-SCHOLAR: Simulation-Grounded In-Season Rolling Advisories for Agricultural Crops Using LLM-Bounded Optimization</strong>，Geetha Charan et al.（<em>arXiv</em>）：每隔數天或一週發出個人化農業建議的滾動框架，多個 LLM agent 對可操作參數提出農藝上合理可行的範圍，最佳化器在範圍內搜尋，並以作物模擬器 APSIM 當評估 oracle；南亞兩地玉米的 11 年分析顯示優於當地標準作業建議。<a href="zotero://select/library/items/3D9VKNZA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2610.31003" rel="noopener">官方連結</a></li>
+<li><strong>2026｜AutoPILOT: A Visual Agent Harness for Real-Time Gameplay</strong>，Mark Zhao et al.（<em>arXiv</em>）：讓每次模型呼叫可送出基本動作、開環巨集或閉環控制器的 harness，並建立 120 個瀏覽器遊戲的 AFK-Bench；相同預算下即時成功率 68.6%，VISTA 為 38.3%。<a href="zotero://select/library/items/ZF68FGXA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.28202" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Calibrated Early Termination with Bounded Optimality Gaps for Constrained Vector Search</strong>，Xinyu Zhang et al.（<em>arXiv</em>）：研究圖索引上受限 k-NN 查詢的提前終止，求答案精確機率至少為 1−ε 的最便宜停止規則；把問題寫成 order polytope 上的線性規劃，用動態規劃算出階梯形規則並以 fixed-sequence binomial test 校準（CaST），在兩個各一百萬項的資料集上成本至多是所宣告規則類最優的 1.132 倍。<a href="zotero://select/library/items/FK5HXPGX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.16148" rel="noopener">官方連結</a></li>
+<li><strong>2026｜MetaReason: Precise Interleaved Multimodal Reasoning via Editing Meta Information for Solving Geometry Problems</strong>，Penghao Yin et al.（<em>arXiv</em>）：平面幾何的多模態推理框架，先把幾何圖解析成 meta-information，用預定義工具做可控編輯來合成輔助線等視覺狀態，再據此推理；另建 TutorGeo 資料集與取自真實考題的 ExamGeo 基準。<a href="zotero://select/library/items/V3F58HWZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2608.15006" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Physical Atari: A Robust and Accessible Platform for Real-time Reinforcement Learning on Robots</strong>，Khurram Javed et al.（<em>arXiv</em>）：用操作 Atari CX40+ 搖桿的機器人 Robotroller、顯示 Arcade Learning Environment 畫面與獎勵的 Atari Devbox、現成攝影機和桌機，組成造價低於 1,000 美元的實體 RL 平台；實驗顯示學習與部署之間很小的分佈偏移就會明顯降低策略表現。<a href="zotero://select/library/items/PU8C45XB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2606.19357" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Scalable Dynamic Distributed Constraint Optimization with Metareasoning and Application to Continual Satellite Operations</strong>，Itai Zilberstein et al.（<em>arXiv</em>）：把 DDCOP 擴充到最佳化與執行重疊的情況，提出讓 agent 判斷重算解的估計效益是否超過計算成本的元推理框架，以及能修補既有解的 D-NSS 演算法，應用在大規模衛星排程。<a href="zotero://select/library/items/6EMFNK69" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2601.06188" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-4b4f82ef">在地圖上查看</a><div class="rg"><h3>相關<span class="n">13</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a><span class="rs">這個領域研究一個代理怎麼只看螢幕像素和短指令，用鍵盤滑鼠去玩沒見過的即時遊戲。</span></li><li><a href="49A_%E9%80%9A%E7%94%A8%E9%9B%BB%E7%8E%A9%E6%99%BA%E8%83%BDGVGAI%E3%80%81%E7%A8%8B%E5%BA%8F%E5%8C%96%E5%9F%BA%E6%BA%96%E8%88%87%E9%81%8A%E6%88%B2%E5%9F%BA%E7%A4%8E%E6%A8%A1%E5%9E%8B.html">通用電玩智能GVGAI、程序化基準與遊戲基礎模型</a></li><li><a href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05C_%E9%81%8E%E7%A8%8B%E7%8D%8E%E5%8B%B5%E6%A8%A1%E5%9E%8BPRM%E3%80%81%E6%80%9D%E7%B6%AD%E9%8F%88%E8%88%87%E6%B8%AC%E8%A9%A6%E6%99%82%E6%93%B4%E5%B1%95%E6%90%9C%E5%B0%8B.html">過程獎勵模型PRM、思維鏈與測試時擴展搜尋</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47B_ACT-R%E8%88%87Soar%E7%AC%A6%E8%99%9F%E6%B7%B7%E5%90%88%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E3%80%81%E5%B7%A5%E4%BD%9C%E8%A8%98%E6%86%B6%E8%88%87%E6%A9%9F%E7%8E%87%E5%BF%83%E6%99%BA%E7%A8%8B%E5%BC%8F.html">ACT-R與Soar符號混合認知架構、工作記憶與機率心智程式</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a><span class="rs">這個領域將人類心智的功能運作與失調現象建立為可擬合、可預測的計算模型：從計算精神病學利用強化學習與貝氏主動推論拆解臨床決策異常，到 ACT-R…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a><span class="rs">如果把模型架構比成引擎，預訓練資料配比就是決定基礎模型能力邊界的數位 DNA，基準評測則是儀表板，少了它就只能在古德哈特定律的迷霧裡盲飛。</span></li><li><a href="49C_%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A7%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E8%88%87%E7%90%86%E8%AB%96%E5%BC%8F%E8%A6%8F%E5%89%87%E6%AD%B8%E7%B4%8D.html">互動世界模型、上下文內強化學習與理論式規則歸納</a></li></ul><p class="more">另有 1 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

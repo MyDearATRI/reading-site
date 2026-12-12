@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>Information theory explanation of the fluctuation theorem, maximum entropy production and self-organized criticality in non-equilibrium stationary states · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/desk.css">
+<link rel="stylesheet" href="../../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-0165b5f2" data-root="../../../">
+<header class="bar"><a class="brand" href="../../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../../index.html">今天</a><a href="../../../library.html">書庫</a><a href="../../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">跨領域專題橋接與自選深讀庫 · Zotero每日深讀 · 2026-12-11</span>
+<article>
+
+<h1 id="information-theory-explanation-of-the-fluctuation-theorem-maximum-entropy-production-and-self-organized-criticality-in-non-equilibrium-stationary-states">Information theory explanation of the fluctuation theorem, maximum entropy production and self-organized criticality in non-equilibrium stationary states</h1>
+<aside class="callout" data-kind="info"><p class="callout-title">文獻資料</p>
+<p></p>
+<ul>
+<li>作者：Roderick C. Dewar（arXiv 2000 年版，正式發表於 <em>J. Phys. A: Math. Gen.</em> 36 (2003) 631–641）</li>
+<li>所屬領域：<a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a></li>
+<li>對應學習線：物理線 <a class="wl" href="../../../NOTES/03_%E7%89%A9%E7%90%86/P40_%E7%B2%92%E5%AD%90%E7%9A%84%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%EF%BC%88Kardar%EF%BC%89.html">P40 粒子的統計物理（Kardar）</a>，延伸到 <a class="wl" href="../../../NOTES/03_%E7%89%A9%E7%90%86/P21_%E8%83%BD%E9%87%8F%E3%80%81%E7%86%B5%E8%88%87%E6%BA%AB%E5%BA%A6.html">P21 能量、熵與溫度</a>、<a class="wl" href="../../../NOTES/03_%E7%89%A9%E7%90%86/P42_%E5%8E%9F%E5%85%B8%EF%BC%9AWilson%E2%80%93Kogut%20%E9%87%8D%E6%95%B4%E5%8C%96%E7%BE%A4.html">P42 重整化群</a>；數學線 <a class="wl" href="../../../NOTES/01_%E6%95%B8%E5%AD%B8/M61_%E8%B3%87%E8%A8%8A%E8%AB%96%EF%BC%88Cover%20%26%20Thomas%EF%BC%89.html">M61 資訊論</a></li>
+<li>原文：<a href="zotero://select/library/items/ZIS3V83U" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/cond-mat/0005382" rel="noopener">官方連結</a></li>
+</ul>
+</aside>
+<h2 id="1-核心命題三句話">1. 核心命題（三句話）</h2>
+<ul>
+<li>要解決的問題（Why）：平衡態統計力學有 Gibbs 分布，非平衡態沒有公認的對應物。近幾十年冒出三個看似無關的經驗規律：漲落定理（FT）、最大熵產生原理（MaxEP，例如 Paltridge 對地球氣候熱通量的觀察）和自組織臨界（SOC），各自缺一個統一的統計力學推導。</li>
+<li>做法（How）：把 Jaynes 的最大熵推論從「狀態」搬到「路徑」。對時間長度 τ 內的微觀相空間軌跡 Γ，在外部約束、穩態約束和局部能量與質量守恆之下，最大化路徑資訊熵 S_I = −Σ p_Γ ln p_Γ，分兩步做。</li>
+<li>結論與適用邊界（What &amp; Limit）：第一步得到 p_Γ ∝ exp(τσ_Γ / 2k_B)（再乘上端點的 grand-canonical 項），σ_Γ 是軌跡的時間平均熵產生率，FT 直接從這個形式推出。第二步在忽略作用量漲落的平均場近似下，等價於最大化平均熵產生率，也就是 MaxEP。SOC 則是 MaxEP 用在通量驅動系統、驅動趨近零的極限時，以 Landau–Ginzburg 型近似得到的。MaxEP 與 SOC 這兩條都靠近似，FT 那條不靠。</li>
+</ul>
+<h2 id="2-關鍵機制與直覺">2. 關鍵機制與直覺</h2>
+<p>Jaynes 的想法是：macroscopic 行為之所以可重現，是因為它是大多數相容微觀細節的共同特徵，所以預測時應該把約束以外的資訊全部丟掉。Shannon 的極限定理說 S_I 約等於「機率不可忽略的結果個數」的對數，搬到路徑上，最大化 S_I 就是找能被最多條微觀路徑實現的宏觀歷史。這是 Boltzmann 數微觀態的做法換成數路徑。作者強調非平衡系統要看路徑，因為宏觀通量不為零，必須描述一段時間內的微觀行為。</p>
+<p>兩步驟的分工：</p>
+<ol>
+<li>先固定 t = 0 的能量與質量密度分布 d(x, 0)，以及邊界上時間平均的通量 F_n(x)，最大化 S_I。拉格朗日乘子 λ(x) 自然定義出溫度與化學勢，路徑機率由端點的 Hamiltonian 和路徑上的熵產生決定。溫度和化學勢都由 u、ρ_i 和它們的守恆律定義，所以作者說不需要局部熱平衡假設。</li>
+<li>再對 λ 最大化 S_I,max(λ)，把第一步人為固定的資訊丟掉。</li>
+</ol>
+<p>FT 的推導很短。時間反演下端點項對稱，熵產生項變號（σ_{Γ^R} = −σ_Γ），所以 p_Γ / p_{Γ^R} = exp(τσ_Γ / k_B)。對任意路徑分布有 ⟨Y^{−θ}⟩ = ⟨Y^{θ−1}⟩，取 θ = 1 得 ⟨exp(−τσ/k_B)⟩ = 1，再用 Jensen 不等式得到 ⟨σ⟩ ≥ 0，熱力學第二定律在平均意義下成立。</p>
+<p>MaxEP 的推導關鍵在一個計數論證：每一條貢獻平均行為的路徑都有一條反演路徑，可逆作用量相同、不可逆作用量變號。忽略漲落時 Z ≈ W(A_irr) exp(A)，於是 S_I,max ≈ ln W(A_irr)。假設 W 隨 A_irr 遞增，最大化 S_I 就等於最大化平均熵產生率。</p>
+<h2 id="3-推導或實驗證據以及可能的盲點">3. 推導或實驗證據，以及可能的盲點</h2>
+<p>證據有兩類。一是推導本身（第 3、4 節），二是作者引用的經驗研究：Paltridge 對地球大氣與海洋熱通量的 MaxEP 描述，以及熱鹽環流、火星與泰坦的緯向氣候、晶體生長形態、細菌代謝，FT 方面則引了 Wang 等人的第一個實驗。這些是文獻引用，本文沒有新實驗。</p>
+<p>文中有一個兩箱氣候玩具模型：赤道箱吸收短波輻射 f_SW，兩箱各自以 T⁴ 放長波，中間有經向熱通量 h。穩態能量平衡給出 T₁ ∝ (f_SW − h)^{1/4}、T₂ ∝ h^{1/4}，熵產生率 σ = h(1/T₂ − 1/T₁) 在 h = 0（沒有通量）與 h = 0.5 f_SW（沒有驅動力）都是零，中間在 h_opt ≈ 0.199 f_SW 取最大值。我用數值最大化重算過，得到 0.1991，跟文中一致。</p>
+<p>作者也處理了 Paltridge 被批評的一點：他的氣候 MaxEP 只算物質的熵產生，沒算輻射熵。作者的回答是 Jaynes 程序本身決定要最大化哪個量，把輻射當外加約束時，該最大化的就是方程 (15) 的物質熵產生，輻射加熱是可逆的，不進 W(A_irr)。</p>
+<p>可能的盲點：</p>
+<ul>
+<li>MaxEP 只在「忽略作用量漲落」的平均場近似下成立，並且要假設 W(A_irr) 隨 A_irr 遞增。這個單調性是假設，文中沒有證明。</li>
+<li>SOC 的部分作者明說只是要用對稱性論證展示 SOC 如何從 MaxEP 冒出來，用的是 Landau–Ginzburg 型的 p(F) 展開，係數 r &gt; 0、g &lt; 0 是取定的，並沒有從 (25) 式對某個具體系統算出來。</li>
+<li>經驗支持都是引用他人工作，這些支持本身是否穩固，要回到原始研究去看。</li>
+</ul>
+<h2 id="4-我的跨領域聯想與筆記">4. 我的跨領域聯想與筆記</h2>
+<ul>
+<li>與 <a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> 的連結：FT 在這裡是 Gibbs 型路徑分布的直接推論。L5 庫裡已經有 <a class="wl" href="../../B_L5%E6%97%97%E8%89%A6%E8%AB%96%E6%96%87%E7%B2%BE%E8%AE%80%E5%BA%AB/L5_18_1996_Jarzynski_A_nonequilibrium_equality_for_free_energy.html">Jarzynski 等式</a> 和 <a class="wl" href="../../B_L5%E6%97%97%E8%89%A6%E8%AB%96%E6%96%87%E7%B2%BE%E8%AE%80%E5%BA%AB/L5_19_1999_Crooks_The_Entropy_Production_Fluctuation_Theorem_and.html">Crooks 漲落定理</a>，可以把三篇對照，看同一個 exp 型對稱在不同推導裡從哪裡來。</li>
+<li>與 <a class="wl" href="../../../NOTES/01_%E6%95%B8%E5%AD%B8/M61_%E8%B3%87%E8%A8%8A%E8%AB%96%EF%BC%88Cover%20%26%20Thomas%EF%BC%89.html">M61 資訊論</a> 的連結：整篇的工具就是在約束下最大化熵，跟 Cover &amp; Thomas 講最大熵分布的那一章是同一套拉格朗日乘子寫法，只是樣本空間換成軌跡。</li>
+<li>與 <a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a> 的連結：SOC 在這篇裡被說成「慢驅動極限下的 MaxEP」，跟物理線 <a class="wl" href="../../../NOTES/03_%E7%89%A9%E7%90%86/P-S3D_%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">P-S3D 複雜系統</a> 要讀的沙堆模型可以互相檢驗。</li>
+<li>與學習線的連結：P40 讀 Kardar 時，平衡態的 grand-canonical 分布是這篇 p_Γ 在平衡極限下退化回去的對象，可以拿來確認自己真的懂了 grand-canonical 的推導。</li>
+</ul>
+<h2 id="5-自己推的三題">5. 自己推的三題</h2>
+<aside class="callout" data-kind="tip"><p class="callout-title">怎麼用</p>
+<p>三題由淺到深。先自己推，推不動再回原文第 4.1、4.2 節對照。答案寫在下面的折疊區。</p>
+</aside>
+<h3 id="題-1兩箱氣候模型的最大熵產生點">題 1｜兩箱氣候模型的最大熵產生點</h3>
+<p>照第 4.2 節的設定：短波輸入 f_SW 只進赤道箱，長波輸出 ∝ T⁴，經向熱通量 h。寫出兩箱的穩態能量平衡，得到 T₁、T₂ 對 h 的依賴，再對 σ(h) = h(1/T₂ − 1/T₁) 求極值。說明為什麼 σ 在 h = 0 和 h = 0.5 f_SW 兩端都是零，並用解析或數值方法得到 h_opt / f_SW。</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+<h3 id="題-2從路徑比值推出第二定律">題 2｜從路徑比值推出第二定律</h3>
+<p>已知 p_Γ / p_{Γ^R} = exp(τσ_Γ / k_B)。先證明對任意路徑分布 ⟨Y^{−θ}⟩ = ⟨Y^{θ−1}⟩，其中 Y = p_Γ / p_{Γ^R}，要說清楚換啞指標那一步用到什麼前提（路徑空間在時間反演下的什麼性質）。再推出 ⟨exp(−τσ/k_B)⟩ = 1 和 ⟨σ⟩ ≥ 0。最後想一想：漲落定理 p(σ)/p(−σ) = exp(τσ/k_B) 比 ⟨σ⟩ ≥ 0 多說了什麼？</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+<h3 id="題-3maxep-推導裡的近似在哪裡">題 3｜MaxEP 推導裡的近似在哪裡</h3>
+<p>把第 4.2 節的論證拆成步驟：S_I,max = ln Z − ⟨A⟩，Z ≈ W(A_irr) exp(⟨A⟩)，所以 S_I,max ≈ ln W(A_irr)。指出每一步用了什麼假設。如果 W(A_irr) 不是 A_irr 的遞增函數，第二步的最大化會選出什麼樣的穩態？再試著舉一個你在 P21 或 P40 讀到的系統，說明在什麼條件下「忽略作用量漲落」顯然不成立。</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../../assets/search.js"></script>
+<script defer src="../../../assets/depth.js"></script>
+<script defer src="../../../assets/desk.js"></script>
+<script defer src="../../../assets/embed.js"></script>
+<script defer src="../../../assets/rdg-core.js"></script>
+<script defer src="../../../assets/status.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>Circuit complexity, proof complexity, and polynomial identity testing · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/desk.css">
+<link rel="stylesheet" href="../../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-1316b843" data-root="../../../">
+<header class="bar"><a class="brand" href="../../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../../index.html">今天</a><a href="../../../library.html">書庫</a><a href="../../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">跨領域專題橋接與自選深讀庫 · Zotero每日深讀 · 2026-12-11</span>
+<article>
+
+<h1 id="circuit-complexity-proof-complexity-and-polynomial-identity-testing">Circuit complexity, proof complexity, and polynomial identity testing</h1>
+<aside class="callout" data-kind="info"><p class="callout-title">文獻資料</p>
+<p></p>
+<ul>
+<li>作者：Joshua A. Grochow, Toniann Pitassi（2014，<em>arXiv</em>）</li>
+<li>所屬領域：<a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a></li>
+<li>對應學習線：理論計算機線 <a class="wl" href="../../../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/T55_%E9%9B%BB%E8%B7%AF%E4%B8%8B%E7%95%8C.html">T55 電路下界</a>，延伸到 <a class="wl" href="../../../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/T64_%E8%AD%89%E6%98%8E%E8%A4%87%E9%9B%9C%E5%BA%A6%EF%BC%88Kraj%C3%AD%C4%8Dek%EF%BC%89.html">T64 證明複雜度</a>、<a class="wl" href="../../../NOTES/02_%E7%90%86%E8%AB%96%E8%A8%88%E7%AE%97%E6%A9%9F/T61_%E4%BB%A3%E6%95%B8%E8%A8%88%E7%AE%97%E6%A8%A1%E5%9E%8B%E8%88%87%E7%A9%8D%E5%92%8C%E5%BC%8F.html">T61 代數計算模型與積和式</a>；研究主脊 <a class="wl" href="../../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a></li>
+<li>原文：<a href="zotero://select/library/items/7G8GVNNC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1404.3820" rel="noopener">官方連結</a></li>
+</ul>
+</aside>
+<h2 id="1-核心命題三句話">1. 核心命題（三句話）</h2>
+<ul>
+<li>要解決的問題（Why）：證明複雜度一向被當成通往 NP ≠ coNP 的路，可是在這篇之前，沒有任何一個證明系統的下界能推出任何計算下界。AC⁰[p]-Frege 的下界卡了將近 30 年，而對應的電路下界 Smolensky 在 1987 年就證出來了，這個落差一直沒有解釋。</li>
+<li>做法（How）：用 Hilbert 零點定理定義 Ideal Proof System（IPS）。證明本身就是一個代數電路，只要求最後算出的多項式落在方程組生成的理想裡，中間每一步不必是合法的推論。另外寫下一組「PIT 公理」，描述一個判定多項式恆等（PIT）的布林電路應該滿足的性質，用它把 IPS 和 Frege 類系統接起來。</li>
+<li>結論與適用邊界（What &amp; Limit）：IPS 上任何一族重言式的超多項式下界都推出 VNP ≠ VP；Polynomial Calculus 以「行數」計的下界推出 Permanent versus Determinant 猜想。若 PIT 公理在 Extended Frege 裡有多項式長的證明，EF 與 IPS 多項式等價；對 AC⁰[p]-Frege 則得到二選一：要嘛它的下界推出常數深度 d 的 VNP 電路下界（d ≥ 4 至今未解），要嘛它證不出深度 d 的 PIT 公理，而這本身就是一個下界。作者提出用代數電路技術證 IPS 下界的路線，但還沒做成。</li>
+</ul>
+<h2 id="2-關鍵機制與直覺">2. 關鍵機制與直覺</h2>
+<p>IPS 證書的定義只有兩行。給一組沒有共同零點的多項式 F₁, …, F_m，引入佔位變數 y₁, …, y_m，找一個多項式 C(x, y) 使得</p>
+<ul>
+<li>C(x, 0) = 0，也就是 C 落在 (y₁, …, y_m) 生成的理想裡；</li>
+<li>C(x, F₁(x), …, F_m(x)) = 1。</li>
+</ul>
+<p>兩條合起來，1 就在 F_i 生成的理想裡，方程組無解。證明的「大小」是計算 C 的代數電路大小。重言式要先翻成方程組：x ↦ 1 − x，x ∨ y ↦ xy，再加上 x_i² − x_i = 0 把解逼成 0/1。</p>
+<p>跟先前的代數證明系統（Nullstellensatz、Polynomial Calculus）差別在於規則。舊系統要求每個中間多項式都是 F_i 的合法推論，所以證明是一連串推導。IPS 不管中間過程，只看最後的多項式對不對，因此 IPS 證明就是普通的代數電路，代數電路複雜度的結果幾乎可以原封不動搬過來。作者引用一句連鎖餐廳的廣告詞來形容這個系統：沒有規則，剛剛好。代價是檢查證明要靠 PIT，只能在隨機多項式時間內做到。</p>
+<p>Theorem 3.1 的關鍵在 Lemma 3.2：每一族 CNF 重言式都有一族「Hilbert 型」（對 y 是線性的）IPS 證書落在 VNP 裡，而且不用常數。於是只要證明某族重言式在 IPS 裡沒有多項式大小的證明，就是在說某個 VNP 多項式沒有多項式大小的電路，也就是 VNP ≠ VP。方向是從證明下界推到計算下界，以前已知的蘊涵幾乎都反過來走。</p>
+<h2 id="3-推導或實驗證據以及可能的盲點">3. 推導或實驗證據，以及可能的盲點</h2>
+<p>全篇是理論結果，沒有實驗。證據鏈是：</p>
+<ol>
+<li>Lemma 3.2 構造 VNP 中的證書，Theorem 3.1 直接由此得出。</li>
+<li>Proposition 2.2：Polynomial Calculus 的行數與 Hilbert 型 det-IPS 多項式等價，由此得到 Corollary 1.2。永久式在 p-投影下是 VNP 完全的，所以結論是 Permanent versus Determinant。</li>
+<li>Theorem 4.1 與 4.5 在 PIT 公理可被有效證明的假設下，讓 EF（或 AC⁰[p]-Frege）模擬 IPS。</li>
+<li>Corollary 1.6 給了「NP ⊄ coMA 推出 VNP⁰ ≠ VP⁰」的另一個證明，作者認為比以前那條經過 Bürgisser 結果和 Valiant–Vazirani 的證明簡單，而且對任意環成立。</li>
+</ol>
+<p>可能的盲點，作者自己大多有寫出來：</p>
+<ul>
+<li>Corollary 1.2 量的是行數。Polynomial Calculus 的文獻一直用單項式個數衡量大小，所以這條結果並沒有說「PC 的下界推出電路下界」，作者在註腳裡特別說明了這點。</li>
+<li>EF 與 IPS 等價依賴 PIT 公理在 EF 裡有短證明。作者在 Remark 1.3 討論這個假設與「PIT ∈ P」的關係，認為兩者大致正交，也就是這個假設目前沒有被證明。</li>
+<li>AC⁰[p]-Frege 的結果是二選一，沒有說哪一支成立，所以它解釋了困難的來源，但沒有給出下界。</li>
+<li>用代數電路技術證 IPS 下界的路線在文中只是提案，作者寫明尚未成功。</li>
+</ul>
+<h2 id="4-我的跨領域聯想與筆記">4. 我的跨領域聯想與筆記</h2>
+<ul>
+<li>與 <a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> 的連結：這篇把證明複雜度、代數複雜度和電路複雜度三條線綁在 PIT 一個問題上。讀 T55 的電路下界時，可以對照 Smolensky 的 AC⁰[p] 下界為什麼沒能推廣到 AC⁰[p]-Frege。</li>
+<li>與 <a class="wl" href="../../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> 的連結：IPS 的完備性直接來自 Hilbert 零點定理，證明系統的「證書」就是理想成員關係的見證。讀 <a class="wl" href="../../../NOTES/01_%E6%95%B8%E5%AD%B8/M54_%E4%BA%A4%E6%8F%9B%E4%BB%A3%E6%95%B8%EF%BC%88Atiyah%E2%80%93Macdonald%EF%BC%89.html">M54 交換代數</a> 時可以回頭看這個定義。</li>
+<li>與 <a class="wl" href="../../../NOTES/00_%E7%A0%94%E7%A9%B6%E4%B8%BB%E8%84%8A/%E4%B8%BB%E8%84%8A1_%E8%A8%88%E7%AE%97%E7%9A%84%E6%A5%B5%E9%99%90.html">主脊1_計算的極限</a> 的連結：作者提到 relativization、natural proofs、algebrization 這三種障礙在證明複雜度裡沒有對應物。這是 T58、T60 讀原典時值得追問的地方。</li>
+<li>與學習線的連結：T61 會讀到 VP、VNP 和永久式的完全性，這篇是把那些定義用在證明複雜度上的一個實例。</li>
+</ul>
+<h2 id="5-自己推的三題">5. 自己推的三題</h2>
+<aside class="callout" data-kind="tip"><p class="callout-title">怎麼用</p>
+<p>三題由淺到深。先自己推，推不動再回原文第 1.1.2 節與第 1.4 節對照。答案寫在下面的折疊區。</p>
+</aside>
+<h3 id="題-1把一個小重言式翻成-ips-證書">題 1｜把一個小重言式翻成 IPS 證書</h3>
+<p>取 φ = (x) ∧ (¬x)，它不可滿足。照本文的翻譯規則把兩個子句翻成多項式 F₁、F₂（記得加上 x² − x），然後寫出一個具體的 Hilbert 型 IPS 證書 C(x, y₁, y₂, y₃)，逐條驗證定義的兩個條件。再想一想：如果 φ 換成 (x ∨ y) ∧ (¬x) ∧ (¬y)，證書要怎麼改？</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+<h3 id="題-2為什麼-ips-的證明不能在確定性多項式時間內檢查">題 2｜為什麼 IPS 的證明不能在確定性多項式時間內檢查</h3>
+<p>依定義，檢查一個 IPS 證明等於檢查兩個代數電路恆等式。說明這兩個檢查各自是哪一種 PIT 實例，為什麼用 Schwartz–Zippel 引理可以做到隨機多項式時間。接著回答：如果有人證明了 PIT ∈ P，IPS 會變成 Cook–Reckhow 意義下的證明系統嗎？這跟 Remark 1.3 裡「PIT 公理在 EF 中有短證明」的假設是同一件事嗎？</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+<h3 id="題-3重建-theorem-31-的邏輯骨架">題 3｜重建 Theorem 3.1 的邏輯骨架</h3>
+<p>假設 Lemma 3.2 已知（每族 CNF 重言式都有 VNP 中的 Hilbert 型證書）。寫出從「某族重言式在 IPS 中沒有多項式大小證明」推到「VNP ≠ VP」的完整論證，指出哪一步用到了「IPS 證明的大小是任一證書的最小電路大小」這個定義。然後試著說明：為什麼同樣的論證套到 Polynomial Calculus 時，只能用行數而不能用單項式個數當大小？</p>
+<details class="callout" data-kind="question"><summary>我的回答</summary>
+<p></p>
+</details>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../../assets/search.js"></script>
+<script defer src="../../../assets/depth.js"></script>
+<script defer src="../../../assets/desk.js"></script>
+<script defer src="../../../assets/embed.js"></script>
+<script defer src="../../../assets/rdg-core.js"></script>
+<script defer src="../../../assets/status.js"></script>
+</body>
+</html>

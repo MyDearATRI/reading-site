@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>54A｜情感推斷、共情的兩套機制與計算模型 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-5b1cebe0" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 腦認知、生命形態、哲學與社會演化</span>
+<article>
+
+<h1 id="54a情感推斷共情的兩套機制與計算模型">54A｜情感推斷、共情的兩套機制與計算模型</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/54_%E7%A4%BE%E6%9C%83%E6%83%85%E6%84%9F%E3%80%81%E5%85%B1%E6%83%85%E8%88%87%E4%BE%9D%E9%99%84.html">社會情感、共情與依附</a>
+同領域子方向：<a class="wl" href="54B_%E4%BF%A1%E4%BB%BB%E3%80%81%E4%BE%9D%E9%99%84%E8%88%87%E9%99%AA%E4%BC%B4%E5%9E%8BAI%E7%9A%84%E9%95%B7%E6%9C%9F%E5%AF%A6%E8%AD%89.html">信任、依附與陪伴型AI的長期實證</a> · <a class="wl" href="54C_%E5%BF%83%E6%99%BA%E6%AD%B8%E5%9B%A0%E3%80%81%E6%93%AC%E4%BA%BA%E5%8C%96%E8%88%87%E6%83%85%E6%84%9F%E8%A1%A8%E9%81%94%E7%9A%84%E8%AA%A0%E5%AF%A6.html">心智歸因、擬人化與情感表達的誠實</a>
+跨領域關聯子方向：<a class="wl" href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a> · <a class="wl" href="47C_%E6%83%85%E7%B7%92%E5%BB%BA%E6%A7%8B%E8%88%87%E8%A9%95%E4%BC%B0%E7%90%86%E8%AB%96%E3%80%81%E7%A9%BF%E6%88%B4%E5%BC%8F%E7%94%9F%E7%90%86%E8%A8%8A%E8%99%9F%E8%88%87%E8%B7%A8%E6%83%85%E5%A2%83%E6%83%85%E6%84%9F%E9%81%8B%E7%AE%97%E6%95%88%E5%BA%A6.html">情緒建構與評估理論、穿戴式生理訊號與跨情境情感運算效度</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31C_%E8%AA%8D%E8%AD%98%E8%A6%8F%E5%8A%83%E3%80%81%E5%A4%9A%E4%B8%BB%E9%AB%94%E5%BF%83%E6%99%BA%E7%90%86%E8%AB%96%E8%88%87%E8%87%AA%E5%9B%9E%E6%AD%B8%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識規劃、多主體心智理論與自回歸信念修正</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A514_%E6%BD%9B%E5%9C%A8%E7%89%B9%E8%B3%AA%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E8%A9%95%E4%BC%B0.html">潛在特質心理計量、網絡因果外溢、社會分層與主觀福祉評估</a>
+問題清單：<span class="wl-missing">全域問題清單 › 54 社會情感、共情與依附</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>這 27 篇可以分四組讀。第一組處理定義與測量：Davis（1983）的 Interpersonal Reactivity Index 和 Cuff et al.（2014）對 43 個共情定義的整理。第二組是生物機制：Preston 與 de Waal（2002）的 Perception-Action Model、2003 到 2007 年的幾篇 fMRI 實驗、Shamay-Tsoory et al.（2009）的腦損傷研究，以及幾篇回顧。第三組是計算模型：把情緒推斷寫成直覺心智理論上的貝氏推論（Saxe 與 Houlihan 2017、Ong et al. 2018、Houlihan et al. 2023），和把利他學習寫成強化學習的 Lockwood et al.（2016）。第四組是機器這一側：人工共情的設計主張與綜述、共情對話的資料集與分類器、LLM 回應的共情評分。另有 Kim 與 Hur（2023）研究的是反方向，也就是消費者對 chatbot 產生的共情。Hatfield、Cacioppo 與 Rapson（1993）的 Emotional Contagion 在庫內沒有摘要。</p>
+</aside>
+<ul>
+<li>核心問題：Zaki 與 Ochsner（2012）把共情分成兩個子歷程，一個是分享他人的內在狀態，一個是明確地考慮這些狀態。這批文獻對應兩個問題。第一，觀察者手上只有對方的表情、行為和所處的事件，要怎麼推出對方的情感狀態，推出來之後它怎麼進入觀察者自己的學習與選擇。第二，感受到對方的情緒和理解對方的情緒，是不是由兩套可以分開的機制負責，以及對話代理和機器人被說成有共情時，量到的是哪一個。</li>
+<li>直覺模型：兩條路可以各用一個實驗來想。第一條是共享表徵。Singer et al.（2004）讓受試者自己接受疼痛刺激，再讓他們看到所愛的人正在受痛的訊號。前腦島和 rostral ACC 在兩種情況都啟動，後腦島和感覺運動皮質只在自己受痛時啟動。第二條是推斷。Houlihan et al.（2023）的模型只拿到事件的簡短描述，先用 inverse planning 推出當事人的信念與偏好，再算這件事是否符合他的預期、滿足他的偏好，最後由這些評價預測他會有哪些情緒。</li>
+<li>分階段閱讀路線：第一階段讀 Davis（1983）和 Cuff et al.（2014），先看共情怎麼被定義和測量。第二階段讀 Preston 與 de Waal（2002）、Carr et al.（2003）、Singer et al.（2004）、Decety 與 Jackson（2004）和 de Waal（2007），看共享表徵這條線。Hatfield、Cacioppo 與 Rapson（1993）可以在這個階段直接讀原文。第三階段讀 Singer et al.（2006）、Lamm et al.（2007）、Shamay-Tsoory et al.（2009）、Singer 與 Lamm（2009）、Zaki 與 Ochsner（2012）、de Waal 與 Preston（2017），看共情反應受什麼調節，以及兩套系統分不分得開。第四階段讀 Saxe 與 Houlihan（2017）、Ong et al.（2018）、Houlihan et al.（2023）、Lockwood et al.（2016）和 Barrett et al.（2019），看推斷與學習的計算模型，以及用臉部動作當線索的證據限制。第五階段讀 Asada（2014）、Paiva et al.（2017）、Rashkin et al.（2019）、Sharma et al.（2020）、SoulChat（Chen et al., 2023）、Ayers et al.（2023）和 Sorin et al.（2024），看機器這一側怎麼做、怎麼評。Kim 與 Hur（2023）放在最後。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;定義與測量 Davis (1983) 的 IRI 四個分量表 與 Cuff 等 (2014) 的 43 個定義&quot;] --&gt; B[&quot;感知動作模型 PAM Preston 和 de Waal (2002) 與演化論證 de Waal (2007)&quot;]
+    B --&gt; C[&quot;共享神經表徵 Carr 等 (2003) Singer 等 (2004) Decety 和 Jackson (2004)&quot;]
+    C --&gt; D[&quot;共情反應的調節 公平性 Singer 等 (2006) 觀點取替與認知評價 Lamm 等 (2007)&quot;]
+    C --&gt; E[&quot;兩套系統 Shamay-Tsoory 等 (2009) 的雙重解離 與 Zaki 和 Ochsner (2012) 的兩個子歷程&quot;]
+    D --&gt; G[&quot;利他學習 Lockwood 等 (2016) 的 prosocial prediction error&quot;]
+    E --&gt; F[&quot;情緒推斷的計算模型 Saxe 和 Houlihan (2017) Ong 等 (2018) Houlihan 等 (2023)&quot;]
+    E --&gt; H[&quot;人工共情的設計 Asada (2014) 與 Paiva 等 (2017)&quot;]
+    F --&gt; I[&quot;文字對話中的共情 EmpatheticDialogues (2019) Sharma 等 (2020) SoulChat (2023)&quot;]
+    H --&gt; I
+    I --&gt; J[&quot;LLM 回應的共情評測 Ayers 等 (2023) 與 Sorin 等 (2024)&quot;]
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>Perception-Action Model 與共享表徵（PAM, shared representations）</strong></p>
+<ul>
+<li>直覺理解：看見別人處在某個狀態，會啟動觀察者自己處在該狀態時使用的表徵。Preston 與 de Waal（2002）的說法是，知覺到對象的狀態會啟動主體對應的表徵，這些表徵再引發軀體與自主神經反應。de Waal（2007）描述同一件事：知覺到他者的情緒狀態會自動啟動共享表徵，讓觀察者進入相配的情緒狀態。</li>
+<li>機制或核心表達式：神經證據來自兩個 fMRI 實驗。Carr et al.（2003）比較模仿與單純觀察情緒臉部表情，兩者啟動的網路大致相同，模仿時前運動區（含額下回皮質）、顳上皮質、腦島與杏仁核的活動更強。作者據此認為腦島是動作表徵通往邊緣系統的中繼。Singer et al.（2004）比較自己受痛與看到所愛的人受痛的訊號。雙側前腦島、rostral ACC、腦幹與小腦在兩種條件都啟動，前腦島和 ACC 的啟動量與個人的共情分數相關。後腦島與次級體感皮質、感覺運動皮質（SI/MI）和 caudal ACC 只在自己受痛時啟動。作者的結論是，疼痛網路裡只有和情感性質有關的那一部分中介共情，感覺性質的部分不參與。</li>
+<li>能做到什麼，代價是什麼：Preston 與 de Waal 認為 PAM 加上表徵隨經驗改變的方式，可以解釋文獻裡的主要效應（similarity、familiarity、past experience、explicit teaching、salience），也能預測幾種共情障礙。代價是這個反應不固定。Singer et al.（2006）發現男性受試者看不公平的對手受痛時，共情相關的啟動明顯降低，酬賞相關區域的活動升高，並與他們表達的報復意願相關。Lamm et al.（2007）指出，看到他人受苦會導向 empathic concern 還是 personal distress，取決於自我與他者的區分和認知評價。Singer 與 Lamm（2009）的回顧把這兩面並列：共享的啟動有一部分相當自動，但替代性反應會隨情境評價、雙方關係和觀察時採取的觀點而改變。</li>
+</ul>
+</li>
+<li>
+<p><strong>情感共情與認知共情的雙重解離（emotional vs cognitive empathy）</strong></p>
+<ul>
+<li>直覺理解：Shamay-Tsoory et al.（2009）的出發點是，共情可能有兩套系統。一套是基本的情緒感染系統，一套是較進階的認知觀點取替系統。問題在於它們是同一個系統裡互相作用的兩部分，還是各自獨立。</li>
+<li>機制或核心表達式：作者用腦損傷法檢驗。受試者是腹內側前額葉（VM）損傷者、額下回（IFG）損傷者和兩個對照組，測量工具同時涵蓋共情的認知面與情感面。結果是行為與解剖上的雙重解離：VM 損傷對應認知共情的缺損，IFG 損傷對應情感共情的缺損。損傷位置的精細定位顯示 Brodmann 44 區對情感共情關鍵，11 與 10 區為認知共情所必需。作者稱這是用損傷法得到的第一個雙重解離的直接證據。行為測量上，Davis（1983）的 IRI 更早就把共情拆成四個分量表：Perspective-Taking（PT）、Fantasy（FS）、Empathic Concern（EC）和 Personal Distress（PD），並以 677 名男性與 667 名女性大學生的資料支持四者是各自獨立的構念。</li>
+<li>能做到什麼，代價是什麼：分開之後，兩個成分可以各自測量，也可以各自受損。Decety 與 Jackson（2004）的功能模型把共情寫成四個可分離的巨觀成分（shared neural representations、self-awareness、mental flexibility、emotion regulation），並說這個模型能對社會與神經疾患中的各種共情缺損做出具體預測。Davis 的資料也顯示各成分和其他心理變項的關係不同：PT 分數高的人社會功能較好、自尊較高，PD 分數則與低自尊、人際功能差強烈相關。代價是這個二分法本身有人不同意。de Waal 與 Preston（2017）主張這兩種形式在演化、跨物種和神經機制的層次上仍然相互連結。Cuff et al.（2014）整理出的 8 個定義主題裡，「cognitive or affective?」只是其中一個。</li>
+</ul>
+</li>
+<li>
+<p><strong>直覺情緒理論上的貝氏推論（intuitive Theory of Emotion）</strong></p>
+<ul>
+<li>直覺理解：Saxe 與 Houlihan（2017）認為，孤立的身體表情提供的訊息大多模糊、低維而且有雜訊。觀察者能把很細的情緒歸給別人，靠的是推斷對方怎麼評價（appraise）外在事件，而這個評價取決於對方的目標、信念、道德價值與成本。情緒推斷因此是心智理論的一部分，兩位作者也指出這類歸因和其他關於心智的推理共用神經機制。</li>
+<li>機制或核心表達式：Ong et al.（2018）把 affective cognition 裡的推論分成幾類：他人對事件會有什麼反應的因果推理、由情緒回推沒看到的原因、多線索的整合、由情緒推到其他心理狀態。他們主張這些都可以統一成同一個「intuitive Theory of Emotion」上的貝氏推論。以多線索整合為例，令 <span class="math inline">o</span> 是事件結果、<span class="math inline">x</span> 是觀察到的表情、<span class="math inline">e</span> 是對方的情緒，在給定情緒後兩個線索條件獨立的假設下，貝氏法則的一般寫法是
+<div class="math inline">P(e \mid o, x) \propto P(x \mid e)\,P(e \mid o)</div>
+這是標準形式，abstract 沒有給具體的模型式子。Houlihan et al.（2023）給了一個完整的流程。第一步用 inverse planning 從當事人的行為推出他的信念與偏好，偏好裡包含對公平的社會偏好和維持好名聲的偏好。第二步把推出的心理內容和事件結合，計算 appraisals，也就是情境是否符合預期、是否滿足偏好。第三步學一組函數，把算出的 appraisals 對應到情緒標籤。</li>
+<li>能做到什麼，代價是什麼：在一個公開、高賭注的社會兩難情境裡，Houlihan et al. 的模型能對上人類觀察者對 20 種情緒（包括 joy、relief、guilt、envy）的量化預測。模型比較顯示，只推斷金錢偏好不足以解釋觀察者的情緒預測，幾乎每一種情緒的預測都用到推斷出的社會偏好。代價有三點。模型是針對這一個情境建的。它對上的是觀察者的預測，作者把目標說成逆向工程人們的直覺情緒理論。Ong et al. 的路線圖則指出，關於情緒的假設性與反事實推理還有待建模。若要把表情當線索，Barrett et al.（2019）的回顧顯示這個線索不穩定：六種常用情緒類別的表達方式在文化、情境和個人之間差異很大，同一種臉部組態也會表達不只一種情緒類別。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>共同啟動與雙重解離</strong>：Singer et al.（2004）用 fMRI，Shamay-Tsoory et al.（2009）用腦損傷病人。請說明兩篇各自觀察到什麼，以及為什麼談「兩套系統是否可分」時要引後者。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>Singer et al. 觀察到的是共同啟動。前腦島與 rostral ACC 在自己受痛和看到所愛的人受痛時都啟動，並與共情分數相關，後腦島、次級體感皮質和感覺運動皮質只在自己受痛時啟動。結論是共情由疼痛網路的情感部分中介。這說明情感分享用到哪些區域，沒有檢驗認知共情。Shamay-Tsoory et al. 比的是兩組損傷位置不同的病人：VM 損傷者的認知共情受損，IFG 損傷者的情感共情受損，兩個方向都成立，所以是雙重解離。abstract 對損傷結果用的詞是 critical 和 necessary（Brodmann 44 區對情感共情，11 與 10 區對認知共情），並說兩者依賴不同的解剖基礎。要注意 de Waal 與 Preston（2017）仍主張這兩種形式在演化和神經機制上相互連結。</p>
+</details>
+<ol start="2">
+<li><strong>金錢偏好為什麼不夠</strong>：Houlihan et al.（2023）的模型比較顯示，只推斷金錢偏好不足以解釋觀察者的情緒預測。請依 abstract 說明模型的三個步驟，以及社會偏好在哪一步進入。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>第一步是 inverse planning，從當事人在社會兩難裡的行為推出他的信念與偏好。社會偏好在這一步進入：除了金錢，模型還推斷當事人對公平和對維持好名聲的偏好。第二步把推出的心理內容和事件結合，計算 appraisals，也就是情境是否符合預期、是否滿足偏好。偏好裡如果只有金錢，這一步只能算出金錢上的得失是否如願。第三步學函數把 appraisals 對應到 20 種情緒標籤。模型比較的結果是，幾乎每一種情緒的預測都用到推斷出的社會偏好。abstract 還提到，人類觀察者和模型都只用很少的個人化訊息，就會調整對不同人面對同一事件的反應的預測。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>兩套系統是各自獨立，還是一個互相作用的系統</strong>：Shamay-Tsoory et al.（2009）的雙重解離支持情感共情和認知共情依賴不同的解剖基礎。Zaki 與 Ochsner（2012）也用兩個子歷程來整理神經科學的進展。de Waal 與 Preston（2017）提到近期研究想把兩者分開，但主張這兩種形式在演化、跨物種和神經機制上仍然相互連結。Preston 與 de Waal（2002）更早的主張是，情感、認知和條件化三種觀點可以由 PAM 整合，PAM 與前額葉功能的互動可以解釋不同物種和年齡的共情層次。定義本身也不一致：Cuff et al.（2014）檢視了 43 個定義，認為這種不一致對研究和實務都有負面影響。Zaki 與 Ochsner 另外指出方法上的問題，包括刺激過於人工，以及少有研究看腦活動和社會行為的關係。</li>
+<li><strong>機器的共情評測量到的是什麼</strong>：機器這一側的論文量的都是輸出文字被評為有多共情。Rashkin et al.（2019）報告的是人類評估者認為模型較有共情。Sharma et al.（2020）的框架描述的是文字對話裡表達出來的共情。Ayers et al.（2023）由具執照的醫療專業人員評分，chatbot 的回應被評為 empathetic 或 very empathetic 的比例是 45.1%，醫師是 4.6%。同一篇也報告 chatbot 的回應平均 211 個詞，醫師平均 52 個詞。Sorin et al.（2024）的回顧在背景段把共情定義成在自己之內經驗到另一個存在的情緒，並說一般認為 LLM 缺少這種能力。它的結論是 LLM 展現認知共情的成分（辨識情緒、提供情感支持的回應），並列出重複使用共情語句、對 prompt 敏感、評估指標主觀且受評估者背景影響等限制。Asada（2014）認為針對特定情境的既有嘗試有侷限，因此主張沿著自我與他者認知的發展軌跡來設計。機器需要情感分享還是只需要推斷，這批 abstract 沒有直接檢驗。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>評價變數與逆向規劃（<a class="wl" href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a> / <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31C_%E8%AA%8D%E8%AD%98%E8%A6%8F%E5%8A%83%E3%80%81%E5%A4%9A%E4%B8%BB%E9%AB%94%E5%BF%83%E6%99%BA%E7%90%86%E8%AB%96%E8%88%87%E8%87%AA%E5%9B%9E%E6%AD%B8%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識規劃、多主體心智理論與自回歸信念修正</a>）</strong>：Houlihan et al.（2023）把 appraisal 放在信念偏好和情緒標籤之間當中間層，信念和偏好由 inverse planning 推出。同一組評價變數在 Lamm et al.（2007）裡是實驗操弄的對象：告訴受試者治療成功或失敗，會改變他們看病人疼痛表情時的情感反應。前者是觀察者對他人的模型，後者是觀察者自己的反應。兩篇放在一起讀，可以看到 appraisal 同時出現在推斷和感受兩條路上。Singer et al.（2006）說自己的結果與經濟學的社會偏好模型一致，Houlihan et al. 的模型也把公平和名聲寫成偏好項。</li>
+<li><strong>從訊號讀情緒的效度（<a class="wl" href="47C_%E6%83%85%E7%B7%92%E5%BB%BA%E6%A7%8B%E8%88%87%E8%A9%95%E4%BC%B0%E7%90%86%E8%AB%96%E3%80%81%E7%A9%BF%E6%88%B4%E5%BC%8F%E7%94%9F%E7%90%86%E8%A8%8A%E8%99%9F%E8%88%87%E8%B7%A8%E6%83%85%E5%A2%83%E6%83%85%E6%84%9F%E9%81%8B%E7%AE%97%E6%95%88%E5%BA%A6.html">情緒建構與評估理論、穿戴式生理訊號與跨情境情感運算效度</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>）</strong>：Barrett et al.（2019）檢驗的是「情緒可以從臉部動作直接推出」這個常見看法。證據顯示人高興時確實比隨機更常微笑，但表達方式隨文化、情境和個人變動很大，像 scowl 這樣的臉部組態也常傳達情緒以外的訊息。作者點名這個看法影響了人工智慧和電腦視覺。Saxe 與 Houlihan（2017）從建模的角度得到相近的判斷：孤立的表情訊息模糊，要靠對情境和心理狀態的推斷來補。</li>
+<li><strong>自我與他者的區分和身體表徵（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/52_%E8%87%AA%E6%88%91%E6%A8%A1%E5%9E%8B%E3%80%81%E5%BE%8C%E8%A8%AD%E8%AA%8D%E7%9F%A5%E8%88%87%E5%85%A7%E7%9C%81.html">自我模型、後設認知與內省</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a>）</strong>：Decety 與 Jackson（2004）的定義要求在感到相似的同時不弄混感受屬於誰，self-awareness 是他們模型的四個成分之一。Lamm et al.（2007）用 imagine other 和 imagine self 兩種指示直接操弄這個區分。Cuff et al.（2014）把「self/other distinction or merging?」列為定義的 8 個主題之一。身體這一側，PAM 說共享表徵會引發軀體與自主神經反應，Singer et al.（2004）和 Carr et al.（2003）的結果都落在腦島。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-measuring-individual-differences-in-empathy-evidence-for-a-multidimensional-approach1983">1. Measuring individual differences in empathy: Evidence for a multidimensional approach.（1983）</h4>
+<ul>
+<li>作者與出處：Mark H. Davis · <em>Journal of Personality and Social Psychology</em></li>
+<li>核心問題：Interpersonal Reactivity Index（IRI）用四個分量表測共情。這四個分量表有沒有聚合效度與區辨效度，能不能支持共情是多面向的。</li>
+<li>關鍵做法：四個分量表是 Perspective-Taking（PT）、Fantasy（FS）、Empathic Concern（EC）和 Personal Distress（PD）。作者檢驗分量表彼此的關係、它們和其他心理構念（社會功能、自尊、情緒性、對他人的敏感度）的關係，以及和既有共情量表的關係。受試者是德州大學修心理學課的 677 名男性與 667 名女性大學生。PT 分數高的人社會功能較好、自尊較高，FS 分數和這兩項無關。EC 分數高與害羞、焦慮正相關，與 egotism 負相關。關係最強的是 PD：它與低自尊、人際功能差，以及脆弱、不確定、恐懼等特徵強烈相關。作者的結論是四者是各自獨立的構念。</li>
+<li>跨領域啟發：PT 和 PD 在社會功能上的方向相反，可以和 Lamm et al.（2007）區分 empathic concern 與 personal distress 的實驗對照。聚合與區辨效度是心理計量的問題，脈絡見 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A514_%E6%BD%9B%E5%9C%A8%E7%89%B9%E8%B3%AA%E5%BF%83%E7%90%86%E8%A8%88%E9%87%8F%E3%80%81%E7%B6%B2%E7%B5%A1%E5%9B%A0%E6%9E%9C%E5%A4%96%E6%BA%A2%E3%80%81%E7%A4%BE%E6%9C%83%E5%88%86%E5%B1%A4%E8%88%87%E4%B8%BB%E8%A7%80%E7%A6%8F%E7%A5%89%E8%A9%95%E4%BC%B0.html">潛在特質心理計量、網絡因果外溢、社會分層與主觀福祉評估</a>。</li>
+<li>連結：<a href="zotero://select/library/items/X7BEXNBG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/0022-3514.44.1.113" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-empathy-its-ultimate-and-proximate-bases2002">2. Empathy: Its ultimate and proximate bases（2002）</h4>
+<ul>
+<li>作者與出處：Stephanie Delphine Preston, Frans Β. Μ. de Waal · <em>Behavioral and Brain Sciences</em></li>
+<li>核心問題：文獻對共情這個現象的性質沒有共識，有情感、認知和條件化三種觀點，在不同物種上的適用程度不一。</li>
+<li>關鍵做法：作者主張把終極機制和近因機制講清楚就能整合這些觀點。近因機制是 Perception-Action Model（PAM）：知覺到對象的狀態會啟動主體對應的表徵，這些表徵再引發軀體與自主神經反應。這個機制支持警戒、社會助長、情緒的替代性經驗、母嬰回應，以及對競爭者和掠食者的建模，這些行為關係到群居動物的繁殖成功。PAM 加上表徵隨經驗改變的方式，可以解釋 similarity、familiarity、past experience、explicit teaching 和 salience 幾個主要效應，也能預測多種共情障礙。PAM 與前額葉功能的互動用來解釋不同物種和年齡的共情層次。</li>
+<li>跨領域啟發：作者認為這個觀點讓共情的演化解釋不必只靠 inclusive fitness 和 reciprocal altruism。表徵會引發軀體與自主神經反應這一點，和 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a> 的主題相接。</li>
+<li>連結：<a href="zotero://select/library/items/RXI99XKW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0140525x02000018" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-empathy-for-pain-involves-the-affective-but-not-sensory-components-of-pain2004">3. Empathy for Pain Involves the Affective but not Sensory Components of Pain（2004）</h4>
+<ul>
+<li>作者與出處：Tania Singer, Ben Seymour, John Philip O’Doherty, Holger Kaube, Raymond J. Dolan, Chris Frith · <em>Science</em></li>
+<li>核心問題：能經驗到他人的疼痛是共情的特徵。這種經驗用到的是整個疼痛網路，還是其中一部分。</li>
+<li>關鍵做法：用功能性造影比較兩種條件。一是受試者自己接受疼痛刺激，二是受試者看到訊號，表示同在房間裡的所愛的人正在接受類似的疼痛刺激。雙側前腦島（AI）、rostral ACC、腦幹與小腦在兩種條件都啟動，AI 和 ACC 的啟動量與個人共情分數相關。後腦島與次級體感皮質、感覺運動皮質（SI/MI）和 caudal ACC 只在自己受痛時啟動。作者的結論是共情的神經基礎不包含整個「pain matrix」，只有和情感性質有關的那部分中介共情。</li>
+<li>跨領域啟發：兩年後同一組人的實驗（Singer et al., 2006）顯示這個反應會被對方是否公平調節，可以接著讀。前腦島在這裡的角色可以對照 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a>。</li>
+<li>連結：<a href="zotero://select/library/items/9CC4ZQ6P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1126/science.1093535" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-two-systems-for-empathy-a-double-dissociation-between-emotional-and-cognitive-empathy-in-inferior-frontal-gyrus-versus-ventromedial-prefrontal-lesions2009">4. Two systems for empathy: a double dissociation between emotional and cognitive empathy in inferior frontal gyrus versus ventromedial prefrontal lesions（2009）</h4>
+<ul>
+<li>作者與出處：Simone Shamay‐Tsoory, Judith Aharon‐Peretz, Daniella Perry · <em>Brain</em></li>
+<li>核心問題：近期證據顯示共情可能有兩套系統，基本的情緒感染系統和較進階的認知觀點取替系統。它們是同一個互相作用的系統的兩部分還是彼此獨立，解剖基礎在哪裡，都不清楚。</li>
+<li>關鍵做法：假設是情感共情能力（涉及鏡像神經元系統）和認知共情不同，依賴不同的解剖基礎。受試者是腹內側前額葉（VM）或額下回（IFG）皮質損傷者，加上兩個對照組，用同時包含認知與情感面向的共情測量評估。結果是雙重解離：VM 對應認知共情缺損，IFG 對應情感共情缺損。損傷定位顯示 Brodmann 44 區對情感共情關鍵，11 與 10 區為認知共情所必需。作者指出這和這些皮質在突觸階層與系統發生年齡上的差異一致，並稱這是用損傷法得到的第一個雙重解離直接證據。</li>
+<li>跨領域啟發：這是問題清單第二題最直接的實驗證據。對機器而言，它說明兩種能力在人腦裡可以各自受損，機器是否兩者都需要則不在這篇的範圍內（相關討論見 <a class="wl" href="54C_%E5%BF%83%E6%99%BA%E6%AD%B8%E5%9B%A0%E3%80%81%E6%93%AC%E4%BA%BA%E5%8C%96%E8%88%87%E6%83%85%E6%84%9F%E8%A1%A8%E9%81%94%E7%9A%84%E8%AA%A0%E5%AF%A6.html">心智歸因、擬人化與情感表達的誠實</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/CDHEE48R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/brain/awn279" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-computational-models-of-emotion-inference-in-theory-of-mind-a-review-and-roadmap2018">5. Computational Models of Emotion Inference in Theory of Mind: A Review and Roadmap（2018）</h4>
+<ul>
+<li>作者與出處：Desmond C. Ong, Jamil Zaki, Noah D. Goodman · <em>Topics in Cognitive Science</em></li>
+<li>核心問題：社會認知研究已經用計算模型解釋觀察者怎麼推理他人的心理狀態，對情緒狀態的理解則建模較少。</li>
+<li>關鍵做法：提出用 intuitive theory 的框架研究 affective cognition（人怎麼推理情緒），並導出其中各種推論的分類。依這個分類回顧既有的形式模型：他人對事件如何反應的因果推理、情緒背後沒看到的原因、多線索推理、由情緒推到其他心理狀態。路線圖列出還適合建模的推論，例如關於情緒的假設性和反事實推理。框架主張把這些推理統一成共同的「intuitive Theory of Emotion」上的貝氏推論。文末討論理論與方法上的挑戰。</li>
+<li>跨領域啟發：把情緒當成心智理論裡的一個潛在變數，和信念、目標放在同一個生成模型裡推斷，這個結構可以對照 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31C_%E8%AA%8D%E8%AD%98%E8%A6%8F%E5%8A%83%E3%80%81%E5%A4%9A%E4%B8%BB%E9%AB%94%E5%BF%83%E6%99%BA%E7%90%86%E8%AB%96%E8%88%87%E8%87%AA%E5%9B%9E%E6%AD%B8%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識規劃、多主體心智理論與自回歸信念修正</a>。評價理論的部分見 <a class="wl" href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a>。</li>
+<li>連結：<a href="zotero://select/library/items/4TJPJW6J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/tops.12371" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-emotion-prediction-as-computation-over-a-generative-theory-of-mind2023">6. Emotion prediction as computation over a generative theory of mind（2023）</h4>
+<ul>
+<li>作者與出處：Sean Dae Houlihan, Max Kleiman-Weiner, Luke Hewitt, Joshua B. Tenenbaum, Rebecca R. Saxe · <em>Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences</em></li>
+<li>核心問題：觀察者只憑事件的簡短描述，就能對當事人會經驗哪些情緒做出有系統且細緻的預測。這個能力怎麼寫成形式模型。</li>
+<li>關鍵做法：情境是一個公開、高賭注的社會兩難。模型用 inverse planning 推斷當事人的信念與偏好，包含對公平和對維持好名聲的社會偏好。接著把這些心理內容和事件結合，計算 appraisals：情境是否符合預期、是否滿足偏好。再學一組函數把 appraisals 對應到情緒標籤，讓模型對上人類觀察者對 20 種情緒（包括 joy、relief、guilt、envy）的量化預測。模型比較顯示只推斷金錢偏好不夠，幾乎每種情緒的預測都用到社會偏好。人類觀察者和模型都只用很少的個人化訊息來調整對不同人的預測。</li>
+<li>跨領域啟發：作者說這個框架把 inverse planning、event appraisals 和 emotion concepts 整合在單一計算模型裡。它是問題清單第一題前半段的一個具體答案：由行為推偏好，由偏好和事件推評價，由評價推情緒。多主體情境下的偏好推斷見 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a>。</li>
+<li>連結：<a href="zotero://select/library/items/XM7IGJW3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1098/rsta.2022.0047" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-neurocomputational-mechanisms-of-prosocial-learning-and-links-to-empathy2016">7. Neurocomputational mechanisms of prosocial learning and links to empathy（2016）</h4>
+<ul>
+<li>作者與出處：Patricia L. Lockwood, Matthew A J Apps, Vincent Valton, Essi M. Viding, Jonathan Paul Roiser · <em>Proceedings of the National Academy of Sciences</em></li>
+<li>核心問題：強化學習理論用預測誤差（選擇的預期結果與實際結果之差）描述人怎麼學會讓自己得利。利他行為需要學會自己的行動對別人造成什麼後果。共情被假設會促進利他行為，但兩者的關聯還不清楚。</li>
+<li>關鍵做法：受試者在 fMRI 中選擇不同刺激，這些刺激以機率對應到給自己的酬賞、給另一個人的酬賞（prosocial）或不給任何人（control）。計算建模顯示人能學會替別人取得酬賞，但比替自己學得慢。sgACC（subgenual anterior cingulate cortex/basal forebrain 的後段）的活動只在利他情境下驅動學習，並傳遞符合古典強化學習原則的 prosocial prediction error。個體差異很大，可由特質共情預測：共情較高的人替別人學得較快，他們的 sgACC 反應對利他學習最有選擇性。</li>
+<li>跨領域啟發：這篇處理問題清單第一題的後半段，也就是對方的結果怎麼進入自己的學習。依 abstract，預測誤差的形式符合古典強化學習的原則，差別在酬賞的受益者是別人。作者認為這個框架可以用來理解社會認知障礙中的非典型利他行為（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/FKM9R7IT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1073/pnas.1603198113" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-large-language-models-and-empathy-systematic-review2024">8. Large Language Models and Empathy: Systematic Review（2024）</h4>
+<ul>
+<li>作者與出處：Vera Sorin, Dana Brin, Yiftach Barash, Eli Konen, Alexander W. Charney, Girish N. Nadkarni, Eyal Klang · <em>Journal of Medical Internet Research</em></li>
+<li>核心問題：背景段把共情描述成在自己之內經驗到另一個存在的情緒的能力，並說一般認為這是人類獨有、LLM 缺少的特質。回顧的目的是整理 LLM 展現共情能力的文獻。</li>
+<li>關鍵做法：在 MEDLINE、Google Scholar、PsyArXiv、medRxiv 和 arXiv 檢索 2022 年 12 月到 2024 年 2 月的文獻，納入評估 LLM 輸出中共情表現的英文全文。共 12 篇 2023 年發表的研究符合條件，全部評了 ChatGPT-3.5，其中 6 篇拿它和 GPT-4、LLaMA 或微調的 chatbot 比較，7 篇是醫療情境。評估指標有 ROUGE、BLEU 等自動指標和人類主觀評分。部分研究裡 LLM 在共情相關任務上勝過人類，例子是 ChatGPT 對社群媒體病人提問的回應在 78.6% 的情況下較受偏好。列出的限制包括重複使用共情語句、難以遵守初始指示、回應過長、對 prompt 敏感，以及主觀評估受評估者背景影響。結論是 LLM 展現認知共情的成分，模型表現和評估策略都還有改進空間。</li>
+<li>跨領域啟發：結論用的詞是 cognitive empathy，和 Shamay-Tsoory et al.（2009）的二分對得上。78.6% 這個數字和本子方向收錄的 Ayers et al.（2023）報告的相同。LLM 表達共情語句時算不算誠實，是 <a class="wl" href="54C_%E5%BF%83%E6%99%BA%E6%AD%B8%E5%9B%A0%E3%80%81%E6%93%AC%E4%BA%BA%E5%8C%96%E8%88%87%E6%83%85%E6%84%9F%E8%A1%A8%E9%81%94%E7%9A%84%E8%AA%A0%E5%AF%A6.html">心智歸因、擬人化與情感表達的誠實</a> 的問題；長期使用的效果見 <a class="wl" href="54B_%E4%BF%A1%E4%BB%BB%E3%80%81%E4%BE%9D%E9%99%84%E8%88%87%E9%99%AA%E4%BC%B4%E5%9E%8BAI%E7%9A%84%E9%95%B7%E6%9C%9F%E5%AF%A6%E8%AD%89.html">信任、依附與陪伴型AI的長期實證</a>。</li>
+<li>連結：<a href="zotero://select/library/items/KKM6SPKA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2196/52597" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-27-篇">G5｜本子方向全量文獻泛讀清單（共 27 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 27 篇文獻依年份排列（開放存取 PDF 8 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<ul>
+<li><strong>1983｜Measuring individual differences in empathy: Evidence for a multidimensional approach.</strong>，Mark H. Davis（<em>Journal of Personality and Social Psychology</em>）：以 677 名男性與 667 名女性大學生檢驗 IRI 四個分量表（PT、FS、EC、PD）的聚合與區辨效度，結果支持四者是各自獨立的構念。<a href="zotero://select/library/items/X7BEXNBG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/0022-3514.44.1.113" rel="noopener">官方連結</a></li>
+<li><strong>1993｜Emotional Contagion</strong>，Elaine C. Hatfield et al.（<em>Current Directions in Psychological Science</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/KWKMQU6R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/1467-8721.ep10770953" rel="noopener">官方連結</a></li>
+<li><strong>2002｜Empathy: Its ultimate and proximate bases</strong>，Stephanie Delphine Preston, Frans Β. Μ. de Waal（<em>Behavioral and Brain Sciences</em>）：提出 Perception-Action Model，知覺到對象的狀態會啟動主體對應的表徵並引發軀體與自主神經反應，用它整合情感、認知與條件化三種共情觀點。<a href="zotero://select/library/items/RXI99XKW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0140525x02000018" rel="noopener">官方連結</a></li>
+<li><strong>2003｜Neural mechanisms of empathy in humans: A relay from neural systems for imitation to limbic areas</strong>，Laurie A. Carr et al.（<em>Proceedings of the National Academy of Sciences</em>）：fMRI 比較模仿與單純觀察情緒臉部表情，兩者啟動大致相同的網路，模仿時前運動區、顳上皮質、腦島與杏仁核活動更強；作者認為腦島是動作表徵到情緒的中繼。<a href="zotero://select/library/items/E92PNU95" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1073/pnas.0935845100" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Empathy for Pain Involves the Affective but not Sensory Components of Pain</strong>，Tania Singer et al.（<em>Science</em>）：比較自己受痛與看到所愛的人受痛的訊號，前腦島與 rostral ACC 在兩種條件都啟動，後腦島、次級體感皮質與感覺運動皮質只在自己受痛時啟動。<a href="zotero://select/library/items/9CC4ZQ6P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1126/science.1093535" rel="noopener">官方連結</a></li>
+<li><strong>2004｜The Functional Architecture of Human Empathy</strong>，Jean Decety, Philip L. Jackson（<em>Behavioral and Cognitive Neuroscience Reviews</em>）：提出共情的功能模型，由 shared neural representations、self-awareness、mental flexibility 與 emotion regulation 四個可分離的成分平行運作，並可用來預測社會與神經疾患中的共情缺損。<a href="zotero://select/library/items/G6U29A68" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/1534582304267187" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Empathic neural responses are modulated by the perceived fairness of others</strong>，Tania Singer et al.（<em>Nature</em>）：受試者先和公平或不公平的對手玩經濟賽局，再看對手受痛；兩性對公平對手都有共情相關的啟動，男性看不公平對手受痛時這個反應明顯降低，酬賞相關區域的活動升高並與報復意願相關。<a href="zotero://select/library/items/669P9Q5P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/nature04271" rel="noopener">官方連結</a></li>
+<li><strong>2007｜Putting the Altruism Back into Altruism: The Evolution of Empathy</strong>，Frans Β. Μ. de Waal（<em>Annual Review of Psychology</em>）：主張共情是 directed altruism 的候選機制，在演化上可能和哺乳類與鳥類一樣古老，狀態匹配隨認知增加演化出對他者的關懷與觀點取替。<a href="zotero://select/library/items/8TUPAHGE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1146/annurev.psych.59.103006.093625" rel="noopener">官方連結</a></li>
+<li><strong>2007｜The Neural Substrate of Human Empathy: Effects of Perspective-taking and Cognitive Appraisal</strong>，Claus Lamm et al.（<em>Journal of Cognitive Neuroscience</em>）：用行為測量與 fMRI 操弄觀點取替（imagine other 或 imagine self）和認知評價（治療是否成功），兩者都改變受試者對病人疼痛表情的情感反應，並各自對應不同腦區的訊號變化。<a href="zotero://select/library/items/AWUATXTI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1162/jocn.2007.19.1.42" rel="noopener">官方連結</a></li>
+<li><strong>2009｜The Social Neuroscience of Empathy</strong>，Tania Singer, Claus Lamm（<em>Annals of the New York Academy of Sciences</em>）：回顧共情的社會神經科學：分享他人情緒時，親身經歷該情緒時活躍的神經結構也會啟動，其中一部分相當自動，但替代性反應會隨情境評價、雙方關係與採取的觀點而改變。<a href="zotero://select/library/items/NZUQ4M79" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/j.1749-6632.2009.04418.x" rel="noopener">官方連結</a></li>
+<li><strong>2009｜Two systems for empathy: a double dissociation between emotional and cognitive empathy in inferior frontal gyrus versus ventromedial prefrontal lesions</strong>，Simone Shamay‐Tsoory et al.（<em>Brain</em>）：腹內側前額葉損傷者的認知共情受損，額下回損傷者的情感共情受損，形成行為與解剖上的雙重解離；Brodmann 44 區對情感共情關鍵，11 與 10 區為認知共情所必需。<a href="zotero://select/library/items/CDHEE48R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/brain/awn279" rel="noopener">官方連結</a></li>
+<li><strong>2012｜The neuroscience of empathy: progress, pitfalls and promise</strong>，Jamil Zaki, Kevin N. Ochsner（<em>Nature Neuroscience</em>）：回顧共情神經科學在分享他人內在狀態和明確考慮這些狀態兩個子歷程上的進展，並指出刺激過於人工、少看腦活動與社會行為的關係等方法與概念問題。<a href="zotero://select/library/items/CXB62VBT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/nn.3085" rel="noopener">官方連結</a></li>
+<li><strong>2014｜Empathy: A Review of the Concept</strong>，Benjamin M. P. Cuff et al.（<em>Emotion Review</em>）：檢視 43 個共情定義，歸納出 8 個主題（例如 cognitive or affective、self/other distinction or merging、automatic or controlled），並提出新的概念界定。<a href="zotero://select/library/items/9QGEMERX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/1754073914558466" rel="noopener">官方連結</a></li>
+<li><strong>2014｜Towards Artificial Empathy</strong>，M. Asada（<em>International Journal of Social Robotics</em>）：以 cognitive developmental robotics 為基礎提出 affective developmental robotics，回顧共情從情緒感染到嫉妒與 schadenfreude 的演化與發展，並沿自我與他者認知的發展軌跡提出人工共情的概念模型。<a href="zotero://select/library/items/7ZRS2TAZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s12369-014-0253-z" rel="noopener">官方連結</a></li>
+<li><strong>2016｜Neurocomputational mechanisms of prosocial learning and links to empathy</strong>，Patricia L. Lockwood et al.（<em>Proceedings of the National Academy of Sciences</em>）：人能學會替別人取得酬賞但比替自己學得慢，sgACC 在利他情境下傳遞 prosocial prediction error，特質共情較高的人替別人學得較快。<a href="zotero://select/library/items/FKM9R7IT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1073/pnas.1603198113" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Empathy in Virtual Agents and Robots: A Survey</strong>，Ana Paiva et al.（<em>ACM Transactions on Interactive Intelligent Systems</em>）：綜述 computational empathy，包括人工代理如何模擬共情、如何引發使用者的共情，並對照人類共情的原理與機制整理既有研究。<a href="zotero://select/library/items/MQIE3CJD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2912150" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Formalizing emotion concepts within a Bayesian model of theory of mind</strong>，Rebecca R. Saxe, Sean Dae Houlihan（<em>Current Opinion in Psychology</em>）：主張孤立的身體表情訊息模糊、低維且有雜訊，觀察者是依對方如何評價事件（相對於其目標、信念、道德價值與成本）來歸因細緻的情緒，因此情緒概念要放進直覺心智理論的形式模型。<a href="zotero://select/library/items/XAEAD9SZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.copsyc.2017.04.019" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Mammalian empathy: behavioural manifestations and neural basis</strong>，Frans Β. Μ. de Waal, Stephanie Delphine Preston（<em>Nature reviews. Neuroscience</em>）：綜述哺乳類共情的行為與神經證據（打哈欠傳染、安慰、援助、生理情感的傳染），並主張情感共情與認知共情在演化、跨物種和神經機制上仍相互連結。<a href="zotero://select/library/items/6WMTTFV9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/nrn.2017.72" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Computational Models of Emotion Inference in Theory of Mind: A Review and Roadmap</strong>，Desmond C. Ong et al.（<em>Topics in Cognitive Science</em>）：提出 affective cognition 的 intuitive theory 框架與推論分類，回顧既有的形式模型，並主張把各類情緒推理統一成「intuitive Theory of Emotion」上的貝氏推論。<a href="zotero://select/library/items/4TJPJW6J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/tops.12371" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements</strong>，Lisa Feldman Barrett et al.（<em>Psychological Science in the Public Interest</em>）：檢視「情緒可以從臉部動作直接推出」這個常見看法的證據：六種情緒類別的表達在文化、情境和個人之間差異很大，同一種臉部組態也會表達不只一種情緒類別。<a href="zotero://select/library/items/K2T7AG2R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1177/1529100619832930" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Towards Empathetic Open-domain Conversation Models: A New Benchmark and Dataset</strong>，Hannah Rashkin et al.（<em>Proceedings of the conference - Association for Computational Linguistics. Meeting</em>）：提出共情對話生成的基準與 EmpatheticDialogues 資料集（25k 段以情緒情境為基礎的對話），用它訓練的對話模型被人類評估者認為較有共情。<a href="zotero://select/library/items/RRRB9P3S" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1811.00207" rel="noopener">官方連結</a></li>
+<li><strong>2020｜A Computational Approach to Understanding Empathy Expressed in Text-Based Mental Health Support</strong>，Ashish Kumar Sharma et al.（<em>Conference on Empirical Methods in Natural Language Processing (EMNLP)</em>）：提出描述文字對話中共情表達的框架，標註 10k 組（post, response）並附 rationale，訓練多任務 RoBERTa bi-encoder 辨識共情；分析 235k 筆心理健康互動後發現使用者不會隨時間自行學會共情。<a href="zotero://select/library/items/4AVGIQUR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2009.08441" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Comparing Physician and Artificial Intelligence Chatbot Responses to Patient Questions Posted to a Public Social Media Forum</strong>，John W. Ayers et al.（<em>JAMA Internal Medicine</em>）：橫斷研究，取 Reddit r/AskDocs 的 195 組問答，醫師與 ChatGPT 的回應匿名並隨機排序後由具執照的醫療專業人員評分；585 次評估中 78.6% 偏好 chatbot，被評為 empathetic 或 very empathetic 的比例是 chatbot 45.1%、醫師 4.6%。<a href="zotero://select/library/items/222GIFTP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1001/jamainternmed.2023.1838" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Emotion prediction as computation over a generative theory of mind</strong>，Sean Dae Houlihan et al.（<em>Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences</em>）：在公開的高賭注社會兩難中，用 inverse planning 推斷信念與偏好（含公平與名聲），計算 appraisals 再對應到情緒標籤，模型對上人類觀察者對 20 種情緒的量化預測。<a href="zotero://select/library/items/XM7IGJW3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1098/rsta.2022.0047" rel="noopener">官方連結</a></li>
+<li><strong>2023｜SoulChat: Improving LLMs’ Empathy, Listening, and Comfort Abilities through Fine-tuning with Multi-turn Empathy Conversations</strong>，Yirong Chen et al.（<em>Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)</em>）：建構超過 200 萬筆樣本的多輪共情對話資料集，用多輪對話歷史和較接近心理諮商師表達的回應微調 LLM，實驗顯示共情能力明顯提升。<a href="zotero://select/library/items/IAIZUVIT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2311.00273" rel="noopener">官方連結</a></li>
+<li><strong>2023｜What Makes People Feel Empathy for AI Chatbots? Assessing the Role of Competence and Warmth</strong>，Woo Bin Kim, Hee Jin Hur（<em>International Journal of Human-Computer Interaction</em>）：以 AIDUA 模型和結構方程模型研究品牌的 AI chatbot 服務：個人化與擬人化提高消費者感知到的 competence 與 warmth，進而帶來 empathy 並提高使用意願。<a href="zotero://select/library/items/8T2BAP9N" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/10447318.2023.2219961" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Large Language Models and Empathy: Systematic Review</strong>，Vera Sorin et al.（<em>Journal of Medical Internet Research</em>）：系統性回顧 2023 年發表的 12 篇評估 LLM 共情表現的研究，結論是 LLM 展現認知共情的成分，並列出重複使用共情語句、對 prompt 敏感、評估指標主觀等限制。<a href="zotero://select/library/items/KKM6SPKA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2196/52597" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-5b1cebe0">在地圖上查看</a><div class="rg"><h3>相關<span class="n">10</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/54_%E7%A4%BE%E6%9C%83%E6%83%85%E6%84%9F%E3%80%81%E5%85%B1%E6%83%85%E8%88%87%E4%BE%9D%E9%99%84.html">社會情感、共情與依附</a><span class="rs">這個領域研究情感怎麼在兩個主體之間運作，其中一方可以是機器。它由三塊組成。第一塊是一方怎麼讀出並回應另一方的情感，包括共情的生物機制和計算模型。</span></li><li><a href="08B_%E6%83%85%E6%84%9F%E8%A8%88%E7%AE%97%E3%80%81%E8%AA%8D%E7%9F%A5%E8%A9%95%E5%83%B9%E7%90%86%E8%AB%96Appraisal%E8%88%87%E6%83%85%E7%B7%92%E8%A1%A8%E5%BE%B5%E5%BB%BA%E6%A8%A1.html">情感計算、認知評價理論Appraisal與情緒表徵建模</a></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/31C_%E8%AA%8D%E8%AD%98%E8%A6%8F%E5%8A%83%E3%80%81%E5%A4%9A%E4%B8%BB%E9%AB%94%E5%BF%83%E6%99%BA%E7%90%86%E8%AB%96%E8%88%87%E8%87%AA%E5%9B%9E%E6%AD%B8%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">認識規劃、多主體心智理論與自回歸信念修正</a></li><li><a href="47C_%E6%83%85%E7%B7%92%E5%BB%BA%E6%A7%8B%E8%88%87%E8%A9%95%E4%BC%B0%E7%90%86%E8%AB%96%E3%80%81%E7%A9%BF%E6%88%B4%E5%BC%8F%E7%94%9F%E7%90%86%E8%A8%8A%E8%99%9F%E8%88%87%E8%B7%A8%E6%83%85%E5%A2%83%E6%83%85%E6%84%9F%E9%81%8B%E7%AE%97%E6%95%88%E5%BA%A6.html">情緒建構與評估理論、穿戴式生理訊號與跨情境情感運算效度</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/47_%E8%A8%88%E7%AE%97%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%B8%E3%80%81%E8%AA%8D%E7%9F%A5%E6%9E%B6%E6%A7%8B%E8%88%87%E7%94%9F%E7%90%86%E6%83%85%E6%84%9F%E7%A7%91%E5%AD%B8.html">計算精神病學、認知架構與生理情感科學</a><span class="rs">這個領域將人類心智的功能運作與失調現象建立為可擬合、可預測的計算模型：從計算精神病學利用強化學習與貝氏主動推論拆解臨床決策異常，到 ACT-R…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/52_%E8%87%AA%E6%88%91%E6%A8%A1%E5%9E%8B%E3%80%81%E5%BE%8C%E8%A8%AD%E8%AA%8D%E7%9F%A5%E8%88%87%E5%85%A7%E7%9C%81.html">自我模型、後設認知與內省</a><span class="rs">這個領域研究一個系統怎麼表徵自己，以及它對自己的說法能不能當成證據。它由三塊組成：最小自我（身體擁有感和行動主控感）、後設認知（對自己答案的信心…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a><span class="rs">這個領域研究大腦怎麼感知、預測並調節身體內部的生理狀態，這個調節過程和感受、情緒是什麼關係，以及同樣的結構能不能放進人工代理。</span></li><li><a href="54C_%E5%BF%83%E6%99%BA%E6%AD%B8%E5%9B%A0%E3%80%81%E6%93%AC%E4%BA%BA%E5%8C%96%E8%88%87%E6%83%85%E6%84%9F%E8%A1%A8%E9%81%94%E7%9A%84%E8%AA%A0%E5%AF%A6.html">心智歸因、擬人化與情感表達的誠實</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li><li><a href="54B_%E4%BF%A1%E4%BB%BB%E3%80%81%E4%BE%9D%E9%99%84%E8%88%87%E9%99%AA%E4%BC%B4%E5%9E%8BAI%E7%9A%84%E9%95%B7%E6%9C%9F%E5%AF%A6%E8%AD%89.html">信任、依附與陪伴型AI的長期實證</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

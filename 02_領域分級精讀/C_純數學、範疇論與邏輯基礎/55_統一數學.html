@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>55｜統一數學 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-16be982a" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 純數學、範疇論與邏輯基礎</span>
+<article>
+
+<h1 id="55統一數學">55｜統一數學</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 C：純數學、範疇論與邏輯基礎</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 問題清單：<span class="wl-missing">全域問題清單 › 55 統一數學</span>
+相關領域：<a class="wl" href="11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> · <a class="wl" href="12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a> · <a class="wl" href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a> · <a class="wl" href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a> · <a class="wl" href="30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> · <a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a> · <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>這個領域收的是把數學不同分支接起來的三類工作：Langlands 綱領（自守表示和 Galois 型參數的對應，有數論、幾何、範疇三個版本）、數學基礎之間的比較和定理所需公理強度的測量，以及分支之間的對應字典（鏡像對稱、moonshine、Jones 多項式的範疇化）和形式化函式庫。合起來要回答的是：兩個分支之間的對應哪些已經是定理，證明用了多強的公理，能不能寫成機器可檢查的形式。</p>
+</aside>
+<ul>
+<li>這個領域要解決什麼問題？
+<ol>
+<li>Langlands 對應已知到哪（問題清單第 1 至 3 題）。數論側，Breuil et al.（2001）補完 <span class="math inline">\mathbb{Q}</span> 上每一條橢圓曲線都是 modular 的證明。Barnet-Lamb et al.（2011）和 Allen et al.（2023）分別在 totally real 域和 CM 域上得到 potential automorphy 的定理。函子性證到幾類個案：<span class="math inline">\mathrm{GL}(n)</span> 的循環 base change、分裂古典群到 <span class="math inline">\mathrm{GL}_N</span> 的轉移、一類全純模形式的對稱冪。幾何側，2024 年五篇一組的論文證明了範疇式的幾何 Langlands 猜想。兩側之間，V. Lafforgue（2018）在函數域上用 shtuka 的上同調做整體參數化，Fargues 與 Scholze（2021）把局部對應放到 Fargues–Fontaine 曲線上重做。</li>
+<li>公理強度怎麼量（第 4、5 題）。逆數學固定一個弱的基底理論，證明日常定理和某條集合存在公理在基底上互相推得出，這條公理就是該定理的最小公理。同一段數學放在 ZFC、ETCS 和單價基礎裡差多少，這批論文給的是片段：Shulman（2018）把結構式集合論和以隸屬關係為本的集合論做形式比較，Kapulkin 與 Lumsdaine（2012）把單價類型論的一致性掛到 ZFC 加兩個不可達基數上。逐個定理的跨基礎對照，在這些 abstract 裡沒有。</li>
+<li>對應字典哪些是定理，物理對偶預言的等式怎麼證（第 6、7 題）。已證的條目有 quintic 的 instanton prepotential 公式（Lian、Liu 與 Yau 1997）、monomial-divisor mirror map（Morrison 與 Plesser 1995）、K3 曲面的度量極限猜想（Gross 與 Wilson 2000）和 quartic surface 的同調鏡像對稱（Seidel 2014）。一般情形的 Strominger-Yau-Zaslow 猜想和同調鏡像猜想、Alday、Gaiotto 與 Tachikawa 的猜想、Umbral moonshine 猜想仍是猜想。</li>
+<li>形式化函式庫能不能當統一數學的實際載體（第 8 題）。庫內的資料點是 Odd Order Theorem 和 Kepler 猜想的機器檢查證明、Lean 裡 perfectoid spaces 與 schemes 的定義，以及 Voevodsky 在 Coq 裡建的單價數學函式庫。這批 abstract 對這一題沒有直接的答案。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+把數學的各個分支想成幾種語言。這個領域做三件事。第一件是編雙語字典：Langlands 對應的兩欄是自守表示和 Galois 型參數，鏡像對稱的兩欄是一對 Calabi-Yau 流形，條目從數字相等、公式相等一路細到兩個範疇等價。第二件是秤重：先選一個弱的基底理論當零點，看要加上哪條公理才證得出定理，再用定理證回那條公理。Simpson（1988）用這個辦法得到 Hilbert basis theorem 的一個形式版本等價於「序數 <span class="math inline">\omega^\omega</span> 是良序」，並把 <span class="math inline">\omega^\omega</span> 稱為這個定理 intrinsic logical strength 的度量。第三件是抄錄：把定義和證明寫進證明助理。Buzzard、Commelin 與 Massot（2020）要先形式化拓撲、代數與幾何裡的一批定義和定理，才寫得出 perfectoid space 的定義。</li>
+<li>其他領域的研究者為什麼要關心它？它和哪些領域相接？
+<ul>
+<li>對 <a class="wl" href="11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a>：幾何 Langlands 猜想要用導出代數幾何的語言才寫得出來。Arinkin 與 Gaitsgory（2014）先在 quasi-smooth DG scheme 或 stack 上定義凝聚層的 singular support，再用它陳述猜想。證明系列第二篇的附錄發展 infinite type 的 ind-coherent sheaves 和 factorization categories。Lurie（2008）概述 Baez 與 Dolan 所猜的 cobordism hypothesis 的一個版本的證明。</li>
+<li>對 <a class="wl" href="12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a>：單價基礎的文獻在這裡被當成基礎比較的一方來讀，包括 HoTT Book（2013）、Kapulkin 與 Lumsdaine（2012）的 simplicial 模型，以及 Ahrens et al.（2021）的 Univalence Principle。</li>
+<li>對 <a class="wl" href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a>：鏡像對稱的名字來自 Hodge 數的對稱，同調鏡像猜想的一側是凝聚層的導出範疇。數論側用到 Shimura 簇的 <span class="math inline">p</span> 進幾何：Scholze（2015）證明 Hodge 型 Shimura 簇在 <span class="math inline">p</span> 處取所有 level 的逆極限後成為 perfectoid，並構造通往 flag variety 的 Hodge-Tate period map。</li>
+<li>對 <a class="wl" href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a>：Khovanov（2000）構造鏈環的雙分次上同調理論，它的 Euler characteristic 是 Jones 多項式。Kapulkin 與 Lumsdaine 的模型建在 simplicial sets 和一個（弱）泛 Kan fibration 上。</li>
+<li>對 <a class="wl" href="30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a>：Scholze（2012）的 perfectoid 空間和 Fargues–Fontaine 曲線上的幾何是幾何化這條線的基礎，同一位作者與 Clausen 的凝聚數學收在那個領域，可以對照著讀。</li>
+<li>對 <a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a>：這個領域好幾本字典的來源是物理對偶。Kapustin 與 Witten（2007）用四維規範理論的電磁對偶描述幾何 Langlands，Strominger、Yau 與 Zaslow（1996）把鏡像變換說成 T 對偶，Alday、Gaiotto 與 Tachikawa（2010）把 Liouville 理論的 conformal blocks 與相關函數猜成一類 <span class="math inline">\mathcal{N}=2</span> SCFT 的 Nekrasov partition function。</li>
+<li>對 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a> 和 <a class="wl" href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a>：Hales et al.（2015）用 HOL Light 和 Isabelle 完成 Kepler 猜想的形式證明。Buzzard、Commelin 與 Massot（2020）在 Lean 裡寫出 perfectoid space 的定義，並報告沒有受過電腦科學訓練的數學家可以在相對短的時間內熟練使用證明助理。Buzzard et al.（2021）記錄 schemes 在 Lean 裡以三種不同方式被形式化。</li>
+</ul>
+</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph LA[&quot;支線一：Langlands 綱領的數論、幾何與範疇版本 (55A)&quot;]
+        A1[&quot;函子性原理與已證個案：GL(n) 循環 base change (1989)、古典群到 GL_N (2004)、對稱冪 (2021)&quot;] --&gt; A2[&quot;模性與 potential automorphy：Wiles (1995)、Breuil 等 (2001)、Barnet-Lamb 等 (2011)、Allen 等 (2023)&quot;]
+        A1 --&gt; A3[&quot;幾何版本：Kapustin 與 Witten (2007)、Arinkin 與 Gaitsgory (2014)、證明系列 I 至 V (2024)&quot;]
+        A2 --&gt; A4[&quot;幾何化：V. Lafforgue (2018)、Fargues 與 Scholze (2021)、Igusa stacks (2026)&quot;]
+        A3 --&gt; A4
+    end
+
+    subgraph LB[&quot;支線二：數學基礎比較、公理強度與逆數學 (55B)&quot;]
+        B1[&quot;逆數學：在 RCA0 上把定理對到集合存在公理，Simpson (1984、1988)&quot;] --&gt; B2[&quot;Ramsey 定理與其他量尺：Cholak 等 (2001)、Patey 與 Yokoyama (2018)、Weihrauch 度 (2011)、有界算術 (2024)&quot;]
+        B3[&quot;集合論的刻度：Maddy (1988)、多重宇宙 Hamkins (2012)、大基數 Aguilera 等 (2024)&quot;] --&gt; B4[&quot;結構式與單價基礎：Lawvere (1964)、Shulman (2018)、Kapulkin 與 Lumsdaine (2012)、Univalence Principle (2021)&quot;]
+    end
+
+    subgraph LC[&quot;支線三：對應字典、物理對偶的數學證明與形式化 (55C)&quot;]
+        C1[&quot;鏡像對稱的公式層：Kontsevich 與 Manin (1994)、Morrison 與 Plesser (1995)、Lian、Liu 與 Yau (1997)&quot;] --&gt; C2[&quot;結構性表述：SYZ 環面纖維化 (1996)、同調鏡像猜想、Gross 與 Siebert (2011、2025)&quot;]
+        C3[&quot;其他字典：moonshine (1979、2014)、Khovanov (2000)、Nekrasov (2003)、Alday、Gaiotto 與 Tachikawa (2010)&quot;]
+        C4[&quot;形式化：Odd Order Theorem (2013)、Kepler 猜想 (2015)、Lean 裡的 perfectoid spaces 與 schemes (2020、2021)&quot;]
+    end
+
+    C2 -.-&gt;|&quot;Hausel 與 Thaddeus (2003)：Hitchin 系統上的鏡像對稱&quot;| A3
+
+    A4 --&gt; U[&quot;共同問題：兩個分支之間的對應哪些已是定理，證明用了多強的公理，能不能寫成機器可檢查的形式&quot;]
+    B2 --&gt; U
+    B4 --&gt; U
+    C2 --&gt; U
+    C3 --&gt; U
+    C4 --&gt; U
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>Langlands 對應與函子性（Langlands Correspondence &amp; Functoriality）</strong></p>
+<ul>
+<li>直覺理解：Cogdell et al.（2004）把 Langlands 對應說成非交換的類體論。局部或自守表示由一個同態來參數化，這個同態從 Weil–Deligne 群（或其適當類比）打到 L-group。Ben-Zvi、Sakellaridis 與 Venkatesh（2025）補了另一半圖像：週期和 <span class="math inline">L</span>-函數是從對應的兩側各自取出的數值不變量，在有意思的情形裡兩者相等。幾何版本保留兩側結構，把函數換成曲線上 <span class="math inline">G</span>-束模疊 <span class="math inline">\mathrm{Bun}_G</span> 上的層，把對象之間的對應換成兩個範疇之間的函子。</li>
+<li>機制或核心表達式：依 Cogdell et al.（2004）的陳述，設 <span class="math inline">H</span> 上的表示 <span class="math inline">\pi</span> 由參數 <span class="math inline">\phi</span> 給出，L-group 之間有同態 <span class="math inline">r</span>：
+<div class="math inline">\phi: W'_F \to {}^L H,\qquad r: {}^L H \to {}^L G,\qquad r\circ\phi: W'_F \to {}^L G</div>
+函子性預測 <span class="math inline">G</span> 上存在表示 <span class="math inline">\Pi</span>，參數是 <span class="math inline">r\circ\phi</span>。幾何版本裡，de Rham 設定的範疇式猜想標準寫法是
+<div class="math inline">\mathrm{D\text{-}mod}(\mathrm{Bun}_G) \simeq \mathrm{IndCoh}_{\mathcal{N}}(\mathrm{LocSys}_{\check{G}})</div>
+右邊的下標是對 singular support 的限制，這個概念由 Arinkin 與 Gaitsgory（2014）發展出來，用途就是陳述猜想。2024 年的五篇依序構造從自守側到譜側的函子、證明 critical level 的 Fundamental Local Equivalence、證明函子與 Eisenstein series 和 constant term 相容、證明函子在 cuspidal 範疇上是 ambidextrous，最後證明 multiplicity one。</li>
+<li>能做到什麼，代價是什麼：數論側，Wiles（1995）證明 <span class="math inline">\mathbb{Q}</span> 上所有 semistable 橢圓曲線都是 modular 的，Breuil et al.（2001）補完其餘情形。Newton 與 Thorne（2021）證明 level 1 的 cuspidal Hecke eigenform <span class="math inline">f</span> 的對稱冪 <span class="math inline">\mathrm{Sym}^n f</span> 對每個 <span class="math inline">n \ge 1</span> 都是自守的。幾何側，系列第五篇的結論是每個不可約 local system 對應唯一的 Hecke eigensheaf（差一個向量空間的張量）。代價是每個定理都帶限定條件。Barnet-Lamb et al.（2011）和 Allen et al.（2023）的結論是 potential 的，成立在某個有限擴張上。Cogdell et al.（2004）要求表示是 globally generic。V. Lafforgue（2018）對函數域上任意約化群證明的是「自守到 Galois」這個方向。Fargues 與 Scholze（2021）的 abstract 給出 <span class="math inline">L</span>-parameter 的構造和 spectral action，沒有宣稱範疇等價。一般的函子性在這批 abstract 裡仍是猜想。</li>
+</ul>
+</li>
+<li>
+<p><strong>基底上的等價與強度的量法（Reversal &amp; Measures of Logical Strength）</strong></p>
+<ul>
+<li>直覺理解：一般的證明從公理走到定理。逆數學多做反方向，在弱基底上從定理推回公理。兩個方向都成立，就知道這條公理對這個定理是必要的。Sanders（2024）的說法是：逆數學要找出證明一個日常數學定理所需的最小公理，而這組最小公理通常在基底理論上和定理本身等價。兩個理論的語言不同時沒辦法直接問誰推出誰，這批論文另外用保守性、證明論序數、一致性強度和互相詮釋來比。</li>
+<li>機制或核心表達式：對基底 <span class="math inline">B</span>、定理 <span class="math inline">T</span> 和公理 <span class="math inline">A</span>，要證的是
+<div class="math inline">B \vdash A \rightarrow T \quad \text{且} \quad B \vdash T \rightarrow A</div>
+後一個方向叫 reversal。標準的基底是二階算術的子系統 <span class="math inline">\mathsf{RCA}_0</span>，Big Five 的標準寫法是強度遞增的五個系統：
+<div class="math inline">\mathsf{RCA}_0 \subset \mathsf{WKL}_0 \subset \mathsf{ACA}_0 \subset \mathsf{ATR}_0 \subset \Pi^1_1\text{-}\mathsf{CA}_0</div>
+庫內的例子：Cauchy/Peano 存在定理等價於 weak König's lemma，Ascoli lemma 等價於 arithmetical comprehension（Simpson 1984）；「若 <span class="math inline">X</span> 是良序則 <span class="math inline">\varphi X 0</span> 是良序」等價於 <span class="math inline">\mathsf{ATR}_0</span>（Rathjen 與 Weiermann 2011）。保守性的例子是 Patey 與 Yokoyama（2018）：<span class="math inline">\mathsf{RT}^2_2</span> 對 <span class="math inline">\Pi^0_3</span> 命題保守於 <span class="math inline">\mathsf{I}\Sigma^0_1</span>。跨基礎的比較用一致性強度。單價公理的標準寫法是，對宇宙 <span class="math inline">\mathcal{U}</span> 裡的型別 <span class="math inline">A</span>、<span class="math inline">B</span>，
+<div class="math inline">(A =_{\mathcal{U}} B) \simeq (A \simeq B)</div>
+Kapulkin 與 Lumsdaine（2012）在 simplicial sets 裡造出模型並驗證這條公理成立，推出帶一個單價宇宙的 Martin-Löf 類型論至少和 ZFC 加兩個不可達基數一樣一致。</li>
+<li>能做到什麼，代價是什麼：定理得到一個確定的位置，不同語言的理論可以放到同一條刻度上。依 Sanders（2024），許多定理要嘛在基底可證，要嘛等價於其餘四個系統之一。Patey 與 Yokoyama 的保守性結果還說明 <span class="math inline">\mathsf{RT}^2_2</span> 在 Simpson 對 Hilbert 計畫的部分實現的意義下是 finitistically reducible。代價有三項。第一，分析的對象要先編碼進二階算術，Kohlenbach（1999）指出連續函數的編碼暗中附帶了構造性的額外資訊。第二，有些定理落在五個系統之間或之外，Sanders（2024）研究的逼近定理變體就遠在 Big Five 之外。第三，幾種量法回答的問題不一樣。Kapulkin 與 Lumsdaine 給的是整個理論一致性強度的上界，個別定理在 ZFC、ETCS 和單價基礎裡各需要多少公理是另一個問題，這批 abstract 沒有逐條回答。</li>
+</ul>
+</li>
+<li>
+<p><strong>對應字典：從數字相等到範疇等價（Mirror Symmetry as a Dictionary）</strong></p>
+<ul>
+<li>直覺理解：鏡像對稱是這個領域裡條目最多的一本字典，可以分三層讀。最粗的一層是數字：一對鏡像 Calabi-Yau 流形的 Hodge 數互相對調。細一層是公式：stable map 模空間上的等變示性類可以用超幾何型的類算出來。最細的一層是範疇：一側的 Fukaya 範疇等價於另一側凝聚層的導出範疇。Strominger、Yau 與 Zaslow（1996）另外給了幾何圖像，說明鏡像從哪裡來。</li>
+<li>機制或核心表達式：Kontsevich（1995）的 abstract 寫，對偶的 <span class="math inline">n</span> 維 Calabi-Yau 流形 <span class="math inline">V</span>、<span class="math inline">W</span> 滿足
+<div class="math inline">\dim H^p(V,\Omega^q)=\dim H^{n-p}(W,\Omega^q)</div>
+公式層先要定義被數的東西。Kontsevich 與 Manin（1994）把 Gromov-Witten 類寫成公理，定義上同調場論，並證明 tree level 的理論由它的相關函數決定。範疇層，Kontsevich 與 Soibelman（2001）把同調鏡像猜想敘述成 Calabi-Yau 流形 <span class="math inline">X</span> 的 Fukaya 範疇和對偶流形 <span class="math inline">Y</span> 上凝聚層導出範疇的等價，粗略寫成
+<div class="math inline">\mathrm{Fuk}(X) \simeq D^b\mathrm{Coh}(Y)</div>
+SYZ 的主張是：有鏡像 <span class="math inline">Y</span> 的 <span class="math inline">X</span> 帶有一族超對稱的環面 3-cycle，這些 cycle 連同上面的平坦聯絡所成的模空間就是 <span class="math inline">Y</span>，鏡像變換等價於在這些 3-cycle 上做 T 對偶。</li>
+<li>能做到什麼，代價是什麼：公式層有定理。Lian、Liu 與 Yau（1997）的 Mirror Principle 用超幾何型的類算出 stable map 模空間上的等變示性類，由此證明 Candelas-de la Ossa-Green-Parkes 對 <span class="math inline">\mathbb{P}^4</span> 中 quintic 的 instanton prepotential 公式。結構層已證的都是個案：K3 曲面上的度量極限（Gross 與 Wilson 2000）、abelian varieties 上一大類 Lagrangian 子流形的 Massey products 對應（Kontsevich 與 Soibelman 2001）、quartic surface 的範疇等價（Seidel 2014）。一般情形仍是猜想。Gross 與 Siebert（2025）對 log Calabi-Yau pair 或退化定義了一個環 <span class="math inline">R</span>，主要結果是 <span class="math inline">R</span> 是有單位元的結合交換環；<span class="math inline">\operatorname{Spec} R</span> 或 <span class="math inline">\operatorname{Proj} R</span> 是鏡像，在 abstract 裡是提議和預期。這本字典也還沒有進證明助理：庫內形式化論文的對象是 Odd Order Theorem、Kepler 猜想、perfectoid spaces 的定義和 schemes。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>物理推導和數學證明怎麼對上</strong>：Hori 與 Vafa（2000）的 abstract 說他們證明了 1+1 維 Kähler 流形上超對稱 sigma model 的鏡像對稱，內容是 gauged linear sigma model 和 Toda 型 Landau-Ginzburg 理論的等價，推導用到 <span class="math inline">R \to 1/R</span> 對偶和 vortex 動力學生成的 superpotential。數學側稱為證明的是別的陳述：Lian、Liu 與 Yau（1997）證的是模空間上的公式，Seidel（2014）證的是一個曲面上的範疇等價，Gross 與 Wilson（2000）證的是 K3 曲面的度量極限。Langlands 這邊也一樣。五篇證明系列的 abstract 談的是不可約 local system 和 de Rham、Betti 設定，沒有談分歧。Gukov 與 Witten（2006）往 tame ramification 的延伸建立在一個假設上，即 S-duality 對 surface operator 成立。Jeong、Lee 與 Nekrasov（2026）在 <span class="math inline">\mathcal{N}=2</span> 規範理論裡用解析方法推出 Hecke eigensheaf 性質和量子 Hitchin 系統的譜方程。Alday、Gaiotto 與 Tachikawa（2010）的猜想只在虧格 0 和 1 做了檢驗。這些陳述的對象不同，abstract 之間沒有說明它們怎麼互相推出。</li>
+<li><strong>公理強度該用哪一把量尺，集合論這個刻度穩不穩</strong>：逆數學的分類依賴編碼、基底和量尺，每篇各提一種修正。Kohlenbach（1999）認為二階算術對連續函數的編碼附帶了構造性的額外資訊，改用高階型別直接表示函數。Brattka 與 Gherardi（2011）稱 Weihrauch 度給的分類在某種意義下更細，而且不需要特定的邏輯框架。Kirst 與 Zeng（2025）把古典基底上「downward Löwenheim-Skolem 定理等價於 DC」在構造式基底上再拆開。跨基礎的結果拿 ZFC 加大基數當刻度，刻度本身也有爭議。Maddy（1988）指出「公理自明」的回答站不住，集合論公理候選的取捨更接近自然科學的假說形成與檢驗。Hamkins（2012）主張多重宇宙觀，認為有許多不同的集合概念，各有對應的集合論宇宙，和主張存在絕對背景集合概念的 universe view 相對。Aguilera、Bagaria 與 Lücke（2024）稱他們引入的 ultraexacting cardinals 挑戰大基數階梯線性遞增的圖像。</li>
+<li><strong>統一的載體該建在哪一套基礎上</strong>：Awodey（2013）說 Univalence Axiom 抓住了數學實踐裡把同構對象視為同一個的習慣，同時指出它與傳統基礎不相容。Ahrens et al.（2021）的結論是單價基礎是高階範疇數學的 fully equivalence-invariant 基礎。Linnebo 與 Pettigrew（2011）認為範疇論基礎的邏輯自主性與概念自主性有強的理由成立，理據上的自主性則取決於數學理論能否訴諸數學實踐來證成。實作上，庫內的形式化分散在幾個系統裡：Kepler 猜想用 HOL Light 和 Isabelle，perfectoid spaces 和 schemes 用 Lean，Voevodsky（2015）的單價數學函式庫用 Coq，Gratzer et al.（2024）用 Agda 的 agda-unimath。Buzzard、Commelin 與 Massot（2020）認為他們的實驗確認了證明助理處理得了複雜物件，但報告的成果是定義。Buzzard（2023）談的是預期：電腦也許很快能在過去派不上用場的領域幫數學家證明定理。不同系統裡的結果怎麼合併，這些 abstract 沒有談。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>把凝聚層範疇當作對應的一側，用到 <a class="wl" href="11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 和 <a class="wl" href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a></strong>：幾何 Langlands 的譜側是 local system 的疊上的凝聚層範疇，同調鏡像猜想的一側是凝聚層的導出範疇。Fargues 與 Scholze（2021）的 spectral action 也是 <span class="math inline">L</span>-parameter 的疊上 perfect complexes 的範疇在作用。對偶可以反過來算代數幾何的量：Li、Nadler 與 Yun（2024）在假設 Bezrukavnikov 對 affine Hecke category 的譜描述有 universal 版本的前提下，得到 commuting stack 整體函數的 dg algebra 公式，並推出 commuting scheme 的不變函數環是 reduced 的。</li>
+<li><strong>把電磁對偶和邊界條件從 <a class="wl" href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a> 搬到算術</strong>：Kapustin 與 Witten（2007）把四維 twisted <span class="math inline">\mathcal{N}=4</span> super Yang-Mills 理論緊緻化在 Riemann 面上，Hecke eigensheaf 與 <span class="math inline">\mathcal{D}</span>-module 從電磁對偶和 sigma model 的鏡像對稱裡出現。Hausel 與 Thaddeus（2003）在同一批空間上檢驗鏡像對稱：光滑曲線上平坦 <span class="math inline">\mathrm{SL}_r</span>-connection 的空間，鏡像是 Langlands 對偶群 <span class="math inline">\mathrm{PGL}_r</span> 的對應空間。Ben-Zvi、Sakellaridis 與 Venkatesh（2024）提出的對偶把 <span class="math inline">G</span> 的 Hamiltonian 空間配上 <span class="math inline">\check{G}</span> 的 Hamiltonian 空間，作者稱它是四維超對稱 Yang-Mills 理論中邊界條件的電磁對偶的算術類比。</li>
+<li><strong>把等特徵的工具搬到混合特徵，對照 <a class="wl" href="30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a> 和 <a class="wl" href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a></strong>：Scholze（2012）的 tilting 操作交換特徵 0 與特徵 <span class="math inline">p</span>，文中用化約到等特徵的方式在某些情形推出 weight-monodromy 猜想。V. Lafforgue（2018）在函數域上用的兩樣工具是 shtuka 的上同調和 geometric Satake 等價，Fargues 與 Scholze（2021）在 Fargues–Fontaine 曲線上重建了這兩樣。Daniels et al.（2026）再接回整體對象：用 Igusa stack 在 <span class="math inline">\mathrm{Bun}_G</span> 上構造一個控制 Shimura 簇上同調的層。</li>
+<li><strong>把「相等即等價」的條件用到 <a class="wl" href="12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a>、<a class="wl" href="11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 和 <a class="wl" href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a></strong>：Ahrens、Kapulkin 與 Shulman（2013）在單價基礎裡定義 univalent category，要求任兩個對象之間同構的型別等價於它們的 identity type，並證明任何範疇都以泛性的方式弱等價於一個 univalent category。依 abstract，這個構造在同倫與高階範疇語意下對應 Segal spaces 的 Rezk completion 的截斷版本，也對應 prestack 的 stack completion。Riehl（2023）介紹用與 HoTT 相近的單價基礎發展 <span class="math inline">\infty</span>-category 理論的計畫，她自己說這個計畫推測成分較高。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-104-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 104 篇）</h3>
+<p>本領域的 104 篇文獻分成 3 個子方向筆記，每篇都有精讀骨架、自測題和綁定 Zotero 的全量清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55A_Langlands%E7%B6%B1%E9%A0%98%E7%9A%84%E6%95%B8%E8%AB%96%E3%80%81%E5%B9%BE%E4%BD%95%E8%88%87%E7%AF%84%E7%96%87%E7%89%88%E6%9C%AC.html">Langlands綱領的數論、幾何與範疇版本</a></td>
+<td style="text-align:center">37（OA 28）</td>
+<td style="text-align:center">經典 25 / 近期 12</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55B_%E6%95%B8%E5%AD%B8%E5%9F%BA%E7%A4%8E%E6%AF%94%E8%BC%83%E3%80%81%E5%85%AC%E7%90%86%E5%BC%B7%E5%BA%A6%E8%88%87%E9%80%86%E6%95%B8%E5%AD%B8.html">數學基礎比較、公理強度與逆數學</a></td>
+<td style="text-align:center">39（OA 25）</td>
+<td style="text-align:center">經典 32 / 近期 6</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55C_%E5%88%86%E6%94%AF%E4%B9%8B%E9%96%93%E7%9A%84%E5%B0%8D%E6%87%89%E5%AD%97%E5%85%B8%E3%80%81%E7%89%A9%E7%90%86%E5%B0%8D%E5%81%B6%E7%9A%84%E6%95%B8%E5%AD%B8%E8%AD%89%E6%98%8E%E8%88%87%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%87%BD%E5%BC%8F%E5%BA%AB.html">分支之間的對應字典、物理對偶的數學證明與形式化函式庫</a></td>
+<td style="text-align:center">28（OA 23）</td>
+<td style="text-align:center">經典 26 / 近期 2</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a></li>
+<li>問題清單：<span class="wl-missing">全域問題清單 › 55 統一數學</span></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1984</td>
+<td><strong>Which set existence axioms are needed to prove the Cauchy/Peano theorem for ordinary differential equations?</strong>，Stephen G. Simpson</td>
+<td>在 <span class="math inline">\mathsf{RCA}_0</span> 上證明 Cauchy/Peano 存在定理等價於 weak König's lemma，可以當逆數學做法的範例讀。</td>
+<td><code>G1–G2 逆數學範例</code></td>
+<td><a href="zotero://select/library/items/72UHHJUI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2274131" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1994</td>
+<td><strong>Gromov-Witten classes, quantum cohomology, and enumerative geometry</strong>，Maxim Kontsevich, Yu. Manin</td>
+<td>把 Gromov-Witten 類寫成公理，定義上同調場論，並證明 tree level 的理論由相關函數決定。</td>
+<td><code>G2 計數側的定義</code></td>
+<td><a href="zotero://select/library/items/92PWJE8X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9402147" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1995</td>
+<td><strong>Modular Elliptic Curves and Fermat's Last Theorem</strong>，Andrew J. Wiles</td>
+<td>證明 <span class="math inline">\mathbb{Q}</span> 上所有 semistable 橢圓曲線都是 modular 的，Fermat's Last Theorem 由 Frey、Serre 與 Ribet 先前的工作推出。</td>
+<td><code>G1–G2 模性定理</code></td>
+<td><a href="zotero://select/library/items/PVEZ5NFW" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2118559" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1996</td>
+<td><strong>Mirror symmetry is T-duality</strong>，Andrew Strominger, Shing–Tung Yau, Eric Zaslow</td>
+<td>主張有鏡像的 Calabi-Yau 流形帶有一族超對稱環面 3-cycle，鏡像變換等價於在這些 cycle 上做 T 對偶。</td>
+<td><code>G2 鏡像的幾何圖像</code></td>
+<td><a href="zotero://select/library/items/E2HF3X29" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9606040" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2007</td>
+<td><strong>Electric-magnetic duality and the geometric Langlands program</strong>，Anton Kapustin, Edward Witten</td>
+<td>把四維 twisted <span class="math inline">\mathcal{N}=4</span> super Yang-Mills 理論緊緻化在 Riemann 面上，用電磁對偶描述幾何 Langlands 綱領。</td>
+<td><code>G2–G3 物理來源</code></td>
+<td><a href="zotero://select/library/items/7ET6F4CK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0604151" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2012</td>
+<td><strong>The Simplicial Model of Univalent Foundations (after Voevodsky)</strong>，Chris Kapulkin, Peter LeFanu Lumsdaine</td>
+<td>在 simplicial sets 裡造出單價類型論的模型，推出它至少和 ZFC 加兩個不可達基數一樣一致。</td>
+<td><code>G2 跨基礎的強度</code></td>
+<td><a href="zotero://select/library/items/8DTG6J42" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1211.2851" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2014</td>
+<td><strong>Rethinking Set Theory</strong>，Tom Leinster</td>
+<td>把數學家平常操作集合的原則直接當公理（做法來自 Lawvere），得到十條關於集合的平常陳述。</td>
+<td><code>G1 基礎比較入門</code></td>
+<td><a href="zotero://select/library/items/JV4UB6HU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1212.6543" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2020</td>
+<td><strong>Formalising perfectoid spaces</strong>，Kevin Buzzard, Johan Commelin, Patrick Massot</td>
+<td>在 Lean 裡形式化足夠的拓撲、代數與幾何，寫出 perfectoid space 的定義。</td>
+<td><code>G1 形式化的現況</code></td>
+<td><a href="zotero://select/library/items/U5M3JJXK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1910.12320" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2021</td>
+<td><strong>Geometrization of the local Langlands correspondence</strong>，L Fargues, Peter Scholze</td>
+<td>在 Fargues–Fontaine 曲線上建立幾何 Langlands 綱領的基礎，並給 <span class="math inline">G(E)</span> 的不可約 smooth 表示定義 <span class="math inline">L</span>-parameter。</td>
+<td><code>G2–G3 幾何化</code></td>
+<td><a href="zotero://select/library/items/TRV75A4A" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2102.13459" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2024</td>
+<td><strong>Proof of the geometric Langlands conjecture V: the multiplicity one theorem</strong>，Dennis Gaitsgory, Sam Raskin</td>
+<td>五篇系列的最後一篇，證明每個不可約 local system 對應唯一的 Hecke eigensheaf，完成幾何 Langlands 猜想的證明。</td>
+<td><code>G2 幾何版本的定理</code></td>
+<td><a href="zotero://select/library/items/6Q6TX93R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2409.09856" rel="noopener">官方連結</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作</summary>
+<p></p>
+<ul>
+<li><strong>2013｜Homotopy Type Theory: Univalent Foundations of Mathematics</strong>，The Univalent Foundations Program（<em>Institute for Advanced Study</em>，2500 引）：HoTT Book，單價基礎的開放存取教科書。 <a href="zotero://select/library/items/7Q5RC6RT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://homotopytypetheory.org/book/" rel="noopener">官方連結</a></li>
+<li><strong>2003｜Seiberg-Witten Prepotential from Instanton Counting</strong>，Nikita Alexandrovich Nekrasov（<em>Advances in Theoretical and Mathematical Physics</em>，2071 引）：用 localization 直接算出 Seiberg-Witten prepotential，結果和文獻裡已有的低 instanton 數計算一致，並給出它的兩參數推廣。 <a href="zotero://select/library/items/SK2KTT33" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0206161" rel="noopener">官方連結</a></li>
+<li><strong>2000｜A categorification of the Jones polynomial</strong>，Mikhail Khovanov（<em>Duke Mathematical Journal</em>，1456 引）：構造鏈環的雙分次上同調理論，它的 Euler characteristic 是 Jones 多項式。 <a href="zotero://select/library/items/UZZN9DFA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/math/9908171" rel="noopener">官方連結</a></li>
+<li><strong>1995｜Homological Algebra of Mirror Symmetry</strong>，Maxim Kontsevich（<em>Birkhäuser Basel eBooks</em>，1114 引）：指出鏡像對稱是弦論裡發現的 Calabi-Yau 流形族之間的對偶，名字來自 Hodge 數的對稱，並寫下這個對稱的式子。 <a href="zotero://select/library/items/22THFJ49" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/alg-geom/9411018" rel="noopener">官方連結</a></li>
+<li><strong>2001｜On the modularity of elliptic curves over 𝐐: Wild 3-adic exercises</strong>，Christophe Breuil et al.（<em>Journal of the American Mathematical Society</em>，1029 引）：補完 <span class="math inline">\mathbb{Q}</span> 上每一條橢圓曲線都是 modular 的證明。 <a href="zotero://select/library/items/TX3B36RG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1090/s0894-0347-01-00370-8" rel="noopener">官方連結</a></li>
+<li><strong>2000｜Mirror Symmetry</strong>，Kentaro Hori, Cumrun Vafa（<em>arXiv</em>，973 引）：對 1+1 維 Kähler 流形上的超對稱 sigma model，建立 gauged linear sigma model 和 Toda 型 Landau-Ginzburg 理論的等價。 <a href="zotero://select/library/items/77PHDSXI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0002222" rel="noopener">官方連結</a></li>
+<li><strong>2012｜Perfectoid Spaces</strong>，Peter Scholze（<em>Publications mathématiques de l IHÉS</em>，556 引）：引入 perfectoid 環與空間，以及交換特徵 0 與特徵 <span class="math inline">p</span> 的 tilting 操作，在某些情形推出 weight-monodromy 猜想。 <a href="zotero://select/library/items/VQHB23AH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1111.4914" rel="noopener">官方連結</a></li>
+<li><strong>1989｜Simple Algebras, Base Change, and the Advanced Theory of the Trace Formula. (AM-120)</strong>，James Arthur, Laurent Clozel（<em>Princeton University Press eBooks</em>，490 引）：用 trace formula 解決數域循環擴張 <span class="math inline">E/F</span> 上 <span class="math inline">\mathrm{GL}(n)</span> 的 base change 問題。 <a href="zotero://select/library/items/WA53JH6B" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1515/9781400882403" rel="noopener">官方連結</a></li>
+<li><strong>1988｜Believing the axioms. I</strong>，Penelope Maddy（<em>Journal of Symbolic Logic</em>，335 引）：討論我們為什麼相信集合論的公理，指出「自明」的回答站不住。 <a href="zotero://select/library/items/47WCDV6J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2274520" rel="noopener">官方連結</a></li>
+<li><strong>2001｜On the strength of Ramsey's theorem for pairs</strong>，Peter A. Cholak, Carl G. Jockusch, Theodore A. Slaman（<em>Journal of Symbolic Logic</em>，221 引）：證明 <span class="math inline">\mathsf{RCA}_0 + I\Sigma_2 + \mathsf{RT}^2_2</span> 對 <span class="math inline">\Pi^1_1</span> 命題保守於 <span class="math inline">\mathsf{RCA}_0 + I\Sigma_2</span>，並推出 <span class="math inline">\mathsf{RT}^2_{&lt;\infty}</span> 在 <span class="math inline">\mathsf{RCA}_0</span> 上嚴格強於 <span class="math inline">\mathsf{RT}^2_2</span>。 <a href="zotero://select/library/items/ENJ9Z8GH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2694910" rel="noopener">官方連結</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<p>（尚無每日新增）</p>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-16be982a">在地圖上查看</a><div class="rg"><h3>相關<span class="n">12</span></h3><ul><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a><span class="rs">這個領域研究證明助理（Agda、Rocq、Lean、Isabelle 這類系統）本身，以及建在它上面的函式庫。</span></li><li><a href="11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a><span class="rs">兩個物件「以哪一種方式同構」（見證路徑、路徑之間的變形，乃至無窮階相容性），在數學裡到處出現，傳統集合論卻把它抹平。</span></li><li><a href="12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a><span class="rs">同倫類型論（HoTT）把三樣東西合而為一：程式／資料型別、邏輯命題／證明、拓撲空間／連續路徑，影響遍及邏輯、計算機科學與幾何學。</span></li><li><a href="13_%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%88%87Hodge.html">代數幾何與Hodge</a><span class="rs">代數幾何與 Hodge 理論研究的是，怎麼在離散的多項式代數、連續的複流形微積分和有限域上的算術數論這三個看似不相干的領域之間，建立像羅塞塔石碑…</span></li><li><a href="14_%E4%BB%A3%E6%95%B8%E6%8B%93%E6%92%B2.html">代數拓撲</a><span class="rs">代數拓撲把可以任意拉扯扭曲的連續幾何形狀，轉換成剛性的離散代數不變量，像是替形狀取指紋。</span></li><li><a href="30_%E5%87%9D%E8%81%9A%E6%95%B8%E5%AD%B8%E8%88%87%E5%90%88%E6%88%90%E5%BE%AE%E5%88%86%E5%B9%BE%E4%BD%95.html">凝聚數學與合成微分幾何</a><span class="rs">這個領域用兩條互補的路線重寫分析學與微積分的基礎。凝聚數學（Condensed Mathematics）用收斂序列這類探針上的層取代傳統的點集拓…</span></li><li><a href="../B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a><span class="rs">這個領域收的是把量子理論、重力和物質的對稱結構放進同一個框架的嘗試，以及這些嘗試留下的可檢驗後果。108 篇文獻分三塊。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55A_Langlands%E7%B6%B1%E9%A0%98%E7%9A%84%E6%95%B8%E8%AB%96%E3%80%81%E5%B9%BE%E4%BD%95%E8%88%87%E7%AF%84%E7%96%87%E7%89%88%E6%9C%AC.html">Langlands綱領的數論、幾何與範疇版本</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55B_%E6%95%B8%E5%AD%B8%E5%9F%BA%E7%A4%8E%E6%AF%94%E8%BC%83%E3%80%81%E5%85%AC%E7%90%86%E5%BC%B7%E5%BA%A6%E8%88%87%E9%80%86%E6%95%B8%E5%AD%B8.html">數學基礎比較、公理強度與逆數學</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55C_%E5%88%86%E6%94%AF%E4%B9%8B%E9%96%93%E7%9A%84%E5%B0%8D%E6%87%89%E5%AD%97%E5%85%B8%E3%80%81%E7%89%A9%E7%90%86%E5%B0%8D%E5%81%B6%E7%9A%84%E6%95%B8%E5%AD%B8%E8%AD%89%E6%98%8E%E8%88%87%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%87%BD%E5%BC%8F%E5%BA%AB.html">分支之間的對應字典、物理對偶的數學證明與形式化函式庫</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56B_%E9%87%8F%E5%AD%90%E9%87%8D%E5%8A%9B%E8%B7%AF%E7%B7%9A%E6%AF%94%E8%BC%83%E3%80%81%E5%A4%A7%E7%B5%B1%E4%B8%80%E8%88%87%E5%BC%A6%E8%AB%96%E9%99%90%E5%88%B6.html">量子重力路線比較、大統一與弦論限制</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

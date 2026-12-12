@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>56｜統一物理學 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-8a2c6125" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 統計物理、複雜系統與PDE算子</span>
+<article>
+
+<h1 id="56統一物理學">56｜統一物理學</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 E：統計物理、複雜系統與 PDE 算子</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 問題清單：<span class="wl-missing">全域問題清單 › 56 統一物理學</span>
+相關領域：<a class="wl" href="22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a> · <a class="wl" href="28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a> · <a class="wl" href="34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> · <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a> · <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>這個領域收的是把量子理論、重力和物質的對稱結構放進同一個框架的嘗試，以及這些嘗試留下的可檢驗後果。108 篇文獻分三塊。第一塊是全像對偶、糾纏與黑洞資訊。第二塊比較量子重力的各條路線，並收大統一和弦論對低能理論的限制。第三塊是廣義對稱性與 TQFT、計算的物理極限和量子測量問題。</p>
+</aside>
+<ul>
+<li>這個領域要解決什麼問題？
+<ol>
+<li>時空和黑洞（問題清單第 1、2、4 題）。Ryu 與 Takayanagi（2006）把邊界 CFT 一塊區域的糾纏熵寫成 bulk 極小曲面的面積。Faulkner et al.（2014）反過來從糾纏熵的第一定律得到繞純 AdS 線性化的 Einstein 方程。黑洞資訊問題這邊，Mathur（2009）把 Hawking 的論證寫成一個「定理」，AMPS（2013）把矛盾寫成三個不能同時成立的陳述，2019 年之後的幾篇用量子極值面和 replica wormhole 算出 Page 曲線。這套對偶能不能離開 AdS，有 Strominger（2001）的 dS/CFT 提案，平直時空則有 celestial 和 Carrollian 兩條路線。</li>
+<li>路線比較和標準模型的來歷（第 3、5 題）。loop quantum gravity、asymptotic safety、Causal Dynamical Triangulations、Hořava 的 <span class="math inline">z=3</span> 重力和 causal set 的出發點各不相同。能放在一起比的是它們對同一組量的回答：黑洞熵的係數、紫外固定點、時空有效維度隨尺度的變化、奇異點是否被消解。標準模型的規範群為什麼是這樣，大統一的回答是把它放進更大的群（Georgi 與 Glashow 的 <span class="math inline">\mathrm{SU}(5)</span>，Pati 與 Salam 的模型），Chamseddine、Connes 與 Marcolli（2007）的回答是把時空乘上一個有限的非交換空間，弦論這邊給的是 swampland 條件。檢驗手段有 γ-ray burst 的真空色散（Amelino-Camelia et al., 1998）和重力誘導糾纏的桌上實驗（Bose et al., 2017；Marletto 與 Vedral, 2017）。</li>
+<li>對稱性和相的分類（第 6 題）。Gaiotto et al.（2015）把整體對稱性推廣成作用在線和面上的 <span class="math inline">q</span>-form 對稱性，它們同樣可以有 't Hooft 反常。Chen et al.（2013）用群上同調標記玻色 SPT 相，Freed 與 Hopkins（2021）用 Thom 配邊譜給出 SPT 相群的一般公式。</li>
+<li>資訊上限和觀察者（第 7、8 題）。Landauer（1961）論證邏輯不可逆的運算要產熱，Bekenstein（1981）給出有限系統的熵能比上界，Lloyd（2000）用 <span class="math inline">c</span>、<span class="math inline">h</span>、<span class="math inline">G</span> 估計一台機器的運算極限。測量問題這邊，Zurek（2003）用環境誘導的退相干說明古典性怎麼出現。Frauchiger 與 Renner（2018）和 Bong et al.（2020）把觀察者放進量子描述，得到互不相容的結論。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+Susskind（1995）轉述 't Hooft 的提案：量子力學加上重力，要求三維世界是二維投影面上資料的影像，像全像片一樣，每個 Planck 面積只需要一個離散自由度。這個圖像在三塊文獻裡各出現一次。在 56A，Pastawski et al.（2015）把它做成可以精確求解的玩具模型：bulk 是邏輯自由度，boundary 是物理自由度，中間的張量網路是量子糾錯碼的編碼器。在 56C，它是一條資訊上限：Bousso（2002）回顧的熵界說，任何曲面的面積限制相鄰時空區域的資訊量。在 56B，Banks et al.（1997）說他們的矩陣模型看來是全像原理的非微擾實現。56B 另有一張底圖來自 Vafa（2005）：低能下看似自洽的有效場論裡，能在弦論實現的那一部分叫 landscape，圍在外面、實際上不自洽的那一大片叫 swampland。</li>
+<li>其他領域的研究者為什麼要關心它？它和哪些領域相接？
+<ul>
+<li>對 <a class="wl" href="34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a>：Saad et al.（2019）指出 JT 重力在任意 genus 曲面上的配分函數對應某個矩陣積分的 genus 展開。Maldacena 與 Stanford（2016）研究的 SYK 模型是 <span class="math inline">N</span> 個 Majorana fermion 加上隨機交互作用。Banks et al.（1997）猜想 M theory 等價於 D0 branes 的矩陣量子力學在 <span class="math inline">N=\infty</span> 的極限。三處的主角都是大 <span class="math inline">N</span> 矩陣。</li>
+<li>對 <a class="wl" href="28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a>：Bekenstein（1973）把黑洞熵定義成外部觀察者拿不到的內部資訊量，並寫下廣義第二定律。Jacobson（1995）以 <span class="math inline">\delta Q = T\,dS</span> 為輸入推出 Einstein 方程。Landauer（1961）把邏輯不可逆接到產熱。這幾篇都把熱力學關係用在資訊上。</li>
+<li>對 <a class="wl" href="22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a>：拓撲量子計算需要非阿貝爾任意子。Nayak et al.（2008）說，當時被認為在自然界找到的這類拓撲態只有分數量子霍爾態，最突出的是 <span class="math inline">\nu=5/2</span> 態。Chen et al.（2013）把拓撲絕緣體列為 SPT 相的例子。Hořava（2009）的動力學臨界指數 <span class="math inline">z</span> 借自凝聚態系統。</li>
+<li>對 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 和 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a>：Chang et al.（2019）的拓撲缺陷線構成沒有 braiding 的 fusion category。Schäfer-Nameki（2024）指出高形式對稱作用的延展算符一般落在 higher-representations 裡。Pastawski et al.（2015）的全像碼是一張張量網路。</li>
+<li>對 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a>：Aaronson（2005）檢視了用物理手段有效率求解 NP-complete 問題的各種提案。Brown et al.（2016）猜想全像態的量子複雜度對偶於 Wheeler-DeWitt patch 的作用量。</li>
+<li>對 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a>：Lloyd（2002）估計宇宙至今可以在 <span class="math inline">10^{90}</span> 個位元上做過 <span class="math inline">10^{120}</span> 次基本運算。</li>
+<li>對 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a>：Saad et al.（2019）用到 Mirzakhani 對 Weil-Petersson 體積的遞迴關係，它直接對應矩陣積分 loop equations 的 topological recursion。Freed 與 Hopkins（2021）用穩定同倫論算可逆拓撲場論的形變類。Baez 與 Huerta（2010）的文章寫給數學家，只用有限維群表示說明三個大統一理論。</li>
+</ul>
+</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph HA[&quot;支線一：全像對偶、糾纏與黑洞資訊 (56A)&quot;]
+        A1[&quot;黑洞熱力學與資訊問題：Bekenstein (1973)、Page (1993)、Mathur (2009)、AMPS (2013)&quot;] --&gt; A3[&quot;糾纏熵與幾何：Ryu-Takayanagi (2006)、量子極值面 (2015)、由糾纏得到線性化 Einstein 方程 (2014)&quot;]
+        A2[&quot;AdS/CFT 對偶與字典：Maldacena、Gubser-Klebanov-Polyakov、Witten (1998)&quot;] --&gt; A3
+        A3 --&gt; A4[&quot;Page 曲線與 AdS 以外：island 與 replica wormhole (2019–2022)、dS/CFT、celestial 與 Carrollian 全像 (2001–2026)&quot;]
+    end
+
+    subgraph HB[&quot;支線二：量子重力路線比較、大統一與弦論限制 (56B)&quot;]
+        B1[&quot;大統一與標準模型的代數：SU(5) 與 Pati-Salam (1974)、非交換幾何 (2007)、Baez-Huerta (2010)&quot;] --&gt; B2[&quot;弦論對偶、真空與 swampland 條件：Witten (1995)、BFSS (1997)、KKLT (2003)、Vafa (2005)、de Sitter 猜想 (2018)&quot;]
+        B3[&quot;非弦路線：causal set (1987)、loop quantum gravity、asymptotic safety (1998)、Hořava (2009)、CDT (2012)&quot;] --&gt; B4[&quot;檢驗手段：γ-ray burst 色散 (1998)、重力誘導糾纏 (2017)、宇宙學資料 (2023)、現象學白皮書 (2025)&quot;]
+        B2 --&gt; B4
+    end
+
+    subgraph HC[&quot;支線三：廣義對稱性與 TQFT、計算的物理極限、測量問題 (56C)&quot;]
+        C1[&quot;拓撲相與廣義對稱性：Kitaev (2003, 2006)、SPT 分類 (2013, 2021)、高形式與不可逆對稱 (2015–2024)&quot;] --&gt; C4[&quot;概念交會：測量加前饋製備拓撲序 (2024)、混合態拓撲相 (2025, 2026)、複雜度與黑洞視界 (2016)&quot;]
+        C2[&quot;計算的物理極限：Landauer (1961)、Bekenstein 界 (1981)、全像原理 (1995, 2002)、Lloyd (2000, 2002)&quot;] --&gt; C4
+        C3[&quot;測量問題：Ghirardi 等 (1986)、Rovelli (1996)、退相干 (2003)、Frauchiger-Renner (2018)、Bong 等 (2020)&quot;] --&gt; C4
+    end
+
+    A4 --&gt; U[&quot;共同問題：量子理論、重力和資訊的關係，哪些已經能算，哪些能拿去檢驗&quot;]
+    B4 --&gt; U
+    C4 --&gt; U
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>全像糾纏熵與 Page 曲線（Ryu–Takayanagi formula、quantum extremal surface、island）</strong></p>
+<ul>
+<li>直覺理解：在邊界 CFT 裡取一塊空間區域 <span class="math inline">A</span>，它和其餘部分的糾纏熵是量子資訊的量。Ryu 與 Takayanagi（2006）提議這個量可以在 bulk 用幾何算：找一張錨定在 <span class="math inline">\partial A</span> 上的極小曲面，量它的面積。兩位作者自己把這個式子類比 Bekenstein-Hawking 的黑洞熵公式。Van Raamsdonk（2010）給了定性的說法：把兩個時空區域所對應的自由度解除糾纏，這兩個區域就會拉開，最後夾斷。</li>
+<li>機制或核心表達式：標準寫法是
+<div class="math inline">S_A = \frac{\mathrm{Area}(\gamma_A)}{4G_N}</div>
+其中 <span class="math inline">\gamma_A</span> 是 AdS<span class="math inline">_{d+2}</span> 裡的 <span class="math inline">d</span> 維極小曲面，對應 <span class="math inline">d+1</span> 維的 CFT。Engelhardt 與 Wall（2015）把 bulk 的量子修正放進來，要取極值的量改成廣義熵
+<div class="math inline">S_{\mathrm{gen}}(X) = \frac{\mathrm{Area}(X)}{4G_N} + S_{\mathrm{bulk}}</div>
+使它取極值的曲面叫 quantum extremal surface。Penington（2020）在 AdS/CFT 中用吸收邊界條件讓黑洞蒸發，量子 RT 曲面的位置恰在 Page time 發生相變，新的曲面略在事件視界內，由此得到 Page 曲線。Almheiri et al.（2020）用 replica 方法說明這個答案在路徑積分裡的來源：重力路徑積分有新的鞍點，是連接黑洞不同副本的複化 wormhole，副本數 <span class="math inline">n \to 1</span> 時給出 island rule。</li>
+<li>能做到什麼，代價是什麼：Hawking 算出的 von Neumann 熵和么正性的要求之間有很大的差距，Almheiri et al.（2020）說加入新鞍點後這個差距被補上。糾纏結構也能給出重力方程：Faulkner et al.（2014）證明，對 CFT 真空附近的小擾動，所有球形區域的糾纏第一定律合起來，恰好等價於對偶幾何滿足繞純 AdS 線性化的重力運動方程。代價在適用範圍。Casini et al.（2011）對面積公式的推導限於球形糾纏面。量子極值面是提案，在領頭階量子修正上與 Faulkner、Lewkowycz、Maldacena 的公式一致，更高階時兩個猜想不同。Page 曲線是在特定設定下算的：Almheiri et al.（2019）用 JT 重力耦合 1+1 維 CFT，Almheiri et al.（2020）用 AdS 接上 Minkowski 區域。Penington 的內部重建有態依賴。整套工具建在 AdS 上，de Sitter 和平直時空的對偶還是提案。</li>
+</ul>
+</li>
+<li>
+<p><strong>Swampland 條件與各路線的可比較輸出（swampland conditions &amp; comparable outputs）</strong></p>
+<ul>
+<li>直覺理解：低能觀察者只看得到有效場論，看不到它能不能在紫外補成量子重力。Palti（2019）回顧的 Swampland program 要分辨哪些有效理論補得起來、哪些不行，每一條猜想都是一個必要條件。非弦路線這邊，能放在一起比的是各路線對同一個物理量給的答案，例如黑洞熵怎麼數、理論在紫外怎麼收斂、時空在短距離是幾維。</li>
+<li>機制或核心表達式：Banks 與 Seiberg（2011）論證量子重力模型沒有整體對稱，連續規範對稱都是緊緻的，Dirac 量子化允許的荷都出現在譜中。Arkani-Hamed et al.（2007）的弱重力猜想說，四維含 <span class="math inline">\mathrm{U}(1)</span> 規範場（耦合 <span class="math inline">g</span>）的重力理論有一個紫外尺度
+<div class="math inline">\Lambda = g\,M_{\mathrm{Pl}}</div>
+作為有效理論的截止，並且存在質量不超過 <span class="math inline">\Lambda</span> 的輕帶電粒子。Obied et al.（2018）對純量位勢提出 <span class="math inline">\lvert\nabla V\rvert \ge c\cdot V</span>（<span class="math inline">c</span> 為正常數），這個界禁止 de Sitter 真空。非弦路線的輸出寫法不同。Ashtekar et al.（1998）在非微擾正則量子重力中引入黑洞 sector，大的無自轉黑洞的熵正比於視界面積，比例常數取決於 Immirzi 參數，適當選取後得到
+<div class="math inline">S = \frac{A}{4\,\ell_P^2}</div>
+Reuter（1998）引入隨尺度變化的重力有效作用量，導出支配其重整化群流的精確非微擾演化方程，asymptotic safety 情境依賴這個流存在紫外固定點（Ambjørn et al., 2012）。Hořava（2009）的理論在紫外取動力學臨界指數 <span class="math inline">z=3</span>，在 <span class="math inline">3+1</span> 維 power-counting 可重整，長距離流向相對論性的 <span class="math inline">z=1</span>。</li>
+<li>能做到什麼，代價是什麼：swampland 條件把弦論的限制變成對低能模型的篩選。Arkani-Hamed et al. 說弱重力猜想蘊含 Planck 尺度以下、離 GUT 尺度不遠處必有新物理。loop quantum gravity 給出面積與體積的離散譜和對奇異點的控制（Rovelli, 2006）。代價各不相同。swampland 條件多半仍是猜想，依據是弦論的例子和黑洞論證。Harlow 與 Ooguri（2021）用 AdS/CFT 建立了其中關於對稱性的幾條，範圍是有 CFT 對偶的 bulk 理論。loop quantum gravity 的黑洞熵係數要靠選取 Immirzi 參數才對上 Bekenstein-Hawking 公式。asymptotic safety 的證據來自截斷後的流（Niedermaier 與 Reuter, 2006）。檢驗方面，Marletto 與 Vedral（2017）主張兩個質量之間由重力產生的糾纏可以見證場的量子化，Oppenheim（2023）則構造了古典重力耦合量子場的自洽理論。Alves Batista et al.（2025）的白皮書說，重力量子性質的明確訊號仍然沒有。</li>
+</ul>
+</li>
+<li>
+<p><strong>廣義對稱性、't Hooft 反常與相的分類（generalized symmetries &amp; SPT classification）</strong></p>
+<ul>
+<li>直覺理解：普通的整體對稱性作用在點狀算符上，帶荷的是粒子。Gaiotto et al.（2015）把它推廣成 <span class="math inline">q</span>-form 整體對稱性：帶荷算符的時空維度是 <span class="math inline">q</span>（Wilson line、surface defect），帶荷激發有 <span class="math inline">q</span> 個空間維度（弦、膜）。Schäfer-Nameki（2024）的講義說，讓這種推廣成立的原則是把對稱性等同於 QFT 裡的拓撲缺陷。缺陷可以沒有逆元，Córdova et al.（2022）因此把這類對稱性稱為範疇式的，和群式的對稱性區分。</li>
+<li>機制或核心表達式：依 Gaiotto et al.，<span class="math inline">q=0</span> 的許多性質照樣成立：有 Ward 恆等式和選擇定則，可以耦合到古典背景場，對背景場求和就是 gauging，可以自發破缺。也可以有 't Hooft 反常，反常阻止 gauging，但給出 anomaly matching 條件。分類方面，Chen et al.（2013）指出 <span class="math inline">d</span> 維、on-site 對稱群 <span class="math inline">G</span> 的不同玻色 SPT 相由
+<div class="math inline">\mathcal{H}^{1+d}\big[G, U_T(1)\big]</div>
+的元素標記，也就是 <span class="math inline">G</span> 以 <span class="math inline">U_T(1)</span> 為模的 Borel <span class="math inline">(1+d)</span> 階群上同調類。Freed 與 Hopkins（2021）對可逆拓撲量子場論加上延伸版的 reflection positivity，用穩定同倫論算出形變類構成的阿貝爾群，得到以 Thom 配邊譜表示的 SPT 相群的一般公式，輸入只有維度和對稱型。</li>
+<li>能做到什麼，代價是什麼：分類給出可以數的答案。Chen et al. 的例子是受時間反演和玻色子數守恆保護的交互作用玻色拓撲絕緣體，1D 和 2D 各有一個非平凡相，3D 有三個。Chang et al.（2019）得到 RG flow 的限制：某些不可逆的拓撲缺陷線若沿 flow 保持，真空就不可能是非簡併的有能隙態。同一套語言也用在量子重力：Harlow 與 Ooguri（2021）把 bulk 沒有整體對稱的結果推廣到 higher-form symmetries。適用範圍各有條件。Chen et al. 的結果針對玻色系統和 on-site 對稱。Freed 與 Hopkins 把場論結果用到晶格系統時，假設低能有效場論近似存在而且有效。實驗方面，Iqbal et al.（2024）在 Quantinuum 的 H2 離子阱處理器上，用 27 個 qubit 的 kagome 晶格製備 <span class="math inline">D_4</span> 拓撲序的基態波函數，每個格點的 fidelity 超過 98.4%。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>Page 曲線算出來之後，資訊問題解決到哪裡</strong>：Mathur（2009）證明對 Hawking 領頭階計算的小修正消不掉輻射與黑洞之間的糾纏，主張不能靠 AdS/CFT 把問題解釋掉，他的答案是黑洞內部的 fuzzball 結構。AMPS（2013）認為最保守的解法或許是落入的觀察者在視界被燒毀。Maldacena 與 Susskind（2013）提議糾纏的黑洞之間有 Einstein-Rosen bridge。Penington（2020）和 Almheiri et al.（2020）在重力計算裡加入量子極值面和新鞍點，得到 Page 曲線，Penington 並說這不需要 firewall。這條線留下的問題寫在它自己的 abstract 裡。Penington et al.（2022）討論 wormhole 幾何是否表示重力描述隱含某種 ensemble average。Saad et al.（2019）指出矩陣積分給 JT 重力的非微擾完備化不唯一。Harlow et al.（2026）指出，基於量子極值面公式或重力路徑積分的論證用到封閉宇宙時，給出的 Hilbert 空間是一維且實的，他們提議把觀察者放進理論來處理。</li>
+<li><strong>亞穩 de Sitter 真空屬於 landscape 還是 swampland</strong>：Kachru et al.（2003）勾勒了 type IIB 弦論中亞穩 de Sitter 真空的構造，壽命遠長於 <span class="math inline">10^{10}</span> 年的宇宙學時間尺度。Obied et al.（2018）的出發點相反：他們說在可控的近似下構造亞穩 de Sitter 一直很困難，因此提出直接禁止它的位勢條件。之後的修正讓條件變弱。Ooguri et al.（2018）的 refined 版避開了先前在位勢極大值處提出的反例。Bedroya 與 Vafa（2020）的 Trans-Planckian Censorship Conjecture 禁止長壽的亞穩 de Sitter，但允許壽命夠短的。資料面上，Schöneberg et al.（2023）說 refined 判準先前與宇宙學觀測有輕微張力，新資料反而讓判準多了一點餘地。全像對偶那一側也沒有定案：Strominger（2001）提議的 dS/CFT 裡，對偶 CFT 一般可能非么正。Chandrasekaran et al.（2023）改從 static patch 的可觀測量代數下手，得到的熵只定到差一個與態無關的加法常數。</li>
+<li><strong>退相干有沒有解決測量問題，觀察者要不要寫進理論</strong>：Zurek（2009）說 Quantum Darwinism 的幾項結果合起來是朝解決測量問題邁出的可觀進展。Schlosshauer（2005）則說，環境誘導退相干對測量問題的含義一直有很大爭議。其餘幾篇各改不同的地方。Ghirardi et al.（1986）改動力學。Rovelli（1996）認為錯在「與觀察者無關的態」這個概念。Fuchs et al.（2014）稱 QBism 移除了量子基礎九十年來的悖論。Frauchiger 與 Renner（2018）的結論是量子理論無法直接外推到包含使用量子理論的 agent 的複雜系統。Bong et al.（2020）證明，若量子演化在觀察者的尺度上可控，No-Superdeterminism、Locality、Absoluteness of Observed Events 三者必有一個不成立。量子重力的文獻也碰到觀察者。Chandrasekaran et al.（2023）的 de Sitter 代數把算符 dress 到觀察者的世界線上。Harlow et al.（2026）提議，封閉宇宙裡任何觀察者的經驗可以用維度約為 <span class="math inline">e^{S_{Ob}}</span> 的 Hilbert 空間近似描述。Oppenheim（2023）說他的古典重力理論不需要測量公設，量子自由度與古典時空的交互作用必然造成退相干。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>Replica 方法和大 <span class="math inline">N</span> 矩陣積分，接到 <a class="wl" href="34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a> 和 <a class="wl" href="22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a></strong>：算 Hawking 輻射熵用的 replica 方法取 <span class="math inline">n</span> 個副本再令 <span class="math inline">n \to 1</span>，和無序系統用的是同一個技巧，在這裡副本之間由時空 wormhole 相連（Almheiri et al., 2020；Penington et al., 2022）。Saad et al.（2019）把 JT 重力的 genus 展開對上一個矩陣積分，並指出非微擾效應對矩陣本徵值的離散性敏感。</li>
+<li><strong>把熱力學關係當成推導的輸入，接到 <a class="wl" href="28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a></strong>：Jacobson（1995）要求 <span class="math inline">\delta Q = T\,dS</span> 對通過每個時空點的所有局域 Rindler 因果視界都成立，得到 Einstein 方程。Faulkner et al.（2014）把熱力學第一定律換成糾纏熵的第一定律，把視界換成 CFT 裡的球形區域，得到線性化的版本。Casini et al.（2011）用共形映射把真空的糾纏熵變成熱態的熱力學熵。Bekenstein（1981）的熵能比上界來自把第二定律用在一個涉及黑洞的思想實驗上。</li>
+<li><strong>量子糾錯碼和融合範疇當共用語言，接到 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a>、<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a> 和 <a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a></strong>：Almheiri et al.（2015）指出 AdS/CFT 中 bulk 局域性的出現和量子糾錯理論有關，Pastawski et al.（2015）用張量網路做出明確的碼。Hayden 與 Preskill（2007）的結論靠的是典型的局域量子線路是有效的糾錯碼編碼器。Bao et al.（2026）把退相干對阿貝爾拓撲序的影響寫成有效場論，資訊的喪失由 double topological order 的 Lagrangian subgroups 分類。拓撲缺陷線的 fusion category（Chang et al., 2019）和描述高形式對稱彼此混合的 higher-group（Bhardwaj et al., 2023）屬於同一組數學。</li>
+<li><strong>計算複雜度和物理互相設限，接到 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a> 和 <a class="wl" href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a></strong>：Aaronson（2005）把「NP-complete 問題能否在物理宇宙中有效率地求解」當成同時關於計算和物理的問題，他不相信檢視過的任何一個提案可行。Susskind（2016）反過來用複雜度回答物理問題：在黑洞視界後造出 firewall 是計算複雜度問題，對突然塌縮後蒸發的黑洞極困難，很可能做不到。Lloyd（2000）說明處理資訊的速度受能量限制，能處理的資訊量受自由度數目限制。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-108-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 108 篇）</h3>
+<p>本領域的 108 篇文獻分成 3 個子方向筆記，每篇都有精讀骨架、自測題和綁定 Zotero 的全量清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56A_%E5%85%A8%E5%83%8F%E5%B0%8D%E5%81%B6%E3%80%81%E7%B3%BE%E7%BA%8F%E8%88%87%E6%99%82%E7%A9%BA%E6%B9%A7%E7%8F%BE%E3%80%81%E9%BB%91%E6%B4%9E%E8%B3%87%E8%A8%8A.html">全像對偶、糾纏與時空湧現、黑洞資訊</a></td>
+<td style="text-align:center">37（OA 35）</td>
+<td style="text-align:center">經典 31 / 近期 6</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56B_%E9%87%8F%E5%AD%90%E9%87%8D%E5%8A%9B%E8%B7%AF%E7%B7%9A%E6%AF%94%E8%BC%83%E3%80%81%E5%A4%A7%E7%B5%B1%E4%B8%80%E8%88%87%E5%BC%A6%E8%AB%96%E9%99%90%E5%88%B6.html">量子重力路線比較、大統一與弦論限制</a></td>
+<td style="text-align:center">37（OA 33）</td>
+<td style="text-align:center">經典 33 / 近期 4</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a></td>
+<td style="text-align:center">34（OA 29）</td>
+<td style="text-align:center">經典 27 / 近期 7</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a>（廣義對稱性與 TQFT 用到的高階範疇語言）</li>
+<li>問題清單：<span class="wl-missing">全域問題清單 › 56 統一物理學</span></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1961</td>
+<td><strong>Irreversibility and Heat Generation in the Computing Process</strong>，Rolf W. Landauer</td>
+<td>論證邏輯不可逆的運算伴隨物理不可逆，每個不可逆函數至少產生量級為 <span class="math inline">kT</span> 的熱。</td>
+<td><code>G1–G2 資訊的熱力學代價</code></td>
+<td><a href="zotero://select/library/items/JWW3ESDE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1147/rd.53.0183" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1973</td>
+<td><strong>Black Holes and Entropy</strong>，Jacob D. Bekenstein</td>
+<td>把黑洞熵引入為外部觀察者拿不到的內部資訊量，正比於視界面積，並寫下廣義第二定律。</td>
+<td><code>G1 黑洞熱力學起點</code></td>
+<td><a href="zotero://select/library/items/4U253JT4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevd.7.2333" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1974</td>
+<td><strong>Unity of All Elementary-Particle Forces</strong>，Howard M. Georgi, Sheldon L. Glashow</td>
+<td>猜想強、電磁、弱三種力來自以 <span class="math inline">\mathrm{SU}(5)</span> 為規範群的單一基本交互作用。</td>
+<td><code>G1 大統一起點</code></td>
+<td><a href="zotero://select/library/items/4SPXSCJB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevlett.32.438" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>1998</td>
+<td><strong>The large <span class="math inline">N</span> limit of superconformal field theories and supergravity</strong>，Juan M. Maldacena</td>
+<td>猜想 M/string theory 在各種 Anti-de Sitter 時空上的緊緻化對偶於各種共形場論。</td>
+<td><code>G2 AdS/CFT 對偶</code></td>
+<td><a href="zotero://select/library/items/ISPE6V2P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4310/atmp.1998.v2.n2.a1" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2003</td>
+<td><strong>Decoherence, einselection, and the quantum origins of the classical</strong>，Wojciech Hubert Zurek</td>
+<td>環境監看系統的某些可觀測量，選出穩定的 pointer states，作者由此說明有效的波包塌縮怎麼出現。</td>
+<td><code>G2–G3 測量問題</code></td>
+<td><a href="zotero://select/library/items/EWFSRV5J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/quant-ph/0105127" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2005</td>
+<td><strong>The String Landscape and the Swampland</strong>，Cumrun Vafa</td>
+<td>提出 swampland：看似自洽、實際上不自洽的半古典有效場論，圍在弦論 landscape 之外。</td>
+<td><code>G2 弦論限制</code></td>
+<td><a href="zotero://select/library/items/3QTRSDUZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0509212" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2006</td>
+<td><strong>Holographic Derivation of Entanglement Entropy from the anti–de Sitter Space/Conformal Field Theory Correspondence</strong>，Shinsei Ryu, Tadashi Takayanagi</td>
+<td>主張 <span class="math inline">d+1</span> 維 CFT 的糾纏熵由 AdS<span class="math inline">_{d+2}</span> 中 <span class="math inline">d</span> 維極小曲面的面積給出。</td>
+<td><code>G2 全像糾纏熵</code></td>
+<td><a href="zotero://select/library/items/G7WDUS6X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0603001" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2006</td>
+<td><strong>Loop Quantum Gravity</strong>，Carlo Rovelli</td>
+<td>loop quantum gravity 的總覽，列出面積與體積的譜、對奇異點的控制和黑洞熵的推導等結果。</td>
+<td><code>G2 非弦路線入口</code></td>
+<td><a href="zotero://select/library/items/F9XBGUP2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/9710008" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2015</td>
+<td><strong>Generalized global symmetries</strong>，Davide Gaiotto et al.</td>
+<td>定義 <span class="math inline">q</span>-form 整體對稱性，說明 Ward 恆等式、gauging、自發破缺和 't Hooft 反常都照樣成立。</td>
+<td><code>G2 廣義對稱性</code></td>
+<td><a href="zotero://select/library/items/2T2UA2FD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1412.5148" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2020</td>
+<td><strong>Entanglement wedge reconstruction and the information paradox</strong>，Geoff Penington</td>
+<td>量子 Ryu-Takayanagi 曲面的位置在 Page time 發生相變，由此得到 Page 曲線。</td>
+<td><code>G2–G3 黑洞資訊</code></td>
+<td><a href="zotero://select/library/items/TTTPHP4K" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1905.08255" rel="noopener">官方連結</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作</summary>
+<p></p>
+<ul>
+<li><strong>1975｜Particle creation by black holes</strong>，Stephen William Hawking（<em>Communications in Mathematical Physics</em>，16138 引）：庫內無摘要，見原文。 <a href="zotero://select/library/items/CTQKA8ZR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/bf02345020" rel="noopener">官方連結</a></li>
+<li><strong>1998｜Anti de Sitter space and holography</strong>，Edward Witten（<em>Advances in Theoretical and Mathematical Physics</em>，15642 引）：提出 CFT 可觀測量與超重力的對應：關聯函數由超重力作用量對無窮遠處漸近行為的依賴給出，算符維度由超重力粒子的質量給出。 <a href="zotero://select/library/items/PZAK63ZT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9802150" rel="noopener">官方連結</a></li>
+<li><strong>1998｜Gauge theory correlators from non-critical string theory</strong>，Steven S. Gubser, Igor R. Klebanov, A.M. Polyakov（<em>Physics Letters B</em>，12509 引）：把規範理論算符的關聯函數連到超重力作用量對邊界條件的依賴，並從超重力的二次項讀出反常維度。 <a href="zotero://select/library/items/N257R4C4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9802109" rel="noopener">官方連結</a></li>
+<li><strong>2003｜Fault-tolerant quantum computation by anyons</strong>，Alexei Yu. Kitaev（<em>Annals of Physics</em>，9580 引）：帶任意子激發的二維量子系統可以看成量子電腦，讓激發互相繞行做么正變換，把激發成對融合再觀察結果做測量。 <a href="zotero://select/library/items/2AB664JF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/quant-ph/9707021" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Non-Abelian anyons and topological quantum computation</strong>，Chetan Nayak et al.（<em>Reviews of Modern Physics</em>，8407 引）：拓撲量子計算的回顧，以 <span class="math inline">\nu=5/2</span> 分數量子霍爾態為非阿貝爾拓撲態的原型。 <a href="zotero://select/library/items/Q3GPRFHN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0707.1889" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Anyons in an exactly solved model and beyond</strong>，Alexei Yu. Kitaev（<em>Annals of Physics</em>，6468 引）：蜂巢晶格上的自旋 1/2 模型，約化成靜態 <span class="math inline">\mathbb{Z}_2</span> 規範場中的自由費米子後可以精確求解，有能隙的相帶阿貝爾任意子，無能隙的相加磁場後出現非阿貝爾任意子。 <a href="zotero://select/library/items/FU72DADS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/cond-mat/0506438" rel="noopener">官方連結</a></li>
+<li><strong>1995｜The world as a hologram</strong>，Leonard Susskind（<em>Journal of Mathematical Physics</em>，5623 引）：說明 't Hooft 的提案（三維世界是二維投影面上資料的影像）可以怎麼實現，並把弦論當成可能的實現來討論。 <a href="zotero://select/library/items/H9Q5FNHU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9409089" rel="noopener">官方連結</a></li>
+<li><strong>1974｜Lepton number as the fourth &quot;color&quot;</strong>，Jogesh C. Pati, Abdus Salam（<em>Physical Review D</em>，5087 引）：把輕子數當作第四種色，三組帶色夸克的四重態和已知輕子的四重態併成 16 重的手徵費米子多重態。 <a href="zotero://select/library/items/RUQD9KCH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevd.10.275" rel="noopener">官方連結</a></li>
+<li><strong>2003｜de Sitter vacua in string theory</strong>，Shamit Kachru et al.（<em>Physical Review D</em>，3810 引）：勾勒 type IIB 弦論中亞穩 de Sitter 真空的構造，壽命遠長於 <span class="math inline">10^{10}</span> 年的宇宙學時間尺度。 <a href="zotero://select/library/items/A4URFTV2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0301240" rel="noopener">官方連結</a></li>
+<li><strong>1986｜Unified dynamics for microscopic and macroscopic systems</strong>，G. C. Ghirardi, A. Rimini, T. Weber（<em>Physical Review D</em>，3554 引）：修改量子動力學，禁止相距遙遠的局域態的線性疊加，微觀和宏觀系統用同一套描述。 <a href="zotero://select/library/items/SWM4GX8T" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevd.34.470" rel="noopener">官方連結</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<p>（尚無每日新增）</p>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-8a2c6125">在地圖上查看</a><div class="rg"><h3>相關<span class="n">16</span></h3><ul><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a><span class="rs">這個領域收的是把數學不同分支接起來的三類工作：Langlands 綱領（自守表示和 Galois 型參數的對應，有數論、幾何、範疇三個版本）、數…</span></li><li><a href="22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li><li><a href="28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a><span class="rs">空間維度 d 與矩陣尺寸 N 大到數千乃至數十億時，我們在二、三維世界養成的幾何直覺不再成立，取而代之的是兩種確定性的規律。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a><span class="rs">兩個物件「以哪一種方式同構」（見證路徑、路徑之間的變形，乃至無窮階相容性），在數學裡到處出現，傳統集合論卻把它抹平。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/15_%E6%87%89%E7%94%A8%E7%AF%84%E7%96%87%E8%AB%96.html">應用範疇論</a><span class="rs">範疇論曾被調侃為「抽象廢話（Abstract Nonsense）」，應用範疇論把它變成一門研究各種系統如何互連、開放系統如何組合的學問（Scie…</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a><span class="rs">最優傳輸不是一整塊多項式時間可解的問題，它正好落在 P 與 NP-Hard 的分界上。</span></li><li><a href="../D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/29_%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A%E7%90%86%E8%AB%96%E8%88%87%E7%B4%A2%E7%BE%85%E9%96%80%E8%AB%BE%E5%A4%AB%E6%AD%B8%E7%B4%8D.html">演算法資訊理論與索羅門諾夫歸納</a><span class="rs">演算法資訊理論用「生成單一物件的最短電腦程式長度」來定義絕對的結構與隨機性。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56A_%E5%85%A8%E5%83%8F%E5%B0%8D%E5%81%B6%E3%80%81%E7%B3%BE%E7%BA%8F%E8%88%87%E6%99%82%E7%A9%BA%E6%B9%A7%E7%8F%BE%E3%80%81%E9%BB%91%E6%B4%9E%E8%B3%87%E8%A8%8A.html">全像對偶、糾纏與時空湧現、黑洞資訊</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56B_%E9%87%8F%E5%AD%90%E9%87%8D%E5%8A%9B%E8%B7%AF%E7%B7%9A%E6%AF%94%E8%BC%83%E3%80%81%E5%A4%A7%E7%B5%B1%E4%B8%80%E8%88%87%E5%BC%A6%E8%AB%96%E9%99%90%E5%88%B6.html">量子重力路線比較、大統一與弦論限制</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a></li><li><a href="../G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a><span class="rs">這個領域把形上學、認識論和心靈哲學的主張寫成可以逐條檢查的形式，再用證明和計算去檢查。</span></li></ul><p class="more">另有 4 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

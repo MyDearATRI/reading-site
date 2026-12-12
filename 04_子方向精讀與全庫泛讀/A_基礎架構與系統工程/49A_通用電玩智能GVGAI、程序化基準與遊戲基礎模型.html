@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>49A｜通用電玩智能GVGAI、程序化基準與遊戲基礎模型 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-4dba629a" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 基礎架構與系統工程</span>
+<article>
+
+<h1 id="49a通用電玩智能gvgai程序化基準與遊戲基礎模型">49A｜通用電玩智能GVGAI、程序化基準與遊戲基礎模型</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a>
+同領域子方向：<a class="wl" href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a> · <a class="wl" href="49C_%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A7%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E8%88%87%E7%90%86%E8%AB%96%E5%BC%8F%E8%A6%8F%E5%89%87%E6%AD%B8%E7%B4%8D.html">互動世界模型、上下文內強化學習與理論式規則歸納</a>
+跨領域關聯子方向：<a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> · <a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a> · <a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a> · <a class="wl" href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A512_%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94%E6%BC%94%E5%8C%96%E5%8D%9A%E5%BC%88%E3%80%81%E5%BD%A2%E5%BC%8F%E8%AA%9E%E6%84%8F%E8%AA%9E%E7%94%A8%E8%88%87%E7%A7%91%E5%AD%B8%E7%9F%A5%E8%AD%98%E6%B2%BB%E7%90%86.html">多智能體演化博弈、形式語意語用與科學知識治理</a>
+問題清單：<span class="wl-missing">全域問題清單 › 49 通用遊戲智能、即時元推理與互動世界模型</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>這個子方向收的是讓單一代理玩多款遊戲的工作，屬於 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a>。時間上從 2013 年 Dagstuhl 提出的 General Video Game Playing（GVGP）與 Video Game Description Language（VGDL）開始，經過 GVGAI 競賽和程序化生成基準（Procgen、NetHack Learning Environment、Crafter），到 2022 年以後的通用策略與遊戲基礎模型（Gato、VPT、SIMA、NitroGen、Gamer、ZETA）。最近的部分是評 LLM 與 VLM 的遊戲基準（BALROG、VideoGameBench、GameDojo、Generalist Gaming Agents）和遊戲資料的建構（Game2Player、GameRealm、GameScrub）。</p>
+</aside>
+<ul>
+<li>核心問題：一個代理要怎麼在沒見過的遊戲上玩得好，又要怎麼量它玩得好不好。這批論文在三件事上做了不同的選擇。第一是代理拿到什麼輸入：環境給的狀態與 forward model，或只有螢幕像素與文字指令。第二是訓練經驗從哪裡來：競賽遊戲集、程序化生成的關卡、無標註的遊戲影片，或由代理自己搭出來的可驗證環境。第三是用什麼指標代表通用性。</li>
+<li>直覺模型：把整件事想成一場不公布考題的考試。GVGAI 在參賽者提交控制器之後，才用其中一部分他們沒看過的遊戲來考，每個 game tick 只給毫秒級的時間決定動作。程序化生成基準把考題換成隨機生成的新關卡。2024 年以後的設定連環境提供的狀態也拿掉：SIMA 和 Generalist Gaming Agents 基準都只給螢幕畫面和文字指令，輸出是人類用的鍵盤滑鼠操作。</li>
+<li>分階段閱讀路線：第一階段讀 Levine et al.（2013）和 Ebner et al.（2013）的兩篇 Dagstuhl 章節，再讀 Pérez-Liébana et al.（2015）的第一屆競賽報告與 2019 年的 GVGAI 多軌框架，弄清楚競賽設定。第二階段讀 Procgen、NetHack Learning Environment、Crafter 三個程序化基準，搭配 Martínez‐Plumed 與 Hernández‐Orallo（2018）的基準分析指標。第三階段讀 VPT 和 Gato，接著讀 SIMA、NitroGen、Gamer、ZETA，看遊戲基礎模型怎麼從像素走到鍵鼠。第四階段讀 BALROG、VideoGameBench、GameDojo 和 Generalist Gaming Agents 基準，最後讀 Game2Player、GameRealm、GameScrub 三篇資料建構的工作。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;GVGP 構想與 VGDL (2013)&quot;] --&gt; B[&quot;GVGAI 競賽與多軌框架 (2014 至 2019)&quot;]
+    B --&gt; C[&quot;程序化生成基準 Procgen NLE Crafter (2020 至 2022)&quot;]
+    B --&gt; D[&quot;基準分析指標 difficulty discrimination ability generality (2018)&quot;]
+    C --&gt; E[&quot;通用策略與影片預訓練 Gato VPT (2022)&quot;]
+    C --&gt; F[&quot;LLM 遊戲代理 Voyager PokeLLMon (2023 至 2024)&quot;]
+    E --&gt; G[&quot;像素到鍵鼠的遊戲基礎模型 SIMA NitroGen Gamer ZETA (2024 至 2026)&quot;]
+    H[&quot;遊戲資料建構 Game2Player GameRealm GameScrub (2026)&quot;] --&gt; G
+    F --&gt; I[&quot;LLM 與 VLM 遊戲基準 BALROG VideoGameBench GameDojo GGA (2025 至 2026)&quot;]
+    G --&gt; I
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>GVGAI 的競賽設定：未見遊戲、毫秒級時間預算與 forward model</strong></p>
+<ul>
+<li>直覺理解：參賽者提交一個控制器，它要玩很多款遊戲，其中一些在提交時還不知道是什麼。針對單一遊戲寫的啟發式因此派不上用場，控制器得在遊玩過程中自己弄懂規則、計分方式和勝利條件。</li>
+<li>機制或核心表達式：Levine et al.（2013）的設定是每個 game tick 代理至少拿到當前世界狀態 <span class="math inline">s_t</span> 和可用動作集合，選一個動作 <span class="math inline">a_t</span>，環境再依其他代理的動作和遊戲物理更新狀態。賽道依兩件事來分：狀態的形式（frame buffer 或 object model），以及有沒有 forward model。有 forward model 時代理可以在決策前模擬 <span class="math inline">s_{t+1} = f(s_t, a_t)</span>，這是 Monte Carlo tree search 和 rolling horizon evolutionary algorithms 能用的前提。2014 年第一屆競賽的遊戲是隨機的即時情境，決定下一個動作的時間預算以毫秒計。遊戲本身用 VGDL 描述。Ebner et al.（2013）主張這個語言用來描述並編譯完整遊戲，不交給代理做自動推理，代理應該從互動中學到規則。</li>
+<li>能做到什麼，代價是什麼：這個設定讓不同搜尋方法能在同一批未見遊戲上比較。2016 年雙人賽道的結果是 MCTS 拿下總冠軍，rolling horizon evolutionary algorithms 緊跟在後。2015 年的冠軍（Joppen et al.）把 MCTS 和傳統啟發式搜尋合成一個代理，並學一個含近似轉移函數的知識庫。代價是代理依賴環境給的狀態，有 forward model 的賽道還依賴模擬器。SIMA 和 Generalist Gaming Agents 基準後來的設定沒有遊戲狀態 API，只給像素。</li>
+</ul>
+</li>
+<li>
+<p><strong>程序化生成：用未見的關卡量泛化</strong></p>
+<ul>
+<li>直覺理解：關卡由生成器隨機產生，測試時用的佈局和視覺素材是訓練時沒出現過的，所以測試分數反映的是策略在新關卡上的表現。</li>
+<li>機制或核心表達式：Procgen Benchmark 有 16 個程序化生成的 arcade 環境，設計目的是量 RL 策略的樣本效率，以及在未見關卡佈局與視覺素材上的分布外泛化。NetHack Learning Environment 是一個快速、程序化生成、隨機、長程的地城探索基準，有數百種實體類型和組合式的物品互動。Crafter 是開放世界的 2D 生存遊戲，用 22 個有語意的成就來評估廣度與深度探索、科技樹上的 credit assignment、記憶，以及跨程序化生成世界的泛化。</li>
+<li>能做到什麼，代價是什麼：一個環境內就能把訓練關卡和未見關卡分開，Crafter 還把能力拆成 22 個成就分別計分。BALROG 後來直接拿 Crafter、MiniHack、NetHack 等六個環境去評 LLM 與 VLM 代理。代價是這三個基準量的是同一款遊戲或同一組 arcade 環境內的跨關卡泛化。跨遊戲的泛化要回到 GVGAI 的未見遊戲，或是 Generalist Gaming Agents 基準的 32 款未見遊戲。</li>
+</ul>
+</li>
+<li>
+<p><strong>給無標註影片補上動作，以及之後的幾條資料路線</strong></p>
+<ul>
+<li>直覺理解：網路上的遊戲影片很多，但沒有按鍵記錄。VPT 先用一小份帶動作的資料訓練一個從畫面推回動作的模型，再用它給大量影片補上動作標籤。</li>
+<li>機制或核心表達式：逆動力學模型（IDM）的標準形式是由相鄰觀測估計中間的動作，<span class="math inline">p_{\mathrm{IDM}}(a_t \mid o_t, o_{t+1})</span>。VPT 在一小份有標註的承包商資料上訓練 IDM，用它給 70,000 小時的無標註 Minecraft 影片補上原生鍵盤滑鼠動作的偽標籤 <span class="math inline">\hat a_t</span>，再做 behavioral cloning（最小化 <span class="math inline">-\log \pi(\hat a_t \mid o_{\le t})</span>），之後可以用 RL 微調。NitroGen 的資料是 40,000 小時以上、涵蓋 1,000 多款遊戲的遊玩影片，影片上疊有控制器與動作軌跡。Game2Player 走另一條路：讓 Builder agent 改造既有的 web 遊戲並暴露內部狀態，定義帶有進度量測和成功檢查的任務，再由 Coding Player 和 VLM Player 去玩，收集可驗證的軌跡。</li>
+<li>能做到什麼，代價是什麼：VPT 把可用資料從承包商標註的小資料集擴到七萬小時。代價是動作標籤是推斷出來的。Game2Player 的 abstract 指出既有資料的三個限制：收集人類遊玩資料成本高，從影片學需要推斷缺少的動作，資料集涵蓋的遊戲有限而且常常沒有明確任務或可驗證的結果。影片畫面本身也要處理，GameScrub 做的是把 HUD 從遊玩影片裡去掉，讓影片能用來學場景動態。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>輸入的差別決定能用的方法</strong>：GVGAI 有 forward model 的賽道，和 SIMA 或 Generalist Gaming Agents 基準的設定相比，代理手上的資訊差在哪裡，這對可用的方法有什麼影響。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>GVGP 的設定裡，代理每個 tick 會拿到當前世界狀態和可用動作，有些賽道還提供 forward model，可以在毫秒級的預算內模擬後果，所以 MCTS 和 rolling horizon evolutionary algorithms 這類統計規劃方法能直接用。SIMA 只用螢幕像素和自然語言指令，輸出對應到人類的鍵盤滑鼠操作，沒有遊戲狀態 API。Generalist Gaming Agents 基準同樣是原始像素加簡短文字指令到鍵鼠動作，另外加上每款遊戲 10 分鐘不暫停的 wall-clock 時間和單一 GPU 離線的限制。沒有 forward model 就不能直接展開搜尋樹，代理要嘛自己學一個近似的轉移模型（Joppen et al. 的知識庫裡就有近似轉移函數），要嘛直接學從畫面到動作的策略。</p>
+</details>
+<ol start="2">
+<li><strong>generality 和平均分數的差別</strong>：Martínez‐Plumed 與 Hernández‐Orallo（2018）在 ability 之外另外定義 generality，它多看了什麼。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>這篇論文把指標分成兩側。題目側是 difficulty 和 discrimination，系統側是 ability 和 generality，前三個改自 item response theory 的心理計量模型。generality 是新定義的指標，看一個代理是不是穩定地在簡單題表現好、在難題表現差。所以它看的是成績隨題目難度的分布是否規律，ability 則是整體水準。兩個整體水準相近的代理，一個只在難題失手，另一個在簡單題和難題上都時好時壞，generality 會不同。作者用 Arcade Learning Environment 和 GVGAI 競賽的結果示範這些指標。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>即時回應和長程推理怎麼兼顧</strong>：幾個基準都把延遲當成量測對象。VideoGameBench 在 20 款 Game Boy 與 MS-DOS 遊戲上比較即時模式和回合制模式，量化即時推論延遲造成的瓶頸。GameDojo 專門量不暫停環境裡的即時回應、感覺運動精度和策略調整。Generalist Gaming Agents 基準報告 reasoning 與 latency 之間有倒 U 型的取捨，人類基線是 0.701。模型這一側的回應是分層：Gamer 把高層的長程目標規劃和低延遲的動作執行接在一起，ZETA 用雙系統架構把快速反應控制（System 1）和長程推理與記憶管理（System 2）分開。從這批 abstract 看，ZETA 的結果是 Grand Theft Auto V 的 20 小時主線，以及在 Grand Theft Auto VI 上的跨遊戲表現。分層架構在一批未見遊戲上能不能把倒 U 型的取捨往外推，這些 abstract 沒有回答。</li>
+<li><strong>通用性該用什麼量</strong>：各篇用的尺不一樣。GVGAI 用提交時未知的遊戲，2016 年雙人賽道的報告認為結果支持這個競賽系統能評估通用性。Martínez‐Plumed 與 Hernández‐Orallo（2018）把 generality 從 ability 分出來單獨定義。Procgen 量的是跨關卡的分布外泛化。BALROG 跨六個環境評 LLM 與 VLM，指出視覺到動作的 grounding 有嚴重缺陷。Generalist Gaming Agents 基準用 32 款未見的瀏覽器遊戲對照人類基線。另一方面，Voyager（Minecraft）、PokeLLMon（Pokemon 對戰）和 ZETA（GTA 系列）的主要結果都在單一遊戲或單一系列上。單一遊戲裡的強表現和跨未見遊戲的表現之間怎麼換算，從這批論文看不到共同的指標。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>未見測試題與題目側指標（<a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a>）</strong>：GVGAI 有部分遊戲在提交時參賽者還不知道，Procgen 用未見的關卡佈局，Game2Player 保留 50 款遊戲當 PlayerBench，三者處理的都是測試內容不能事先被看到這件事。Martínez‐Plumed 與 Hernández‐Orallo（2018）從 item response theory 借來 difficulty 和 discrimination 兩個題目側指標，並給出在其他 AI 基準和競賽上估計與解讀的準則，可以直接套到遊戲以外的基準。</li>
+<li><strong>把策略寫成程式碼（<a class="wl" href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a>）</strong>：Voyager 的技能庫存的是可執行的程式碼，靠環境回饋、執行錯誤和自我驗證來迭代修改。Chirra et al.（2026）讓 coding agents 把策略生成為程式碼，只用 self-play 的回饋改進，在 Overcooked V2 和 Yokai 上達到作者報告的 state-of-the-art。Game2Player 的 Builder agent 和 GameAnything 的 coding agents 則把同一套工具用在改遊戲和建環境上。遊戲在這裡提供的是可以自動執行、有明確回饋的測試環境。</li>
+<li><strong>像素到鍵鼠的策略與遊戲原生的監督訊號（<a class="wl" href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a>）</strong>：Gato 用同一個 transformer 策略處理 Atari、DM Lab、Meta-World、真實機械手臂和多模態對話。Gamer 定位為 vision-language-action 基礎模型，SIMA 把像素和語言指令對應到鍵盤滑鼠。這些和機器人 VLA 是同一種輸入輸出形式，差別在動作空間是鍵鼠。資料面也有同樣的對應：GameRealm 從遊戲取出 metric depth、相機參數、同步音訊、控制輸入和 3D 點軌跡，拿來訓練視覺基礎模型，abstract 報告在視覺生成與幾何學習上都有幫助。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-general-video-game-playing2013">1. General Video Game Playing（2013）</h4>
+<ul>
+<li>作者與出處：John Levine, Clare Bates Congdon, Marc Ebner, Graham Kendall, Simon Mark Lucas, Risto P Miikkulainen, Tom Schaul, Tommy Thompson · <em>DROPS (Schloss Dagstuhl)</em></li>
+<li>核心問題：General Game Playing 用宣告式的邏輯描述遊戲（通常是回合制棋盤遊戲），讓 AI 自己想出怎麼玩、怎麼贏。這個想法能不能延伸到電玩，讓代理去玩沒見過的電玩。</li>
+<li>關鍵做法：定義 GVGP 的設定。每個 game tick 代理至少拿到當前世界狀態和可用動作，決定一個動作後狀態更新。提議以類似 Atari 2600 的 arcade 遊戲為起點辦競賽，賽道依狀態形式（frame buffer 或 object model）和有沒有 forward model 來分。提議擴充既有的 Physical Travelling Salesman 軟體當框架，並發展 VGDL 來簡潔地描述遊戲。</li>
+<li>跨領域啟發：abstract 把這個競賽看成 deliberative search、machine learning 和把既有知識遷移到新領域這幾方面的挑戰。賽道的兩個分法可以拿來對照後來只給像素的設定，例如 <a class="wl" href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a> 處理的像素到鍵鼠控制。</li>
+<li>連結：<a href="zotero://select/library/items/QVQZV286" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4230/dfu.vol6.12191.77" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-the-2014-general-video-game-playing-competition2015">2. The 2014 General Video Game Playing Competition（2015）</h4>
+<ul>
+<li>作者與出處：Diego Pérez-Liébana, Spyridon Samothrakis, Julian Togelius, Tom Schaul, Simon Mark Lucas, Adrien Couëtoux, Jerry Lee, Chong-U Lim, Tommy Thompson · <em>IEEE Transactions on Computational Intelligence and AI in Games</em></li>
+<li>核心問題：怎麼辦一場比賽，讓單一代理玩很多款遊戲，其中一些在提交時參賽者還不知道，藉此把依賴特定遊戲的啟發式限制到很少。</li>
+<li>關鍵做法：報告 2014 年在 IEEE Conference on Computational Intelligence and Games 舉辦的第一屆競賽，內容包括框架、規則、遊戲、控制器與結果。遊戲是隨機的即時情境，決定下一個動作的時間預算以毫秒計，勝利條件、計分機制、sprite 類型和可用動作各不相同，代理要自己發現每款遊戲的機制。論文描述全部參賽控制器，其中四個由原作者詳述（含冠軍與亞軍），分析各種方法的表現，並提出未來的賽道。</li>
+<li>跨領域啟發：abstract 把這個測試看成 general AI 的一種近似。用提交時未知的遊戲來測，和 <a class="wl" href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a> 關心的測試內容保密是同一個設計考量。</li>
+<li>連結：<a href="zotero://select/library/items/HIDQAF9D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/tciaig.2015.2402393" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-dual-indicators-to-analyze-ai-benchmarks-difficulty-discrimination-ability-and-generality2018">3. Dual Indicators to Analyze AI Benchmarks: Difficulty, Discrimination, Ability, and Generality（2018）</h4>
+<ul>
+<li>作者與出處：Fernando Martínez‐Plumed, José Hernández‐Orallo · <em>IEEE Transactions on Games</em></li>
+<li>核心問題：AI 基準的結果要怎麼分析得更細，把題目這一側的性質和系統這一側的性質分開來看。</li>
+<li>關鍵做法：題目側提出 difficulty 和 discrimination，系統側提出 ability 和 generality。前三個改自 item response theory 的心理計量模型。generality 是新定義的指標，評估代理是否穩定地在簡單題表現好、在難題表現差。作者用 Arcade Learning Environment（Atari 2600 遊戲）和 GVGAI 競賽兩個基準示範，並給出在其他基準和競賽上估計與解讀這些指標的準則。</li>
+<li>跨領域啟發：把心理計量的題目反應模型搬到 AI 評測，屬於 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a> 的方法，不限於遊戲。</li>
+<li>連結：<a href="zotero://select/library/items/CRPIQXMP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1811.08186" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-leveraging-procedural-generation-to-benchmark-reinforcement-learning2020">4. Leveraging Procedural Generation to Benchmark Reinforcement Learning（2020）</h4>
+<ul>
+<li>作者與出處：Karl Cobbe, Christopher Hesse, Jacob Hilton, John Schulman · <em>ICML 2020</em></li>
+<li>核心問題：怎麼量 RL 策略的樣本效率，以及它在未見關卡佈局與視覺素材上的分布外泛化。</li>
+<li>關鍵做法：提出 Procgen Benchmark，包含 16 個程序化生成的 arcade 環境，用未見的關卡佈局和視覺素材來測策略。</li>
+<li>跨領域啟發：給 <a class="wl" href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a> 裡的 RL 演算法一個同時看樣本效率和泛化的測試平台。</li>
+<li>連結：<a href="zotero://select/library/items/322VEXNB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1912.01588" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-video-pretraining-vpt-learning-to-act-by-watching-unlabeled-online-videos2022">5. Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos（2022）</h4>
+<ul>
+<li>作者與出處：Bowen Baker, Ilge Akkaya, Peter Zhokov, Joost Huizinga, Jie Tang, Adrien Ecoffet, Brandon Houghton, Raul Sampedro, Jeff Clune · <em>NeurIPS 2022</em></li>
+<li>核心問題：網路上有大量沒有動作標註的遊戲影片，怎麼用它們學會操作。</li>
+<li>關鍵做法：先在一小份有標註的承包商資料上訓練 inverse dynamics model（IDM），再用 IDM 給 70,000 小時的無標註 Minecraft 影片補上原生鍵盤滑鼠動作的偽標籤。用這些資料做 behavioral cloning 得到基礎模型，之後可以用 RL 微調。</li>
+<li>跨領域啟發：後面兩篇處理同一個缺動作的問題，做法不同。NitroGen 用的影片帶有疊在畫面上的控制器與動作軌跡，Game2Player 改成自己建環境來收集帶動作的軌跡。</li>
+<li>連結：<a href="zotero://select/library/items/TMTXGIAR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2206.11795" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-voyager-an-open-ended-embodied-agent-with-large-language-models2023">6. Voyager: An Open-Ended Embodied Agent with Large Language Models（2023）</h4>
+<ul>
+<li>作者與出處：Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, Anima Anandkumar · <em>arXiv</em></li>
+<li>核心問題：能不能讓 LLM 驅動的代理在 Minecraft 裡不靠人介入，持續探索、累積技能並做出新發現。作者稱 Voyager 是第一個這樣的 LLM 驅動具身終身學習代理。</li>
+<li>關鍵做法：三個元件。自動課程以探索最大化為目標。技能庫存的是可執行的程式碼，持續增長，用來儲存和取回複雜行為。迭代提示機制把環境回饋、執行錯誤和自我驗證納入，用來改進程式。Voyager 以黑箱查詢的方式使用 GPT-4，不微調模型參數。abstract 報告它取得的獨特物品數是先前 SOTA 的 3.3 倍，移動距離是 2.3 倍，解鎖科技樹關鍵節點的速度最高快 15.3 倍，學到的技能庫能帶到新的 Minecraft 世界從頭解新任務。</li>
+<li>跨領域啟發：自動課程對應 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07C_%E5%85%A7%E5%9C%A8%E5%8B%95%E6%A9%9F%E5%A5%BD%E5%A5%87%E5%BF%83%E3%80%81%E8%AA%B2%E7%A8%8B%E5%AD%B8%E7%BF%92%E8%88%87%E9%96%8B%E6%94%BE%E5%BC%8F%E6%BC%94%E5%8C%96Open-Endedness.html">內在動機好奇心、課程學習與開放式演化Open-Endedness</a> 的課程學習。把技能存成可組合的程式碼，則和 <a class="wl" href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a> 的程式碼代理是同一種做法。</li>
+<li>連結：<a href="zotero://select/library/items/AQD2EWV6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2305.16291" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-game2player-scaling-gameplay-experience-for-visual-agents-through-environment-player-co-development2026">7. Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development（2026）</h4>
+<ul>
+<li>作者與出處：Xirui Jiang, Yuxi Chen, Rui Yang, Feng Luo, Pengcheng Wang, Bingxuan Li, Zihao Zhao, Yushan Li, Han Wang, Manling Li, Yang Zhang, Shiyu Chang, Tong Zhang, Huan Zhang · <em>arXiv</em></li>
+<li>核心問題：收集人類遊玩資料成本高，從遊戲影片學又要推斷缺少的動作。既有資料集涵蓋的遊戲有限，常常沒有明確的任務或可驗證的結果。</li>
+<li>關鍵做法：讓環境和玩家一起發展。Builder agent 改造既有的 web 遊戲，暴露內部狀態，並定義帶有 state-based 進度量測和成功檢查的任務。Coding Player 和 VLM Player 去嘗試這些任務，把遇到的問題回報給 Builder 修復，所以遊玩同時是環境驗證和訓練資料收集。成果是 568 款驗證過的 web 遊戲、3,436 個任務、15.7K 條軌跡（307 小時），其中保留 50 款遊戲作為基準 PlayerBench。訓練時用 progress-weighted SFT，給推進任務進度的步驟較高的權重。Game2Player-9B 在 PlayerBench 的 progress 從 14.3% 升到 31.2%，在外部的 GameWorld 基準從 30.0% 升到 53.1%。</li>
+<li>跨領域啟發：用 coding agent 建環境、用環境內部狀態當驗證依據，這套流程和 <a class="wl" href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a> 的自動化軟體工程相通。</li>
+<li>連結：<a href="zotero://select/library/items/EZPH5JNK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.24154" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-evaluating-real-time-generalist-gaming-agents-across-a-massive-number-of-games2026">8. Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games（2026）</h4>
+<ul>
+<li>作者與出處：Benedikt Schink, Matin Urdu, Arian Urdu, Wayne Chi, Stephanie Milani, Chengshuai Shi, Fei Fang, Chi Jin, Karthik Narasimhan, Kiran Vodrahalli, Seth Karten · <em>Generalist Gaming Agents Benchmark &amp; Kaggle / Google DeepMind Competition</em></li>
+<li>核心問題：在即時、不暫停的條件下，一個代理依序面對多款沒見過的遊戲時表現如何。</li>
+<li>關鍵做法：依序在 32 款未見的即時瀏覽器遊戲上評測，遊戲涵蓋超過 10 種類型，每款有 10 分鐘不暫停的 wall-clock 時間。輸入是原始像素和簡短的文字指令，輸出是鍵盤滑鼠動作，運算限制是單一 GPU、離線。結果顯示 reasoning 與 latency 之間有倒 U 型的取捨，對照的人類基線是 0.701。</li>
+<li>跨領域啟發：這個基準把推理延遲直接算進成績，延遲預算怎麼分配是 <a class="wl" href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a> 的主題。</li>
+<li>連結：<a href="zotero://select/library/items/X5BWFGP9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://generalistgaming.org/competition/" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-32-篇">G5｜本子方向全量文獻泛讀清單（共 32 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 32 篇文獻依年份列出（開放存取 PDF 29 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<ul>
+<li><strong>2013｜General Video Game Playing</strong>，John Levine et al.（<em>DROPS (Schloss Dagstuhl)</em>）：把 General Game Playing 延伸到電玩，提出 GVGP 的設定、依狀態形式與 forward model 分軌的競賽構想，以及發展 VGDL 的需求。<a href="zotero://select/library/items/QVQZV286" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4230/dfu.vol6.12191.77" rel="noopener">官方連結</a></li>
+<li><strong>2013｜Towards a Video Game Description Language</strong>，Marc Ebner et al.（<em>DROPS (Schloss Dagstuhl)</em>）：提出 VGDL 的需求與初步語意設計，主張語言用來描述並編譯完整遊戲、不交給代理做自動推理，並用 Space Invaders、Lunar Lander、Frogger 試寫。<a href="zotero://select/library/items/4JWBQKQQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4230/dfu.vol6.12191.85" rel="noopener">官方連結</a></li>
+<li><strong>2014｜A Neuroevolution Approach to General Atari Game Playing</strong>，Matthew Hausknecht et al.（<em>IEEE Transactions on Computational Intelligence and AI in Games</em>）：在 61 款 Atari 遊戲上比較四種 neuroevolution 演算法配三種狀態表示，direct encoding 在精簡表示上最好，HyperNEAT 能擴到原始畫面。<a href="zotero://select/library/items/5365HB5I" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/tciaig.2013.2294713" rel="noopener">官方連結</a></li>
+<li><strong>2015｜The 2014 General Video Game Playing Competition</strong>，Diego Pérez-Liébana et al.（<em>IEEE Transactions on Computational Intelligence and AI in Games</em>）：第一屆 GVGP 競賽的框架、規則、遊戲、參賽控制器與結果，遊戲是毫秒級時間預算的隨機即時情境，部分遊戲在提交時未公開。<a href="zotero://select/library/items/HIDQAF9D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/tciaig.2015.2402393" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Informed Hybrid Game Tree Search for General Video Game Playing</strong>，Tobias Joppen et al.（<em>IEEE Transactions on Games</em>）：把 MCTS 和傳統啟發式搜尋合成一個代理，依對遊戲動態的觀察選策略，並學一個含近似轉移函數的知識庫，是 2015 年競賽的冠軍。<a href="zotero://select/library/items/I5Q9RVBN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/tciaig.2017.2722235" rel="noopener">官方連結</a></li>
+<li><strong>2017｜The 2016 Two-Player GVGAI Competition</strong>，Raluca D. Gaina et al.（<em>IEEE Transactions on Games</em>）：第一屆雙人 GVGAI 競賽的設定與結果，涵蓋競爭與合作環境，MCTS 拿下總冠軍，rolling horizon evolutionary algorithms 緊跟在後。<a href="zotero://select/library/items/UIUUD42C" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/tciaig.2017.2771241" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Dual Indicators to Analyze AI Benchmarks: Difficulty, Discrimination, Ability, and Generality</strong>，Fernando Martínez‐Plumed et al.（<em>IEEE Transactions on Games</em>）：用改自 item response theory 的 difficulty、discrimination、ability 加上新定義的 generality 分析 AI 基準，以 Atari 和 GVGAI 競賽示範。<a href="zotero://select/library/items/CRPIQXMP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1811.08186" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Automated Video Game Testing Using Synthetic and Humanlike Agents</strong>，Sinan Ariyurek et al.（<em>IEEE Transactions on Games</em>）：用由 Sarsa 與 MCTS 衍生、以找缺陷為目標的 tester agents 自動測試遊戲，humanlike 代理的測試目標由 MGP-IRL 從人類測試者軌跡抽取，實驗建在 GVG-AI 框架上。<a href="zotero://select/library/items/5H9STZD4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1906.00317" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Efficient Evolutionary Methods for Game Agent Optimisation: Model-Based is Best</strong>，Simon Mark Lucas et al.（<em>arXiv</em>）：提出一個簡單快速、動作空間固定的 Planet Wars 變體，當作統計規劃代理和含雜訊超參數最佳化的測試平台，比較 N-Tuple Bandit Evolutionary Algorithm 與 SMAC 等最佳化器。<a href="zotero://select/library/items/QW7V5WVN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1901.00723" rel="noopener">官方連結</a></li>
+<li><strong>2019｜General Video Game AI: A Multitrack Framework for Evaluating Agents, Games, and Content Generation Algorithms</strong>，Diego Pérez-Liébana et al.（<em>IEEE Transactions on Games</em>）：建立 GVGAI 框架與 VGDL，在一百多款未見的 arcade 遊戲上、每 tick 毫秒級預算下評估規劃、學習與程序化生成演算法。<a href="zotero://select/library/items/K7FFBXC4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1802.10363" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Leveraging Procedural Generation to Benchmark Reinforcement Learning</strong>，Karl Cobbe et al.（<em>ICML 2020</em>）：提出 Procgen Benchmark，用 16 個程序化生成的 arcade 環境量 RL 策略的樣本效率和在未見關卡與視覺素材上的分布外泛化。<a href="zotero://select/library/items/322VEXNB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1912.01588" rel="noopener">官方連結</a></li>
+<li><strong>2020｜The NetHack Learning Environment</strong>，Heinrich Küttler et al.（<em>NeurIPS 2020</em>）：提出 NLE，一個快速、程序化生成、隨機、長程的地城探索基準，有數百種實體類型和組合式的物品互動。<a href="zotero://select/library/items/7FPV5EP7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2006.13760" rel="noopener">官方連結</a></li>
+<li><strong>2022｜A Generalist Agent</strong>，Scott Reed et al.（<em>Transactions on Machine Learning Research (TMLR)</em>）：提出 Gato，單一個多模態、多任務、多 embodiment 的 transformer 策略，把 Atari、DM Lab、Meta-World、真實機械手臂和多模態對話序列化後一起處理。<a href="zotero://select/library/items/P8J29SGF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2205.06175" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Benchmarking the Spectrum of Agent Capabilities</strong>，Danijar Hafner（<em>ICLR 2022</em>）：提出 Crafter，一個開放世界 2D 生存遊戲，用 22 個有語意的成就評估探索、科技樹 credit assignment、記憶和跨程序化生成世界的泛化。<a href="zotero://select/library/items/SEJZI4C5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2109.06780" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos</strong>，Bowen Baker et al.（<em>NeurIPS 2022</em>）：用小量標註資料訓練 IDM，給 70,000 小時無標註 Minecraft 影片補上鍵鼠動作偽標籤，再做 behavioral cloning 和 RL 微調。<a href="zotero://select/library/items/TMTXGIAR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2206.11795" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Voyager: An Open-Ended Embodied Agent with Large Language Models</strong>，Guanzhi Wang et al.（<em>arXiv</em>）：在 Minecraft 裡以自動課程、可執行程式碼的技能庫和迭代提示機制組成 LLM 代理，以黑箱方式查詢 GPT-4，不微調參數。<a href="zotero://select/library/items/AQD2EWV6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2305.16291" rel="noopener">官方連結</a></li>
+<li><strong>2024｜PokeLLMon: A Human-Parity Agent for Pokemon Battles with Large Language Models</strong>，Sihao Hu et al.（<em>arXiv</em>）：用 in-context reinforcement learning、知識增強生成和一致性動作生成做 Pokemon 對戰代理，作者稱它是第一個在戰術對戰遊戲達到人類水準的 LLM 代理，Ladder 勝率 49%，邀請賽勝率 56%。<a href="zotero://select/library/items/5HH5VZ3P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2402.01118" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Scaling Instructable Agents Across Many Simulated Worlds</strong>，SIMA Team et al.（<em>arXiv (Google DeepMind)</em>）：在多款商業 3D 遊戲上訓練 SIMA，只用螢幕像素和自然語言指令，輸出對應到人類的鍵盤滑鼠操作，不用遊戲狀態 API。<a href="zotero://select/library/items/6284ZHWS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2404.10179" rel="noopener">官方連結</a></li>
+<li><strong>2025｜BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games</strong>，Davide Paglieri et al.（<em>ICLR 2025</em>）：在 BabyAI、Crafter、TextWorld、Baba Is You、MiniHack、NetHack 上評 LLM 與 VLM 代理的長程空間與策略推理，指出視覺到動作的 grounding 有嚴重缺陷。<a href="zotero://select/library/items/RJHJGZSJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2411.13543" rel="noopener">官方連結</a></li>
+<li><strong>2025｜Multi-Step Reasoning with Large Language Models, a Survey</strong>，Aske Plaat et al.（<em>ACM Computing Surveys</em>）：LLM 多步推理的綜述，提出一個依生成、評估、控制推理步驟來分的分類法，回顧從 Chain-of-thought 到邏輯、組合遊戲與機器人任務的進展。<a href="zotero://select/library/items/BW8CTD8R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2407.11511" rel="noopener">官方連結</a></li>
+<li><strong>2025｜VideoGameBench: Can Vision-Language Models complete popular video games?</strong>，Alex L. Zhang et al.（<em>arXiv 2025</em>）：讓前沿 VLM 直接從畫面和控制器輸入玩 20 款 Game Boy 與 MS-DOS 遊戲，對照回合制模式量化即時推論延遲的瓶頸。<a href="zotero://select/library/items/2AVGKJD4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2505.18134" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Coding Agents Are Zero-Shot Coordinators</strong>，Shashank Reddy Chirra et al.（<em>arXiv</em>）：研究 zero-shot coordination，讓 coding agents 把策略生成為程式碼並只用 self-play 回饋改進，在 Overcooked V2 和 Yokai 上取得作者報告的 state-of-the-art，並在 Hanabi 加入以自然語言給定的共同慣例。<a href="zotero://select/library/items/4C8DINDP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.37528" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Do LLM Agents Still Need to Be Told How to Self-Improve?</strong>，Shobhita Sundaram et al.（<em>arXiv</em>）：以遊戲為測試場，給凍結的 LLM 代理運算預算和收集經驗、更新文字文件的工具，不規定外部迴圈，發現能力夠的模型會自行改進，學到的文字產物能遷移到外部基準。<a href="zotero://select/library/items/8N4S59N6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.23219" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games</strong>，Benedikt Schink et al.（<em>Generalist Gaming Agents Benchmark &amp; Kaggle / Google DeepMind Competition</em>）：依序在 32 款未見的即時瀏覽器遊戲上，以像素加文字指令到鍵鼠動作、單一 GPU 離線的條件評測代理，報告倒 U 型的 reasoning-latency 取捨和 0.701 的人類基線。<a href="zotero://select/library/items/X5BWFGP9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://generalistgaming.org/competition/" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development</strong>，Xirui Jiang et al.（<em>arXiv</em>）：由 Builder agent 改造 web 遊戲並定義可驗證任務，Coding Player 與 VLM Player 遊玩並回報問題，建出 568 款遊戲、3,436 個任務和 15.7K 條軌跡，並保留 50 款作為 PlayerBench。<a href="zotero://select/library/items/EZPH5JNK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.24154" rel="noopener">官方連結</a></li>
+<li><strong>2026｜GameAnything: From Any Inspirations to Playable Game Worlds</strong>，Wenyi Wu et al.（<em>arXiv</em>）：一個做遊戲開發的開源代理平台，把多模態的靈感素材轉成既有遊戲的可玩擴充，結合 coding agents 和獨立的 playtesting critic，並提出 GameAnything-Bench 評九種 coding agent 配置。<a href="zotero://select/library/items/BN5FJXQH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.29238" rel="noopener">官方連結</a></li>
+<li><strong>2026｜GameDojo: Benchmarking Real-Time Interactive Agents in Video Games</strong>，Kuan Zhang et al.（<em>arXiv 2026</em>）：提出 GameDojo 評測套件，在不暫停的遊戲環境裡量多模態代理的即時回應、感覺運動精度和策略調整。<a href="zotero://select/library/items/VKKA5AF7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.30771" rel="noopener">官方連結</a></li>
+<li><strong>2026｜GameRealm: Grounding Visual Learning in Interactive Games</strong>，Weiguang Zhao et al.（<em>arXiv</em>）：一個給視覺基礎模型用的遊戲資料集，超過 1.2 億張 RGB 影格和 1,000 小時遊玩畫面，附 metric depth、相機參數、同步音訊、控制輸入和 3D 點軌跡等遊戲原生標註。<a href="zotero://select/library/items/W3JDEGGH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.23140" rel="noopener">官方連結</a></li>
+<li><strong>2026｜GameScrub: Learning HUD Removal from Real Gameplay with Recovered Targets</strong>，Mohammad Areeb Qazi et al.（<em>arXiv</em>）：用預訓練的影片擴散模型對真實遊玩錄影的 HUD 區域做 inpainting，得到偽乾淨目標來訓練 HUD 移除模型，在 Game2World 基準上移除 90.06% 的標註 HUD 元素。<a href="zotero://select/library/items/KHQMBVM9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.27547" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent</strong>，Run Luo et al.（<em>arXiv 2026</em>）：提出 Gamer，一個通用的 vision-language-action 基礎模型，把高層的長程目標規劃和低延遲的即時動作執行接在一起，用在多款商業與開放式遊戲。<a href="zotero://select/library/items/MAA8VRUZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.18397" rel="noopener">官方連結</a></li>
+<li><strong>2026｜NitroGen: An Open Foundation Model for Generalist Gaming Agents</strong>，Loïc Magne et al.（<em>arXiv 2026</em>）：釋出開放的 vision-action 基礎模型 NitroGen，訓練資料是 40,000 小時以上、1,000 多款遊戲的遊玩影片，影片上疊有控制器與動作軌跡，支援 zero-shot 和微調後的遊戲控制。<a href="zotero://select/library/items/ZNS9PTS3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2601.02427" rel="noopener">官方連結</a></li>
+<li><strong>2026｜ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent</strong>，Jiahao Lu et al.（<em>arXiv</em>）：以自訓的 VLM 和雙系統架構（System 1 快速反應控制、System 2 長程推理與記憶管理）做 AAA 遊戲代理，加上處理歷史壓縮造成 KV cache 不一致的雙路徑推論，完成 Grand Theft Auto V 的 20 小時主線。<a href="zotero://select/library/items/348ZMUC9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2611.36517" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-4dba629a">在地圖上查看</a><div class="rg"><h3>相關<span class="n">9</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/49_%E9%80%9A%E7%94%A8%E9%81%8A%E6%88%B2%E6%99%BA%E8%83%BD%E3%80%81%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E8%88%87%E4%BA%92%E5%8B%95%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">通用遊戲智能、即時元推理與互動世界模型</a><span class="rs">這個領域研究一個代理怎麼只看螢幕像素和短指令，用鍵盤滑鼠去玩沒見過的即時遊戲。</span></li><li><a href="17C_%E5%8B%95%E6%85%8B%E5%9F%BA%E6%BA%96%E8%A9%95%E6%B8%AC%E3%80%81%E8%B3%87%E6%96%99%E6%B1%A1%E6%9F%93%E6%AA%A2%E6%B8%AC%E8%88%87LLM%E8%A3%81%E5%88%A4%E5%81%8F%E8%AA%A4.html">動態基準評測、資料污染檢測與LLM裁判偏誤</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/17_%E8%A9%95%E4%BC%B0%E8%88%87%E8%B3%87%E6%96%99.html">評估與資料（資料去重與配比最佳化、合成教科書、污染解剖與動態基準評測）</a><span class="rs">如果把模型架構比成引擎，預訓練資料配比就是決定基礎模型能力邊界的數位 DNA，基準評測則是儀表板，少了它就只能在古德哈特定律的迷霧裡盲飛。</span></li><li><a href="10D_%E5%B7%A5%E5%85%B7%E8%AA%BF%E7%94%A8%E3%80%81%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%9C%96%E8%AD%9C%E8%88%87%E8%87%AA%E4%B8%BBSWE%E6%99%BA%E8%83%BD%E9%AB%94%E7%B3%BB%E7%B5%B1.html">工具調用、程式碼圖譜與自主SWE智能體系統</a></li><li><a href="18C_%E5%85%B7%E8%BA%AB%E8%A6%96%E8%A6%BA%E8%AA%9E%E8%A8%80%E5%8B%95%E4%BD%9CVLA%E8%88%87%E6%93%B4%E6%95%A3Transformer%E5%A4%9A%E6%A8%A1%E6%85%8B%E7%94%9F%E6%88%90.html">具身視覺語言動作VLA與擴散Transformer多模態生成</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/18_RL%E8%88%87%E5%A4%9A%E6%A8%A1%E6%85%8B.html">RL與多模態</a><span class="rs">這個領域把看懂物理世界（多模態感知）和在世界中行動並承擔後果（序貫強化學習）合成一個閉環智能體。</span></li><li><a href="49B_%E5%8D%B3%E6%99%82%E5%85%83%E6%8E%A8%E7%90%86%E3%80%81%E6%9C%89%E9%99%90%E6%9C%80%E5%84%AA%E8%88%87%E5%83%8F%E7%B4%A0%E5%88%B0%E9%8D%B5%E9%BC%A0%E7%9A%84%E5%8D%B3%E6%99%82%E9%96%89%E7%92%B0%E6%8E%A7%E5%88%B6.html">即時元推理、有限最優與像素到鍵鼠的即時閉環控制</a></li><li><a href="18A_%E5%BC%B7%E5%8C%96%E5%AD%B8%E7%BF%92%E7%AD%96%E7%95%A5%E6%9C%80%E4%BD%B3%E5%8C%96%E3%80%81%E9%9B%A2%E7%B7%9ARL%E8%88%87%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html">強化學習策略最佳化、離線RL與世界模型</a></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/07C_%E5%85%A7%E5%9C%A8%E5%8B%95%E6%A9%9F%E5%A5%BD%E5%A5%87%E5%BF%83%E3%80%81%E8%AA%B2%E7%A8%8B%E5%AD%B8%E7%BF%92%E8%88%87%E9%96%8B%E6%94%BE%E5%BC%8F%E6%BC%94%E5%8C%96Open-Endedness.html">內在動機好奇心、課程學習與開放式演化Open-Endedness</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

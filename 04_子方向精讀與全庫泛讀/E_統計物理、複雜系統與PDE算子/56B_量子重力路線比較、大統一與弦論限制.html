@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>56B｜量子重力路線比較、大統一與弦論限制 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-a318cf2d" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 統計物理、複雜系統與PDE算子</span>
+<article>
+
+<h1 id="56b量子重力路線比較大統一與弦論限制">56B｜量子重力路線比較、大統一與弦論限制</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a>
+同領域子方向：<a class="wl" href="56A_%E5%85%A8%E5%83%8F%E5%B0%8D%E5%81%B6%E3%80%81%E7%B3%BE%E7%BA%8F%E8%88%87%E6%99%82%E7%A9%BA%E6%B9%A7%E7%8F%BE%E3%80%81%E9%BB%91%E6%B4%9E%E8%B3%87%E8%A8%8A.html">全像對偶、糾纏與時空湧現、黑洞資訊</a> · <a class="wl" href="56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a>
+跨領域關聯子方向：<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30C_%E5%85%A7%E8%81%9A%E7%84%A1%E7%AA%AETopos%E3%80%81%E5%BE%AE%E5%88%86%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%AB%98%E9%9A%8E%E8%A6%8F%E7%AF%84%E5%A0%B4%E5%B9%BE%E4%BD%95.html">內聚無窮Topos、微分上同調與高階規範場幾何</a> · <a class="wl" href="34A_%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3%E8%AD%9C%E7%90%86%E8%AB%96%E3%80%81Wigner%E5%8D%8A%E5%9C%93%E5%BE%8B%E3%80%81Marchenko-Pastur%E8%88%87%E8%87%AA%E7%94%B1%E6%A9%9F%E7%8E%87.html">隨機矩陣譜理論、Wigner半圓律、Marchenko-Pastur與自由機率</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A507_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E3%80%81%E5%90%8C%E5%80%AB%E9%A1%9E%E5%9E%8B%E8%AB%96%E8%88%87%E5%87%9D%E8%81%9A%E5%90%88%E6%88%90%E5%B9%BE%E4%BD%95.html">高階範疇、同倫類型論與凝聚合成幾何</a>
+問題清單：<span class="wl-missing">全域問題清單 › 56 統一物理學</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>這批文獻可以分四組讀。第一組處理標準模型的規範群和粒子表示從哪裡來：Georgi 與 Glashow（1974）的 <span class="math inline">\mathrm{SU}(5)</span>、Pati 與 Salam（1974）把輕子數當第四種色的模型、Baez 與 Huerta（2010）對三個大統一理論的代數整理，以及 Chamseddine、Connes 與 Marcolli（2007）的非交換幾何。第二組是弦論和它對低能有效理論的限制：Candelas et al.（1985）的 Vacuum configurations for superstrings、Witten（1995）的強耦合對偶、BFSS 矩陣模型（1997）、KKLT 的 de Sitter 真空（2003），以及從 Vafa（2005）開始的 swampland 系列猜想。第三組是不走弦論的量子重力路線：causal set、loop quantum gravity 與 spin foam、asymptotic safety、Causal Dynamical Triangulations 和 Hořava（2009）的 <span class="math inline">z=3</span> 重力，另有 Oppenheim（2023）讓重力保持古典的理論。第四組談怎麼檢驗：γ-ray burst 的真空色散、重力誘導糾纏的桌上實驗、宇宙學資料對 swampland 條件的限制，以及 2025 年的多信使現象學白皮書。</p>
+</aside>
+<ul>
+<li>核心問題：這裡有兩個問題。第一，各條量子重力路線有哪些可以互相比較、拿來判別的預測。從這批 abstract 能列出的有：黑洞熵與視界面積的比例係數、Newton 常數隨尺度的變化和紫外固定點、時空有效維度隨尺度的變化、宇宙學奇異點是否被消解、光在真空中是否有能量相依的色散、亞穩 de Sitter 真空是否允許，以及重力能不能讓兩個質量糾纏。第二，標準模型的規範群和粒子代數為什麼是這樣。大統一的回答是把 <span class="math inline">\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(3)</span> 放進更大的群。非交換幾何的回答是把時空乘上一個有限的非交換空間 <span class="math inline">F</span>。弦論這邊給的是限制：量子重力裡沒有整體對稱，連續規範對稱必須緊緻，Dirac 量子化允許的荷都要出現在譜裡，重力相對於規範力的強度有上界。</li>
+<li>直覺模型：Vafa（2005）的圖像可以當底圖。低能下看起來自洽的半古典有效場論很多，其中能在弦論裡實現的那一部分叫 landscape，圍在外面、實際上不自洽的那一大片叫 swampland。各個 swampland 條件都是在描這條邊界。非弦路線的文獻可以用同樣的方式讀：對同一組量（黑洞熵、紫外行為、時空的有效維度、奇異點、真空色散），每條路線各給一個答案，這些答案就是比較的依據。</li>
+<li>分階段閱讀路線：第一階段讀 Baez 與 Huerta（2010），再回頭看 Georgi 與 Glashow（1974）、Pati 與 Salam（1974），最後讀 Chamseddine、Connes 與 Marcolli（2007），把擴大規範群和改換幾何這兩種回答分清楚。第二階段讀非弦路線：Rovelli（2006）、Smolin（2004）、Ashtekar 與 Lewandowski（2004）當 loop quantum gravity 的入口，接 Ashtekar et al.（1998）和 Meissner（2004）的黑洞熵、Pérez（2003）的 spin foam、Ashtekar 與 Singh（2011）的 loop quantum cosmology。然後是 Reuter（1998）、Niedermaier 與 Reuter（2006）、Ambjørn et al.（2012）、Hořava（2009）和 Bombelli et al.（1987）。第三階段讀弦論：Witten（1995）、Banks et al.（1997）、Kachru et al.（2003），再以 Palti（2019）的回顧為地圖，依序讀 Vafa（2005）、Ooguri 與 Vafa（2006）、Arkani-Hamed et al.（2007）、Banks 與 Seiberg（2011）、Harlow 與 Ooguri（2021）、Obied et al.（2018）、Ooguri et al.（2018）、Bedroya 與 Vafa（2020）。Candelas et al.（1985）庫內無摘要，放在這一階段對照原文讀。第四階段讀檢驗：Amelino-Camelia et al.（1998）、Marletto 與 Vedral（2017）、Bose et al.（2017）、Carney et al.（2019）、Oppenheim（2023）、Schöneberg et al.（2023）、Cicoli et al.（2024）和 Alves Batista et al.（2025）。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;大統一 Georgi 和 Glashow (1974) 的 SU(5) 與 Pati 和 Salam (1974) 的第四種色&quot;] --&gt; B[&quot;標準模型的代數結構 Baez 和 Huerta (2010) 與非交換幾何 Chamseddine Connes Marcolli (2007)&quot;]
+    C[&quot;弦論的強耦合對偶與矩陣模型 Witten (1995) 與 BFSS (1997)&quot;] --&gt; D[&quot;真空構造 KKLT (2003) 的亞穩 de Sitter&quot;]
+    C --&gt; E[&quot;Swampland 條件 Vafa (2005) 模空間猜想 (2006) 弱重力猜想 (2007) 無整體對稱 (2011 與 2021)&quot;]
+    B --&gt; F[&quot;對規範群與荷譜的限制&quot;]
+    E --&gt; F
+    D --&gt; G[&quot;de Sitter 猜想 (2018) 與 TCC (2020)&quot;]
+    E --&gt; G
+    G --&gt; H[&quot;宇宙學檢驗 Schöneberg 等 (2023) 與弦宇宙學 Cicoli 等 (2024)&quot;]
+    I[&quot;非弦路線 causal set (1987) 圈量子重力 (1998 到 2011) 漸近安全 (1998 與 2006) CDT (2012) Hořava (2009)&quot;] --&gt; J[&quot;可比較的量 黑洞熵 紫外固定點 有效維度 奇異點&quot;]
+    J --&gt; K[&quot;觀測與桌上實驗 GRB 色散 (1998) 重力誘導糾纏 (2017) 白皮書 (2025)&quot;]
+    L[&quot;古典重力耦合量子場 Oppenheim (2023)&quot;] --&gt; K
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>大統一的群嵌入與標準模型的代數結構</strong></p>
+<ul>
+<li>直覺理解：標準模型的對稱群是三個因子的乘積。Baez 與 Huerta（2010）說它看起來複雜而任意，但有隱藏的規律，要從三個大統一理論彼此的關係才看得出來。大統一的做法是找一個更大的群，讓三種力來自同一個交互作用，也讓夸克和輕子進到同一個多重態。</li>
+<li>機制或核心表達式：Baez 與 Huerta 比較的三個理論都把標準模型的對稱群擴大：
+<div class="math inline">\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(3)\ \longrightarrow\ \mathrm{SU}(5),\quad \mathrm{Spin}(10),\quad \mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{SU}(4)</div>
+Georgi 與 Glashow（1974）猜想強、電磁、弱三種力來自以 <span class="math inline">\mathrm{SU}(5)</span> 為規範群的單一基本交互作用。Pati 與 Salam（1974）把 <span class="math inline">\mathrm{SU}(4)_L\times\mathrm{SU}(4)_R\times\mathrm{SU}(4')</span> 的一個非阿貝爾、可重整、無反常的子群規範化，三組帶色夸克的四重態和已知輕子的四重態併成 16 重的手徵費米子多重態，輕子數當作第四種色。Chamseddine、Connes 與 Marcolli（2007）不擴大規範群，改動的是幾何：時空是普通 spin 流形與有限非交換幾何 <span class="math inline">F</span> 的乘積，<span class="math inline">F</span> 的 KO 維度是 6（模 8），度量維度是 0，動力學由 spectral action 給出。</li>
+<li>能做到什麼，代價是什麼：統一之後多出可檢驗的後果。Pati 與 Salam 列出的有：同時帶重子與輕子量子數的規範介子、高能下輕子與半輕子過程中的反常強交互作用、夸克與質子衰變中重子數與輕子數的破壞，以及 <span class="math inline">V+A</span> 弱流效應。非交換幾何的版本在統一尺度給出和 GUT 相同的規範耦合關係，另外預測 Higgs 散射參數和 Yukawa 耦合的平方和，推到低能是約 170 GeV 的 Higgs 質量，以及與當時實驗值相容的 top 質量。代價是這些都是有待實驗裁決的預測。Baez 與 Huerta 的說明只涵蓋有限維群表示的部分，三個理論之間怎麼選，這批 abstract 沒有給判準。</li>
+</ul>
+</li>
+<li>
+<p><strong>Swampland 條件：對低能有效理論的限制</strong></p>
+<ul>
+<li>直覺理解：低能觀察者只看得到有效場論，看不到它能不能在紫外補成量子重力。Swampland program（Palti, 2019）要分辨的就是哪些有效理論補得起來、哪些不行。每一條猜想都是一個必要條件，違反它的理論歸到 swampland。</li>
+<li>機制或核心表達式：這批論文裡有四類條件。第一類管對稱性：Banks 與 Seiberg（2011）論證量子重力模型沒有整體對稱，所有連續規範對稱都是緊緻的，Dirac 量子化允許的荷都出現在譜中。Harlow 與 Ooguri（2021）用 AdS/CFT 把這組猜想細化並建立起來，再推廣到 higher-form symmetries。第二類管重力與規範力的相對強度：Arkani-Hamed et al.（2007）的弱重力猜想說，四維含 <span class="math inline">\mathrm{U}(1)</span> 規範場（耦合 <span class="math inline">g</span>）的重力理論有一個紫外尺度
+<div class="math inline">\Lambda = g\,M_{\mathrm{Pl}}</div>
+作為有效理論的截止，並且存在質量不超過 <span class="math inline">\Lambda</span> 的輕帶電粒子。較強的說法是總有質荷比小於巨觀 extremal 黑洞的輕「基本」電荷與磁荷物體，extremal 黑洞因此可以衰變。第三類管模空間的幾何：Ooguri 與 Vafa（2006）猜想模空間無窮遠處對應無窮多個無質量態的塔，直徑有限且非零的模空間屬於 swampland。第四類管純量位勢：Obied et al.（2018）提出 <span class="math inline">\lvert\nabla V\rvert \ge c\cdot V</span>（<span class="math inline">c</span> 為正常數）。Bedroya 與 Vafa（2020）的 TCC 在場空間的漸近區給出
+<div class="math inline">\lvert V'\rvert \ge \frac{2}{\sqrt{(d-1)(d-2)}}\,V</div></li>
+<li>能做到什麼，代價是什麼：這些條件把弦論的限制變成對低能模型的篩選。Ooguri 與 Vafa（2006）說他們的猜想對 inflaton 位勢有強限制，並預測 axion 有一個帶質量的徑向夥伴。弱重力猜想蘊含 Planck 尺度以下、離 GUT 尺度不遠處必有新物理，也解釋了某些看似自然的暴脹模型為何放不進弦論。代價是它們多半仍是猜想，依據是弦論的例子和黑洞論證。Harlow 與 Ooguri 的結果是建立了的，範圍限於有 CFT 對偶的 bulk 理論。Ooguri 與 Vafa（2006）自己指出，重力解耦之後這些條件可以被違反。</li>
+</ul>
+</li>
+<li>
+<p><strong>非微擾量子重力各路線的可比較輸出</strong></p>
+<ul>
+<li>直覺理解：loop quantum gravity、asymptotic safety、CDT、Hořava 的理論和 causal set 的出發點各不相同。能放在一起比的是它們對同一個物理問題的回答，例如黑洞熵怎麼數、理論在紫外怎麼收斂、時空在短距離是幾維。</li>
+<li>機制或核心表達式：黑洞熵方面，Ashtekar et al.（1998）在非微擾正則量子重力中引入黑洞 sector，視界上的量子自由度由 Chern-Simons 場論描述，大的無自轉黑洞的熵正比於視界面積。比例常數取決於 Immirzi 參數，這個參數固定 loop quantum gravity 中面積算符的譜。適當選取後得到
+<div class="math inline">S = \frac{A}{4\,\ell_P^2}</div>
+紫外行為方面，Reuter（1998）引入隨尺度變化的重力有效作用量，導出支配其重整化群流的精確非微擾演化方程。asymptotic safety 情境依賴這個流存在紫外固定點（Ambjørn et al., 2012）。Hořava（2009）改的是時空的尺度對稱：動力學臨界指數 <span class="math inline">z</span> 量度空間與時間的各向異性，標準定義是在 <span class="math inline">\mathbf{x}\to b\,\mathbf{x}</span>、<span class="math inline">t\to b^{z}t</span> 下的尺度變換。他的理論在紫外取 <span class="math inline">z=3</span>，在 <span class="math inline">3+1</span> 維 power-counting 可重整，長距離流向相對論性的 <span class="math inline">z=1</span>。有效維度方面，Bombelli et al.（1987）指出 causal set 的有效維度可以隨長度尺度改變，Niedermaier 與 Reuter（2006）報告極紫外下殘餘交互作用有維度約化現象。</li>
+<li>能做到什麼，代價是什麼：loop quantum gravity 給出面積與體積的離散譜、對黑洞內部和宇宙學奇異點的控制（Rovelli, 2006）。Ashtekar 與 Singh（2011）描述的 loop quantum cosmology 裡，曲率不變量長到 Planck 尺度時被量子幾何效應稀釋，廣義相對論的奇異點因此被消解。代價各不相同。黑洞熵的係數要靠選取 Immirzi 參數才對上 Bekenstein-Hawking 公式。asymptotic safety 的證據來自截斷後的流（Niedermaier 與 Reuter, 2006）。Hořava 的理論在短距離描述的是非相對論性的 graviton。CDT 則提供一個檢查點：Ambjørn et al.（2012）想在晶格理論裡找固定點，作為紫外固定點存在的獨立證據，並認為同一套形式也許能描述更一般的 Hořava–Lifshitz 模型。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>Immirzi 參數與黑洞熵</strong>：Ashtekar et al.（1998）和 Meissner（2004）都拿 Bekenstein-Hawking 公式來對 loop quantum gravity 的黑洞熵。請說明在這兩篇的 abstract 裡，哪些量是輸入、哪些是輸出，以及這個計算有哪一部分算得上是檢驗。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>熵正比於視界面積是計算的輸出。比例常數取決於 Immirzi 參數，<span class="math inline">S=A/4\ell_P^2</span> 是靠選取這個參數得到的，所以 <span class="math inline">1/4</span> 這個係數是輸入。Meissner 的說法更直接：他算出領頭項與次領頭項的精確公式，再和 Bekenstein-Hawking 公式比較，藉此固定理論中的 quantum of area。算得上檢驗的有兩處。一是 Ashtekar et al. 說，同一個參數選取對帶電荷或 dilaton 荷的黑洞也成立，這些黑洞不必接近 extremal，一個參數對上一整族黑洞。二是 Meissner 的次領頭項，它是參數固定之後多出來的輸出。</p>
+</details>
+<ol start="2">
+<li><strong>重力誘導糾纏實驗能判別什麼</strong>：Marletto 與 Vedral（2017）和 Bose et al.（2017）提議量測兩個質量之間由重力產生的糾纏。請說明如果看到糾纏，推論的前提是什麼，結論排除了哪一類理論，又有什麼是這個實驗分辨不了的。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>前提是 Marletto 與 Vedral 證明的一般性陳述：在兩個量子系統之間傳遞糾纏的系統必須是量子的，論證不依賴特定動力學。Bose et al. 用的是同一個原則，並指出要把兩個質量放得夠遠，排除 Casimir-Polder 力，才能把糾纏歸給重力。看到糾纏，結論是重力場有量子特徵，重力保持古典的那類模型受到挑戰。Carney et al.（2019）把這類模型和重力是湧現的、重力造成量子力學失效的模型並列為待檢驗的替代方案。Oppenheim（2023）的理論屬於古典重力這一類，不過他的 abstract 沒有談這個實驗，只說古典時空必然讓量子系統 decoherence。這個實驗分辨不了的是各條量子化路線彼此的差別：兩篇 abstract 都只主張它見證場的量子性，沒有說它能區分弦論、loop quantum gravity 或 asymptotic safety。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>亞穩 de Sitter 真空屬於 landscape 還是 swampland</strong>：Kachru et al.（2003）勾勒了 type IIB 弦論中亞穩 dS 真空的構造，壽命遠長於 <span class="math inline">10^{10}</span> 年的宇宙學時間尺度。Obied et al.（2018）的出發點相反：他們說在可控的近似下構造亞穩 dS 一直很困難，因此提出 <span class="math inline">\lvert\nabla V\rvert\ge c\cdot V</span>，這個界直接禁止 dS 真空。之後的修正讓條件變弱。Ooguri et al.（2018）的 refined 版避開了先前在位勢極大值處提出的反例。Bedroya 與 Vafa（2020）的 TCC 禁止長壽的亞穩 dS，但允許壽命夠短的。資料面上，Schöneberg et al.（2023）說 refined 判準先前與宇宙學觀測有輕微張力，新資料反而讓判準多了一點餘地，他們同時提醒從膨脹率資料做與模型無關的重建要小心。Cicoli et al.（2024）的回顧把 landscape 給出的宇宙學常數和 quintessence 模型並列為暗能量的兩種弦論說法。這批 abstract 沒有給出定論。</li>
+<li><strong>重力是否必須量子化，以及拿什麼檢驗</strong>：這批文獻裡多數路線都在找重力的量子理論。Oppenheim（2023）構造了古典重力耦合量子場的自洽理論，條件是度規和量子物質場都有根本的隨機性，他說這種可預測性的喪失讓理論避開幾個禁止古典與量子交互作用的 no-go 定理。檢驗手段分兩頭。一頭是天文觀測：Amelino-Camelia et al.（1998）指出 γ-ray burst 對真空色散敏感，可探到接近 Planck 能量的尺度，但這種色散只是某些量子重力做法所提示的。另一頭是桌上實驗：Marletto 與 Vedral（2017）和 Bose et al.（2017）提議以重力誘導的糾纏作為量子性的 witness。Alves Batista et al.（2025）的白皮書說，各種量子重力理論的經驗預測直到最近才開始受檢驗，重力量子性質的明確訊號仍然沒有。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>高階形式對稱與高階規範場（<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30C_%E5%85%A7%E8%81%9A%E7%84%A1%E7%AA%AETopos%E3%80%81%E5%BE%AE%E5%88%86%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%AB%98%E9%9A%8E%E8%A6%8F%E7%AF%84%E5%A0%B4%E5%B9%BE%E4%BD%95.html">內聚無窮Topos、微分上同調與高階規範場幾何</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a>）</strong>：Banks 與 Seiberg（2011）指出 <span class="math inline">\mathbb{Z}_p</span> 規範理論帶有一個 emergent 的 <span class="math inline">\mathbb{Z}_p</span> 1-form（Kalb-Ramond）規範對稱。Harlow 與 Ooguri（2021）把沒有整體對稱和荷譜完備這兩個結果推廣到 higher-form symmetries。這類以 <span class="math inline">p</span>-form 規範場為對象的對稱，在數學上對應高階規範場的幾何。同領域的 <a class="wl" href="56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a> 從廣義對稱性那一側處理同一批結構。</li>
+<li><strong>臨界指數與重整化群固定點（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a>）</strong>：Hořava（2009）直接借用凝聚態的語言，<span class="math inline">z</span> 的定義註明「如同凝聚態系統」，理論的一個受限版本要求滿足 detailed balance 條件。asymptotic safety 建立在 Wilsonian 重整化群上，CDT 研究的是晶格理論的相圖和固定點（Ambjørn et al., 2012）。asymptotic safety 和 CDT 問的是同一種統計物理問題：有沒有一個紫外固定點。</li>
+<li><strong>大 <span class="math inline">N</span> 極限下的矩陣自由度（<a class="wl" href="34A_%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3%E8%AD%9C%E7%90%86%E8%AB%96%E3%80%81Wigner%E5%8D%8A%E5%9C%93%E5%BE%8B%E3%80%81Marchenko-Pastur%E8%88%87%E8%87%AA%E7%94%B1%E6%A9%9F%E7%8E%87.html">隨機矩陣譜理論、Wigner半圓律、Marchenko-Pastur與自由機率</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a>）</strong>：Banks et al.（1997）猜想未緊緻化的 11 維 M theory 等價於 D0 branes 的超對稱矩陣量子力學在 <span class="math inline">N=\infty</span> 的極限，膜態是矩陣模型的激發，膜的 world volume 是非交換幾何。34A 處理的是隨機矩陣在大 <span class="math inline">N</span> 下的譜，技術不同，共同點是幾何量從大 <span class="math inline">N</span> 矩陣的集體行為裡出現。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-the-algebra-of-grand-unified-theories2010">1. The algebra of grand unified theories（2010）</h4>
+<ul>
+<li>作者與出處：John C. Baez, John Huerta · <em>Bulletin of the American Mathematical Society</em></li>
+<li>核心問題：標準模型是目前檢驗最多、接受度最高的基本粒子理論，但看起來複雜而任意。它的對稱群和粒子表示之間有沒有規律。</li>
+<li>關鍵做法：比較三個把標準模型對稱群 <span class="math inline">\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(3)</span> 擴大的大統一理論：Georgi 與 Glashow 的 <span class="math inline">\mathrm{SU}(5)</span> 理論、Georgi 以 <span class="math inline">\mathrm{Spin}(10)</span> 為群的理論，以及以 <span class="math inline">\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{SU}(4)</span> 為群的 Pati–Salam 模型。作者說標準模型隱藏的規律由這三個理論之間的關係顯現出來。全文是寫給數學家的說明，只講這些理論中涉及有限維群表示的部分，把預備知識壓到最少。</li>
+<li>跨領域啟發：這篇把「標準模型的粒子代數為什麼是這樣」改寫成有限維表示論的問題，數學背景的讀者可以從這裡進來（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a>）。讀完再看 1974 年的兩篇原始論文，會知道它們各自對應三個理論裡的哪一個。</li>
+<li>連結：<a href="zotero://select/library/items/MDU5DTC6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0904.1556" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-gravity-and-the-standard-model-with-neutrino-mixing2007">2. Gravity and the standard model with neutrino mixing（2007）</h4>
+<ul>
+<li>作者與出處：Ali H. Chamseddine, Alain Connes, Matilde Marcolli · <em>Advances in Theoretical and Mathematical Physics</em></li>
+<li>核心問題：能不能從幾何出發，把含微中子混合的標準模型和重力寫成同一個有效的統一理論。</li>
+<li>關鍵做法：用非交換幾何。統一建立在 Hilbert 空間中的 symplectic unitary group 和 spectral action 上。得到的幾何圖像是：時空是普通 spin 流形與有限非交換幾何 <span class="math inline">F</span> 的乘積，前者單獨會給出 Einstein 重力，後者是 KO 維度 6（模 8）、度量維度 0 的離散空間，標準模型連同自發對稱破缺的 Higgs 部門都由 <span class="math inline">F</span> 交代。理論在統一尺度有數項預測：和 GUT 相同的規範耦合關係、Higgs 散射參數、Yukawa 耦合的平方和。推到低能，得到約 170 GeV 的 Higgs 質量和與當時實驗值相容的 top 質量。</li>
+<li>跨領域啟發：對第二個核心問題，這是和大統一不同類型的回答：規範群照舊，標準模型的結構由有限空間 <span class="math inline">F</span> 交代。非交換幾何在這批文獻裡另出現一次：Banks et al.（1997）說矩陣模型中膜的 world volume 是嵌在非交換時空裡的非交換幾何。</li>
+<li>連結：<a href="zotero://select/library/items/7GMJIMCK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0610241" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-loop-quantum-gravity2006">3. Loop Quantum Gravity（2006）</h4>
+<ul>
+<li>作者與出處：Carlo Rovelli · <em>The frontiers collection</em></li>
+<li>核心問題：重力的量子行為怎麼描述，量子時空是什麼樣子。作者說這個問題仍未解決，loop quantum gravity 是發展得比較完整的一條路線。</li>
+<li>關鍵做法：loop quantum gravity 是對廣義相對論連同其慣用物質耦合所做的背景獨立量子化，數學上定義良好。abstract 列出五項主要結果。一是面積、體積等幾何量的譜，給出 Planck 尺度物理的暫定定量預測。二是量子時空微觀結構的物理圖像：離散性來自離散譜，是標準的量子效應。三是對黑洞內部和宇宙學奇異點的控制。四是 Bekenstein-Hawking 黑洞熵的推導。五是低能計算，得到在背景獨立脈絡下定義良好的 n 點函數。這個理論也是 spin foam、group field theory、causal spin networks 等形式的根源或近親。</li>
+<li>跨領域啟發：這五項正好是和其他路線比較時可以對照的項目。黑洞熵的細節在 Ashtekar et al.（1998）和 Meissner（2004），奇異點在 Ashtekar 與 Singh（2011），spin foam 在 Pérez（2003）。視界自由度由 Chern-Simons 場論描述這一點，接到 <a class="wl" href="56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a> 的 TQFT。</li>
+<li>連結：<a href="zotero://select/library/items/F9XBGUP2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/9710008" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-nonperturbative-quantum-gravity2012">4. Nonperturbative quantum gravity（2012）</h4>
+<ul>
+<li>作者與出處：Jan Ambjørn, A. Görlich, Jerzy Jurkiewicz, R. Loll · <em>Physics Reports</em></li>
+<li>核心問題：廣義相對論繞著固定背景幾何展開時不可重整。它還能不能當作一般的場論來量子化。</li>
+<li>關鍵做法：先交代 asymptotic safety 情境：它用 Wilsonian 重整化群的框架，成立的關鍵是存在紫外固定點，連續理論的重整化群方程已經找到這方面的證據。Causal Dynamical Triangulations（CDT）是另一個具體的研究計畫，用晶格正則化、以對時空歷史求和的形式，求非微擾的重力量子場論。照 Wilsonian 的想法，可以在晶格理論裡找固定點，為紫外固定點的存在提供獨立的非微擾證據。文中描述 CDT 的形式、相圖、可能的固定點，以及不同相裡出現的「量子幾何」。作者另外論證這套形式也許能描述更一般的 Hořava–Lifshitz 重力模型。</li>
+<li>跨領域啟發：一篇 abstract 裡同時出現 asymptotic safety、CDT 和 Hořava–Lifshitz 三條路線，而且給了它們之間的關係：連續的重整化群計算和晶格計算互為檢查。相圖、固定點、連續極限這套語言來自統計物理（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/M4MFNT2V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1203.3591" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-the-string-landscape-black-holes-and-gravity-as-the-weakest-force2007">5. The string landscape, black holes and gravity as the weakest force（2007）</h4>
+<ul>
+<li>作者與出處：Nima Arkani-Hamed, Luboš Motl, Alberto Nicolis, Cumrun Vafa · <em>Journal of High Energy Physics</em></li>
+<li>核心問題：在量子重力裡，重力相對於規範力可以有多強，低能有效場論看不看得出這個限制。</li>
+<li>關鍵做法：猜想重力相對於規範力的強度有一般上界。在四維含重力與 <span class="math inline">\mathrm{U}(1)</span> 規範場（耦合 <span class="math inline">g</span>）的理論裡，這表示有一個新的紫外尺度 <span class="math inline">\Lambda=gM_{\mathrm{Pl}}</span>，低能有效場論的研究者看不到它，它卻是有效理論適用範圍的截止，並且有質量不超過 <span class="math inline">\Lambda</span> 的輕帶電粒子。動機來自幾類論證：全像原理與沒有 remnants、黑洞的穩定與否、弦論中沒有整體對稱。較強的說法是總有輕的「基本」電荷與磁荷物體，質荷比小於巨觀 extremal 黑洞，extremal 黑洞因此能衰變。作者說弦論中有數個非平凡的例子支持這個猜想。</li>
+<li>跨領域啟發：這是弦論對規範部門給出限制的一個具體形式。作者說它蘊含 Planck 尺度以下、離 GUT 尺度不遠處必有新物理，也解釋了某些看似自然的暴脹模型為何放不進弦論。Harlow 與 Ooguri（2021）後來把弱重力猜想的一個新動機推廣到更一般的規範群，重現 Cheung 與 Remmen 的 convex hull condition。</li>
+<li>連結：<a href="zotero://select/library/items/E9PN4UN6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0601001" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-de-sitter-space-and-the-swampland2018">6. De Sitter Space and the Swampland（2018）</h4>
+<ul>
+<li>作者與出處：Georges Obied, Hirosi Ooguri, Lev Spodyneiko, Cumrun Vafa · <em>arXiv</em></li>
+<li>核心問題：在可控的近似下，弦論裡的亞穩 de Sitter 真空一直很難構造。作者由此提出一種可能：亞穩 dS 屬於 swampland。</li>
+<li>關鍵做法：提出 swampland 判準 <span class="math inline">\lvert\nabla V\rvert\ge c\cdot V</span>，<span class="math inline">V</span> 是任何自洽量子重力理論的純量位勢，<span class="math inline">c</span> 是正常數。這個界禁止 dS 真空。作者的依據是大量弦論構造和 no-go 定理都呈現這個行為。文中也把弦論裡關於 dS 真空不存在的幾個已知 no-go 定理推廣到更一般的加速宇宙，並把結果重述成對容許的純量位勢的限制。</li>
+<li>跨領域啟發：這篇要和 Kachru et al.（2003）對照讀，後者勾勒的正是亞穩 dS 的構造。後續有三篇接著處理：Ooguri et al.（2018）用 Bousso 的 covariant entropy bound 把 refined 版與 distance conjecture 連起來，Bedroya 與 Vafa（2020）提出 TCC，Schöneberg et al.（2023）拿宇宙學資料檢驗 quintessence 模型。</li>
+<li>連結：<a href="zotero://select/library/items/KTX7253V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1806.08362" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-tests-of-quantum-gravity-from-observations-of-γ-ray-bursts1998">7. Tests of quantum gravity from observations of γ-ray bursts（1998）</h4>
+<ul>
+<li>作者與出處：Giovanni Amelino-Camelia, John R. Ellis, Nick E. Mavromatos, D.V. Nanopoulos, Subir Sarkar · <em>Nature</em></li>
+<li>核心問題：至少一部分 γ-ray burst 已被確認位於宇宙學距離。這些觀測能不能拿來限制基本物理定律。</li>
+<li>關鍵做法：某些量子重力做法提示電磁波在真空中有色散，速度差是 <span class="math inline">\delta v\sim E/E_{\mathrm{QG}}</span>。作者指出 GRB 輻射的精細時間結構和硬譜對這種色散很敏感。簡單估計顯示，GRB 量測可以探到的色散尺度 <span class="math inline">E_{\mathrm{QG}}</span> 接近 Planck 能量 <span class="math inline">E_P\sim10^{19}</span> GeV，足以檢驗其中一些理論。文中勾勒了達成這個目標的觀測計畫。</li>
+<li>跨領域啟發：這篇把 Planck 尺度的效應換成傳播時間差：能量越高、距離越遠，效應累積得越多。Alves Batista et al.（2025）的白皮書延續同一個思路，把多信使高能天文當作研究能量更高、傳播距離更長的粒子的手段。</li>
+<li>連結：<a href="zotero://select/library/items/WWA88EGZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/astro-ph/9712103" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-spin-entanglement-witness-for-quantum-gravity2017">8. Spin Entanglement Witness for Quantum Gravity（2017）</h4>
+<ul>
+<li>作者與出處：Sougato Bose, Anupam Mazumdar, Gavin W. Morley, Hendrik Ulbricht, Marko Toroš, Mauro Paternostro, Andrew A. Geraci, P. F. Barker, M. S. Kim, Gerard J Milburn · <em>Physical Review Letters</em></li>
+<li>核心問題：缺乏經驗證據，重力是不是量子的仍有爭論。作者說，要在實驗室裡直接檢驗重力的量子相干行為，當時還沒有可行的想法。</li>
+<li>關鍵做法：依據的原則是沒有量子媒介，兩個物體不能糾纏。作者說明，儘管重力很弱，放在相鄰物質波干涉儀裡的兩個微米大小測試質量，其重力交互作用引起的相位演化仍能讓它們產生可偵測的糾纏。兩者的距離可以拉到足以排除 Casimir-Polder 力。文中給出見證這個糾纏的做法：量測簡單的自旋關聯。看到糾纏就證實重力是量子相干的媒介。</li>
+<li>跨領域啟發：同年的 Marletto 與 Vedral（2017）給了這個原則的一般性證明，並強調實驗不需要對重力做任何量子控制。這是用量子資訊的判準回答基礎物理問題的例子。反方向的理論是 Oppenheim（2023），他讓重力保持古典，並主張這樣就不需要量子力學的測量公設（測量問題見 <a class="wl" href="56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/NWXC5XX7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1707.06050" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-37-篇">G5｜本子方向全量文獻泛讀清單（共 37 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 37 篇文獻依年份排列（開放存取 PDF 33 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<ul>
+<li><strong>1974｜Lepton number as the fourth &quot;color&quot;</strong>，Jogesh C. Pati, Abdus Salam（<em>Physical Review D</em>）：把 <span class="math inline">\mathrm{SU}(4)_L\times\mathrm{SU}(4)_R\times\mathrm{SU}(4')</span> 的一個非阿貝爾、可重整、無反常的子群規範化，三組帶色夸克四重態和輕子四重態併成 16 重的手徵費米子多重態，輕子數當作第四種色；討論的實驗後果包括同時帶重子與輕子量子數的規範介子、夸克與質子衰變中的重子數與輕子數破壞，以及 <span class="math inline">V+A</span> 弱流效應。<a href="zotero://select/library/items/RUQD9KCH" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevd.10.275" rel="noopener">官方連結</a></li>
+<li><strong>1974｜Unity of All Elementary-Particle Forces</strong>，Howard M. Georgi, Sheldon L. Glashow（<em>Physical Review Letters</em>）：猜想強、電磁、弱三種力來自以規範群 SU(5) 為基礎的單一基本交互作用。<a href="zotero://select/library/items/4SPXSCJB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevlett.32.438" rel="noopener">官方連結</a></li>
+<li><strong>1985｜Vacuum configurations for superstrings</strong>，Philip Candelas et al.（<em>Nuclear Physics B</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/X6W2SQUK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/0550-3213(85)90602-9" rel="noopener">官方連結</a></li>
+<li><strong>1987｜Space-time as a causal set</strong>，Luca Bombelli et al.（<em>Physical Review Letters</em>）：提出時空在最小尺度上是 causal set，也就是局部有限、帶偏序的元素集合，偏序對應巨觀上定義過去與未來的關係；討論 Lorentzian 流形如何近似 causal set，指出有效維度可隨長度尺度改變，並簡短推測其量子動力學。<a href="zotero://select/library/items/DAUJEEGK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1103/physrevlett.59.521" rel="noopener">官方連結</a></li>
+<li><strong>1995｜String theory dynamics in various dimensions</strong>，Edward Witten（<em>Nuclear Physics B</em>）：研究 <span class="math inline">d\ge4</span> 維弦論的強耦合動力學，論證十一維超重力是十維 Type IIA 超弦的一個低能極限，且 heterotic 弦與 Type IIA 超弦的對偶控制 heterotic 弦在五、六、七維的強耦合動力學，並蘊含 heterotic 與 Type II 弦的 S-duality。<a href="zotero://select/library/items/DWD8ZAQB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9503124" rel="noopener">官方連結</a></li>
+<li><strong>1997｜M theory as a matrix model: A conjecture</strong>，Tom Banks et al.（<em>Physical Review D</em>）：猜想未緊緻化的 11 維 M theory 等價於描述 D0 branes 的超對稱矩陣量子力學的 <span class="math inline">N=\infty</span> 極限，證據是兩邊的數項對應；矩陣模型的激發包含 M theory 所需的膜態，作者說它看來是全像原理的一個非微擾實現。<a href="zotero://select/library/items/4M75GDPM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9610043" rel="noopener">官方連結</a></li>
+<li><strong>1998｜Nonperturbative evolution equation for quantum gravity</strong>，Martin Reuter（<em>Physical Review D</em>）：引入隨尺度變化的重力有效作用量，導出支配其重整化群流的精確非微擾演化方程，並在簡單截斷下求解；四維下 Einstein 重力是 antiscreening 的，Newton 常數在大距離增大。<a href="zotero://select/library/items/VHHSZSFQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/9605030" rel="noopener">官方連結</a></li>
+<li><strong>1998｜Quantum Geometry and Black Hole Entropy</strong>，Abhay Ashtekar et al.（<em>Physical Review Letters</em>）：在非微擾正則量子重力中引入黑洞 sector，視界上的量子自由度由 Chern-Simons 場論描述，大的無自轉黑洞的熵正比於視界面積；比例常數取決於 Immirzi 參數，適當選取後得到 <span class="math inline">S=A/4\ell_P^2</span>，同一選取對帶電荷或 dilaton 荷的黑洞也成立。<a href="zotero://select/library/items/GT4VJKA7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/9710007" rel="noopener">官方連結</a></li>
+<li><strong>1998｜Tests of quantum gravity from observations of γ-ray bursts</strong>，Giovanni Amelino-Camelia et al.（<em>Nature</em>）：指出 GRB 輻射的精細時間結構與硬譜對真空中電磁波的色散（速度差 <span class="math inline">\delta v\sim E/E_{\mathrm{QG}}</span>，某些量子重力做法所提示）很敏感，估計可探到接近 Planck 能量 <span class="math inline">E_P\sim10^{19}</span> GeV 的色散尺度，並勾勒觀測計畫。<a href="zotero://select/library/items/WWA88EGZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/astro-ph/9712103" rel="noopener">官方連結</a></li>
+<li><strong>2003｜de Sitter vacua in string theory</strong>，Shamit Kachru et al.（<em>Physical Review D</em>）：勾勒 type IIB 弦論中亞穩 de Sitter 真空的構造：從帶 NS 與 RR 三形式通量的高度 warped 緊緻化出發，用 Euclidean D-brane instanton 或 gaugino condensation 的修正固定所有模，得到超對稱 AdS 真空，再加入少量 <span class="math inline">\overline{\mathrm{D3}}</span>-brane 抬升成亞穩 dS，其壽命遠長於 <span class="math inline">10^{10}</span> 年。<a href="zotero://select/library/items/A4URFTV2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0301240" rel="noopener">官方連結</a></li>
+<li><strong>2003｜Spin foam models for quantum gravity</strong>，Alejandro Pérez（<em>Classical and Quantum Gravity</em>）：回顧非微擾（背景獨立）量子重力的 spin foam 表述：第一部分以三維 Riemannian 重力為例介紹主要想法和四維模型的特徵，第二部分專講 Barrett–Crane 模型，並回顧以 group field theory 為基礎的組合式表述，以及該模型 Riemannian 與 Lorentzian 版本的有限性結果。<a href="zotero://select/library/items/FE9USF9F" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/0301113" rel="noopener">官方連結</a></li>
+<li><strong>2004｜AN INVITATION TO LOOP QUANTUM GRAVITY</strong>，Lee Smolin（<em>International Symposium on Quantum Theory and Symmetries (QTS)</em>）：概述 loop quantum gravity 的基本假設，列出 34 項主要結果，討論量子重力理論近期的觀測檢驗前景和 loop quantum gravity 可能給出的預測，最後列出主要的未解問題。<a href="zotero://select/library/items/5TVM7PSQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0408048" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Background independent quantum gravity: a status report</strong>，Abhay Ashtekar, Jerzy Lewandowski（<em>Classical and Quantum Gravity</em>）：教學取向的 loop quantum gravity 入門回顧，把它介紹成以量子幾何理論為基礎、背景獨立且非微擾的做法；重點放在基本想法和結果的意義，系統推導與詳細證明留給參考文獻。<a href="zotero://select/library/items/KUJ8ZDMR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/0404018" rel="noopener">官方連結</a></li>
+<li><strong>2004｜Black-hole entropy in loop quantum gravity</strong>，Krzysztof A. Meissner（<em>Classical and Quantum Gravity</em>）：把 loop quantum gravity 的黑洞熵算成視界面積的函數，給出領頭項與次領頭項的精確公式，並和 Bekenstein–Hawking 公式比較來固定理論中的 quantum of area。<a href="zotero://select/library/items/MDZ3CCGX" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/0407052" rel="noopener">官方連結</a></li>
+<li><strong>2005｜The String Landscape and the Swampland</strong>，Cumrun Vafa（<em>arXiv</em>）：主張弦論的真空 landscape 外面圍著更大的 swampland，也就是看起來自洽、實際上不自洽的半古典有效場論，並提出某些有限性判準，作為辨認 landscape 邊界的一個因素。<a href="zotero://select/library/items/3QTRSDUZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0509212" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Loop Quantum Gravity</strong>，Carlo Rovelli（<em>The frontiers collection</em>）：概觀 loop quantum gravity 這個背景獨立的廣義相對論量子化，列出的主要結果有面積與體積的譜、Planck 尺度離散的時空圖像、對黑洞內部和宇宙學奇異點的控制、Bekenstein-Hawking 熵的推導，以及背景獨立脈絡下定義良好的 n 點函數。<a href="zotero://select/library/items/F9XBGUP2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/gr-qc/9710008" rel="noopener">官方連結</a></li>
+<li><strong>2006｜On the geometry of the string landscape and the swampland</strong>，Hirosi Ooguri, Cumrun Vafa（<em>Nuclear Physics B</em>）：對弦 landscape 連續模空間的幾何提出數個猜想：模由純量場期望值給出，直徑有限且非零的模空間屬於 swampland，模空間無窮遠處對應無窮多個無質量態的塔且附近曲率為負，沒有最小長度的非平凡 1-cycle；這些猜想對 inflaton 位勢有強限制。<a href="zotero://select/library/items/6WHP62QT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0605264" rel="noopener">官方連結</a></li>
+<li><strong>2006｜The Asymptotic Safety Scenario in Quantum Gravity</strong>，Max R. Niedermaier, Martin Reuter（<em>Living Reviews in Relativity</em>）：回顧 asymptotic safety 情境：重力場可以有可重整的量子理論，讓漸近安全的耦合與么正性相容；詳述來自 symmetry truncation 和 effective average action 截斷流的證據，兩者由極紫外下殘餘交互作用的維度約化現象連起來。<a href="zotero://select/library/items/BIX7MTVD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.12942/lrr-2006-5" rel="noopener">官方連結</a></li>
+<li><strong>2007｜Gravity and the standard model with neutrino mixing</strong>，Ali H. Chamseddine et al.（<em>Advances in Theoretical and Mathematical Physics</em>）：以非交換幾何寫出含微中子混合、與重力最小耦合的標準模型有效統一理論，時空是普通 spin 流形乘上 KO 維度 6（模 8）的有限非交換幾何 <span class="math inline">F</span>；在統一尺度預測規範耦合關係、Higgs 散射參數和 Yukawa 耦合平方和，推到低能得到約 170 GeV 的 Higgs 質量。<a href="zotero://select/library/items/7GMJIMCK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0610241" rel="noopener">官方連結</a></li>
+<li><strong>2007｜The string landscape, black holes and gravity as the weakest force</strong>，Nima Arkani-Hamed et al.（<em>Journal of High Energy Physics</em>）：猜想量子重力中重力相對於規範力的強度有一般上界：四維含 <span class="math inline">\mathrm{U}(1)</span> 規範場（耦合 <span class="math inline">g</span>）的理論有紫外尺度 <span class="math inline">\Lambda=gM_{\mathrm{Pl}}</span> 作為有效理論的截止，且存在質量不超過 <span class="math inline">\Lambda</span> 的輕帶電粒子，extremal 黑洞因此可以衰變。<a href="zotero://select/library/items/E9PN4UN6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/hep-th/0601001" rel="noopener">官方連結</a></li>
+<li><strong>2009｜Quantum gravity at a Lifshitz point</strong>，Petr Hořava（<em>Physical Review D</em>）：提出紫外下動力學臨界指數 <span class="math inline">z=3</span> 的重力量子場論候選，短距離描述有交互作用的非相對論性 graviton，在 <span class="math inline">3+1</span> 維 power-counting 可重整，長距離流向相對論性的 <span class="math inline">z=1</span>；有效光速、Newton 常數和宇宙學常數都來自短距離 <span class="math inline">z=3</span> 理論的 relevant deformation。<a href="zotero://select/library/items/XMNM2WGG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0901.3775" rel="noopener">官方連結</a></li>
+<li><strong>2010｜The algebra of grand unified theories</strong>，John C. Baez, John Huerta（<em>Bulletin of the American Mathematical Society</em>）：寫給數學家的說明文，只用有限維群表示，說明 <span class="math inline">\mathrm{SU}(5)</span>、<span class="math inline">\mathrm{Spin}(10)</span> 和 Pati–Salam 模型如何擴大標準模型的對稱群 <span class="math inline">\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(3)</span>，以及三者的關係如何顯出標準模型隱藏的規律。<a href="zotero://select/library/items/MDU5DTC6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0904.1556" rel="noopener">官方連結</a></li>
+<li><strong>2011｜Loop quantum cosmology: a status report</strong>，Abhay Ashtekar, Parampreet Singh（<em>Classical and Quantum Gravity</em>）：回顧 loop quantum cosmology：量子幾何效應在 Planck 區產生排斥力，壓過古典重力吸引；對滿足通常能量條件的物質，曲率不變量長到 Planck 尺度時會被稀釋，廣義相對論的奇異點因此被消解；也討論各向異性模型和暴脹框架下可能的觀測後果。<a href="zotero://select/library/items/MK9ECZIK" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1108.0893" rel="noopener">官方連結</a></li>
+<li><strong>2011｜Symmetries and strings in field theory and gravity</strong>，Tom Banks, Nathan Seiberg（<em>Physical Review D</em>）：討論量子場論與量子重力中的整體與規範對稱，重點在離散規範對稱：<span class="math inline">\mathbb{Z}_p</span> 規範理論帶有一個 emergent 的 <span class="math inline">\mathbb{Z}_p</span> 1-form（Kalb-Ramond）規範對稱；並論證量子重力模型沒有整體對稱、連續規範對稱都是緊緻的、Dirac 量子化允許的荷都出現在譜中。<a href="zotero://select/library/items/4DNR237E" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1011.5120" rel="noopener">官方連結</a></li>
+<li><strong>2012｜Nonperturbative quantum gravity</strong>，Jan Ambjørn et al.（<em>Physics Reports</em>）：介紹 Causal Dynamical Triangulations：用晶格正則化和對時空歷史求和來求非微擾的重力量子場論，描述其形式、相圖、可能的固定點和各相中出現的量子幾何，目標之一是為 asymptotic safety 所需的紫外固定點提供獨立證據。<a href="zotero://select/library/items/M4MFNT2V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1203.3591" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity</strong>，Chiara Marletto, V. Vedral（<em>Physical Review Letters</em>）：提議用兩個各自處於兩位置疊加的質量探測重力場；先證明在兩個量子系統之間傳遞糾纏的任何系統必須是量子的，論證不依賴特定動力學，再提出偵測重力交互作用所生糾纏的實驗，糾纏程度是場量子化的 witness。<a href="zotero://select/library/items/NB7KBD3E" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1707.06036" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Spin Entanglement Witness for Quantum Gravity</strong>，Sougato Bose et al.（<em>Physical Review Letters</em>）：根據沒有量子媒介兩個物體就不能糾纏的原則提出實驗室檢驗：相鄰物質波干涉儀中兩個微米大小的測試質量，其重力交互作用引起的相位演化能讓它們產生可偵測的糾纏，距離可以遠到排除 Casimir-Polder 力，糾纏由自旋關聯量測見證。<a href="zotero://select/library/items/NWXC5XX7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1707.06050" rel="noopener">官方連結</a></li>
+<li><strong>2018｜De Sitter Space and the Swampland</strong>，Georges Obied et al.（<em>arXiv</em>）：提出 swampland 判準 <span class="math inline">\lvert\nabla V\rvert\ge c\cdot V</span>（<span class="math inline">c</span> 為正常數），適用於任何自洽量子重力理論的純量位勢 <span class="math inline">V</span>，這個界禁止 dS 真空；並把弦論中關於 dS 真空的 no-go 定理推廣到更一般的加速宇宙。<a href="zotero://select/library/items/KTX7253V" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1806.08362" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Distance and de Sitter conjectures on the Swampland</strong>，Hirosi Ooguri et al.（<em>Physics Letters B</em>）：用 Bousso 的 covariant entropy bound，在弦論任何參數可控的區域指出 distance conjecture 與 refined 版 de Sitter conjecture 之間的關聯；refined 版避開了先前在純量位勢極大值處提出的所有反例。<a href="zotero://select/library/items/WUTR8GUZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1810.05506" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Tabletop experiments for quantum gravity: a user’s manual</strong>，Daniel Carney et al.（<em>Classical and Quantum Gravity</em>）：概觀用冷卻、控制與量測達到量子區的力學系統來觀測量子重力的想法，以物質波和 optomechanical 系統說明各種低能量子重力模型的預測：先談微擾量子化的廣義相對論作為有效場論，再談重力是古典的、湧現的或造成量子力學失效的幾類替代模型。<a href="zotero://select/library/items/7EPDZE6R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1807.11494" rel="noopener">官方連結</a></li>
+<li><strong>2019｜The Swampland: Introduction and Review</strong>，Eran Palti（<em>Fortschritte der Physik</em>）：Swampland program 的入門與回顧，只假設量子場論和廣義相對論的知識，範圍從 Weak Gravity Conjecture、弦論緊緻化到 de Sitter conjecture。<a href="zotero://select/library/items/Q8REWHQI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1903.06239" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Trans-Planckian Censorship and the Swampland</strong>，Alek Bedroya, Cumrun Vafa（<em>Journal of High Energy Physics</em>）：提出 Trans-Planckian Censorship Conjecture（TCC）：自洽的量子重力中，次 Planck 尺度的量子漲落在膨脹宇宙裡不應長到超過 Hubble 視界而凍結；用在純量場上得到類似 refined dS conjecture 的條件，禁止長壽的亞穩 dS，允許壽命夠短的。<a href="zotero://select/library/items/S6WCX56J" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1909.11063" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Symmetries in Quantum Field Theory and Quantum Gravity</strong>，Daniel Harlow, Hirosi Ooguri（<em>Communications in Mathematical Physics</em>）：用 AdS/CFT 細化並建立一組關於量子重力對稱性的舊猜想：有 CFT 對偶的 bulk 量子重力沒有整體對稱，long-range 的 bulk 規範對稱要求存在在規範群所有有限維不可約表示下變換的動力學物體；結果推廣到 higher-form symmetries。<a href="zotero://select/library/items/29BRUMGT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1810.05338" rel="noopener">官方連結</a></li>
+<li><strong>2023｜A Postquantum Theory of Classical Gravity?</strong>，Jonathan Oppenheim（<em>Physical Review X</em>）：構造古典重力耦合量子場論的自洽理論，動力學對密度矩陣線性、completely positive 且保跡，古典極限回到廣義相對論；重力保持古典的條件是度規和量子物質場都有根本的隨機性，量子系統與古典時空的交互作用必然造成 decoherence。<a href="zotero://select/library/items/WG9MR3ZR" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1811.03116" rel="noopener">官方連結</a></li>
+<li><strong>2023｜News from the Swampland: constraining string theory with astrophysics and cosmology</strong>，Nils Schöneberg et al.（<em>Journal of Cosmology and Astroparticle Physics</em>）：總結宇宙學對 swampland 猜想的限制，並用新發布的宇宙學資料檢驗多種 quintessence 暗能量模型；新資料沒有加劇先前的輕微張力，反而讓 swampland 判準多了一點餘地。<a href="zotero://select/library/items/69UGKPVF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2307.15060" rel="noopener">官方連結</a></li>
+<li><strong>2024｜String cosmology: From the early universe to today</strong>，Michele Cicoli et al.（<em>Physics Reports</em>）：回顧弦論在宇宙學上的應用，從模穩定、弦論中的暴脹、暴脹後的動力學（reheating、moduli domination、kination）到暗能量和多種替代情境，並討論對 CMB、重力波、暗物質與 dark radiation 的含意和可能的觀測訊號。<a href="zotero://select/library/items/HJJ79DEI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2303.04819" rel="noopener">官方連結</a></li>
+<li><strong>2025｜White paper and roadmap for quantum gravity phenomenology in the multi-messenger era</strong>，Rafael Alves Batista et al.（<em>Classical and Quantum Gravity</em>）：COST Action CA18108（QG-MM）研究網絡的展望文件，評估量子重力現象學目前的策略與實驗框架，描述多信使探索和未來的偵測實驗，並列出未來理論框架、觀測設施與資料共享政策應滿足的條件。<a href="zotero://select/library/items/2RTGGBI8" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2312.00409" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-a318cf2d">在地圖上查看</a><div class="rg"><h3>相關<span class="n">10</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/56_%E7%B5%B1%E4%B8%80%E7%89%A9%E7%90%86%E5%AD%B8.html">統一物理學</a><span class="rs">這個領域收的是把量子理論、重力和物質的對稱結構放進同一個框架的嘗試，以及這些嘗試留下的可檢驗後果。108 篇文獻分三塊。</span></li><li><a href="56A_%E5%85%A8%E5%83%8F%E5%B0%8D%E5%81%B6%E3%80%81%E7%B3%BE%E7%BA%8F%E8%88%87%E6%99%82%E7%A9%BA%E6%B9%A7%E7%8F%BE%E3%80%81%E9%BB%91%E6%B4%9E%E8%B3%87%E8%A8%8A.html">全像對偶、糾纏與時空湧現、黑洞資訊</a></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/30C_%E5%85%A7%E8%81%9A%E7%84%A1%E7%AA%AETopos%E3%80%81%E5%BE%AE%E5%88%86%E4%B8%8A%E5%90%8C%E8%AA%BF%E8%88%87%E9%AB%98%E9%9A%8E%E8%A6%8F%E7%AF%84%E5%A0%B4%E5%B9%BE%E4%BD%95.html">內聚無窮Topos、微分上同調與高階規範場幾何</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/11_%E9%AB%98%E9%9A%8E%E7%AF%84%E7%96%87%E8%AB%96.html">高階範疇論</a><span class="rs">兩個物件「以哪一種方式同構」（見證路徑、路徑之間的變形，乃至無窮階相容性），在數學裡到處出現，傳統集合論卻把它抹平。</span></li><li><a href="56C_%E5%BB%A3%E7%BE%A9%E5%B0%8D%E7%A8%B1%E6%80%A7%E8%88%87TQFT%E3%80%81%E8%A8%88%E7%AE%97%E7%9A%84%E7%89%A9%E7%90%86%E6%A5%B5%E9%99%90%E8%88%87%E6%B8%AC%E9%87%8F%E5%95%8F%E9%A1%8C.html">廣義對稱性與TQFT、計算的物理極限與測量問題</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/28_%E9%9D%9E%E5%B9%B3%E8%A1%A1%E6%85%8B%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%B8%E8%88%87%E9%9A%A8%E6%A9%9F%E7%86%B1%E5%8A%9B%E5%AD%B8.html">非平衡態統計力學與隨機熱力學</a><span class="rs">十九世紀的古典熱力學第二定律是一條不等式（Δ S_{tot} ≥ 0），只適用於巨觀、緩慢、平衡態的系統。</span></li><li><a href="34A_%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3%E8%AD%9C%E7%90%86%E8%AB%96%E3%80%81Wigner%E5%8D%8A%E5%9C%93%E5%BE%8B%E3%80%81Marchenko-Pastur%E8%88%87%E8%87%AA%E7%94%B1%E6%A9%9F%E7%8E%87.html">隨機矩陣譜理論、Wigner半圓律、Marchenko-Pastur與自由機率</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/34_%E9%AB%98%E7%B6%AD%E6%A9%9F%E7%8E%87%E8%88%87%E9%9A%A8%E6%A9%9F%E7%9F%A9%E9%99%A3.html">高維機率與隨機矩陣</a><span class="rs">空間維度 d 與矩陣尺寸 N 大到數千乃至數十億時，我們在二、三維世界養成的幾何直覺不再成立，取而代之的是兩種確定性的規律。</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/55_%E7%B5%B1%E4%B8%80%E6%95%B8%E5%AD%B8.html">統一數學</a><span class="rs">這個領域收的是把數學不同分支接起來的三類工作：Langlands 綱領（自守表示和 Galois 型參數的對應，有數論、幾何、範疇三個版本）、數…</span></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

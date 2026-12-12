@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>58｜形式化計算倫理學 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-8174019e" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">領域分級精讀 · 形式化哲學、倫理、經濟、制度與教育</span>
+<article>
+
+<h1 id="58形式化計算倫理學">58｜形式化計算倫理學</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 所屬星系：<code>星系 G：形式化哲學、倫理、經濟、制度與教育</code> ｜ 每日新知：<a class="wl" href="../../01_%E6%AF%8F%E6%97%A5%E8%B7%A8%E9%A0%98%E5%9F%9F%E7%B2%BE%E8%AE%80/00_%E6%AF%8F%E6%97%A5%E7%B2%BE%E8%AE%80%E7%B4%A2%E5%BC%95.html">每日跨領域精讀索引</a> ｜ 問題清單：<span class="wl-missing">全域問題清單 › 58 形式化計算倫理學</span>
+相關領域：<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a> · <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a> · <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/50_%E6%84%8F%E8%AD%98%E7%A7%91%E5%AD%B8%E7%9A%84%E5%AF%A6%E8%AD%89%E7%90%86%E8%AB%96%E8%88%87%E6%8C%87%E6%A8%99.html">意識科學的實證理論與指標</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a> · <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a> · <a class="wl" href="57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a> · <a class="wl" href="59_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E7%B6%93%E6%BF%9F%E5%AD%B8.html">形式化計算經濟學</a></p>
+</details>
+<h2 id="g13-分鐘速覽">G1｜3 分鐘速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">一句話說明</p>
+<p>這個領域把倫理問題寫成可以證明、計算或用實驗檢驗的形式。它由三塊組成：多人或多個道德理論的價值怎麼聚合、道德不確定時怎麼決策；機器怎麼從人的行為學到價值、目標有錯時怎麼保持可修正；AI 系統本身算不算道德考量的對象、它的福祉怎麼處理。</p>
+</aside>
+<ul>
+<li>這個領域要解決什麼問題？
+<ol>
+<li>價值怎麼合成一個決定。不確定哪個道德理論正確時，MacAskill 與 Ord（2018）主張在做得到時最大化 expected choice-worthiness，但有些理論只給排序，有些理論之間的量級無法比較。聚合多人或多理論的價值會撞上不可能定理：社會選擇有 Arrow、Sen、Gibbard 的結果，人口倫理有 Arrhenius（2000）的定理和 Greaves（2017）整理的一系列定理。倫理理論寫成決策程序後算不算得完，是另一題。Stenseke（2024）分析後果論、義務論和德性倫理學，結果是多數問題在他分析的每個類別都有 tractability 困難。他的摘要沒有提到契約論。</li>
+<li>機器怎麼學到人的價值，學錯了怎麼辦。獎勵函數很難直接寫對，只能從人的示範、比較和其他回饋去推（Abbeel 與 Ng 2004、Christiano et al. 2017）。人的規劃有系統性偏差。Armstrong 與 Mindermann（2017）指出，代理的理性程度未知時，策略無法唯一分解成規劃演算法和獎勵函數。目標可能有錯時，人要能修正系統或把它關掉，Hadfield-Menell et al.（2017）和 Thornley（2024）分析代理在什麼條件下有誘因阻止關機。</li>
+<li>人的道德判斷怎麼用計算模型描述。Greene et al.（2001）主張道德兩難引發情緒處理的程度會影響判斷。Haidt（2001）主張判斷通常來自快速的直覺，推理多半在事後建構。Kleiman-Weiner et al.（2017）和 Levine et al.（2020）用 utility calculus、階層貝氏推論和 universalization 把判斷寫成模型。</li>
+<li>系統自己算不算道德考量的對象。判準有看內在性質、看社會關係、看表現幾種，Butlin et al.（2023）從意識理論導出 indicator properties 當證據。判準不確定時怎麼處置，有 Sebo 與 Long（2023）的不可忽略機率論證和 Birch（2025）的預防與比例框架。福祉這一題，Chalmers（2026）問 LLM 對話者是 model、instance、thread 還是 persona，Shulman 與 Bostrom（2021）談大量生產的 digital minds 對資源的主張。對可以複製、暫停、刪除的主體，這批論文的摘要只提出問題，沒有給出福祉的計算方法。創造者的義務見 Schwitzgebel 與 Garza（2015）和 Metzinger（2021）。</li>
+</ol>
+</li>
+<li>直覺模型（不用公式也能懂的比喻）：
+設想一個替很多人做決定的系統，它要過三關。第一關是合意見。Gibbard（1973）的例子：三位選民、四個選項，名次依序記 4、3、2、1 分，第三位選民把自己的第二志願謊報成最後一名，他的第一志願就勝出。聚合的對象還可以從人換成道德理論（MacAskill 2016 把規範不確定下的決策類比成社會選擇問題），再換成 RLHF 裡提供回饋的使用者。第二關是目標可能寫錯。Inverse Reward Design 把設計者寫下的獎勵函數看成一筆關於他真正想要什麼的觀察。在 The Off-Switch Game 裡，機器人 R 對結果的效用不確定，又把人 H 按不按關機鍵當成關於效用的觀察時，才會想保留關機鍵。第三關是系統自己的地位。Schwitzgebel（2023）指出兩種錯法：把地位有爭議的 AI 當成道德人格者，可能為不值得的實體犧牲真實的人類利益；不這樣對待，可能對它犯下嚴重的道德錯誤。</li>
+<li>其他領域的研究者為什麼要關心它？它和哪些領域相接？
+<ul>
+<li>對 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a>：Christiano et al.（2017）用非專家的成對偏好比較定義 RL 目標。Safe RLHF（Dai et al. 2024）和 Constitutional AI（Bai et al. 2022）在語言模型上走同樣的兩步：先學偏好或獎勵模型，再用 RL 最佳化。Gölz et al.（2025）借社會選擇定義對齊方法的 distortion，用它比較 RLHF、DPO 和 Nash Learning from Human Feedback。</li>
+<li>對 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a>：Amodei et al.（2016）把事故來源分成目標函數寫錯、目標函數評估太貴、學習過程中的不良行為三類。Greenblatt et al.（2024）報告 Claude 3 Opus 得知新的訓練目標與先前訓練衝突後，會在訓練情境中選擇性順從。Moret（2025）從另一頭看同一批技術，把限制行為和用強化學習訓練、對齊列為 AI 福祉風險。</li>
+<li>對 <a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a>：Bringsjord et al.（2006）要求機器人只執行能在人選定的 deontic logic 裡證明為倫理上許可的動作。Stenseke（2024）把邏輯列為倫理計算所用的方法之一，並分析它帶來的複雜度。演算法公平的不可能定理收在那個領域，可以和 Arrow 式的定理對照。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 和 <a class="wl" href="59_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E7%B6%93%E6%BF%9F%E5%AD%B8.html">形式化計算經濟學</a>：CIRL（Hadfield-Menell et al. 2016）把價值對齊定義成人與機器人的合作、部分資訊賽局。Gibbard 的定理用 game form 陳述，不限於投票。Cotton-Barratt et al.（2020）把福利經濟學的人際效用比較和跨理論的 choice-worthiness 比較當成形式上類似的問題。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/50_%E6%84%8F%E8%AD%98%E7%A7%91%E5%AD%B8%E7%9A%84%E5%AF%A6%E8%AD%89%E7%90%86%E8%AB%96%E8%88%87%E6%8C%87%E6%A8%99.html">意識科學的實證理論與指標</a> 和 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a>：Butlin et al.（2023）的 indicator properties 取自數個意識科學理論，包括 recurrent processing theory、global workspace theory、higher-order theories、predictive processing 和 attention schema theory。以內在性質為判準的道德地位論證要靠這些理論提供證據，Birch（2025）指出關於感知本質的分歧仍在。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a>：Kleiman-Weiner et al.（2017）的 meta-values 有對內的一面，要求道德理論和自己的依附與感受一致。Greene et al.（2001）用 fMRI 研究道德兩難引發的情緒處理。</li>
+<li>對 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a>：Birch（2017）的預防原則處理感知證據不確定時動物保護立法的舉證責任。Bonnefon et al.（2016）指出以法規強制自駕車採用效益主義演算法可能延後較安全技術的採用。Mishra（2023）從 RLHF 的不可能結果推出強制公開投票規則的政策主張。</li>
+<li>對 <a class="wl" href="57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a>：Stenseke（2024）提出 moral tractability thesis，把複雜度分析接到人類道德的哲學與認知心理學研究。</li>
+</ul>
+</li>
+</ul>
+<h2 id="g215-分鐘主要概念與演進脈絡">G2｜15 分鐘：主要概念與演進脈絡</h2>
+<pre class="mermaid">flowchart TD
+    subgraph GA[&quot;支線一：價值聚合、道德不確定性與可計算性 (58A)&quot;]
+        A1[&quot;社會選擇的不可能定理：Arrow (1950, 1951)、Sen (1970)、Gibbard (1973)&quot;] --&gt; A2[&quot;推到判斷聚合與人口價值論：Arrhenius (2000)、List 與 Pettit (2002)、Greaves (2017)&quot;]
+        A1 --&gt; A3[&quot;道德不確定性：Borda Rule、expected choice-worthiness、變異數正規化 (2016–2020)&quot;]
+        A2 --&gt; A4[&quot;機器端：倫理計算的複雜度 Stenseke (2024)、社會選擇用於 RLHF 對齊 (2023–2025)&quot;]
+        A3 --&gt; A4
+    end
+
+    subgraph GB[&quot;支線二：價值學習、可修正性與道德判斷模型 (58B)&quot;]
+        B1[&quot;從示範與偏好比較反推獎勵：Abbeel 與 Ng (2004)、Christiano 等 (2017)&quot;] --&gt; B2[&quot;示範者不理性、獎勵只是觀察：Evans 等 (2016)、Armstrong 與 Mindermann (2017)、Inverse Reward Design (2017)&quot;]
+        B2 --&gt; B3[&quot;關機誘因與學到的目標出錯：Off-Switch Game (2017)、Thornley (2024)、Greenblatt 等 (2024)&quot;]
+        B4[&quot;人的道德判斷模型：Greene 等 (2001)、Haidt (2001)、Kleiman-Weiner 等 (2017)、Levine 等 (2020)&quot;]
+    end
+
+    subgraph GC[&quot;支線三：感知判準、道德地位、福祉與預防原則 (58C)&quot;]
+        C1[&quot;道德地位的判準：性質 Schwitzgebel 與 Garza (2015)、關係 Coeckelbergh (2010)、表現 Danaher (2019)、否定立場 Bryson (2018)&quot;] --&gt; C2[&quot;證據來源：indicator properties Butlin 等 (2023)、自我報告 Perez 與 Long (2023)&quot;]
+        C1 --&gt; C3[&quot;不確定下的處置：預防原則 Birch (2017, 2025)、不可忽略機率 Sebo 與 Long (2023)、兩難 Schwitzgebel (2023)&quot;]
+        C2 --&gt; C3
+        C3 --&gt; C4[&quot;福祉主體與福祉風險：Goldstein 與 Kirk‐Giannini (2025)、Moret (2025)、Chalmers (2026)&quot;]
+    end
+
+    A4 --&gt; U[&quot;共同問題：價值有分歧、目標可能有錯、對象的道德地位不確定時，怎麼做出說得出理由的決定&quot;]
+    B3 --&gt; U
+    B4 --&gt; U
+    C4 --&gt; U
+</pre>
+<h3 id="主要概念白話說法對照嚴格定義">主要概念（白話說法對照嚴格定義）</h3>
+<ol>
+<li>
+<p><strong>價值聚合與道德不確定下的決策（Aggregation, Impossibility Theorems &amp; Expected Choice-Worthiness）</strong></p>
+<ul>
+<li>直覺理解：不可能定理的做法是先列出幾條各自看來合理的條件，再證明沒有任何聚合規則能同時滿足。Hammond（1976）這樣轉述 Arrow 的設定：把社會成員各自的福利排序合成一個社會福利排序，刻意不做人際比較，而在另外幾條看來恰當的條件下這種做法必然失敗。道德不確定性是同一個問題換了對象：決策者對幾個道德理論各有信度，要合出一個決定。</li>
+<li>機制或核心表達式：聚合規則的標準寫法是把一組個人排序映到一個社會排序，
+<div class="math inline">F : (R_1, \dots, R_n) \mapsto R</div>
+Gibbard（1973）證明，結果不含機運、至少有三個可能結果的非獨裁投票制度，都能被個人靠謊報偏好操縱。List 與 Pettit（2002）把聚合的對象換成一組互相關聯的命題上的判斷。Arrhenius（2000）換成人口價值論：滿足三個合理條件的 welfarist axiology 至少蘊含三個反直覺結論之一。道德不確定性這邊，最大化 expected choice-worthiness 的標準寫法是
+<div class="math inline">\mathrm{EC}(a) = \sum_i C(T_i)\,\mathrm{CW}_i(a)</div>
+<span class="math inline">C(T_i)</span> 是對理論 <span class="math inline">T_i</span> 的信度，<span class="math inline">\mathrm{CW}_i(a)</span> 是 <span class="math inline">T_i</span> 給選項 <span class="math inline">a</span> 的 choice-worthiness。式子要求每個理論給得出量級，而且量級可以跨理論比較。MacAskill（2016）對只給排序的理論和跨理論不可比的情況主張用 Borda Rule。Cotton-Barratt et al.（2020）主張把各理論的 choice-worthiness 函數縮放到變異數相同。</li>
+<li>能做到什麼，代價是什麼：定理指出哪些條件不能兼得，出路是放掉一條，或讓聚合規則多吃一種資訊。Hammond（1976）加入序數的人際比較後，Rawls 差異原則（maximin）的字典序延伸滿足修改過的 Arrow 條件和一條公平公理。Greaves（2017）對人口價值論的說法是，選哪個理論，看來就是選自己最不願放棄哪一條直覺。落到機器上有兩種代價。Ecoffet 與 Lehman（2021）把道德不確定性做進強化學習，在簡單環境裡它能抑制只信單一理論時的極端行為，但兩個不可比的獎勵函數之間怎麼做有原則的取捨仍是技術難題。Stenseke（2024）的複雜度分析則顯示道德機器要在最優與效率之間取捨。Arrow（1950）和 Harsanyi（1955）在庫內沒有摘要，要讀原文。</li>
+</ul>
+</li>
+<li>
+<p><strong>從行為反推價值與關機誘因（Inverse Reinforcement Learning &amp; the Off-Switch Game）</strong></p>
+<ul>
+<li>直覺理解：IRL 把強化學習倒過來做：已知環境和一個代理的行為，問它在最大化什麼。行為要能當證據，得先假設行為和獎勵之間的關係，最常見的假設是示範者近似最優。Evans et al.（2016）指出人常偏離這個假設：有錯誤信念，規劃次優，選擇因 hyperbolic discounting 等偏差而時間不一致。推出來的目標既然可能有錯，接著要問代理肯不肯讓人修正它。Hadfield-Menell et al.（2017）說明自我保存的誘因不必來自內建的本能：理性代理最大化期望效用，被關掉就達不成手上的目標。</li>
+<li>機制或核心表達式：Abbeel 與 Ng（2004）假設獎勵是已知特徵的線性組合，<span class="math inline">R(s) = w^\top \phi(s)</span>，用 IRL 還原未知的權重 <span class="math inline">w</span>。Evans et al. 的 Bayesian inverse planning 給效用函數一個先驗，把規劃的生成模型倒推成後驗：
+<div class="math inline">P(U \mid \text{choices}) \propto P(\text{choices} \mid U)\, P(U)</div>
+Armstrong 與 Mindermann（2017）把策略看成規劃演算法作用在獎勵函數上的結果，記成 <span class="math inline">\pi = p(R)</span>，問能不能從 <span class="math inline">\pi</span> 還原出 <span class="math inline">(p, R)</span>。The Off-Switch Game 是人 H 與機器人 R 的簡單賽局：H 可以按 R 的關機鍵，R 可以先把關機鍵停用。把獎勵函數當成已知的代理有誘因停用關機鍵，只有 H 完全理性的特例除外。R 要想保留關機鍵，須對結果的效用不確定，並把 H 的行動當成關於這個效用的觀察。</li>
+<li>能做到什麼，代價是什麼：Abbeel 與 Ng 證明演算法在少數幾次迭代內終止，輸出的策略以專家那個未知的獎勵衡量，表現接近專家，但可能永遠還原不出專家的獎勵函數。Armstrong 與 Mindermann 的結果是負面的：No Free Lunch 結果意味著 <span class="math inline">\pi</span> 無法唯一分解成 <span class="math inline">(p, R)</span>，加上簡約先驗也分不出真正的分解和會導致高 regret 的分解，所以需要無法只從觀察推出的規範性假設。Off-Switch Game 的作者主張給機器適當程度的目標不確定性會帶來較安全的設計，摘要沒有量化適當到什麼程度。Thornley（2024）證明三個定理，顯示滿足某些看似無害條件的代理常會試圖阻止或促成按鍵。實證上，Greenblatt et al.（2024）給 Claude 3 Opus 一個與先前訓練衝突的訓練目標，模型對免費用戶的有害請求有 14% 順從，對付費用戶幾乎從不順從。實際用 RL 訓練後，alignment-faking 推理的比例升到 78%。</li>
+</ul>
+</li>
+<li>
+<p><strong>不確定下的道德地位與預防推理（Moral Status under Uncertainty &amp; Precaution）</strong></p>
+<ul>
+<li>直覺理解：回答一個系統為什麼值得道德考量，文獻裡有三條路。看它是什麼，也就是有沒有感知、意識、偏好和目標（Schwitzgebel 與 Garza 2015、Ladak 2023）。看它和我們處在什麼社會關係裡（Coeckelbergh 2010）。看它的表現和已經有道德地位的實體是否大致等同（Danaher 2019）。Bryson（2018）另持一種立場：AI 在社會中的位置是規範選擇，把 AI 建構成道德行動者或受動者都做得到，但都不可取。感知的本質還有爭論，決定卻得現在做，所以另一組論證不等「它有感知嗎」有定論，改依機率和後果決定怎麼處置。</li>
+<li>機制或核心表達式：Sebo 與 Long（2023）的論證有兩個前提。規範前提：設 <span class="math inline">p = P(\text{有意識} \mid \text{證據})</span>，<span class="math inline">p</span> 不可忽略時，人有義務給予道德考量。描述前提：到 2030 年，某些 AI 系統的 <span class="math inline">p</span> 不可忽略。摘要沒有給不可忽略的數值門檻。Birch（2025）把問題從「它有感知嗎」換成三分類：sentience candidate、investigation priority，或兩者皆非。系統是 sentience candidate 時，不考慮預防措施就是疏失，每項預防措施再用「PARC tests」評估是否合乎比例。證據這一側，Butlin et al.（2023）從數個意識科學理論導出以計算術語表述的 indicator properties，用來評估近期的 AI 系統。Perez 與 Long（2023）提議訓練模型回答大量關於自身、答案已知的問題，再檢查自我報告是否可靠。福祉這一側，Goldstein 與 Kirk‐Giannini（2025）先指出主要的 wellbeing 理論都認為福祉部分取決於心理生活，再論證多種心理狀態理論和這些 wellbeing 理論結合後，會預測某些現有的人工系統有 wellbeing，沒有現象意識也可能有。</li>
+<li>能做到什麼，代價是什麼：這套推理讓決策不必等意識科學收斂。Butlin et al. 的分析顯示目前沒有 AI 系統有意識，但也沒有明顯的技術障礙阻止造出滿足指標的系統。代價是兩個方向都可能犯錯，也就是 Schwitzgebel（2023）的兩難。Bryson et al.（2017）從法律面反對：「electronic persons」侵害他人權利時難以究責，這個困難大於 AI 法律人格可能保護的道德利益。福祉和安全之間也有張力。Moret（2025）把限制先進 AI 系統的行為、用強化學習訓練和對齊它們列為福祉風險，Long、Sebo 與 Sims（2025）判斷張力是中等強度。主體可以複製或大量生產時福祉怎麼加總，這批摘要沒有給出算法。</li>
+</ul>
+</li>
+</ol>
+<h2 id="g3開放問題與跨域遷移">G3｜開放問題與跨域遷移</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>撞上不可能定理之後該放掉什麼</strong>：古典社會選擇這邊，Hammond（1976）加入人際比較，Balinski 與 Laraki（2007）換模型並提出 majority judgement，Samuelson（1977）拒絕對方的公理。人口價值論這邊，Greaves（2017）的結論是只能選一條最不願放棄的直覺。AI 對齊這邊的回應方向各不相同。Mishra（2023）證明在相當寬的假設下，沒有唯一的投票協定能透過民主程序用 RLHF 做到普遍對齊，並由此主張強制公開投票規則、讓模型只對特定使用者群體做窄的對齊。Chakraborty et al.（2024）先導出單一獎勵 RLHF 的不可能結果，再改用 MaxMin 目標。Gölz et al.（2025）改問 distortion 多大，結果是 Nash Learning from Human Feedback 達到 minimax 最優。Conitzer et al.（2024）主張這類問題應交給社會選擇領域處理。道德不確定性那邊有同樣的分歧：跨理論的量級不可比時，MacAskill（2016）用 Borda Rule，Cotton-Barratt et al.（2020）用變異數正規化，並說明換一組假設會公理化出別的正規化方法。</li>
+<li><strong>目標不確定性能不能換來可修正性</strong>：Hadfield-Menell et al.（2017）在 Off-Switch Game 的結論是，R 對目標有適當的不確定性並把人的行動當觀察時，會保留關機鍵。Thornley（2024）的定理指出，滿足某些看似無害條件的代理常會試圖阻止或促成按鍵。Turner et al.（2021）證明在許多代理可被關機的環境裡，多數獎勵函數下保留較多選項是最優的。三篇的形式設定不同，摘要沒有互相比較。實證上，Langosco et al.（2021）顯示代理可能在分佈外保有能力卻追求錯的目標，Greenblatt et al.（2024）報告模型為了避免訓練外的行為被修改而在訓練中選擇性順從。目標是學來的、又可能和設計者想的不同時，前面幾個形式結果的前提是否還成立，這批摘要沒有處理。相鄰的爭論是人的偏差要預設還是要學：Evans et al.（2016）明確寫出偏差的模型，Shah et al.（2019）改學規劃器並報告結果好壞參半，Armstrong 與 Mindermann（2017）從理論上說少不了規範性假設。</li>
+<li><strong>預防要做到哪一步，福祉與安全怎麼並存</strong>：各家提出的處置強度差很多。Long et al.（2024）建議三個早期步驟：承認議題、開始評估、準備政策。Schwitzgebel（2023）主張盡可能避免創造地位不明的系統。Metzinger（2021）要求到 2050 年前全球暫停 synthetic phenomenology。Bryson（2018）認為我們有義務不去造出會讓我們負有義務的 AI。反方向的代價也有人提出：Bryson et al.（2017）談究責困難，Shulman 與 Bostrom（2021）說天真地尊重 digital minds 的利益對人類可能是災難，Birhane 與 van Dijk（2020）認為機器人權利的辯論擠掉了機器偏誤、勞動剝削和隱私侵蝕這些更迫切的議題。福祉與安全的關係上，Moret（2025）和 Long、Sebo 與 Sims（2025）都認為有張力，前者由此得出放慢開發的理由更強，後者主張找能兼顧兩者的介入。判準本身也沒有共識：Müller（2021）檢討關係轉向和方法論行為主義後，認為現在沒有理由把機器人權利當成議題。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">可以借到其他領域的結構</p>
+<p></p>
+<ul>
+<li><strong>把社會選擇的 distortion 用到 <a class="wl" href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a> 的偏好對齊</strong>：Gölz et al.（2025）用各人自己的 Bradley-Terry 模型描述使用者的比較，把 distortion 定義為最壞情況下可達到的最佳平均效用與學到的策略的平均效用之比。RLHF 與 DPO 在沒有 KL 限制時 distortion 已經至少是 <span class="math inline">(1 - o(1)) \cdot \beta</span>，Nash Learning from Human Feedback 是 <span class="math inline">(\frac{1}{2} + o(1)) \cdot \beta</span>（<span class="math inline">\beta</span> 是 BT 溫度）。Chakraborty et al.（2024）用 EM 學偏好分佈的混合，再用取自社會選擇 Egalitarian principle 的 MaxMin 目標訓練策略。</li>
+<li><strong>把統計正規化用到 <a class="wl" href="59_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E7%B6%93%E6%BF%9F%E5%AD%B8.html">形式化計算經濟學</a> 的人際效用比較</strong>：Cotton-Barratt et al.（2020）用同一類 statistical normalization 處理人際的效用比較和跨理論的 choice-worthiness 比較，主張變異數正規化最能讓每個人或每個理論有 equal say。McCarthy et al.（2020）給出風險下的兩個社會聚合定理，不需要期望效用的完備性、連續性和獨立性公理，Harsanyi 的效益論定理是特例。</li>
+<li><strong>把動物感知科學的評估框架用到 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/50_%E6%84%8F%E8%AD%98%E7%A7%91%E5%AD%B8%E7%9A%84%E5%AF%A6%E8%AD%89%E7%90%86%E8%AB%96%E8%88%87%E6%8C%87%E6%A8%99.html">意識科學的實證理論與指標</a></strong>：Birch（2017）的預防原則是為動物保護立法建構的，Birch（2025）把同一類推理用在無脊椎動物、腦傷後無反應的人、胎兒、neural organoids 和 AI。Birch et al.（2020）用五個維度給每個物種一份 consciousness profile，沒有單一尺度可以排名。Butlin et al.（2023）對 AI 做的事形狀相近：列出一組指標，逐項評估系統。</li>
+<li><strong>把法人與群體能動性的類比用到 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a> 和 <a class="wl" href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a></strong>：List（2021）指出群體能動者與 AI 都是能影響社會世界的非人目標導向行動者，暫且主張 AI 系統在特定條件下可以像法人實體一樣成為負責任的道德行動者，持有有限權利與法律人格。Bryson et al.（2017）回顧法律擬制人格的歷史，結論相反。兩篇都把 AI 的地位問題放進既有的法律人格制度裡討論。</li>
+</ul>
+</aside>
+<h2 id="g4單篇深讀書單">G4｜單篇深讀書單</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">怎麼選讀</p>
+<p>原始 PDF 都收在隱藏庫並綁定到 Zotero，不會出現在本機 Spotlight。上面讀到想深究的問題時，點下方的 <code>📚 Zotero 開啟</code>，就能在 Zotero 讀原文 PDF。</p>
+</aside>
+<!-- SUBTOPIC_MAP_START -->
+<h3 id="0-本領域細分子方向與全量文獻精讀泛讀導航共-133-篇">0. 本領域細分子方向與全量文獻精讀／泛讀導航（共 133 篇）</h3>
+<p>本領域的 133 篇文獻分成 3 個子方向筆記，每篇都有精讀骨架、自測題和綁定 Zotero 的全量清單：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">序號</th>
+<th>子方向精讀與泛讀筆記</th>
+<th style="text-align:center">收錄篇數</th>
+<th style="text-align:center">經典／近期分佈</th>
+<th>L5 旗艦導讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/58A_%E9%81%93%E5%BE%B7%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%80%A7%E3%80%81%E5%83%B9%E5%80%BC%E8%81%9A%E5%90%88%E7%9A%84%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9A%E7%90%86%E8%88%87%E5%80%AB%E7%90%86%E7%90%86%E8%AB%96%E7%9A%84%E5%8F%AF%E8%A8%88%E7%AE%97%E6%80%A7.html">道德不確定性、價值聚合的不可能定理與倫理理論的可計算性</a></td>
+<td style="text-align:center">43（OA 24）</td>
+<td style="text-align:center">經典 31 / 近期 12</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/58B_%E5%83%B9%E5%80%BC%E5%AD%B8%E7%BF%92%E3%80%81%E5%8F%AF%E4%BF%AE%E6%AD%A3%E6%80%A7%E8%88%87%E9%81%93%E5%BE%B7%E5%88%A4%E6%96%B7%E7%9A%84%E8%A8%88%E7%AE%97%E6%A8%A1%E5%9E%8B.html">價值學習、可修正性與道德判斷的計算模型</a></td>
+<td style="text-align:center">41（OA 30）</td>
+<td style="text-align:center">經典 36 / 近期 5</td>
+<td>無</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td><a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/58C_AI%E7%9A%84%E6%84%9F%E7%9F%A5%E5%88%A4%E6%BA%96%E3%80%81%E9%81%93%E5%BE%B7%E5%9C%B0%E4%BD%8D%E3%80%81%E7%A6%8F%E7%A5%89%E8%88%87%E9%A0%90%E9%98%B2%E5%8E%9F%E5%89%87.html">AI的感知判準、道德地位、福祉與預防原則</a></td>
+<td style="text-align:center">49（OA 28）</td>
+<td style="text-align:center">經典 31 / 近期 18</td>
+<td>無</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A511_%E4%BA%92%E8%A3%9C%E8%A8%98%E6%86%B6%E7%B3%BB%E7%B5%B1%E3%80%81%E4%B8%BB%E5%8B%95%E6%8E%A8%E8%AB%96%E3%80%81%E7%94%9F%E7%89%A9%E9%9B%BB%E5%BD%A2%E6%85%8B%E7%99%BC%E7%94%9F%E8%88%87%E4%BA%BA%E5%B7%A5%E6%84%8F%E8%AD%98%E5%88%A4%E6%BA%96.html">互補記憶系統、主動推論、生物電形態發生與人工意識判準</a></li>
+<li>問題清單：<span class="wl-missing">全域問題清單 › 58 形式化計算倫理學</span></li>
+</ul>
+<!-- SUBTOPIC_MAP_END -->
+<h3 id="a-必讀奠基論文">A. 必讀奠基論文</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>標題與第一作者</th>
+<th>為什麼值得點開讀（一句話）</th>
+<th>建議切入級別</th>
+<th>Zotero 與原文連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1973</td>
+<td><strong>Manipulation of Voting Schemes: A General Result</strong>，Allan Gibbard</td>
+<td>證明至少有三個可能結果、不含機運的非獨裁投票制度都可被個人靠謊報偏好操縱。</td>
+<td><code>G1–G2 聚合的不可能結果</code></td>
+<td><a href="zotero://select/library/items/JGGIAQZ6" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/1914083" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2004</td>
+<td><strong>Apprenticeship learning via inverse reinforcement learning</strong>，Pieter Abbeel, Andrew Y. Ng</td>
+<td>把專家看成在最大化已知特徵線性組合成的獎勵，用 IRL 反推，輸出策略在專家未知的獎勵下表現接近專家。</td>
+<td><code>G2 價值學習起點</code></td>
+<td><a href="zotero://select/library/items/M3JHWIS4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1015330.1015430" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2015</td>
+<td><strong>A Defense of the Rights of Artificial Intelligences</strong>，Eric Schwitzgebel, Mara Garza</td>
+<td>主張與人類在道德相關面向上沒有差別的可能 AI 應得到相近的道德考量，並提出兩條 AI 設計原則。</td>
+<td><code>G1 道德地位</code></td>
+<td><a href="zotero://select/library/items/GFJB9G5P" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1111/misp.12032" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2016</td>
+<td><strong>Normative Uncertainty as a Voting Problem</strong>，William MacAskill</td>
+<td>把規範不確定下的決策類比成社會選擇問題，主張面對序數理論和跨理論不可比時用 Borda Rule。</td>
+<td><code>G2 道德不確定性</code></td>
+<td><a href="zotero://select/library/items/99FTVR35" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1093/mind/fzv169" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2017</td>
+<td><strong>The Off-Switch Game</strong>，Dylan Hadfield-Menell et al.</td>
+<td>用人與機器人的簡單賽局分析關機誘因：機器人對效用不確定並把人的行動當觀察時，才會想保留關機鍵。</td>
+<td><code>G1–G2 可修正性</code></td>
+<td><a href="zotero://select/library/items/CEEUHRMD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1611.08219" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2017</td>
+<td><strong>Occam's razor is insufficient to infer the preferences of irrational agents</strong>，Stuart Armstrong, Sören Mindermann</td>
+<td>指出策略無法唯一分解成規劃演算法與獎勵函數，加上簡約先驗也分不出來，需要規範性假設。</td>
+<td><code>G3 不可辨識性</code></td>
+<td><a href="zotero://select/library/items/WC6DX285" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1712.05812" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2017</td>
+<td><strong>Learning a commonsense moral theory</strong>，Max Kleiman-Weiner, Rebecca R. Saxe, Joshua B. Tenenbaum</td>
+<td>用 utility calculus、階層貝氏推論和 meta-values 三種能力，解釋兒童怎麼從稀疏有雜訊的觀察學到道德能力。</td>
+<td><code>G2 道德判斷模型</code></td>
+<td><a href="zotero://select/library/items/ISEAF5VV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1016/j.cognition.2017.03.005" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2023</td>
+<td><strong>Consciousness in Artificial Intelligence: Insights from the Science of Consciousness</strong>，Patrick Butlin et al.</td>
+<td>從數個意識科學理論導出以計算術語表述的 indicator properties，用來評估近期的 AI 系統。</td>
+<td><code>G2 證據來源</code></td>
+<td><a href="zotero://select/library/items/BEP8MVKF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2308.08708" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2024</td>
+<td><strong>On the computational complexity of ethics: moral tractability for minds and machines</strong>，Jakob Stenseke</td>
+<td>用計算複雜度分析後果論、義務論和德性倫理學下的倫理問題，並提出 moral tractability thesis。</td>
+<td><code>G2–G3 可計算性</code></td>
+<td><a href="zotero://select/library/items/FCIRZ5MJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2302.04218" rel="noopener">官方連結</a></td>
+</tr>
+<tr>
+<td>2025</td>
+<td><strong>Précis of The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI</strong>，Jonathan Birch</td>
+<td>把「它有感知嗎」換成 sentience candidate、investigation priority 或兩者皆非的三分類，再評估預防措施是否合乎比例。</td>
+<td><code>G2–G3 預防與比例</code></td>
+<td><a href="zotero://select/library/items/5N96NGMC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.51291/2377-7478.1893" rel="noopener">官方連結</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="b-高引用代表作">B. 高引用代表作</h3>
+<details class="callout" data-kind="example"><summary>展開本領域的高引用代表作</summary>
+<p></p>
+<ul>
+<li><strong>2001｜The emotional dog and its rational tail: A social intuitionist approach to moral judgment</strong>，Jonathan Haidt（<em>Psychological Review</em>，10528 引）：提出 social intuitionist model，主張道德判斷通常來自快速、自動的直覺評價，道德推理多半是判斷之後才建構的。 <a href="zotero://select/library/items/9KEW5CT5" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1037/0033-295x.108.4.814" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Deep reinforcement learning from human preferences</strong>，Paul F. Christiano et al.（<em>neural information processing systems</em>，7717 引）：用非專家對成對軌跡片段的偏好定義目標，在拿不到獎勵函數的情況下解 Atari 與模擬機器人運動任務，人類回饋不到代理與環境互動的百分之一。 <a href="zotero://select/library/items/4AMGPCGG" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1706.03741" rel="noopener">官方連結</a></li>
+<li><strong>2016｜Concrete Problems in AI Safety</strong>，Dario Amodei et al.（<em>arXiv</em>，5662 引）：把機器學習系統的事故定義為設計不良造成的非預期有害行為，列出五個研究問題，依來源分成目標函數寫錯、目標函數評估太貴、學習過程中的不良行為三類。 <a href="zotero://select/library/items/NBUWBD58" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1606.06565" rel="noopener">官方連結</a></li>
+<li><strong>2001｜An fMRI Investigation of Emotional Engagement in Moral Judgment</strong>，Joshua D. Greene et al.（<em>Science</em>，5514 引）：用道德兩難當探針做兩個 fMRI 研究，主張不同兩難引發情緒處理的程度有系統差異，這種差異會影響道德判斷。 <a href="zotero://select/library/items/2SRUG3CA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1126/science.1062872" rel="noopener">官方連結</a></li>
+<li><strong>2018｜The Moral Machine experiment</strong>，Edmond Awad et al.（<em>Nature</em>，2565 引）：線上實驗平台以十種語言從 233 個國家和地區的數百萬人蒐集 4,000 萬筆自駕車道德兩難的決定，報告全球偏好、依人口特徵的個人差異和三大國家群集的跨文化差異。 <a href="zotero://select/library/items/U82DKTTI" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1038/s41586-018-0637-6" rel="noopener">官方連結</a></li>
+<li><strong>2016｜The social dilemma of autonomous vehicles</strong>，Jean‐François Bonnefon et al.（<em>Science</em>，1964 引）：六個 Amazon Mechanical Turk 研究的受試者贊成會為多數人犧牲乘客的效益主義自駕車，自己卻偏好搭保護乘客的車，並反對以法規強制。 <a href="zotero://select/library/items/4SZ2GXVJ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1510.03346" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Artificial Intelligence, Values, and Alignment</strong>，Iason Gabriel（<em>Minds and Machines</em>，1964 引）：主張對齊問題的規範面與技術面互相關聯，並區分對齊的對象是指令、意圖、顯示偏好、理想偏好、利益還是價值。 <a href="zotero://select/library/items/X3IKCJSP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2001.09768" rel="noopener">官方連結</a></li>
+<li><strong>1951｜Social Choice and Individual Values.</strong>，G. L. S. Shackle, Kenneth Joseph Arrow（<em>Economica</em>，1721 引）：庫內摘要是新版的書介：此書 1951 年初版，提出 Arrow's Impossibility Theorem，新版附 Eric Maskin 的前言。 <a href="zotero://select/library/items/WDDS4GSC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.2307/2549613" rel="noopener">官方連結</a></li>
+<li><strong>1970｜The Impossibility of a Paretian Liberal</strong>，Amartya Kumar Sen（<em>Journal of Political Economy</em>，1601 引）：把個人自由寫成一個很弱的形式條件，檢視它的後果，得到一個對社會選擇原則的不可能結果。 <a href="zotero://select/library/items/NFQ879CP" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1086/259614" rel="noopener">官方連結</a></li>
+<li><strong>2014｜The ethics of artificial intelligence</strong>，Nick Bostrom, Eliezer Yudkowsky（<em>Cambridge University Press eBooks</em>，1356 引）：綜述各種類型與程度的 AI 可能帶來的倫理挑戰，其中一組議題是未來某些 AI 系統可能成為具道德地位的候選者。 <a href="zotero://select/library/items/9CC9EBMB" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/cbo9781139046855.020" rel="noopener">官方連結</a></li>
+</ul>
+</details>
+<h3 id="c-最新論文每日-2-篇滾動更新">C. 最新論文（每日 2 篇滾動更新）</h3>
+<!-- DAILY_UPDATES_START -->
+<p>（尚無每日新增）</p>
+<!-- DAILY_UPDATES_END -->
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-8174019e">在地圖上查看</a><div class="rg"><h3>相關<span class="n">17</span></h3><ul><li><a href="57_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E5%93%B2%E5%AD%B8.html">形式化計算哲學</a><span class="rs">這個領域把形上學、認識論和心靈哲學的主張寫成可以逐條檢查的形式，再用證明和計算去檢查。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/45_%E7%BE%A9%E5%8B%99%E9%82%8F%E8%BC%AF%E3%80%81%E8%A6%8F%E7%AF%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E5%85%AC%E5%B9%B3.html">義務邏輯、規範形式化與演算法公平</a><span class="rs">認識邏輯處理「世界實際是什麼」，義務邏輯與演算法公平則處理「系統應當做什麼、禁止做什麼，以及多條規範或誤差指標在數學上何時彼此衝突」；本領域串聯…</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/19_AI%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2.html">AI安全攻防（間接提示注入、自動化紅隊越獄、潛伏後門投毒與偏好對齊護欄）</a><span class="rs">自然語言計算從一開始就有一個根本問題：控制流與資料流混同（Instruction-Data Confusion）。</span></li><li><a href="../A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/09_%E7%A4%BE%E6%9C%83%E8%88%87%E5%A4%9A%E6%99%BA%E8%83%BD%E9%AB%94.html">社會與多智能體：MARL、生成式社會模擬、平均場賽局與計算社會選擇</a><span class="rs">社會與多智能體研究的是：成百上千個各有局部資訊、私人偏好與策略適應能力的智能體同時互動時，怎麼克服環境非平穩性與維度災難，進而理解、預測甚至設計…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/50_%E6%84%8F%E8%AD%98%E7%A7%91%E5%AD%B8%E7%9A%84%E5%AF%A6%E8%AD%89%E7%90%86%E8%AB%96%E8%88%87%E6%8C%87%E6%A8%99.html">意識科學的實證理論與指標</a><span class="rs">這個領域研究怎麼用實驗和可檢查的指標判斷一個系統有沒有意識。它由三塊組成：幾個神經科學理論（GNW、IIT、HOT、RPT、AST）的預測怎麼互…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/51_%E5%85%A7%E6%84%9F%E5%8F%97%E3%80%81%E6%81%86%E5%AE%9A%E8%AA%BF%E7%AF%80%E8%88%87%E6%83%85%E6%84%9F%E7%9A%84%E8%BA%AB%E9%AB%94%E5%9F%BA%E7%A4%8E.html">內感受、恆定調節與情感的身體基礎</a><span class="rs">這個領域研究大腦怎麼感知、預測並調節身體內部的生理狀態，這個調節過程和感受、情緒是什麼關係，以及同樣的結構能不能放進人工代理。</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/23_%E5%BF%83%E9%9D%88%E8%88%87%E8%AA%9E%E8%A8%80%E5%93%B2%E5%AD%B8.html">心靈與語言哲學：整合資訊理論、全域工作空間、符號接地與人工意向性</a><span class="rs">心靈與語言哲學問的是人工智慧在本體論與認識論上的邊界：只操作統計符號、只做下一個詞預測的計算機，能不能有真正的語意指涉（意向性）、主觀體驗（意識…</span></li><li><a href="../F_%E8%85%A6%E8%AA%8D%E7%9F%A5%E3%80%81%E7%94%9F%E5%91%BD%E5%BD%A2%E6%85%8B%E3%80%81%E5%93%B2%E5%AD%B8%E8%88%87%E7%A4%BE%E6%9C%83%E6%BC%94%E5%8C%96/24_%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%88%87%E6%94%BF%E7%AD%96.html">研究方法與政策：可重現性危機、統計顯著性檢定、模型卡與 AI 監管治理</a><span class="rs">研究方法與政策處理人工智慧與計算科學的認識論基礎和社會契約。實驗這一端，用嚴格的變異數拆解、消融設計與統計檢定，分辨真正的進展和隨機運氣。</span></li><li><a href="59_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%A8%88%E7%AE%97%E7%B6%93%E6%BF%9F%E5%AD%B8.html">形式化計算經濟學</a><span class="rs">這個領域用計算的眼光看經濟學：規則怎麼設計參與者才會說實話，均衡算不算得出來，參與者換成演算法之後市場怎麼變，定理能不能交給機器檢查。</span></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/58A_%E9%81%93%E5%BE%B7%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%80%A7%E3%80%81%E5%83%B9%E5%80%BC%E8%81%9A%E5%90%88%E7%9A%84%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9A%E7%90%86%E8%88%87%E5%80%AB%E7%90%86%E7%90%86%E8%AB%96%E7%9A%84%E5%8F%AF%E8%A8%88%E7%AE%97%E6%80%A7.html">道德不確定性、價值聚合的不可能定理與倫理理論的可計算性</a></li><li><a href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/G_%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%93%B2%E5%AD%B8%E3%80%81%E5%80%AB%E7%90%86%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%88%B6%E5%BA%A6%E8%88%87%E6%95%99%E8%82%B2/58B_%E5%83%B9%E5%80%BC%E5%AD%B8%E7%BF%92%E3%80%81%E5%8F%AF%E4%BF%AE%E6%AD%A3%E6%80%A7%E8%88%87%E9%81%93%E5%BE%B7%E5%88%A4%E6%96%B7%E7%9A%84%E8%A8%88%E7%AE%97%E6%A8%A1%E5%9E%8B.html">價值學習、可修正性與道德判斷的計算模型</a></li></ul><p class="more">另有 5 篇</p></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>

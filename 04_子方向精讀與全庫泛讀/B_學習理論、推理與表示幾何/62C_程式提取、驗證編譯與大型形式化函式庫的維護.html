@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>62C｜程式提取、驗證編譯與大型形式化函式庫的維護 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-3393da88" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">子方向精讀與全庫泛讀 · 學習理論、推理與表示幾何</span>
+<article>
+
+<h1 id="62c程式提取驗證編譯與大型形式化函式庫的維護">62C｜程式提取、驗證編譯與大型形式化函式庫的維護</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 子方向總索引：<a class="wl" href="../00_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E6%B3%9B%E8%AE%80%E7%B8%BD%E7%B4%A2%E5%BC%95.html">全庫 205 子方向精讀與泛讀總索引（覆蓋 8,437 篇文獻）</a> ｜ 所屬主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a>
+同領域子方向：<a class="wl" href="62A_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E6%A0%B8%E5%BF%83%E7%90%86%E8%AB%96%E6%AF%94%E8%BC%83%E3%80%81cubical%E5%9E%8B%E5%88%A5%E8%AB%96%E8%88%87%E8%AD%89%E6%98%8E%E8%B7%A8%E7%B3%BB%E7%B5%B1%E6%90%AC%E7%A7%BB.html">證明助理核心理論比較、cubical型別論與證明跨系統搬移</a> · <a class="wl" href="62B_%E5%AE%9A%E7%90%86%E4%BE%9D%E8%B3%B4%E5%9C%96%E3%80%81%E5%89%8D%E6%8F%90%E9%81%B8%E6%93%87%E8%88%87%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E8%AD%89%E6%98%8E.html">定理依賴圖、前提選擇與機器學習輔助證明</a>
+跨領域關聯子方向：<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12C_%E4%BE%9D%E8%B3%B4%E9%A1%9E%E5%9E%8B%E8%AB%96%E7%AF%84%E7%96%87%E8%AA%9E%E6%84%8F%E8%88%87Agda%E5%8F%8ARocq%E8%AD%89%E6%98%8E%E5%B7%A5%E7%A8%8B.html">依賴類型論範疇語意與Agda及Rocq證明工程</a> · <a class="wl" href="05A_%E4%BA%92%E5%8B%95%E5%BC%8F%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E%E5%99%A8Lean%E3%80%81Isabelle%E8%88%87Coq%E7%A5%9E%E7%B6%93%E5%B0%8E%E8%88%AA.html">互動式定理證明器Lean、Isabelle與Coq神經導航</a> · <a class="wl" href="05B_%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96Autoformalization%E8%88%87%E8%AB%96%E6%96%87%E7%B4%9A%E8%AD%89%E6%98%8E%E7%B7%A8%E8%AD%AF.html">自動形式化Autoformalization與論文級證明編譯</a>
+跨領域專題橋接：<a class="wl" href="../../03_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5%E8%88%87%E8%87%AA%E9%81%B8%E6%B7%B1%E8%AE%80%E5%BA%AB/A_%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%B0%88%E9%A1%8C%E6%A9%8B%E6%8E%A5/%E6%A9%8B%E6%8E%A504_%E7%A5%9E%E7%B6%93%E7%AC%A6%E8%99%9F%E5%AF%A6%E5%80%BC%E9%82%8F%E8%BC%AF%E3%80%81%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E4%BF%A1%E5%BF%B5%E4%BF%AE%E6%AD%A3.html">神經符號實值邏輯、自動形式化與信念修正</a>
+問題清單：<span class="wl-missing">全域問題清單 › 62 證明助理與證明圖</span></p>
+</details>
+<h2 id="g13-分鐘泛讀速覽">G1｜3 分鐘泛讀速覽</h2>
+<aside class="callout" data-kind="abstract"><p class="callout-title">核心定位</p>
+<p>這批文獻處理證明助理的兩個工程問題：在裡面寫好、證好的東西怎麼變成能跑的程式，以及形式化專案長大之後怎麼維護。可以分三層讀。第一層是驗證編譯：Leroy（2006、2009）的 CompCert 用 Coq 同時寫編譯器和證語意保持，之後有 translation validation、CompCertTSO、CakeML、Pilsner，往上接 seL4、Verdi 和 certified abstraction layers 這些系統驗證。第二層是程式提取和它的信任問題：Berger et al.（2006）比較三個系統的提取，Œuf（2017）和 Verified Extraction（2024）把提取本身拿來驗證。第三層是大型函式庫：type class 與代數結構階層的設計（Spitters 與 van der Weegen 2011、mathlib 2019、Hierarchy Builder 2020），變更之後的回歸檢查與證明修補（ICoq、Ringer et al. 2017），以及 2026 年的 CSLib 和 AutoformBot。另有幾篇離主題較遠：純函數式語言的引用計數（Ullrich 與 de Moura 2019、Perceus 2021）、Iris 的 separation logic 基礎，和 Lean 4 的證明搜尋 tactic Aesop。五篇庫內無摘要（Letouzey 2003 與 2008、Garillot et al. 2009、Haftmann 與 Nipkow 2010、Blanchette et al. 2015），只在 G5 列條目。</p>
+</aside>
+<ul>
+<li>核心問題：有兩題。第一題是證明怎麼提取成能跑的程式，提取後的正確性和效率靠什麼保證。Forster et al.（2024）指出，靠提取得到的可執行檔，其信任基底包含提取過程、Coq 的 kernel 和編譯提取碼的編譯器，所以「程式在 Coq 裡被證過」和「跑的那份機器碼是對的」之間還隔著幾段沒有被證的轉換。第二題是大型形式化專案怎麼分工和維護，函式庫升級時既有的證明怎麼不壞。Cohen et al.（2020）依自己的經驗說，連把一個結構拆成兩個較簡單的結構這種重構都不容易做對。</li>
+<li>直覺模型：把一份驗證過的軟體看成一條鏈。最上面是規格和證明，往下依序是證明助理裡的函數式程式、提取出的 OCaml 之類的程式、編譯器、組語、硬體。每一節要嘛有定理蓋住，要嘛只能相信。seL4 的證明從抽象規格做到 C 實作，並明說假設編譯器、組語和硬體正確。CompCert 蓋的是 C 到組語那一節。Œuf 和 Verified Extraction 蓋的是 Gallina 往下的那一節。函式庫維護可以用同一個圖想：下游的證明依賴上游的定義，上游一動，要先知道哪些證明受影響（ICoq），再把壞掉的補起來（Ringer et al. 2017），或是一開始就把階層藏在介面後面（Hierarchy Builder）。</li>
+<li>分階段閱讀路線：第一階段讀驗證編譯。先讀 Leroy（2006、2009）和 Blazy 與 Leroy（2009）的 Clight 語意，再讀 Tristan 與 Leroy（2008）的 translation validation。Chlipala（2007、2008、2010）和 Aydemir et al.（2008）談的是變數綁定怎麼表示、證明怎麼寫才好維護，可以一起讀。接著是 CompCertTSO（2013）、CakeML（2014）、Pilsner（2015）。第二階段讀提取：Letouzey（2003、2008）、Berger et al.（2006）、Haftmann 與 Nipkow（2010）、Œuf（2017）、Forster et al.（2024）。效率面讀 Erbsen et al.（2019）、Ullrich 與 de Moura（2019）、Perceus（2021）。第三階段讀系統驗證：seL4（2009）、Verdi（2015）、Gu et al.（2015）、Iris（2018）。第四階段讀函式庫：Garillot et al.（2009）、Spitters 與 van der Weegen（2011）、mathlib（2019）、van Doorn et al.（2020）、Selsam et al.（2020）、Hierarchy Builder（2020）、Baanen（2022）；維護工具讀 Ringer et al.（2017）、ICoq（2017）、REPLica（2020）、Blanchette et al.（2015）；自動化讀 Ebner et al.（2017）和 Aesop（2023）。最後讀 Scholze（2021）、CSLib（2026）和 Rammal et al.（2026），看函式庫往更大規模走時的做法。</li>
+</ul>
+<h2 id="g215-分鐘可學習精讀骨架">G2｜15 分鐘可學習精讀骨架</h2>
+<pre class="mermaid">flowchart TD
+    A[&quot;在證明助理裡寫程式並證明它的性質&quot;] --&gt; B[&quot;程式提取 Letouzey (2003 2008) Berger 等 (2006) Haftmann 和 Nipkow (2010)&quot;]
+    A --&gt; C[&quot;驗證編譯器 Leroy (2006 2009) 與 Chlipala (2007 2010) 證語意保持&quot;]
+    B --&gt; C
+    B --&gt; D[&quot;把提取移出信任基底 Œuf (2017) 與 Verified Extraction (2024)&quot;]
+    C --&gt; E[&quot;編譯器的擴充與組合 translation validation (2008) CompCertTSO (2013) CakeML (2014) Pilsner (2015)&quot;]
+    C --&gt; F[&quot;往上接系統驗證 seL4 (2009) Verdi (2015) certified abstraction layers (2015) 密碼算術 (2019)&quot;]
+    A --&gt; G[&quot;函式庫的結構階層 Garillot 等 (2009) Spitters 和 van der Weegen (2011) mathlib (2019)&quot;]
+    G --&gt; H[&quot;階層演化與實例解析 Hierarchy Builder (2020) Tabled Typeclass Resolution (2020) Baanen (2022)&quot;]
+    G --&gt; I[&quot;變更後的維護工具 ICoq (2017) Ringer 等 (2017) mathlib 檢查工具 (2020) REPLica (2020)&quot;]
+    H --&gt; J[&quot;規模化 CSLib (2026) 與 AutoformBot 的 Atlas (2026)&quot;]
+    I --&gt; J
+</pre>
+<h3 id="核心機制與推導要點">核心機制與推導要點</h3>
+<ol>
+<li>
+<p><strong>語意保持定理與信任基底（semantic preservation, trusted computing base）</strong></p>
+<ul>
+<li>直覺理解：驗證編譯器的定理把來源程式和生成碼的行為連起來。Leroy（2006、2009）的說法是，編譯器被驗證之後，在原始碼上證得的安全性質對編譯出的可執行碼也成立。定理沒有蓋到的部分留在信任基底（TCB）裡，只能相信它沒錯。讀這類論文時，先看定理說了什麼，再看哪些東西被假設為正確。</li>
+<li>機制或核心表達式：CompCertTSO 的 abstract 把定理寫得最完整。對任何行為良好且編譯成功的 ClightTSO 來源程式，生成的組語的任何可觀察行為（在不耗盡記憶體的前提下）在來源語意中也是可能的。寫成式子是
+<div class="math inline">\mathrm{compile}(S) = \mathrm{OK}(C) \;\wedge\; S\ \text{行為良好} \;\Longrightarrow\; \mathrm{Beh}(C) \subseteq \mathrm{Beh}(S)</div>
+其他幾篇的定理形狀相近。CakeML 的定理保證 x86-64 機器碼的 REPL 只印出 CakeML 語意允許的結果。Chlipala（2010）證的是相對於來源與目標兩邊 big-step 操作語意的 total correctness。Tristan 與 Leroy（2008）走另一條路：轉換本身不證，改成每次轉換完由驗證器事後檢查語意有沒有被改動，再把驗證器證對。這叫 translation validation，他們對 list scheduling 和 trace scheduling 兩個指令排程最佳化各做了一個。</li>
+<li>能做到什麼，代價是什麼：定理成立時，來源層的證明可以一路帶到機器碼。CakeML 的編譯器能自舉，把驗證過的編譯器用在自己身上，得到編譯器的已驗證機器碼實作。代價有三種。第一是假設：seL4 假設編譯器、組語和硬體正確。第二是適用範圍：Neis et al.（2015）指出先前多數工作（如 CompCert）驗證的是 whole-program 編譯器，分離編譯和不同編譯器產物的連結需要另一種組合式的正確性定義。第三是人力：Pilsner 花了數人年和超過 55,000 行 Coq。Gu et al.（2015）報告的數字在另一端，他們最接近實用的 certified OS kernel 有 37 個抽象層，開發不到一人年。</li>
+</ul>
+</li>
+<li>
+<p><strong>提取管線與互通保證（extraction）</strong></p>
+<ul>
+<li>直覺理解：把系統直接寫在證明助理自己的語言裡（Coq 的 Gallina），可以用上證明助理的全部能力來驗證它。要執行就得提取。Forster et al.（2024）描述 Coq 的提取是從依賴型別論裡的程式得到 OCaml、Haskell 或 Scheme 的高效程式，並舉 CompCert 為用到它的專案。問題在於提取是一段大而複雜的轉換，Mullen et al.（2017）和 Forster et al.（2024）都指出它落在 TCB 裡。</li>
+<li>機制或核心表達式：這批論文有兩種處理方式。Œuf 繞過既有的提取，做一個從 Gallina 子集到組語的驗證編譯器，定理保證編譯保持來源 Gallina 程式的語意。它的前端把 Gallina 程式反射成 Œuf 的來源語言，再用 computational denotation 自動確認兩者等價。lambda lifting 這類早期的 pass 放在不受信任的反射階段做，正確性靠 translation validation。Forster et al. 則保留提取到 OCaml 這條路，把管線在 Coq 裡重新實作並驗證。他們建立在 MetaCoq 上。OCaml 沒有形式規格，所以目標語意取自 Malfunction 專案，後者規定了 OCaml 編譯器中間語言的語意。更早的 Berger et al.（2006）做的是比較：在 Minlog、Coq 和 Isabelle/HOL 裡各自形式化 Tait 的正規化證明，從證明提取出 normalization-by-evaluation 演算法的變體，用同一個案例測三套提取機制。</li>
+<li>能做到什麼，代價是什麼：Forster et al. 的結果分兩半。一階資料型別的提取程式是正確的，可以和未驗證的程式碼安全互通。高階程式的情況相反，連簡單的互通都可能產生錯誤行為，甚至直接 segfault。作者說幾乎每個靠提取的專案都會和未驗證程式碼互通，而這件事先前沒有被形式地研究過。Œuf 只處理 Gallina 的一個子集，它的規格可以當成 foreign function interface，用來推理編譯後的程式和外圍 shim code 的互動。效率是另一條線。Erbsen et al.（2019）說簡單的 partial evaluation 就足以把簡短的高階密碼算術程式轉成已知最快的 C 程式。Spitters 與 van der Weegen（2011）的目標是讓抽象介面不帶來妨礙高效計算的間接層。Ullrich 與 de Moura（2019）和 Perceus（2021）處理純函數式語言的記憶體管理，用精確的引用計數換到破壞性更新和就地重用。</li>
+</ul>
+</li>
+<li>
+<p><strong>結構階層的介面與變更後的證明維護</strong></p>
+<ul>
+<li>直覺理解：Cohen et al.（2020）說，把機器檢查的證明庫圍繞代數結構的階層來組織，現在是慣常做法，Mathematical Components 是一個有影響的例子。mathlib 的做法是 typeclass 模式，以 Lean 的 instance parameter 機制實現（Baanen 2022）。階層一變動，使用端的程式碼就可能壞掉，HB 的 abstract 舉的例子是拆結構。維護分成兩件事：怎麼設計階層讓它之後改得動，以及改了之後怎麼處理壞掉的證明。</li>
+<li>機制或核心表達式：Hierarchy Builder（HB）是一個高階語言，用 factory、builder 和 abbreviation 三個概念讓階層的開發者描述函式庫對外的介面。介面後面可以放保持向後相容的程式碼，階層因此能演化而不弄壞使用端。實例解析是另一個瓶頸。Selsam et al.（2020）指出既有的 typeclass resolution 程序在有 diamond 時執行時間是指數的，在有 cycle 時會發散，這兩點在 mathlib 裡已經成為實際的阻礙。他們用 tabling（memoizing 的推廣，原本用來處理早期邏輯程式系統的類似限制）同時解決兩者。變更之後的處理有兩個工具。ICoq 追蹤 Coq 定義、命題和證明之間的細粒度依賴，兩個版本之間只重查受影響的證明，並忽略不影響語意的改動。Ringer et al.（2017）從規格與證明的變更歷史搜尋 patch，再套到其他需要類似修改的地方。</li>
+<li>能做到什麼，代價是什麼：ICoq 比從頭檢查最多快 10 倍，比 Coq 以時間戳記為準的增量檢查最多快 3 倍，適合放進持續整合服務。Selsam et al. 在有 diamond 的情況下實測比既有系統快指數倍。Ringer et al. 的 Coq plugin 是 proof-of-concept，用在修改規格、移植型別定義和更新 Coq 標準函式庫上。代價方面，HB 的 abstract 說在 Coq 裡建代數階層原本需要大量手工和對證明器內部的深入了解，HB 把這些收進工具，階層開發者仍要自己設計介面。Baanen（2022）整篇分析的是 instance parameter 的設計模式在規模變大後出現的複雜情況，以及 mathlib 社群怎麼處理。</li>
+</ul>
+</li>
+</ol>
+<h3 id="主動學習自測題">主動學習自測題</h3>
+<ol>
+<li><strong>提取的信任基底</strong>：一個用 Coq 寫、經提取後執行的驗證編譯器，依 Forster et al.（2024）的說法，它的可執行檔要信任哪幾樣東西。Œuf 和 Verified Extraction 各自把哪一樣移出了信任基底，各留下什麼限制。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>要信任的有三樣：提取過程本身、Coq 的 kernel、編譯提取碼的編譯器。Œuf 用一個從 Gallina 子集到組語的驗證編譯器取代「提取加上目標語言編譯器」這一段，前端靠反射和 computational denotation 的等價檢查保持小的 TCB，限制是只支援 Gallina 的子集。Verified Extraction 保留提取到 OCaml 的路線，把提取管線在 Coq 裡實作並驗證，底下靠 MetaCoq（目標是在 Coq 裡重新實作 kernel 並對 Coq 型別論的形式規格證明它正確，藉此縮小 kernel 這一塊）。OCaml 沒有形式規格，定理因此是對 Malfunction 給的中間語言語意說的。它的限制寫在互通保證裡：一階資料型別的提取程式可以安全互通，高階程式和未驗證程式碼的簡單互通就可能出錯或 segfault。</p>
+</details>
+<ol start="2">
+<li><strong>階層變更的三個環節</strong>：一個函式庫要把某個代數結構拆成兩個較簡單的結構。請用 Hierarchy Builder、ICoq 和 Ringer et al.（2017）說明，這次變更在設計、檢查和修補三個環節各有什麼工具，各自做的是什麼。</li>
+</ol>
+<details class="callout" data-kind="tip"><summary>參考思路</summary>
+<p>設計環節是 HB：階層開發者用 factory、builder 和 abbreviation 描述函式庫的介面，拆結構時在介面後面補上向後相容的程式碼，使用端看到的介面不變。檢查環節是 ICoq：它記錄定義、命題和證明之間的細粒度依賴，變更後只重查受影響的證明，不影響語意的改動直接略過。修補環節是 Ringer et al.：真的壞掉的證明，從已有的變更歷史找 patch，套到其他需要同樣修改的規格和證明上。這個程序要針對變更的類別做設定，abstract 列出的用途是修改規格、移植型別定義和更新 Coq 標準函式庫。三者處理的是同一次變更的不同階段：HB 在變更前把階層放到介面後面，ICoq 在變更後找出受影響的證明，patch 搜尋處理需要修改的那些。</p>
+</details>
+<h2 id="g3跨領域連結與開放問題">G3｜跨領域連結與開放問題</h2>
+<aside class="callout" data-kind="warning"><p class="callout-title">學界目前的爭論與未解問題</p>
+<p></p>
+<ol>
+<li><strong>信任基底該縮到哪一層，用哪條路線縮</strong>：這批論文至少有四種做法。CompCert 把編譯器寫在 Coq 裡並證語意保持，Forster et al.（2024）舉它為用到提取的專案。Œuf 另做一個 Gallina 子集到組語的驗證編譯器。Verified Extraction 驗證提取管線本身，目標是 Malfunction 的語意，並發現高階程式的互通不安全。CakeML 在 HOL4 裡做到 x86-64 機器碼，編譯器自舉，作者強調端到端驗證的每一塊都能實際組合起來，沒有哪一塊依賴過度簡化的假設。seL4 則明說假設編譯器、組語和硬體正確。這幾條路線支援的來源語言範圍和落地的層級都不同，abstract 之間沒有直接比較。相關的還有編譯器正確性該怎麼定義：Neis et al.（2015）要求它 modular、transitive、flexible，以支援分離編譯和連結；Gu et al.（2015）走的是改造 CompCert，讓它編譯能和組語層連結的 certified C layers。</li>
+<li><strong>大型函式庫的品質靠什麼維持</strong>：mathlib（2019）把自己描述成統一的函式庫，特點包括大量的結構階層和分散式的社群組織。van Doorn et al.（2020）為了降低貢獻門檻和審查負擔，做了檢查不易察覺錯誤的工具和文件生成。Baanen（2022）和 Selsam et al.（2020）顯示 typeclass 模式在規模變大後帶來設計上和效能上的問題。Spitters 與 van der Weegen（2011）在 Coq 裡用一等 type class 重做數學介面，稱這讓一種先前被認為不可行的彈性做法變得實用；Hierarchy Builder 則把階層做成有介面的東西來管理演化。到 2026 年，Rammal et al. 用數千個 LLM agent 從 26 本教科書產出超過 45,000 個 Lean 4 宣告，並認為大規模自動形式化研究所程度數學的核心內容在經濟上和技術上已經可行。這份 abstract 沒有談 Atlas 之後怎麼維護，也沒有談它和 mathlib 這種人工審查的統一函式庫是什麼關係。CSLib（2026）想在計算機科學上做 Mathlib 在數學上做的事，abstract 同樣只給出目標。</li>
+</ol>
+</aside>
+<aside class="callout" data-kind="tip"><p class="callout-title">跨領域結構遷移</p>
+<p></p>
+<ul>
+<li><strong>不受信任的生成加上可信的檢查（<a class="wl" href="05A_%E4%BA%92%E5%8B%95%E5%BC%8F%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E%E5%99%A8Lean%E3%80%81Isabelle%E8%88%87Coq%E7%A5%9E%E7%B6%93%E5%B0%8E%E8%88%AA.html">互動式定理證明器Lean、Isabelle與Coq神經導航</a> / <a class="wl" href="05B_%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96Autoformalization%E8%88%87%E8%AB%96%E6%96%87%E7%B4%9A%E8%AD%89%E6%98%8E%E7%B7%A8%E8%AD%AF.html">自動形式化Autoformalization與論文級證明編譯</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>）</strong>：Tristan 與 Leroy（2008）的 translation validation 把最佳化當成不必證明的黑盒，只證事後檢查的驗證器。Œuf 把 lambda lifting 放在不受信任的反射階段，同樣靠事後驗證。AutoformBot 的結構相同：LLM agent 負責把教科書文字譯成 Lean 4，形式驗證工具負責檢查，產出的宣告和證明都經過機器檢查。三者都把正確性的責任放在檢查那一端，生成的那一端不需要被信任。</li>
+<li><strong>軟體工程的回歸測試搬到證明上（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a>）</strong>：ICoq 做的是 regression proof selection，設計上就是為了放進 Travis CI 這類持續整合服務。van Doorn et al.（2020）的檢查工具和文件生成對應到一般軟體專案的靜態檢查與文件工具。REPLica 在 Coq 的互動模型上加儀器收集開發過程的資料，和軟體工程裡研究開發者行為的做法相同，作者說設計上可以推廣到互動模型相近的其他證明助理。AutoformBot 也用了依賴感知的任務排程和協作式版本控制。</li>
+<li><strong>結構階層與 type class 的設計（<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12C_%E4%BE%9D%E8%B3%B4%E9%A1%9E%E5%9E%8B%E8%AB%96%E7%AF%84%E7%96%87%E8%AA%9E%E6%84%8F%E8%88%87Agda%E5%8F%8ARocq%E8%AD%89%E6%98%8E%E5%B7%A5%E7%A8%8B.html">依賴類型論範疇語意與Agda及Rocq證明工程</a> / <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a>）</strong>：Spitters 與 van der Weegen（2011）的 type class 包含標準代數階層、部分範疇論和 universal algebra，並用範疇語言表述各種數的抽象介面。Baanen（2022）提到 Agda、Coq 和 Isabelle 都有類似 typeclass 的機制，採用程度不一。依賴型別在這裡還有另一個用途：Chlipala（2007）給編譯器和中間語言的項加上依賴型別，只有型別正確的程式可以表示，每個 pass 的型別保持因此不需要另外證。</li>
+</ul>
+</aside>
+<h2 id="g4依學習順序排列的代表作精讀卡">G4｜依學習順序排列的代表作精讀卡</h2>
+<h4 id="1-formal-verification-of-a-realistic-compiler2009">1. Formal verification of a realistic compiler（2009）</h4>
+<ul>
+<li>作者與出處：Xavier Leroy · <em>Communications of the ACM</em></li>
+<li>核心問題：在原始碼上證得的安全性質，怎麼保證對編譯出來的可執行碼也成立。</li>
+<li>關鍵做法：CompCert 是從 Clight（C 語言的大子集）到 PowerPC 組語的編譯器。編譯器用 Coq 寫，正確性也在 Coq 裡證，證的性質是語意保持。同一位作者 2006 年的 POPL 論文是較早的版本，來源語言是類 C 的 Cminor。</li>
+<li>跨領域啟發：這批文獻裡有好幾篇以 CompCert 為基礎。Blazy 與 Leroy（2009）給出 Clight 的機械化語意，CompCertTSO（2013）擴充到 x86 的 TSO 並行，Gu et al.（2015）改造它來編譯 certified C layers。Forster et al.（2024）舉 CompCert 為用到提取的專案，並指出靠提取得到的可執行檔要把提取過程算進信任基底（工具鏈面見 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/TE3G3J98" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1538788.1538814" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="2-cakeml-a-verified-implementation-of-ml2014">2. CakeML: a verified implementation of ML（2014）</h4>
+<ul>
+<li>作者與出處：Ramana Kumar, Magnus O. Myreen, Michael Norrish, Scott Owens · <em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em></li>
+<li>核心問題：一個語言實作能不能從頭到尾都被驗證，各部分的驗證能不能實際接在一起，中間不靠過度簡化的假設。</li>
+<li>關鍵做法：CakeML 支援 Standard ML 的一個大子集，實作成 x86-64 機器碼的互動式 REPL，整個開發在 HOL4 裡完成。正確性定理保證這個 REPL 只印出 CakeML 語意允許的結果。驗證涵蓋 lexing、parsing、型別檢查、增量與動態編譯、垃圾回收、任意精度算術和編譯器自舉。驗證過的編譯器可以用在自己身上，產生編譯器的已驗證機器碼實作。會發散的輸入程式用基於 logical timeout exception 的輕量做法處理。</li>
+<li>跨領域啟發：這是和 Coq 提取不同的一條路。CompCert 用到 Coq 的提取，CakeML 靠自舉直接得到機器碼。和 Œuf、Verified Extraction 對照讀，可以看到同一個信任問題的三種解法（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/M52UJEHN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2535838.2535841" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="3-œuf-minimizing-the-coq-extraction-tcb2017">3. Œuf: minimizing the Coq extraction TCB（2017）</h4>
+<ul>
+<li>作者與出處：Eric Mullen, Stuart Pernsteiner, James R. Wilcox, Zachary Tatlock, Dan Grossman · <em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em></li>
+<li>核心問題：把系統寫在 Gallina 裡可以直接用 Coq 驗證，但執行要靠提取。提取是一段大而複雜的過程，而且在 TCB 裡。</li>
+<li>關鍵做法：Œuf 是從 Gallina 的一個子集到組語的驗證編譯器，正確性定理保證編譯保持來源 Gallina 程式的語意。它的規格可以當 foreign function interface 用，推理編譯後的 Gallina 程式和外圍 shim code 的互動。前端把 Gallina 程式反射成 Œuf 的來源語言，用 computational denotation 自動確認等價，藉此保持小的 TCB。lambda lifting 等早期 pass 放在不受信任的反射階段，靠 translation validation 保證正確。評估是把 Appel 的 SHA256 規格從 Gallina 編到 x86，加上 shim，得到 TCB 小的已驗證 sha256sum。</li>
+<li>跨領域啟發：Œuf 同時用了兩種驗證方式，主體 pass 直接證，早期 pass 事後驗證。後者和 Tristan 與 Leroy（2008）在 CompCert 裡對指令排程最佳化的做法是同一個手法。</li>
+<li>連結：<a href="zotero://select/library/items/SGEMJ6MM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3167089" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="4-verified-extraction-from-coq-to-ocaml2024">4. Verified Extraction from Coq to OCaml（2024）</h4>
+<ul>
+<li>作者與出處：Yannick Forster, Matthieu Sozeau, Nicolas Tabareau · <em>Proceedings of the ACM on Programming Languages</em></li>
+<li>核心問題：提取出的可執行檔要信任提取過程、Coq 的 kernel 和目標語言的編譯器。提取包含依賴來源與目標兩邊細微操作特性的語意轉換，它的程式碼在 Pierre Letouzey 的博士論文之後也持續演變。提取程式和未驗證程式碼的互通幾乎每個專案都在用，卻沒有被形式地研究過。</li>
+<li>關鍵做法：在 Coq 裡實作並驗證一條從 Coq 到 OCaml 的新提取管線，有明確的正確性定理和安全互通的保證。工作建立在 MetaCoq 專案上。OCaml 沒有形式規格，所以用 Malfunction 專案給的 OCaml 編譯器中間語言語意。主要結果是：一階資料型別的提取程式正確，可以安全互通；高階程式即使是簡單的互通，也可能導致錯誤行為甚至 segfault。作者說這項工作補上文獻裡的一些缺口，並指出 Coq 程式的操作語意和它的提取之間的重要差異。</li>
+<li>跨領域啟發：互通保證依資料型別的階數劃線，這給了使用提取的專案一個可以檢查的邊界：和未驗證程式碼交換的值是不是一階的。這也是型別論的操作語意落到實際語言時的一個具體案例（<a class="wl" href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12C_%E4%BE%9D%E8%B3%B4%E9%A1%9E%E5%9E%8B%E8%AB%96%E7%AF%84%E7%96%87%E8%AA%9E%E6%84%8F%E8%88%87Agda%E5%8F%8ARocq%E8%AD%89%E6%98%8E%E5%B7%A5%E7%A8%8B.html">依賴類型論範疇語意與Agda及Rocq證明工程</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/ZBAG2MH7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3656379" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="5-the-lean-mathematical-library2019">5. The Lean mathematical library（2019）</h4>
+<ul>
+<li>作者與出處：The mathlib Community · <em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em></li>
+<li>核心問題：一個由社群推動的統一數學函式庫，架構怎麼設計，社群怎麼組織。</li>
+<li>關鍵做法：論文說明 mathlib 的架構、設計決策和形成現況的社群組織。作者列出它和其他證明助理函式庫的差別：依賴型別的基礎、以古典數學為主、大量的結構階層、使用大尺度和小尺度的自動化，以及分散式的組織。</li>
+<li>跨領域啟發：後續幾篇都是它的延伸問題。van Doorn et al.（2020）處理貢獻者背景差異大時的檢查和文件，Selsam et al.（2020）處理階層變大後 typeclass resolution 的效能，Baanen（2022）整理 instance parameter 的設計模式。CSLib（2026）的作者說 Mathlib 是 Lean 在數學研究社群普及的重要原因，也在數學推理 AI 系統的訓練中起了重要作用（<a class="wl" href="05A_%E4%BA%92%E5%8B%95%E5%BC%8F%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E%E5%99%A8Lean%E3%80%81Isabelle%E8%88%87Coq%E7%A5%9E%E7%B6%93%E5%B0%8E%E8%88%AA.html">互動式定理證明器Lean、Isabelle與Coq神經導航</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/8QI3N8F3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1910.09336" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="6-hierarchy-builder-algebraic-hierarchies-made-easy-in-coq-with-elpi-system-description2020">6. Hierarchy Builder: Algebraic hierarchies Made Easy in Coq with Elpi (System Description)（2020）</h4>
+<ul>
+<li>作者與出處：Cyril Cohen, Kazuhiko Sakaguchi, Enrico Tassi · <em>DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)</em></li>
+<li>核心問題：在 Coq 這類證明助理裡建代數結構的階層需要大量手工，常常還要對證明器內部有深入了解。依作者的經驗，讓階層演化而不弄壞使用端程式碼同樣困難，連把一個結構拆成兩個較簡單的結構這種重構都不容易做對。</li>
+<li>關鍵做法：HB 是建立代數結構階層、並讓階層演化而不弄壞使用者程式碼的高階語言。核心概念是 factory、builder 和 abbreviation，階層開發者用它們描述函式庫的實際介面，在介面後面提供保持向後相容的程式碼。HB 用 Elpi 擴充語言實作成 Coq 的 hierarchy-builder 附加元件。</li>
+<li>跨領域啟發：abstract 舉的背景例子是 Mathematical Components 函式庫，Odd Order Theorem 的形式化就建在它上面。把階層藏在介面後面再談向後相容，是一般軟體函式庫管理 API 的做法，這裡用在證明庫的結構定義上（<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a>）。</li>
+<li>連結：<a href="zotero://select/library/items/B8CW6S34" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4230/lipics.fscd.2020.34" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="7-adapting-proof-automation-to-adapt-proofs2017">7. Adapting proof automation to adapt proofs（2017）</h4>
+<ul>
+<li>作者與出處：Talia Ringer, Nathaniel Yazdani, John Leo, Dan Grossman · <em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em></li>
+<li>核心問題：互動式定理證明器裡，小改動就會讓證明壞掉，修補的負擔落在寫證明的人身上。</li>
+<li>關鍵做法：擴充證明自動化，讓它分析規格和證明的變更。做法是利用規格與證明的變更歷史搜尋 patch，再把 patch 套到其他需要類似修改的規格和證明上。作者找出並實作搜尋 patch 所需的五個核心元件，用它們組成 patch finding 程序，針對不同類別的變更做設定。程序實作成 Coq plugin，屬於 proof-of-concept，用在真實的 Coq 程式碼上：修改規格、移植某個型別的定義、更新 Coq 標準函式庫。</li>
+<li>跨領域啟發：和 ICoq 同年，兩者分工清楚：ICoq 找出哪些證明受變更影響，這篇處理受影響的證明怎麼修。Ringer 之後的 REPLica（2020）收集證明工程師實際修證明的資料，目的是讓這類工具的設計有依據。</li>
+<li>連結：<a href="zotero://select/library/items/IZ9M3GE4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3167094" rel="noopener">官方連結</a></li>
+</ul>
+<h4 id="8-formalizing-mathematics-at-scale2026">8. Formalizing Mathematics at Scale（2026）</h4>
+<ul>
+<li>作者與出處：Ahmad Rammal, Niket Patel, Fabian Gloeckle, Amaury Hayat, Julia Kempe, Rémi Munos, Charles Arnal, Vivien Cabannes · <em>arXiv</em></li>
+<li>核心問題：能不能把研究所程度數學教科書的核心內容大規模地自動形式化成機器檢查的函式庫。</li>
+<li>關鍵做法：AutoformBot 是多代理系統，調度數千個 LLM agent，配上形式驗證工具、依賴感知的任務排程和協作式版本控制，把非形式的教科書文字譯成機器檢查的定義與證明。語料是 26 本開放存取教科書，涵蓋分析、代數、拓樸、組合和機率。產出是 Atlas：超過 45,000 個 Lean 4 宣告、50 萬行程式碼的已驗證函式庫。作者釋出 AutoformBot 框架和 Atlas 函式庫，並認為結果顯示這種規模的自動形式化在經濟上和技術上已經可行。</li>
+<li>跨領域啟發：它用的驗證工具、依賴排程和版本控制，和前面幾篇人工維護函式庫時用的是同一類基礎設施，這裡換成由 agent 使用。自動形式化本身的方法見 <a class="wl" href="05B_%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96Autoformalization%E8%88%87%E8%AB%96%E6%96%87%E7%B4%9A%E8%AD%89%E6%98%8E%E7%B7%A8%E8%AD%AF.html">自動形式化Autoformalization與論文級證明編譯</a>，依賴圖的部分可對照 <a class="wl" href="62B_%E5%AE%9A%E7%90%86%E4%BE%9D%E8%B3%B4%E5%9C%96%E3%80%81%E5%89%8D%E6%8F%90%E9%81%B8%E6%93%87%E8%88%87%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E8%AD%89%E6%98%8E.html">定理依賴圖、前提選擇與機器學習輔助證明</a>。</li>
+<li>連結：<a href="zotero://select/library/items/77PK2K4Z" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.29955" rel="noopener">官方連結</a></li>
+</ul>
+<h2 id="g5本子方向全量文獻泛讀清單共-40-篇">G5｜本子方向全量文獻泛讀清單（共 40 篇）</h2>
+<aside class="callout" data-kind="info"><p class="callout-title">泛讀與深讀切換</p>
+<p>本子方向收錄的 40 篇文獻依年份排列（開放存取 PDF 19 篇），每篇附 Zotero 條目連結。泛讀時看標題後的一句話重點，想讀原文時點 <code>📚 Zotero 開啟</code>。</p>
+</aside>
+<ul>
+<li><strong>2003｜A New Extraction for Coq</strong>，Pierre Letouzey（<em>Lecture notes in computer science</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/87TB9R93" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/3-540-39185-1_12" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Formal certification of a compiler back-end or: programming a compiler with a proof assistant</strong>，Xavier Leroy（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>）：用 Coq 同時撰寫並驗證一個從 Cminor（類 C 的命令式語言）到 PowerPC 組語的編譯器，證的性質是語意保持，使原始碼上證得的安全性質對編譯出的可執行碼也成立。<a href="zotero://select/library/items/KFJSCWPC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1111037.1111042" rel="noopener">官方連結</a></li>
+<li><strong>2006｜Program Extraction from Normalization Proofs</strong>，Ulrich Berger et al.（<em>Studia Logica</em>）：在 Minlog、Coq 和 Isabelle/HOL 中形式化 Tait 對簡單型別 λ-calculus 的正規化證明，從證明機器提取出 normalization-by-evaluation 演算法的變體，用這個案例測試並比較三個系統的程式提取機制。<a href="zotero://select/library/items/WSR8DZX7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/s11225-006-6604-5" rel="noopener">官方連結</a></li>
+<li><strong>2007｜A certified type-preserving compiler from lambda calculus to assembly language</strong>，Adam J. Chlipala（<em>ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)</em>）：從簡單型別 lambda calculus 到組語的編譯器，附 Coq 檢查的語意保持證明；編譯器和中間語言的項都帶依賴型別，只有型別正確的程式可以表示，型別保持不需另證，語意保持以指稱語意為基礎證明。<a href="zotero://select/library/items/A8UCIZUM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1250734.1250742" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Engineering formal metatheory</strong>，Brian Emre Aydemir et al.（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>）：結合 locally nameless 的項表示和歸納關係定義中對自由變數名的 cofinite quantification，省去對 equivariance 的推理；用這個風格在 Coq 中完成 System <span class="math inline">F_{&lt;:}</span> 與 core ML 的型別健全性，以及 Calculus of Constructions 的 subject reduction。<a href="zotero://select/library/items/8WNFAGAZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1328438.1328443" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Extraction in Coq: An Overview</strong>，Pierre Letouzey（<em>Springer eBooks</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/MGD35H62" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/978-3-540-69407-6_39" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Formal verification of translation validators: a case study on instruction scheduling optimizations</strong>，Jean-Baptiste Tristan, Xavier Leroy（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>）：translation validation 是轉換程式之後再事後驗證語意有沒有被改動，只要驗證器被形式地證明正確就能用在驗證編譯器裡；文中給出 list scheduling 和 trace scheduling 兩個指令排程最佳化的驗證器及其 Coq 正確性證明。<a href="zotero://select/library/items/N4C28RPD" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1328438.1328444" rel="noopener">官方連結</a></li>
+<li><strong>2008｜Parametric higher-order abstract syntax for mechanized semantics</strong>，Adam J. Chlipala（<em>ACM SIGPLAN Notices</em>）：提出 PHOAS，和 HOAS 一樣用元語言的綁定結構表示物件語言的綁定，但它的型別可以在 Coq 的 Calculus of Inductive Constructions 這類通用型別論裡定義；示範 CPS translation、closure conversion 等程式轉換，各附型別保持與語意保持的機器檢查證明。<a href="zotero://select/library/items/GIS45C64" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1411203.1411226" rel="noopener">官方連結</a></li>
+<li><strong>2009｜Formal verification of a realistic compiler</strong>，Xavier Leroy（<em>Communications of the ACM</em>）：報告 CompCert 的開發與形式驗證，它是從 Clight（C 語言的大子集）到 PowerPC 組語的編譯器，用 Coq 撰寫並證明語意保持。<a href="zotero://select/library/items/TE3G3J98" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1538788.1538814" rel="noopener">官方連結</a></li>
+<li><strong>2009｜Mechanized Semantics for the Clight Subset of the C Language</strong>，Sandrine Blazy, Xavier Leroy（<em>Journal of Automated Reasoning</em>）：給出 CompCert 來源語言 Clight 的形式語意，它是 big-step 操作語意，同時觀察終止和發散的執行並產生輸入輸出事件的 trace，在 Coq 中機械化；另說明它怎麼整合進 CompCert 以及語意的幾種驗證方式。<a href="zotero://select/library/items/QUNJNN99" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/0901.3619" rel="noopener">官方連結</a></li>
+<li><strong>2009｜Packaging Mathematical Structures</strong>，François Garillot et al.（<em>Lecture notes in computer science</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/UC54W35R" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/978-3-642-03359-9_23" rel="noopener">官方連結</a></li>
+<li><strong>2009｜seL4: formal verification of an OS kernel</strong>，Gerwin Klein et al.（<em>ACM SIGOPS Symposium on Operating Systems Principles (SOSP)</em>）：seL4 微核心從抽象規格到 C 實作的機器檢查驗證，假設編譯器、組語和硬體正確；作者稱就其所知這是第一個完整通用作業系統核心的功能正確性形式證明，核心有 8,700 行 C 和 600 行組語，效能與其他高效能 L4 核心相當。<a href="zotero://select/library/items/2PNVWU3X" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1629575.1629596" rel="noopener">官方連結</a></li>
+<li><strong>2010｜A verified compiler for an impure functional language</strong>，Adam J. Chlipala（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>）：從帶可變參照與例外的無型別小型函數式語言到理想化組語的驗證編譯器，在 Coq 中證 total correctness；證明都寫成 Coq tactic 語言的適應性程式，新增語言特性時可以原樣重用，並用 PHOAS 免去關於 binder 操作的常見引理。<a href="zotero://select/library/items/3EHBXGJ2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/1706299.1706312" rel="noopener">官方連結</a></li>
+<li><strong>2010｜Code Generation via Higher-Order Rewrite Systems</strong>，Florian Haftmann, Tobias Nipkow（<em>Lecture notes in computer science</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/H7DCGTDF" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/978-3-642-12251-4_9" rel="noopener">官方連結</a></li>
+<li><strong>2011｜Type classes for mathematics in type theory</strong>，Bas Spitters, Eelis van der Weegen（<em>Mathematical Structures in Computer Science</em>）：用 Coq 的一等 type class 重新設計數學形式化的基本介面，包含標準代數階層、部分範疇論與 universal algebra，以及各種數的抽象介面，目標是在其上建構造分析函式庫時把妨礙高效計算的抽象代價降到最低。<a href="zotero://select/library/items/ATBX5MUQ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1102.1323" rel="noopener">官方連結</a></li>
+<li><strong>2013｜CompCertTSO: A Verified Compiler for Relaxed-Memory Concurrency</strong>，Jaroslav Ševčík et al.（<em>Journal of the ACM</em>）：ClightTSO 是 Clight 的並行擴充，把 x86 多處理器的 TSO 記憶體模型暴露給高效能程式；CompCertTSO 把它編到 x86 組語並在 Coq 中驗證，生成碼的可觀察行為在來源語意中也可能，另整合了經驗證的 fence elimination 最佳化。<a href="zotero://select/library/items/CK8ISRKT" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2487241.2487248" rel="noopener">官方連結</a></li>
+<li><strong>2014｜CakeML: a verified implementation of ML</strong>，Ramana Kumar et al.（<em>ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)</em>）：在 HOL4 中開發並驗證支援 Standard ML 大子集的 CakeML，實作成 x86-64 機器碼的 REPL，定理保證它只印出語意允許的結果；驗證過的編譯器能自舉，產生編譯器自身的已驗證機器碼實作。<a href="zotero://select/library/items/M52UJEHN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2535838.2535841" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Deep Specifications and Certified Abstraction Layers</strong>，Ronghui Gu et al.（<em>ACM SIGPLAN Notices</em>）：從語言的角度刻畫抽象層，提出 deep specification 和用來規定、撰寫、驗證與組合抽象層的 layer calculus，並改造 CompCert 來編譯可與組語層連結的 certified C layers；據此在 Coq 中開發出多個 certified OS kernel，其中一個有 37 個抽象層，能把某個版本的 Linux 當 guest 開機。<a href="zotero://select/library/items/5PZ3GRQ7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2775051.2676975" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Mining the Archive of Formal Proofs</strong>，Jasmin Christian Blanchette et al.（<em>Lecture notes in computer science</em>）：庫內無摘要，見原文。<a href="zotero://select/library/items/KJ6PI7GZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1007/978-3-319-20615-8_1" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Pilsner: a compositionally verified compiler for a higher-order imperative language</strong>，Georg Neis et al.（<em>ACM SIGPLAN International Conference on Functional Programming (ICFP)</em>）：用 parametric inter-language simulations（PILS）做組合式的編譯器驗證，支援分離編譯和多趟編譯；驗證了 Pilsner，一個從 ML-like 語言經 CPS 中間語言到 assembly-like 語言的多趟最佳化編譯器，作者稱它是第一個被組合式驗證的高階命令式語言多趟編譯器，全部工作超過 55,000 行 Coq。<a href="zotero://select/library/items/HACRQ2DU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2784731.2784764" rel="noopener">官方連結</a></li>
+<li><strong>2015｜Verdi: a framework for implementing and formally verifying distributed systems</strong>，James R. Wilcox et al.（<em>ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)</em>）：在 Coq 中實作並驗證分散式系統的框架，形式化多種帶不同故障的網路語意，開發者可以先在理想化的故障模型下驗證，再把正確性保證轉移到較真實的故障模型而不增加證明負擔；作者稱給出 Raft 的 linearizability 的第一個機器檢查證明。<a href="zotero://select/library/items/5QRRG87D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/2737924.2737958" rel="noopener">官方連結</a></li>
+<li><strong>2017｜A metaprogramming framework for formal verification</strong>，Gabriel Ebner et al.（<em>Proceedings of the ACM on Programming Languages</em>）：說明 Lean 的元程式設計框架，它用一組 API 把 Lean 的部分內部結構與程序開放給物件語言，並能把物件層的表達式反映到元語言，可用來寫小型的互動式 tactic 和較大的自動化。<a href="zotero://select/library/items/EN7C529S" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3110278" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Adapting proof automation to adapt proofs</strong>，Talia Ringer et al.（<em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em>）：擴充證明自動化來分析規格與證明的變更，從變更歷史搜尋 patch，套到其他需要類似修改的規格與證明；實作成 Coq plugin，用來修改規格、移植型別定義和更新 Coq 標準函式庫。<a href="zotero://select/library/items/IZ9M3GE4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3167094" rel="noopener">官方連結</a></li>
+<li><strong>2017｜ICoq: Regression proof selection for large-scale verification projects</strong>，Ahmet Çelik et al.（<em>IEEE/ACM International Conference on Automated Software Engineering (ASE)</em>）：追蹤 Coq 定義、命題與證明之間的細粒度依賴，兩個版本之間只重查受影響的證明，並忽略不影響語意的改動；比從頭檢查最多快 10 倍，比 Coq 以時間戳記為準的增量檢查最多快 3 倍。<a href="zotero://select/library/items/U4JK8CUC" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/ase.2017.8115630" rel="noopener">官方連結</a></li>
+<li><strong>2017｜Œuf: minimizing the Coq extraction TCB</strong>，Eric Mullen et al.（<em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em>）：從 Gallina 子集到組語的驗證編譯器，定理保證編譯保持來源 Gallina 程式的語意；前端靠反射加 computational denotation 的等價檢查保持小的 TCB，並把 Appel 的 SHA256 規格編到 x86，得到已驗證的 sha256sum。<a href="zotero://select/library/items/SGEMJ6MM" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3167089" rel="noopener">官方連結</a></li>
+<li><strong>2018｜Iris from the ground up: A modular foundation for higher-order concurrent separation logic</strong>，Ralf Jung et al.（<em>Journal of Functional Programming</em>）：Iris 是在 Coq 中實作的高階並行 separation logic 框架，設計目標是簡化並整合現代 separation logic 的基礎；本文從基本原理出發，用一個連貫的敘述說明 Iris 3.1 的設計與語意基礎。<a href="zotero://select/library/items/BMRZT4H3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1017/s0956796818000151" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Counting immutable beans: reference counting optimized for purely functional programming</strong>，Sebastian Ullrich, Leonardo de Moura（<em>Implementation and Application of Functional Languages</em>）：在 eager 的純函數式語言裡用引用計數，利用精確的計數做破壞性更新等最佳化；提出回收非共享值記憶體的新機制，並用 borrowed reference 和自動推斷 borrow 標註的啟發式減少計數更新，實作在一個支援多執行緒的新編譯器裡。<a href="zotero://select/library/items/PEES3GXN" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1908.05647" rel="noopener">官方連結</a></li>
+<li><strong>2019｜Simple High-Level Code for Cryptographic Arithmetic - With Proofs, Without Compromises</strong>，Andres Erbsen et al.（<em>IEEE Symposium on Security and Privacy (S&amp;P)</em>）：用簡短的高階程式實作密碼算術並附功能正確性的機器檢查證明，再以簡單的 partial evaluation 轉成已知最快的 C 程式；據此建的橢圓曲線函式庫在 80 個質數體和多種 CPU 架構上有競爭力的效能，作者稱其中有第一個已驗證的高效能 P-256 實作，函式庫的實作已納入 BoringSSL。<a href="zotero://select/library/items/NIRPKUTZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1109/sp.2019.00005" rel="noopener">官方連結</a></li>
+<li><strong>2019｜The Lean mathematical library</strong>，The mathlib Community（<em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em>）：說明 mathlib 這個由社群推動、以 Lean 形式化的統一數學函式庫的架構、設計決策和社群組織；它的特點是依賴型別基礎、以古典數學為主、大量的結構階層、大小尺度的自動化和分散式組織。<a href="zotero://select/library/items/8QI3N8F3" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/1910.09336" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Hierarchy Builder: Algebraic hierarchies Made Easy in Coq with Elpi (System Description)</strong>，Cyril Cohen et al.（<em>DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)</em>）：HB 是建立代數結構階層、並讓階層演化而不弄壞使用端程式碼的高階語言，核心概念是 factory、builder 和 abbreviation；用 Elpi 擴充語言實作成 Coq 的 hierarchy-builder 附加元件。<a href="zotero://select/library/items/B8CW6S34" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.4230/lipics.fscd.2020.34" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Maintaining a Library of Formal Mathematics</strong>，Floris van Doorn et al.（<em>Lecture notes in computer science</em>）：mathlib 的貢獻者背景和經驗差異很大，作者為函式庫開發了一批工具，檢查證明開發中不易察覺的錯誤並生成適合不同讀者的文件，用來降低貢獻門檻和審查負擔。<a href="zotero://select/library/items/MG4KXA3Z" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2004.03673" rel="noopener">官方連結</a></li>
+<li><strong>2020｜REPLica: REPL instrumentation for Coq analysis</strong>，Talia Ringer et al.（<em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em>）：REPLica 在 Coq 的互動模型上加儀器，遠端收集證明開發過程的細粒度資料；一個月內從一組中階到專家程度的證明工程師收到足以重建數百個互動 session 的資料，從中看出修證明、改程式與改規格的模式。<a href="zotero://select/library/items/2CISVTSE" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3372885.3373823" rel="noopener">官方連結</a></li>
+<li><strong>2020｜Tabled Typeclass Resolution</strong>，Daniel Selsam et al.（<em>arXiv</em>）：既有的 typeclass resolution 程序在有 diamond 時執行時間是指數的，在有 cycle 時會發散，在 mathlib 中已成為阻礙；作者提出以 tabling 同時解決兩者的新程序，並為 Lean 4 實作。<a href="zotero://select/library/items/4BJAAQXZ" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2001.04301" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Liquid Tensor Experiment</strong>，Peter Scholze（<em>Experimental Mathematics</em>）：作者提出一個形式化挑戰，文字是 Xena Project 部落格文章 Liquid Tensor Experiment 略加編輯的版本，保留原本非正式的寫法。<a href="zotero://select/library/items/6ZHRNWBA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1080/10586458.2021.1926016" rel="noopener">官方連結</a></li>
+<li><strong>2021｜Perceus: garbage free reference counting with reuse</strong>，Alex Reinking et al.（<em>ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)</em>）：Perceus 是帶 reuse 與 specialization 的精確引用計數演算法，使無環的程式 garbage free；reuse analysis 保證執行期的就地更新，作者據此提出 functional but in-place（FBIP）的寫法，並在 linear resource calculus 中形式化引用計數、證明 Perceus 健全，實作於 Koka。<a href="zotero://select/library/items/F6W2I4IS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3453483.3454032" rel="noopener">官方連結</a></li>
+<li><strong>2022｜Use and abuse of instance parameters in the Lean mathematical library</strong>，Anne Baanen（<em>arXiv</em>）：分析 Lean 3 版 mathlib 中使用 instance parameter 的代表性設計模式，重點是規模變大後出現的複雜情況和 mathlib 社群的處理方式。<a href="zotero://select/library/items/ZU8GBF32" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2202.01629" rel="noopener">官方連結</a></li>
+<li><strong>2023｜Aesop: White-Box Best-First Proof Search for Lean</strong>，Jannis Limperg, Asta Halkjær From（<em>ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)</em>）：Lean 4 的證明搜尋 tactic，在使用者指定的規則集上做 best-first 樹搜尋，支援 safe 與 unsafe 規則和自訂的正規化規則，並整合 Lean 的 simplifier；另給出一個處理出現在多個目標中的 metavariable 的演算法。<a href="zotero://select/library/items/FKWJVDP2" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3573105.3575671" rel="noopener">官方連結</a></li>
+<li><strong>2024｜Verified Extraction from Coq to OCaml</strong>，Yannick Forster et al.（<em>Proceedings of the ACM on Programming Languages</em>）：在 Coq 內實作並驗證一條從 Coq 到 OCaml 的提取管線，建立在 MetaCoq 上並以 Malfunction 給的語意為目標；證明一階資料型別的提取程式正確且可安全互通，高階程式和未驗證程式碼的簡單互通就可能出錯甚至 segfault。<a href="zotero://select/library/items/ZBAG2MH7" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://doi.org/10.1145/3656379" rel="noopener">官方連結</a></li>
+<li><strong>2026｜CSLib: The Lean Computer Science Library</strong>，Clark Barrett et al.（<em>arXiv</em>）：CSLib 是在 Lean 中證明計算機科學定理、撰寫形式驗證程式碼的開源框架，目標是在計算機科學上扮演 Mathlib 在數學上的角色，並為實際的驗證專案提供基礎設施。<a href="zotero://select/library/items/SPK5MAZU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2602.04846" rel="noopener">官方連結</a></li>
+<li><strong>2026｜Formalizing Mathematics at Scale</strong>，Ahmad Rammal et al.（<em>arXiv</em>）：AutoformBot 調度數千個 LLM agent，配上形式驗證工具、依賴感知的任務排程和協作式版本控制，把 26 本開放存取教科書譯成 Lean 4，產出 Atlas：超過 45,000 個宣告、50 萬行程式碼的已驗證函式庫。<a href="zotero://select/library/items/77PK2K4Z" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://arxiv.org/abs/2605.29955" rel="noopener">官方連結</a></li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-3393da88">在地圖上查看</a><div class="rg"><h3>相關<span class="n">9</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a><span class="rs">這個領域研究證明助理（Agda、Rocq、Lean、Isabelle 這類系統）本身，以及建在它上面的函式庫。</span></li><li><a href="62A_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E6%A0%B8%E5%BF%83%E7%90%86%E8%AB%96%E6%AF%94%E8%BC%83%E3%80%81cubical%E5%9E%8B%E5%88%A5%E8%AB%96%E8%88%87%E8%AD%89%E6%98%8E%E8%B7%A8%E7%B3%BB%E7%B5%B1%E6%90%AC%E7%A7%BB.html">證明助理核心理論比較、cubical型別論與證明跨系統搬移</a></li><li><a href="05A_%E4%BA%92%E5%8B%95%E5%BC%8F%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E%E5%99%A8Lean%E3%80%81Isabelle%E8%88%87Coq%E7%A5%9E%E7%B6%93%E5%B0%8E%E8%88%AA.html">互動式定理證明器Lean、Isabelle與Coq神經導航</a></li><li><a href="05B_%E8%87%AA%E5%8B%95%E5%BD%A2%E5%BC%8F%E5%8C%96Autoformalization%E8%88%87%E8%AB%96%E6%96%87%E7%B4%9A%E8%AD%89%E6%98%8E%E7%B7%A8%E8%AD%AF.html">自動形式化Autoformalization與論文級證明編譯</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/05_%E5%BD%A2%E5%BC%8F%E5%8C%96%E8%88%87%E6%8E%A8%E7%90%86.html">形式化與推理</a><span class="rs">這個領域用神經網路的直覺啟發式搜尋和強化學習自我博弈，去處理指數爆炸的推理搜尋空間，再用形式化證明助手（Lean 4）與可微實值邏輯（LNN /…</span></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/10_%E5%B7%A5%E5%85%B7%E9%8F%88.html">現代 AI 工具鏈</a><span class="rs">工具鏈要做的事，是把只做過靜態預訓練的基座模型，變成可溯源、能做連續生成、守得住安全邊界、還能閉環行動的生產級系統。</span></li><li><a href="../C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12C_%E4%BE%9D%E8%B3%B4%E9%A1%9E%E5%9E%8B%E8%AB%96%E7%AF%84%E7%96%87%E8%AA%9E%E6%84%8F%E8%88%87Agda%E5%8F%8ARocq%E8%AD%89%E6%98%8E%E5%B7%A5%E7%A8%8B.html">依賴類型論範疇語意與Agda及Rocq證明工程</a></li><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/C_%E7%B4%94%E6%95%B8%E5%AD%B8%E3%80%81%E7%AF%84%E7%96%87%E8%AB%96%E8%88%87%E9%82%8F%E8%BC%AF%E5%9F%BA%E7%A4%8E/12_HoTT%E8%88%87%E9%A1%9E%E5%9E%8B%E8%AB%96.html">HoTT與類型論</a><span class="rs">同倫類型論（HoTT）把三樣東西合而為一：程式／資料型別、邏輯命題／證明、拓撲空間／連續路徑，影響遍及邏輯、計算機科學與幾何學。</span></li><li><a href="62B_%E5%AE%9A%E7%90%86%E4%BE%9D%E8%B3%B4%E5%9C%96%E3%80%81%E5%89%8D%E6%8F%90%E9%81%B8%E6%93%87%E8%88%87%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E8%AD%89%E6%98%8E.html">定理依賴圖、前提選擇與機器學習輔助證明</a></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-11</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:false,theme:'base',themeVariables:{fontFamily:'"Helvetica Neue",Helvetica,"PingFang TC",sans-serif',fontSize:'13px',background:'#ffffff',primaryColor:'#faf9f6',primaryBorderColor:'#8a8474',primaryTextColor:'#23221d',secondaryColor:'#f1efe9',tertiaryColor:'#ffffff',lineColor:'#9c988e',textColor:'#23221d',clusterBkg:'#faf9f6',clusterBorder:'#dedad1',edgeLabelBackground:'#ffffff',noteBkgColor:'#f1efe9',noteBorderColor:'#dedad1'}});mermaid.run();</script>
+</body>
+</html>
