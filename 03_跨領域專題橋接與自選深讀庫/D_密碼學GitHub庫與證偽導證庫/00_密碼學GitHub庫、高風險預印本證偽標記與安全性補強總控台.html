@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>密碼學 GitHub 庫、高風險預印本證偽標記與安全性補強總控台 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-43a359f4" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">跨領域專題橋接與自選深讀庫 · 密碼學GitHub庫與證偽導證庫</span>
+<article>
+
+<h1 id="密碼學-github-庫高風險預印本證偽標記與安全性補強總控台">密碼學 GitHub 庫、高風險預印本證偽標記與安全性補強總控台</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>全域總控台：<a class="wl" href="../../00_MOC_%E5%85%A8%E5%9F%9F%E7%9F%A5%E8%AD%98%E6%98%9F%E5%9C%96.html">全域知識星圖</a> ｜ 密碼學主領域：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/63_%E5%AF%86%E7%A2%BC%E5%AD%B8%E3%80%81%E5%AF%86%E7%A2%BC%E5%88%86%E6%9E%90%E8%88%87%E9%9B%B6%E7%9F%A5%E8%AD%98%E8%AD%89%E6%98%8E.html">密碼學、密碼分析與零知識證明</a> ｜ 證明助理：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/B_%E5%AD%B8%E7%BF%92%E7%90%86%E8%AB%96%E3%80%81%E6%8E%A8%E7%90%86%E8%88%87%E8%A1%A8%E7%A4%BA%E5%B9%BE%E4%BD%95/62_%E8%AD%89%E6%98%8E%E5%8A%A9%E7%90%86%E8%88%87%E8%AD%89%E6%98%8E%E5%9C%96.html">證明助理與證明圖</a> ｜ 計算複雜度：<a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/41_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E8%88%87P_neq_NP%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6.html">最優傳輸與 P ≠ NP 計算複雜度</a>
+子方向精讀：<a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/63A_%E6%95%B8%E8%AB%96%E8%88%87%E4%BB%A3%E6%95%B8%E5%AF%86%E7%A2%BC%E5%88%86%E6%9E%90%E3%80%81%E9%9B%A2%E6%95%A3%E5%B0%8D%E6%95%B8ECDLP%E8%88%87%E5%90%8C%E6%BA%90%E6%94%BB%E6%93%8A.html">數論與代數密碼分析、離散對數ECDLP與同源攻擊</a> · <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/63B_%E6%A0%BC%E5%AF%86%E7%A2%BCLWE%E3%80%81%E5%BE%8C%E9%87%8F%E5%AD%90%E6%A8%99%E6%BA%96ML-KEM%E8%88%87%E9%AB%98%E9%A2%A8%E9%9A%AA%E9%A0%90%E5%8D%B0%E6%9C%AC%E8%AD%89%E5%81%BD%E5%8F%B2.html">格密碼LWE、後量子標準ML-KEM與高風險預印本證偽史</a> · <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/63C_%E9%9B%B6%E7%9F%A5%E8%AD%98%E8%AD%89%E6%98%8Ezk-SNARK%E3%80%81STARK%E3%80%81%E5%A4%9A%E7%B7%9A%E6%80%A7%E6%89%BF%E8%AB%BE%E8%88%87%E6%8A%98%E7%96%8A%E5%8D%94%E8%AD%B0.html">零知識證明zk-SNARK、STARK、多線性承諾與折疊協議</a> · <a class="wl" href="../../04_%E5%AD%90%E6%96%B9%E5%90%91%E7%B2%BE%E8%AE%80%E8%88%87%E5%85%A8%E5%BA%AB%E6%B3%9B%E8%AE%80/D_%E6%9C%80%E5%84%AA%E5%82%B3%E8%BC%B8%E3%80%81%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%88%87%E6%BC%94%E7%AE%97%E6%B3%95%E8%B3%87%E8%A8%8A/63D_%E5%85%A8%E5%90%8C%E6%85%8B%E5%8A%A0%E5%AF%86FHE%E3%80%81%E5%A4%9A%E6%96%B9%E5%AE%89%E5%85%A8%E8%A8%88%E7%AE%97MPC%E3%80%81%E6%B7%B7%E6%B7%86%E8%88%87%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%AF%86%E7%A2%BC%E9%A9%97%E8%AD%89.html">全同態加密FHE、多方安全計算MPC、混淆與形式化密碼驗證</a>
+本期導證與十階段精讀：<a class="wl" href="%E6%89%B9%E6%AC%A1%E5%B0%8E%E8%AD%89%E5%88%86%E6%9E%90/2026-12-19_%E5%AF%86%E7%A2%BC%E5%AD%B8%E6%96%B0%E6%94%B6%E9%9B%86%E5%B0%8E%E8%AD%89%E8%88%87%E5%BC%B1%E9%BB%9E%E5%AF%A9%E8%A8%88.html">密碼學新收集預印本獨立導證與安全性審計</a> ｜ <span class="wl-missing">12-19 黑盒下界擋不住顯式座標</span></p>
+</details>
+<aside class="callout" data-kind="abstract"><p class="callout-title">為什麼密碼學前沿必須同時追 GitHub 庫並預先掛載證偽標記</p>
+<p>當代重大密碼分析與複雜度宣稱（例如 <code>kzoacn/math</code> 於 2026 年 12 月釋出的橢圓曲線離散對數 <span class="math inline">L_q[1/2, \sqrt{12}]</span> 預印本、陳一磊 2024 年量子格演算法 <code>ePrint 2024/555</code>、Castryck 與 Decru 2022 年破譯 SIKE 的 SageMath 實作、Schnorr 2021 年 SVP 分解主張與 Léo Ducas 的 <code>lducas/schnorr-gate</code> 反例庫）幾乎都在正式期刊審稿前數月甚至數年先出現在 GitHub 或 IACR Cryptology ePrint Archive。這些預印本一旦成立會動搖現有公開金鑰基礎設施，但其中相當比例會在公開後數天至數週內被社群檢出隱藏假設、相位消去錯誤或有限尺度常數失效。本總控台將「自動抓取 GitHub／IACR 預印本」「獨立導出證明骨架」「預註冊證偽標記」與「多層次密碼安全性補強」整合為同一套閉環工作流。</p>
+</aside>
+<h2 id="一高風險預印本與突破主張證偽標記台帳與自動指令">一、高風險預印本與突破主張：證偽標記台帳與自動指令</h2>
+<h3 id="1-六級狀態標記定義與-zotero-claimstatus-標籤雙向同步">1. 六級狀態標記定義（與 Zotero <code>ClaimStatus:*</code> 標籤雙向同步）</h3>
+<ul>
+<li><strong>[待驗證主張]</strong>（<code>unverified_claim</code>）：剛釋出於 GitHub 或預印本庫、宣稱突破既有複雜度或安全下界，尚未經獨立同行完整核驗（即使附帶條件式 Lean／Rocq 程式碼，其外層規格或中間不等式假設仍待人工審計）。</li>
+<li><strong>[學界質疑與常數受限]</strong>（<code>contested</code>）：推導依賴未證啟發式假設，或具體有限位元成本（如 <span class="math inline">n = 256</span> 時 <span class="math inline">&gt; 2^{150}</span>）遠高於既有通用攻擊（如 Pollard rho 的 <span class="math inline">2^{128}</span>），尚無實務破譯交叉點。</li>
+<li><strong>[已證偽]</strong>（<code>falsified</code>）：關鍵引理被找出具體數學錯誤或實驗反例（如 <code>schnorr-gate</code> 或陳一磊 Step 9 相位錯誤），主定理不成立；保留於庫內作為「障礙標本」供導證訓練研究。</li>
+<li><strong>[部分證偽]</strong>（<code>partially_falsified</code>）：原始強安全性或強複雜度主張被特定攻擊（如湮滅攻擊）擊破，僅退回受限子類成立。</li>
+<li><strong>[作者撤稿]</strong>（<code>retracted</code>）：作者於 GitHub、IACR ePrint 或 arXiv 正式撤回稿件。</li>
+<li><strong>[獨立驗證通過]</strong>（<code>verified</code>）：攻擊程式碼（如 SageMath／Magma／Rust）或完整無假設形式化證明已由獨立團隊重現並確認成立（如 Castryck–Decru 破譯 SIDH、Beullens 破譯 Rainbow）。</li>
+</ul>
+<h3 id="2-日常收集導證分析與一鍵證偽標記-cli">2. 日常收集、導證分析與一鍵證偽標記 CLI</h3>
+<p>所有原始 PDF 均隔離封裝於家目錄隱藏庫 <code>~/.ai_papers_vault.noindex/63_密碼學、密碼分析與零知識證明/</code>（Spotlight 零洩漏），並透過 <code>.scripts/reading_ctl.py</code> 操作：</p>
+<pre><code class="language-bash"># 1. 抓取最新 GitHub 密碼預印本、新興密碼庫、IACR ePrint RSS 與 arXiv cs.CR，並自動生成「獨立導證與弱點審計單」
+python3 .scripts/reading_ctl.py crypto-collect --iacr-limit 16 --arxiv-limit 10
+
+# 2. 自動巡檢所有 [待驗證主張] 之 GitHub Issues / Commits 與 ePrint 頁面是否出現 bug / flaw / retract 訊號
+python3 .scripts/reading_ctl.py check-claims
+
+# 3. 後續若某篇預印本被證偽（或通過驗證），一鍵更新 cache.json、Zotero 標籤與全庫 Obsidian 筆記標記
+python3 .scripts/reading_ctl.py mark-claim &lt;ZOTERO_KEY或標題關鍵字&gt; \
+  --status falsified \
+  --reason &quot;斷裂位置：Section X Lemma Y 在特徵整除分母時餘項不收斂，經某某團隊構造有限體反例證偽&quot; \
+  --evidence-url &quot;https://github.com/...&quot;
+</code></pre>
+<h3 id="3-目前追蹤中之突破主張與歷史證偽基準台帳">3. 目前追蹤中之突破主張與歷史證偽基準台帳</h3>
+<!-- CLAIM_LEDGER_START -->
+<table>
+<thead>
+<tr>
+<th>狀態標記</th>
+<th style="text-align:center">年份</th>
+<th>標題與作者</th>
+<th>來源／GitHub 庫</th>
+<th>關鍵審計結論與斷裂點（證偽／驗證依據）</th>
+<th>Zotero 與連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[待驗證主張]</strong></td>
+<td style="text-align:center">2026</td>
+<td><strong>A deterministic polynomial-time algorithm for discrete logarithms in binary fields</strong>，Kaiyi Zhang</td>
+<td><code>kzoacn/math</code></td>
+<td>宣稱將二元擴張體 F_{2^m}^* 離散對數從既往啟發式準多項式時間推進至無啟發式確定性多項式時間並附 Lean 4 形式化，全文長達 117 頁且主要由 AI 生成，外層規格與多項式次數常數尚待密碼學界獨立審查。</td>
+<td><a href="zotero://select/library/items/M4HSKHG4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://github.com/kzoacn/math/tree/main/preprints/A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[待驗證主張]</strong></td>
+<td style="text-align:center">2026</td>
+<td><strong>A deterministic subexponential algorithm for elliptic curve discrete logarithms</strong>，Kaiyi Zhang</td>
+<td><code>kzoacn/math</code></td>
+<td>GitHub 預印本（kzoacn/math），含論文 PDF 與實驗或 Lean 驗證碼，尚待同行獨立審核與具體有限尺度交叉點核驗。</td>
+<td><a href="zotero://select/library/items/2ER9ECV9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://github.com/kzoacn/math/tree/main/preprints/A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[待驗證主張]</strong></td>
+<td style="text-align:center">2026</td>
+<td><strong>A machine-checked subexponential algorithm for elliptic curve discrete logarithms</strong>，Kaiyi Zhang</td>
+<td><code>kzoacn/math</code></td>
+<td>宣稱以 Lean 4 端到端形式化驗證單磁帶確定性圖靈機在未定絕對常數 c &gt; 0 之 L_q[1/2, c] 時間求解 ECDLP（Theorem 1.1）。需獨立審計 Specification.lean 對輸入編碼、停機謂詞與時間計數器的形式化定義是否無隱藏退化或非標準公理依賴。</td>
+<td><a href="zotero://select/library/items/2G5896E9" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://github.com/kzoacn/math/releases/tag/ec-dlog-lean-v1" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[待驗證主張]</strong></td>
+<td style="text-align:center">2026</td>
+<td><strong>Deterministic discrete logarithms in finite fields via lattice Gaussian sums</strong>，Kaiyi Zhang</td>
+<td><code>kzoacn/math</code></td>
+<td>以格高斯和（lattice Gaussian sums）構造有限體 F_{p^m}^* 確定性離散對數演算法之預印本，為同倉庫後續橢圓曲線球面高斯和化約的前置技術。</td>
+<td><a href="zotero://select/library/items/3P65DZ2D" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://github.com/kzoacn/math/tree/main/preprints/Deterministic-discrete-logarithms-in-finite-fields-via-lattice-Gaussian-sums-December-13-2026" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[待驗證主張]</strong></td>
+<td style="text-align:center">2026</td>
+<td><strong>Elliptic Curve Discrete Logarithms in L[1/2] Time</strong>，Kaiyi Zhang</td>
+<td><code>kzoacn/math</code></td>
+<td>宣稱以單磁帶確定性圖靈機於 L_q[1/2, sqrt(12)] 時間求解任意有限體平滑橢圓曲線離散對數（藉由橢圓網權重球面求和化約至格高斯和與 Tate theta 展開）。主要由 OpenAI Codex 生成，作者明言尚無人類完整讀懂並核驗全文；Theorem 1.2 的 Lean 4 檔案（LocalTape.lean、RateSqrtTwelve.lean）將磁帶訪問界與掃描不等式列為未證假設，且在 256 位元曲線具體算力估計約 2^151 &gt;&gt; Pollard rho 2^128，尚未構成實務破譯。</td>
+<td><a href="zotero://select/library/items/485WWCMA" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://github.com/kzoacn/math/issues/10" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[學界質疑與常數受限]</strong></td>
+<td style="text-align:center">2014</td>
+<td><strong>A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic</strong>，Razvan Barbulescu, Pierrick Gaudry et al.</td>
+<td>ePrint <code>2013/400</code></td>
+<td>實務上徹底摧毀小特徵配對密碼學（F_{2^n}、F_{3^n}）安全性並屢創破譯紀錄，但嚴格最壞情況複雜度證明仍依賴多項式因式分裂之啟發式假設，能否去啟發式化並推進至確定性多項式時間仍屬開放問題。</td>
+<td><a href="zotero://select/library/items/GPI77J69" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://eprint.iacr.org/2013/400" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[已證偽]</strong></td>
+<td style="text-align:center">2024</td>
+<td><strong>Quantum Algorithms for Lattice Problems</strong>，Yilei Chen</td>
+<td>ePrint <code>2024/555</code></td>
+<td>原宣稱以複高斯窗與 Karst 波函數量子傅立葉變換於多項式時間量子求解特定近似因子格問題（危及 LWE 後量子密碼）；2024-04-18 經 Hongxun Wu、Zhengfeng Ji、Thomas Vidick 與 Léo Ducas 獨立檢出第 36 頁 Step 9 相位振幅消去推導存在致命錯誤，作者陳一磊於更新版公開確認該漏洞無法直接修補，LWE 安全性未受影響。</td>
+<td><a href="zotero://select/library/items/TJ59DXBU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://eprint.iacr.org/2024/555" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[已證偽]</strong></td>
+<td style="text-align:center">2021</td>
+<td><strong>Fast Factoring Integers by SVP Algorithms</strong>，Claus Peter Schnorr</td>
+<td><code>lducas/schnorr-gate</code></td>
+<td>摘要曾直接宣稱 This destroys the RSA cryptosystem；Léo Ducas 建立開源實驗庫 lducas/schnorr-gate 逐維重現後證實，短格向量對應平滑數關係的機率隨位元數指數崩跌，在大整數尺度完全無法取代通用數體篩法（GNFS）。</td>
+<td><a href="zotero://select/library/items/4P8AB2C4" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://github.com/lducas/schnorr-gate" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[部分證偽]</strong></td>
+<td style="text-align:center">2013</td>
+<td><strong>Candidate Multilinear Maps from Ideal Lattices</strong>，Sanjam Garg, Craig Gentry et al.</td>
+<td>ePrint <code>2012/610</code></td>
+<td>提出首個代數多線性映射候選構造 GGH13，但原始零測試公開參數下的廣義離散對數與子群成員假設隨後遭 Hu–Jia (EUROCRYPT 2016) 與 Cheon–Han–Lee–Ryu–Stehlé 湮滅攻擊（Zeroizing Attack）在多項式時間擊破，迫使混淆構造全面轉向有穩固基礎假設之 Jain–Lin–Sahai 路線。</td>
+<td><a href="zotero://select/library/items/I5SJ4RBV" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://eprint.iacr.org/2015/165" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[獨立驗證通過]</strong></td>
+<td style="text-align:center">2023</td>
+<td><strong>An efficient key recovery attack on SIDH</strong>，Wouter Castryck, Thomas Decru</td>
+<td><code>GiacomoPope/SIDH-Attack-Magma-and-SageMath</code></td>
+<td>利用 SIDH 公開輔助扭點影像與 Kani (1997) 橢圓曲線乘積 (2,2)-同源黏合定理，在古典電腦單核心 1 小時內完全破譯 NIST 後量子第四輪候選 SIKE，獲 EUROCRYPT 2023 最佳論文並由全社群實測重現。</td>
+<td><a href="zotero://select/library/items/HBUX3PZU" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://eprint.iacr.org/2022/975" rel="noopener">審計依據</a></td>
+</tr>
+<tr>
+<td><strong>[獨立驗證通過]</strong></td>
+<td style="text-align:center">2022</td>
+<td><strong>Breaking Rainbow Takes a Weekend on a Laptop</strong>，Ward Beullens</td>
+<td>ePrint <code>2022/214</code></td>
+<td>結合矩形 MinRank 與微分結構退化方程求解，僅用一台標準筆電週末約 53 小時即恢復 NIST PQC 第三輪決選多變量簽章方案 Rainbow SL1 私鑰，經獨立重現驗證。</td>
+<td><a href="zotero://select/library/items/5ASF6IUS" class="zotero">📚 Zotero 開啟</a> ｜ <a href="https://eprint.iacr.org/2022/214" rel="noopener">審計依據</a></td>
+</tr>
+</tbody>
+</table>
+<!-- CLAIM_LEDGER_END -->
+<h2 id="二現代數學在密碼學與-ai-輔助證明時代暴露的五大結構弱點">二、現代數學在密碼學與 AI 輔助證明時代暴露的五大結構弱點</h2>
+<p>把 <code>kzoacn/math</code>（2026-12）、陳一磊量子格預印本（2024）、Castryck–Decru 破譯 SIKE（2022）、Beullens 破譯 Rainbow（2022）與 Schnorr SVP 爭議（2021）放在同一個座標系下審視，可以看到現代數學與理論密碼學有五個結構性弱點：</p>
+<ol>
+<li>
+<p><strong>無條件複雜度下界的缺席（整個公鑰密碼學懸掛在未證猜想上）</strong>
+現代數學至今無法證明 <span class="math inline">\mathrm{P} \neq \mathrm{NP}</span>，更無法無條件證明單向函數（One-Way Functions）存在。依 Impagliazzo 的「五個可能世界」，公鑰密碼學所在的 <em>Cryptomania</em> 比對稱雜湊所在的 <em>Minicrypt</em> 需要強得多的代數結構假設。更脆弱的是，複雜度理論多數定理處理「最壞情況、漸近無窮大」（worst-case asymptotic），而密碼學要求「平均情況、固定有限位元」（如 <span class="math inline">n = 256</span> 或 <span class="math inline">n = 1024</span>）下對所有演算法皆困難。除了格問題（Ajtai 1996、Regev 2005）具備有限近似因子範圍的最壞到平均情況歸約外，RSA、有限體離散對數與一般橢圓曲線離散對數都缺乏最壞情況複雜度背書。</p>
+</li>
+<li>
+<p><strong>黑盒通用群下界與「顯式座標表示洩漏」之間的鴻溝</strong>
+Shoup（1997）證明在通用群模型（Generic Group Model, GGM）中，任何只呼叫群加法黑盒的演算法解階為質數 <span class="math inline">p</span> 的離散對數至少需要 <span class="math inline">\Omega(\sqrt{p})</span> 步。過去二十多年，工程界常把一般質數體橢圓曲線當作近似通用群使用。但真實電腦裡的橢圓曲線點並不是隨機編號的黑盒符號，而是有限體 <span class="math inline">\mathbb{F}_q^2</span> 上滿足 Weierstrass 或 Montgomery 多項式方程的顯式座標 <span class="math inline">(x, y)</span>：</p>
+<ul>
+<li>座標多項式允許定義除法多項式與 <strong>Stange 橢圓網（Elliptic Nets）</strong> 雙線性遞迴，將群上的線性相依關係轉譯為有理函數零點；</li>
+<li>雙線性配對（Weil／Tate pairing）把小嵌入次數曲線的離散對數搬回有限體乘法群（MOV／Frey–Rück 攻擊）；</li>
+<li>公開高階扭點影像讓 <strong>Kani 定理</strong> 得以在二維阿貝爾簇（Richelot 同源）上黏合反對角同源，直接導致 NIST PQC 第四輪候選 SIKE 在古典單核電腦上 1 小時內崩潰；</li>
+<li><code>kzoacn/math</code>（2026-12）嘗試攻擊的正是同一條縫隙：用平衡數位球面上的橢圓網權重求和搭配 Tate 參數 theta 級數二次指數，試圖繞過通用群黑盒下界。只要底層數學對象攜帶比抽象介面更豐富的代數幾何或解析結構，多出來的結構就是潛在的密碼分析攻擊面。</li>
+</ul>
+</li>
+<li>
+<p><strong>漸近記號（<span class="math inline">L_q[\alpha, c]</span>、<span class="math inline">\tilde{O}</span>）對次主項常數與啟發式獨立假設的遮蔽</strong>
+解析數論與代數密碼分析習慣將複雜度寫成 <span class="math inline">L_q[\alpha, c] = \exp\bigl((c + o(1))(\ln q)^\alpha (\ln\ln q)^{1-\alpha}\bigr)</span>，把所有對數為 <span class="math inline">o(\sqrt{n \log_2 n})</span> 的因子壓進 <span class="math inline">D_* = 2^{O(\sqrt{n})}</span>。這個習慣在純數學漸近分類上合理，搬到有限位元安全性卻會造成兩端誤判：</p>
+<ul>
+<li><strong>高估威脅</strong>：在 <span class="math inline">n = 256</span> 位元（如 <code>secp256k1</code>、<code>NIST P-256</code>、<code>Curve25519</code>），即便完全忽略 <span class="math inline">D_*</span>，單看主項 <span class="math inline">\exp(\sqrt{12 \ln q \ln\ln q})</span> 也已約達 <span class="math inline">2^{151.5}</span> 次運算，比已知百年的 Pollard rho（<span class="math inline">\sqrt{\pi q / 4} \approx 2^{127.8}</span>）慢上千萬倍；加上 <span class="math inline">D_* = 2^{c_d \sqrt{n}}</span> 後，交叉點更推遲到數百至上千位元之外。</li>
+<li><strong>低估失效</strong>：反過來，許多篩法與格約化攻擊仰賴「平滑機率獨立性」「高斯啟發式」或「多項式系統半正則性」（如 Schnorr 2021 的平滑關係假設），在小維度玩具實驗看似成立，推到密碼學維度時卻因相關性累積而徹底失效。</li>
+</ul>
+</li>
+<li>
+<p><strong>「條件式形式化驗證」與人類審稿極限之間的信任縫隙</strong>
+<code>kzoacn/math</code>（2026-12-16）揭示了 AI 輔助數學時代的新型弱點：一份 37 頁（或二元體 117 頁）由大模型代理系統生成的複雜數論推導，人類審稿人難以在短時間內逐行驗算所有指標與截斷誤差，而隨附的 Lean 4 檔案雖能通過編譯器型別檢查（零 <code>sorry</code>），卻可能只是 <strong>條件式驗證（Conditional Formalization）</strong>。例如在 <code>ec-dlog-sqrt12</code> 中，<code>LocalTape.lean</code> 直接把「單次執行訪問磁帶位址上界」當作前提假設輸入，<code>RateSqrtTwelve.lean</code> 把「掃描不等式與各階段轉換成本」當作前提假設輸入；至於無條件形式化的 <code>ec-dlog-lean-v1</code>（Theorem 1.1）證的則是另一個未定常數 <span class="math inline">c &gt; 0</span> 的不同機器，仍需嚴格審計外層 <code>Specification.lean</code> 的輸入編碼、停機條件與時間計數器是否忠實對應標準 ECDLP。當「自然語言長證明沒人全懂」遇上「形式化證明只驗了後半段推論鏈」，中間未形式化的橋接假設就成為最危險的藏錯處（正如陳一磊 2024 論文前 35 頁定義嚴謹，卻在第 36 頁 Step 9 量子傅立葉相位消去處斷裂）。</p>
+</li>
+<li>
+<p><strong>理想圖靈機／RAM 數學模型與物理硬體旁路洩漏的脫節</strong>
+純數學安全性證明假設敵手只能看到輸入與輸出密文。但在真實矽晶片上，分支預測、快取列競爭、非常數時間大數除法與離散高斯抽樣的時間／功耗波動，會直接把私鑰位元洩漏給攻擊者（Kocher 時序攻擊、Spectre、KyberSlash 除法時間漏洞）。數學上可證安全的方案，若實作未經常數時間形式化驗證，在真實部署中依然一觸即潰。</p>
+</li>
+</ol>
+<h2 id="三我要如何補上安全性四層數學與工程防禦藍圖">三、我要如何補上安全性：四層數學與工程防禦藍圖</h2>
+<p>針對上述五大弱點，無論是設計系統安全架構，還是建立你個人的密碼學研究判斷力，都應採取以下四層縱深防禦：</p>
+<h3 id="第一層把信任錨點下沉到-minicrypt全面採用可證安全混合組合器hybrid-combiners">第一層：把信任錨點下沉到 Minicrypt，全面採用「可證安全混合組合器（Hybrid Combiners）」</h3>
+<p>不要把長期機密建立在任何單一代數結構（單純橢圓曲線、單純理想格或單純同源）上：</p>
+<table>
+<thead>
+<tr>
+<th>安全功能</th>
+<th>脆弱的單一假設做法</th>
+<th>補強後的縱深防禦配置</th>
+<th>為什麼能擋住代數突破與未明預印本風險</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>金鑰交換／封裝（KEM）</strong></td>
+<td>單用 <code>X25519</code> 或單用未經長期實戰的新後量子候選</td>
+<td><strong><code>X25519 + ML-KEM-768/1024</code> 混合封裝</strong>（依雙重 PRF 組合器串接共享密鑰）；高敏長期封存可再疊加無環結構格 <code>FrodoKEM</code> 或編碼基 <code>Classic McEliece</code></td>
+<td>只要古典 ECDLP 與模組格 Module-LWE <strong>不同時在實務位元尺度被攻破</strong>，混合共享密鑰即保持不可區分性；即便 <code>ML-KEM</code> 的分圓環結構未來出現新退化，<code>X25519</code> 或無結構 <code>FrodoKEM</code> 仍能守住古典防線</td>
+</tr>
+<tr>
+<td><strong>數位簽章與長期根憑證</strong></td>
+<td>單用 <code>ECDSA P-256</code>／<code>Ed25519</code> 簽發十年期根憑證或韌體更新</td>
+<td><strong>日常高頻用 <code>Ed25519 + ML-DSA</code> 雙簽；根憑證、程式碼簽章與災難復原錨點必配 <code>SLH-DSA</code>（<code>SPHINCS+</code>，FIPS 205）</strong></td>
+<td><code>SLH-DSA</code> 完全不依賴質因數分解、離散對數、橢圓曲線或格代數，只依賴雜湊函數（如 <code>SHAKE256</code>、<code>SHA-256</code>）的單向與抗碰撞性（Impagliazzo 的 <em>Minicrypt</em> 地基），對一切代數結構洩漏與量子 Shor 演算法天然免疫</td>
+</tr>
+<tr>
+<td><strong>零知識證明系統</strong></td>
+<td>僅依賴可信設置與特定配對曲線（如單一 BN254 <code>Groth16</code>）</td>
+<td><strong>關鍵長期驗證層遷移至基於雜湊與 Reed–Solomon 鄰近測試的透明證明（<code>STARK</code>／<code>FRI</code>／<code>Plonky3</code>）</strong></td>
+<td>移除橢圓曲線配對離散對數假設與秘密毒廢料（toxic waste）單點失效，安全性退回有限體上的資訊論互動預言機證明（IOP）加隨機預言機雜湊</td>
+</tr>
+</tbody>
+</table>
+<h3 id="第二層拒絕只看漸近-與-強制核算有限位元具體成本曲線">第二層：拒絕只看漸近 <span class="math inline">O(\cdot)</span> 與 <span class="math inline">L_q[\alpha, c]</span>，強制核算有限位元具體成本曲線</h3>
+<p>每次評估新攻擊或設定安全參數時，必做三步具體成本核算（本庫已在 <span class="wl-missing">12-19 精讀</span> 的 <code>figures.py</code> 實作範本）：</p>
+<ol>
+<li><strong>代入具體位元數算交叉點</strong>：把隱藏在 <span class="math inline">o(1)</span> 與 <span class="math inline">D_* = 2^{O(\sqrt{n})}</span> 的多項式次數、插值節點數、記憶體讀寫懲罰與量子 T-gate 深度全部攤開，畫出 <span class="math inline">n \in [128, 4096]</span> 的 <span class="math inline">\log_2 T(n)</span> 曲線，看它與最佳已知通用攻擊（Pollard rho、BKZ 篩法、Grover 搜尋）在哪一個具體 <span class="math inline">n_{\text{cross}}</span> 才真正交叉。</li>
+<li><strong>用 <code>malb/lattice-estimator</code> 動態校準格參數</strong>：凡涉及 LWE／Ring-LWE／NTRU，直接跑 <code>lattice-estimator</code> 檢查原始格約化（Primal）、對偶攻擊（Dual）、代數 Arora–Ge 與混合攻擊下的具體古典／量子位元數，保留至少 32 位元以上的安全邊際以吸收緊緻度損失與多目標批量攻擊（Bernstein–Lange non-uniform multi-target bounds）。</li>
+</ol>
+<h3 id="第三層對形式化證明執行外層規格與公理邊界審計tcb-audit對實作強制機器驗證常數時間">第三層：對形式化證明執行「外層規格與公理邊界審計（TCB Audit）」，對實作強制「機器驗證常數時間」</h3>
+<ol>
+<li><strong>審計 AI 生成或機器輔助數學預印本的三條鐵律</strong>：
+<ul>
+<li>只讀並親手核對最外層的 <code>Specification.lean</code>（或 Coq <code>.v</code> 規格檔）：確認輸入是否真的是無額外提示的一般有限體與曲線、時間函數是否計入預處理與記憶體尋址、停機輸出是否真的給出離散對數 <span class="math inline">x</span>；</li>
+<li>執行 <code>#print axioms TheoremName</code>，並搜遍所有 <code>axiom</code>、<code>opaque</code>、<code>sorry</code> 以及定理簽名中以 <code>h_bound : ...</code> 形式傳入的前提假設（這正是 <code>LocalTape.lean</code> 與 <code>RateSqrtTwelve.lean</code> 停住的位置）；</li>
+<li>把未經形式化的那幾條「橋接引理」挑出來，用小質數有限體（如 <span class="math inline">q = 11, 23, 2^5, 3^3</span>）在 <code>SageMath</code> 寫 30 行腳本做極端邊界窮舉測試（特別測試特徵整除分母、階含小質數平方、零切片相消等退化點）。</li>
+</ul>
+</li>
+<li><strong>封堵實作旁路</strong>：生產環境密碼算術優先採用由 <code>mit-plv/fiat-crypto</code>、<code>jasmin-lang/jasmin</code>（<code>libjade</code>）與 <code>hacl-star</code> 經形式化驗證生成的常數時間程式碼，杜絕秘密相依分支、秘密相依記憶體索引與硬體變長除法指令。</li>
+</ol>
+<h3 id="第四層將獨立導證與紅隊證偽固化進你的每次閱讀迴圈">第四層：將「獨立導證與紅隊證偽」固化進你的每次閱讀迴圈</h3>
+<p>每當 <code>reading_ctl.py crypto-collect</code> 抓進新預印本：</p>
+<ol>
+<li>先打開自動生成的 <code>批次導證分析/YYYY-MM-DD_密碼學新收集導證與弱點審計.md</code>；</li>
+<li>照著「目標障礙」與「推導階梯」，不看論文正文，自己拿紙筆試著推：<em>如果我要繞過 Shoup 的通用群下界，我手上唯一比黑盒多的東西是座標多項式，我怎麼把 <span class="math inline">[x]P = Q</span> 寫成多項式零點？</em> 卡住的地方，就是論文真正出招（或藏了漏洞）的關節；</li>
+<li>對照我們在 <code>looma</code> 的 <code>refute</code>（紅隊找反例）與 <code>proof</code>（逐步導證）技能，專門攻擊那條未經形式化的橋接不等式；一旦你或社群找到反例，立即用 <code>reading_ctl.py mark-claim</code> 打上 <code>[已證偽]</code> 標記，把它轉化為你的永久障礙標本庫。</li>
+</ol>
+<h2 id="四51-個密碼學與密碼分析核心-github-儲存庫全景標註">四、51 個密碼學與密碼分析核心 GitHub 儲存庫全景標註</h2>
+<p>以下整合本庫持續監控的六大技術棧共 36 個核心基準庫，以及爬蟲透過 GitHub API 自動發現的前沿儲存庫（完整機器可讀清單同步維護於隱藏庫 <code>crypto_github_registry.json</code>）：</p>
+<h3 id="1-密碼分析突破預印本與證偽實驗庫">1. 密碼分析、突破預印本與證偽實驗庫</h3>
+<table>
+<thead>
+<tr>
+<th>GitHub 儲存庫</th>
+<th style="text-align:center">對應子方向</th>
+<th>核心用途、代表攻擊與審計重點</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>kzoacn/math</strong></td>
+<td style="text-align:center"><code>63A</code></td>
+<td>清華大學張開翼 2026-12 釋出的 5 篇離散對數預印本、實驗腳本與條件式 Lean 4 驗證碼（含 ECDLP <span class="math inline">L_q[1/2, \sqrt{12}]</span> 與二元體多項式時間 DLP 主張）；本庫重點自動監控對象</td>
+<td><a href="https://github.com/kzoacn/math" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>lducas/schnorr-gate</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>Léo Ducas 建立的 SVP 整數分解實驗庫，48 小時內以可重現數據證偽 Schnorr (2021) 擊破 RSA 的主張，是撰寫密碼學反例腳本的標準範本</td>
+<td><a href="https://github.com/lducas/schnorr-gate" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>GiacomoPope/SIDH-Attack-Magma-and-SageMath</strong></td>
+<td style="text-align:center"><code>63A</code></td>
+<td>Castryck–Decru (2022) 多項式時間破譯 NIST PQC 候選 SIKE／SIDH 的 SageMath 公開重現實作，示範 Kani 定理與 <span class="math inline">(2,2)</span>-同源黏合</td>
+<td><a href="https://github.com/GiacomoPope/SIDH-Attack-Magma-and-SageMath" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>malb/lattice-estimator</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>業界標準的 LWE／Ring-LWE／NTRU 具體位元安全性估算器（SageMath），涵蓋原始／對偶 BKZ、代數與混合攻擊成本模型</td>
+<td><a href="https://github.com/malb/lattice-estimator" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>fplll/fplll</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>浮點 LLL 與 BKZ 2.0 高維格基約化底層 C++ 核心庫</td>
+<td><a href="https://github.com/fplll/fplll" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>keeganryan/flatter</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>CRYPTO 2023 高速遞迴精度壓縮格基約化器，適合在單機上跑百維以上格基實驗</td>
+<td><a href="https://github.com/keeganryan/flatter" rel="noopener">GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-後量子密碼標準nist-fips-203204205與敏捷混合部署庫">2. 後量子密碼標準（NIST FIPS 203／204／205）與敏捷混合部署庫</h3>
+<table>
+<thead>
+<tr>
+<th>GitHub 儲存庫</th>
+<th style="text-align:center">對應子方向</th>
+<th>核心用途與安全性定位</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>pq-crystals/kyber</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>NIST FIPS 203（<code>ML-KEM</code>）模組格金鑰封裝官方參考 C 與 AVX2 實作</td>
+<td><a href="https://github.com/pq-crystals/kyber" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>pq-crystals/dilithium</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>NIST FIPS 204（<code>ML-DSA</code>）模組格數位簽章官方參考實作（採均勻拒絕抽樣避開高斯旁路）</td>
+<td><a href="https://github.com/pq-crystals/dilithium" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>sphincs/sphincsplus</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>NIST FIPS 205（<code>SLH-DSA</code>）無狀態雜湊簽章參考實作，僅依賴雜湊函數安全性（Minicrypt 最終防線）</td>
+<td><a href="https://github.com/sphincs/sphincsplus" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>microsoft/FrodoKEM</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>無分圓環結構的標準矩陣 LWE 保守金鑰封裝實作，對沖理想格／模組格潛在代數結構風險</td>
+<td><a href="https://github.com/microsoft/FrodoKEM" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>open-quantum-safe/liboqs</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>支援 <code>X25519 + ML-KEM</code> 等混合協議測試與 TLS／SSH 遷移的跨平台後量子密碼主庫</td>
+<td><a href="https://github.com/open-quantum-safe/liboqs" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>PQClean/PQClean</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>通過嚴格靜態檢查與常數時間規範的乾淨後量子 C 實作集合</td>
+<td><a href="https://github.com/PQClean/PQClean" rel="noopener">GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-零知識證明zk-snarkstark折疊協議zkvm核心庫">3. 零知識證明（zk-SNARK／STARK／折疊協議／zkVM）核心庫</h3>
+<table>
+<thead>
+<tr>
+<th>GitHub 儲存庫</th>
+<th style="text-align:center">對應子方向</th>
+<th>核心算術化與多項式承諾機制</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>arkworks-rs/algebra</strong></td>
+<td style="text-align:center"><code>63C</code></td>
+<td>Rust 有限體、配對橢圓曲線（BLS12-381、BN254）、R1CS 與多純量乘法基礎設施</td>
+<td><a href="https://github.com/arkworks-rs/algebra" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>zcash/halo2</strong></td>
+<td style="text-align:center"><code>63C</code></td>
+<td>免可信設置的 PLONKish 資料表算術化與內積論證（IPA）遞迴證明系統</td>
+<td><a href="https://github.com/zcash/halo2" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>Plonky3/Plonky3</strong></td>
+<td style="text-align:center"><code>63C</code></td>
+<td>基於 BabyBear／Mersenne31 小質數體與 FRI 鄰近測試的高吞吐透明 STARK 框架</td>
+<td><a href="https://github.com/Plonky3/Plonky3" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>starkware-libs/stwo</strong></td>
+<td style="text-align:center"><code>63C</code></td>
+<td>基於梅森質數圓群（Circle STARK over M31）的新一代透明證明器</td>
+<td><a href="https://github.com/starkware-libs/stwo" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>microsoft/Nova</strong></td>
+<td style="text-align:center"><code>63C</code></td>
+<td>鬆弛 R1CS 折疊方案（Folding Schemes）官方實作，實現低開銷增量可驗證計算（IVC）</td>
+<td><a href="https://github.com/microsoft/Nova" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>a16z/jolt</strong></td>
+<td style="text-align:center"><code>63C</code></td>
+<td>以多線性 Sumcheck 與 Lasso 稀疏查找論證建構的 RISC-V 零知識虛擬機</td>
+<td><a href="https://github.com/a16z/jolt" rel="noopener">GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="4-全同態加密fhe與多方安全計算mpc核心庫">4. 全同態加密（FHE）與多方安全計算（MPC）核心庫</h3>
+<table>
+<thead>
+<tr>
+<th>GitHub 儲存庫</th>
+<th style="text-align:center">對應子方向</th>
+<th>支援方案與適用計算模型</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>zama-ai/tfhe-rs</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>純 Rust 環面全同態加密（TFHE），支援毫秒級閘自舉與可程式化查找表自舉</td>
+<td><a href="https://github.com/zama-ai/tfhe-rs" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>openfheorg/openfhe-development</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>整合 BGV、BFV、CKKS 與 TFHE／FHEW 的跨方案全同態加密標準平台</td>
+<td><a href="https://github.com/openfheorg/openfhe-development" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>microsoft/SEAL</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>BFV 精確整數與 CKKS 近似浮點張量同態加密工業級參考庫</td>
+<td><a href="https://github.com/microsoft/SEAL" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>google/heir</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>基於 MLIR 的同態加密電路最佳化與硬體加速編譯器（HEIR）</td>
+<td><a href="https://github.com/google/heir" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>data61/MP-SPDZ</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>支援超過 40 種惡意／半誠實秘密分享與混淆電路的 MPC 評測基準</td>
+<td><a href="https://github.com/data61/MP-SPDZ" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>emp-toolkit/emp-ot</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>高速不經意傳輸擴展（IKNP 與 Ferret Silent OT）核心庫</td>
+<td><a href="https://github.com/emp-toolkit/emp-ot" rel="noopener">GitHub</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="5-形式化密碼驗證常數時間編譯與代數實驗底座">5. 形式化密碼驗證、常數時間編譯與代數實驗底座</h3>
+<table>
+<thead>
+<tr>
+<th>GitHub 儲存庫</th>
+<th style="text-align:center">對應子方向</th>
+<th>形式化保證邊界與用途</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>mit-plv/fiat-crypto</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>以 Rocq（Coq）從高階規格自動合成並驗證無溢位、常數時間有限體算術程式碼（用於 Chrome／BoringSSL）</td>
+<td><a href="https://github.com/mit-plv/fiat-crypto" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>EasyCrypt/easycrypt</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>以機率關係霍爾邏輯（pRHL）機械化驗證密碼學遊戲跳躍（Game-Hopping）安全性歸約</td>
+<td><a href="https://github.com/EasyCrypt/easycrypt" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>jasmin-lang/jasmin</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>驗證 AVX2 組譯級實作同時滿足功能正確性、記憶體安全與常數時間免旁路洩漏</td>
+<td><a href="https://github.com/jasmin-lang/jasmin" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>hacl-star/hacl-star</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>以 F* 驗證的現代密碼原語庫（含 <code>ML-KEM</code>、<code>Curve25519</code>、<code>SHA-3</code>）</td>
+<td><a href="https://github.com/hacl-star/hacl-star" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>formosa-crypto/libjade</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>經 Jasmin 與 EasyCrypt 雙重驗證的後量子與對稱組譯密碼庫</td>
+<td><a href="https://github.com/formosa-crypto/libjade" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>tamarin-prover/tamarin-prover</strong></td>
+<td style="text-align:center"><code>63D</code></td>
+<td>安全協議（TLS 1.3、Signal PQXDH、iMessage PQ3）狀態機與攻擊軌跡形式化檢驗器</td>
+<td><a href="https://github.com/tamarin-prover/tamarin-prover" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>dalek-cryptography/curve25519-dalek</strong></td>
+<td style="text-align:center"><code>63A</code></td>
+<td>常數時間 <code>Curve25519</code> 與 <code>Ristretto255</code> 群運算純 Rust 標準庫</td>
+<td><a href="https://github.com/dalek-cryptography/curve25519-dalek" rel="noopener">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>RustCrypto/hashes</strong> 與 <strong>BLAKE3-team/BLAKE3</strong></td>
+<td style="text-align:center"><code>63B</code></td>
+<td>純 Rust 密碼雜湊與梅克爾樹並行雜湊實作</td>
+<td><a href="https://github.com/RustCrypto/hashes" rel="noopener">RustCrypto</a> · <a href="https://github.com/BLAKE3-team/BLAKE3" rel="noopener">BLAKE3</a></td>
+</tr>
+<tr>
+<td><strong>sagemath/sage</strong>、<strong>nemocas/Nemo.jl</strong> 與 <strong>leanprover-community/mathlib4</strong></td>
+<td style="text-align:center"><code>63A</code> / <code>63D</code></td>
+<td>小規模有限體反例窮舉（Sage／Nemo）與 Lean 4 公理規格核驗底座</td>
+<td><a href="https://github.com/sagemath/sage" rel="noopener">Sage</a> · <a href="https://github.com/nemocas/Nemo.jl" rel="noopener">Nemo.jl</a> · <a href="https://github.com/leanprover-community/mathlib4" rel="noopener">mathlib4</a></td>
+</tr>
+</tbody>
+</table>
+</article>
+
+</main>
+<footer class="site">更新於 2026-12-19</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script>addEventListener('DOMContentLoaded',function(){if(!window.katex)return;document.querySelectorAll('.math').forEach(function(el){try{katex.render(el.textContent,el,{displayMode:el.classList.contains('block'),throwOnError:false})}catch(e){}})});</script>
+</body>
+</html>
