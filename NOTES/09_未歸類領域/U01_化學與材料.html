@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>U01 化學與材料 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-320bf28c" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">NOTES · 未歸類領域</span>
+<article>
+
+<h1 id="u01-化學與材料">U01 化學與材料</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>本區索引：<a class="wl" href="00_%E6%9C%AA%E6%AD%B8%E9%A1%9E%E9%A0%98%E5%9F%9F_%E7%B4%A2%E5%BC%95.html">未歸類領域索引</a> ｜ 學習筆記星圖：<a class="wl" href="../00_NOTES_%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98%E6%98%9F%E5%9C%96.html">NOTES 學習筆記星圖</a> ｜ 下一篇：<a class="wl" href="U02_%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E8%88%87%E5%9F%BA%E5%9B%A0%E9%AB%94.html">U02 分子生物與基因體</a></p>
+</details>
+<h2 id="要解決的問題">要解決的問題</h2>
+<ul>
+<li>U01.1 從想要的性質反推分子或材料，怎麼確保做得出來。</li>
+<li>U01.2 多電子系統的能量要算多準，才能預測反應。</li>
+<li>U01.3 機器學習的原子間勢能在訓練範圍外怎麼失敗，能不能事先知道。</li>
+<li>U01.4 催化劑在反應中會變形，怎麼確定真正起作用的是哪個位點。</li>
+<li>U01.5 自主實驗室提出的新材料，怎麼確認它是新的、結構也判對了。</li>
+<li>U01.6 高溫超導的機制是什麼，能不能據此設計材料。</li>
+</ul>
+<h2 id="難在哪">難在哪</h2>
+<ul>
+<li>數學：U01.2 的多電子問題，精確解的成本隨電子數爆炸。</li>
+<li>資料：U01.3 和 U01.4，訓練資料多半來自平衡附近的結構，反應中的狀態很少。</li>
+<li>判定：U01.5，自動化的合成和自動化的結構判讀會一起出錯。Leeman 等（2024）重看一個自主實驗室報告的 43 種新材料，指出分析裡有四類常見缺失。</li>
+</ul>
+<h2 id="為什麼不放進星系-a-到-g">為什麼不放進星系 A 到 G</h2>
+<p>它靠大量實驗知識運作，物質的合成路線和量測方法沒有一個星系收得下。計算的部分可以借 D 的複雜度和 E 的統計物理，但這兩個星系都不處理「做不做得出來」。</p>
+<p>什麼時候該升格成新星系：有兩個以上的子領域開始寫精讀筆記，或 22、34 的筆記反覆需要引用材料合成的知識。</p>
+<h2 id="先備">先備</h2>
+<p>大學普通化學、線性代數、量子力學入門。庫內可先看 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a>。</p>
+<h2 id="從哪裡開始讀">從哪裡開始讀</h2>
+<p>論文還沒抓進 Zotero。</p>
+<ul>
+<li><strong>1996｜Modern Quantum Chemistry</strong>，Attila Szabo, Neil S. Ostlund：待抓 ｜ <a href="https://openlibrary.org/isbn/9780486691862" rel="noopener">官方連結</a>
+<ul>
+<li>原書 1982 年出版，這是平價重印版。先讀前三章，弄懂 Hartree–Fock 近似丟掉了什麼。</li>
+</ul>
+</li>
+<li><strong>2018｜Machine learning for molecular and materials science</strong>，Keith T. Butler 等：待抓 ｜ <a href="https://doi.org/10.1038/s41586-018-0337-2" rel="noopener">官方連結</a>
+<ul>
+<li>機器學習用在分子和材料的總覽。</li>
+</ul>
+</li>
+<li><strong>2024｜Challenges in High-Throughput Inorganic Materials Prediction and Autonomous Synthesis</strong>，Josh Leeman 等：待抓 ｜ <a href="https://doi.org/10.1103/PRXEnergy.3.011002" rel="noopener">官方連結</a>
+<ul>
+<li>看一個領域怎麼檢查自動化發現的主張。</li>
+</ul>
+</li>
+</ul>
+<h2 id="過關證據">過關證據</h2>
+<p>能用自己的話說明一個分子的 Hartree–Fock 能量跟真實能量差在哪，並說出一種補回這個差距的方法和它的成本。</p>
+<h2 id="正文">正文</h2>
+<!-- BODY_START -->
+<p>有實際學習成果後才寫。</p>
+<!-- BODY_END -->
+<h2 id="待完成與延伸">待完成與延伸</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> 選一題，寫下讀之前的想法。</li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-320bf28c">在地圖上查看</a><div class="rg"><h3>相關<span class="n">1</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/E_%E7%B5%B1%E8%A8%88%E7%89%A9%E7%90%86%E3%80%81%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1%E8%88%87PDE%E7%AE%97%E5%AD%90/22_moir%C3%A9%E7%89%A9%E7%90%86%E8%88%87%E8%A4%87%E9%9B%9C%E7%B3%BB%E7%B5%B1.html">Moiré 物理與複雜系統</a><span class="rs">當微觀個體原本自由的獨立運動自由度（動能）被幾何干涉或競爭約束壓到趨近於零時，個體之間的交互作用、拓撲幾何與集體阻挫就會主導整個系統，湧現出單一…</span></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-21</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+</body>
+</html>

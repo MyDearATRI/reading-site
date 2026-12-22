@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>U10 能源與工程設計 · Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/desk.css">
+<link rel="stylesheet" href="../../assets/depth.css">
+</head>
+<body class="doc" data-note="n-0f423146" data-root="../../">
+<header class="bar"><a class="brand" href="../../index.html">Reading</a><nav class="site-nav" aria-label="網站"><a href="../../index.html">今天</a><a href="../../library.html">書庫</a><a href="../../shelf.html">地圖</a></nav><button class="search-btn" type="button" data-search aria-label="搜尋（⌘K）"><span>搜尋</span><kbd>⌘K</kbd></button></header>
+<main>
+<span class="kicker">NOTES · 未歸類領域</span>
+<article>
+
+<h1 id="u10-能源與工程設計">U10 能源與工程設計</h1>
+<details class="callout" data-kind="nav"><summary>導航</summary>
+<p>本區索引：<a class="wl" href="00_%E6%9C%AA%E6%AD%B8%E9%A1%9E%E9%A0%98%E5%9F%9F_%E7%B4%A2%E5%BC%95.html">未歸類領域索引</a> ｜ 學習筆記星圖：<a class="wl" href="../00_NOTES_%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98%E6%98%9F%E5%9C%96.html">NOTES 學習筆記星圖</a> ｜ 上一篇：<a class="wl" href="U09_%E7%BE%8E%E5%AD%B8%E8%97%9D%E8%A1%93%E8%88%87%E8%A8%88%E7%AE%97%E5%89%B5%E9%80%A0%E5%8A%9B.html">U09 美學藝術與計算創造力</a></p>
+</details>
+<h2 id="要解決的問題">要解決的問題</h2>
+<ul>
+<li>U10.1 電網大量使用風光之後，怎麼在缺少轉動慣量時保持穩定。</li>
+<li>U10.2 長時間儲能的哪條路線能把成本降到可用。</li>
+<li>U10.3 核融合離淨發電還差哪些工程問題。</li>
+<li>U10.4 複雜系統的事故能不能事前發現，還是只能靠冗餘。</li>
+<li>U10.5 設計空間太大時，怎麼找到在模擬以外也好用的方案。</li>
+<li>U10.6 基礎設施的剩餘壽命怎麼預測，數位分身需要多少感測資料。</li>
+<li>U10.7 工程裡的經驗法則，哪些有理論支持，哪些只是還沒出事。</li>
+</ul>
+<h2 id="難在哪">難在哪</h2>
+<ul>
+<li>數學：U10.1，風光機組經由電力電子併網，少了旋轉質量的慣性，電網頻率變化更快（Milano 等 2018）。</li>
+<li>經濟：U10.2，Sepulveda 等（2021）用大量情境找出長時間儲能要多便宜才有用。</li>
+<li>資料：U10.4 和 U10.6，嚴重故障很少，預測模型缺少正例。</li>
+</ul>
+<h2 id="為什麼不放進星系-a-到-g">為什麼不放進星系 A 到 G</h2>
+<p>目標是做出能長期運轉的東西，成本、維護和失效跟原理一樣重要。A 收的是計算系統的工程，實體系統的工程沒有位置。</p>
+<p>什麼時候該升格成新星系：71 控制理論的筆記開始處理電網或實體設備。</p>
+<h2 id="先備">先備</h2>
+<p>微積分、電路、熱力學、基本控制。庫內可先看 <a class="wl" href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a>。</p>
+<h2 id="從哪裡開始讀">從哪裡開始讀</h2>
+<p>論文還沒抓進 Zotero。</p>
+<ul>
+<li><strong>1999｜Normal Accidents: Living with High-Risk Technologies</strong>，Charles Perrow：待抓 ｜ <a href="https://openlibrary.org/isbn/9780691004129" rel="noopener">官方連結</a>
+<ul>
+<li>原書 1984 年出版，這版加了新的後記。講複雜又緊密耦合的系統為什麼會出事。</li>
+</ul>
+</li>
+<li><strong>2018｜Foundations and Challenges of Low-Inertia Systems</strong>，Federico Milano 等：待抓 ｜ <a href="https://doi.org/10.23919/PSCC.2018.8450880" rel="noopener">官方連結</a>
+<ul>
+<li>低慣量電網的問題總覽。</li>
+</ul>
+</li>
+<li><strong>2021｜The design space for long-duration energy storage in decarbonized power systems</strong>，Nestor A. Sepulveda 等：待抓 ｜ <a href="https://doi.org/10.1038/s41560-021-00796-8" rel="noopener">官方連結</a>
+<ul>
+<li>儲能成本目標怎麼算出來。</li>
+</ul>
+</li>
+<li><strong>2022｜Progress toward fusion energy breakeven and gain as measured against the Lawson criterion</strong>，Samuel E. Wurzel, Scott C. Hsu：待抓 ｜ <a href="https://doi.org/10.1063/5.0083990" rel="noopener">官方連結</a>
+<ul>
+<li>各種核融合裝置離淨能量多遠。</li>
+</ul>
+</li>
+</ul>
+<h2 id="過關證據">過關證據</h2>
+<p>對一個真實的事故，畫出事件鏈，指出哪一段冗餘失效，並說明事前有沒有可能看到。</p>
+<h2 id="正文">正文</h2>
+<!-- BODY_START -->
+<p>有實際學習成果後才寫。</p>
+<!-- BODY_END -->
+<h2 id="待完成與延伸">待完成與延伸</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> 選一題，寫下讀之前的想法。</li>
+</ul>
+</article>
+<section class="relations" aria-label="關聯筆記"><h2>關聯</h2><a class="maplink" href="../../shelf.html#n=n-0f423146">在地圖上查看</a><div class="rg"><h3>相關<span class="n">1</span></h3><ul><li><a href="../../02_%E9%A0%98%E5%9F%9F%E5%88%86%E7%B4%9A%E7%B2%BE%E8%AE%80/A_%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1%E5%B7%A5%E7%A8%8B/20_%E7%A1%AC%E9%AB%94%E8%88%87%E7%B3%BB%E7%B5%B1.html">硬體與系統</a><span class="rs">這個領域處理的是怎麼在物理矽晶片的熱力學極限內，搬運和排程千億參數的數學圖。</span></li></ul></div></section>
+</main>
+<footer class="site">更新於 2026-12-21</footer>
+<script defer src="../../assets/search.js"></script>
+<script defer src="../../assets/depth.js"></script>
+<script defer src="../../assets/desk.js"></script>
+<script defer src="../../assets/embed.js"></script>
+<script defer src="../../assets/rdg-core.js"></script>
+<script defer src="../../assets/status.js"></script>
+</body>
+</html>
